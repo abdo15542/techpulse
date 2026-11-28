@@ -1,0 +1,24 @@
+{
+ "id": 1417,
+ "slug": "article-1417",
+ "title": "🧅 “Flaw in Tor Browser Could Reveal Your Real Address on the Internet”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "🧅 “Flaw in Tor Browser Could Reveal Your Real Address on the Internet”",
+  "A security researcher has uncovered a critical flaw in Tor Browser version 15.0.22 that allows a malicious website to reveal a user’s real identity by forcing them to create a connection that bypasses the Tor network entirely, exposing their real internet address to the site they are visiting.",
+  "The flaw works through a multi-stage attack chain, starting with memory manipulation through a bug in handling read streams, then escalating to executing a chain of commands that reach system privileges. The attack requires the user to click a link, after which the attacker can create a browsing record with special privileges that enables a direct connection outside the network.",
+  "This bug is a direct blow to the core of Tor Browser’s promise of privacy, as people around the world rely on it to browse without revealing their locations or identities — and if their real address is exposed, their safety could be at risk.",
+  "The fix was released in version 15.0.23 or later, so all browser users are advised to update immediately and not to click untrusted links before updating.",
+  "Simply put: a browser designed to hide your identity could reveal it because of a single flaw — do you keep your browser updated regularly?",
+  "And did you know that clicking a single link could be enough to reveal your location?"
+ ]
+}

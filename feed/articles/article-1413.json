@@ -1,0 +1,24 @@
+{
+ "id": 1413,
+ "slug": "article-1413",
+ "title": "🔒 “‘Godfather Tech’: A Fraud Tool Targeting Customers of 182 Banks and 38 Crypto Platforms”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “‘Godfather Tech’: A Fraud Tool Targeting Customers of 182 Banks and 38 Crypto Platforms”",
+  "Security researchers have uncovered a new Android fraud tool called “Godfather Tech”, designed to trick customers of 182 banks and 38 cryptocurrency platforms into handing over their money and payment details through fake screens that look identical to real bank screens.",
+  "The tool spreads through fake download pages themed around adult, dating, streaming or gambling sites, pushing victims to install an app that can be controlled remotely. Once launched, attackers can live-stream the phone’s screen, inject clicks and text, and capture sensitive data such as PINs and keystrokes, while manipulating banking apps and digital wallets in real time.",
+  "The tool is sold as a ready-made commercial package under the label “fraud as a service”: researchers linked its operation to a vendor advertising it on Telegram, with customisation, installation and after-sales support. Victims are also asked to disable some of their phone’s protection features, such as battery optimisation, so the tool keeps running in the background for longer without the user noticing.",
+  "The danger of this tool is that it does not hack the banks’ own systems; it deceives the user instead. It shows a fake login screen over the real app, then intercepts one-time verification codes and hides the fraudulent activity behind black screens or fake update alerts, so the victim only discovers the theft when it is too late.",
+  "Simply put: imagine a fake app showing you your real bank’s screen and stealing your money while you think you are using your usual app — do you check the source of any app before installing it?",
+  "And did you know that fake download pages are the first door to attacks like this?"
+ ]
+}

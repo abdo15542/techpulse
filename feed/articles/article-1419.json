@@ -1,0 +1,24 @@
+{
+ "id": 1419,
+ "slug": "article-1419",
+ "title": "🔒 “Wave Lotus Group Breaches Government and Military Bodies in Thailand and the Philippines”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “Wave Lotus Group Breaches Government and Military Bodies in Thailand and the Philippines”",
+  "Security researchers have uncovered a series of breaches carried out by an espionage group called Wave Lotus, as part of a campaign known as “Red Ops”, targeting defense and military arrangements linked to the South China Sea. The group breached government, military, and legislative bodies in Thailand and the Philippines during August and September 2026, with reconnaissance activity also spotted in Indonesia.",
+  "The attackers got into the targeted networks by exploiting vulnerabilities in GeoServer and osTicket software, as well as relying on default passwords that were never changed and web applications exposed to the internet. Once inside, they moved through the victims’ networks via reverse tunnels and proxy protocols.",
+  "The attackers stole large volumes of sensitive material, including 19 gigabytes of documents from a Thai legislative organization, 31,418 files from a Thai military organization, and 349,782 records from a Thai government application — putting sensitive defense data in Southeast Asia directly at risk.",
+  "The immediate danger is the loss of sensitive internal material that can be used for coercion or fraud, not the disruption of services, since the attackers maintained their access and moved quietly inside the targeted networks.",
+  "Simply put: an espionage group stole tens of thousands of government and military files through known vulnerabilities and default passwords — has your organization changed the default passwords in its systems?",
+  "And how many old vulnerabilities are still open in the systems you rely on?"
+ ]
+}

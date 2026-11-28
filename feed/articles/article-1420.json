@@ -1,0 +1,24 @@
+{
+ "id": 1420,
+ "slug": "article-1420",
+ "title": "🔒 “Kinado Malware Planted in Android Devices Before Sale — Over 220,000 Devices Infected”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “Kinado Malware Planted in Android Devices Before Sale — Over 220,000 Devices Infected”",
+  "A new security report has revealed a major surge in pre-installed malware on Android devices during 2026: the number of infected devices detected each month more than doubled between November 2025 and October 2026. These threats reach phones, tablets, TV boxes, car units, and even children’s smartwatches.",
+  "Two families dominate this picture: Triada and Kinado, which together accounted for 88% of all pre-installed infections during the first ten months of 2026. Kinado alone was spotted on more than 220,000 devices in the same period — a modular backdoor that can remotely download and inject specialized payloads into apps, performing almost any action on the device, from ad-click fraud to data theft.",
+  "The craftiness of this malware is that it can stay silent for about two and a half months after its first contact with the command server before activating, so the user notices nothing when buying the device. It is also embedded in the system partition itself, so it cannot be removed by the usual means, such as antivirus software or reflashing the device.",
+  "The planted malware reaches devices through the supply chain — either from manufacturers deliberately planting backdoors in cheap or counterfeit devices, from vendors receiving compromised software from contractors, or from legitimate manufacturers building their software from contaminated open-source codebases without realizing it. Experts therefore recommend testing a sample of devices before buying in bulk, and never assuming any new device is safe just because it came out of the box.",
+  "Simply put: a brand-new phone may come out of its box already infected with malware that cannot be removed — do you trust that your new device is completely clean?",
+  "And do you check your new phone before you start using it?"
+ ]
+}

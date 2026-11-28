@@ -1,0 +1,25 @@
+{
+ "id": 1412,
+ "slug": "article-1412",
+ "title": "🤖 “SOLVE: A Robot Arm That Works Without Training and Succeeds at 88% of Tasks”",
+ "date": "2026-11-27",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robots"
+ ],
+ "body": [
+  "🤖 “SOLVE: A Robot Arm That Works Without Training and Succeeds at 88% of Tasks”",
+  "Researchers from Tsinghua University and NVIDIA have introduced a new system called SOLVE that lets a robot arm carry out complex tasks with no prior training, in a research paper published on November 25, relying on a multimodal language model that controls the arm directly.",
+  "In trials on a real UR12e arm, the system succeeded in 75 out of 85 attempts — a success rate of 88% — across 16 difficult tasks it had never seen before, and the average inference cost was just $1.7 per task, roughly 12 times lower than previous control methods.",
+  "The system works differently from traditional methods: instead of issuing a small command at each step, the language model each time writes a short, ordered sequence of key positions for the arm’s end point, which a motion planner then executes by moving between them, and after each sequence the model observes the result and writes the next one.",
+  "To pinpoint locations accurately in three-dimensional space, the system queries the depth of a small number of points in the image through sources such as triangulation from multiple angles, monocular depth, or a stereo camera, and it improves on its own by reflecting on its previous attempts and deriving a few rules for each task.",
+  "The tasks the system succeeded at included clearing the table, inserting a peg into a hole, drawing lines with a pen, and playing a game of Gomoku against a human. It also set record results in two robot simulations, reaching 74.5% in RoboDojo and 84.5% in RoboLab, and the same system can work on different robots without any modification because it does not depend on training specific to one robot.",
+  "Simply put: instead of training the robot on thousands of examples for each task, a smart model only needs to tell it a few key points to pass through, and it completes the task successfully at a very low cost — are helpful household robots getting closer to us?",
+  "And will we soon see affordable robots folding clothes and clearing the table with no prior programming?"
+ ]
+}

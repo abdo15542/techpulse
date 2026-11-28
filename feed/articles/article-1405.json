@@ -1,0 +1,25 @@
+{
+ "id": 1405,
+ "slug": "article-1405",
+ "title": "⚡ “New Model Speeds Up Long-Form AI by Up to 81%”",
+ "date": "2026-11-27",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚡ “New Model Speeds Up Long-Form AI by Up to 81%”",
+  "Tencent has released DFly2, an open-source draft model designed to speed up text generation in large language models, especially when handling long contexts and agentic tasks. The new model targets models such as DeepSeek V4.1-Flash, GLM-5.3-Flash, and the company's own Hy4 Flash.",
+  "The idea relies on a technique called speculative decoding, in which a small, fast model proposes several tokens at once, then the large model verifies them in a single step, so the answer gets faster without changing its quality. The usual problem with this technique is that the small model needs its own memory, which competes with the large model for resources, especially with long texts.",
+  "DFly2 stands out because it keeps no memory of its own, instead sharing the target model's own memory and the attention positions it has already chosen, so its memory footprint stays near zero no matter how long the text gets. The model consists of only five layers and about 0.85 billion parameters, and it ships inside the Hy4 Flash model, which has a total capacity of 220 billion parameters and a context of one million tokens.",
+  "Tests showed strong results: the model achieved an overall speed of up to 2.97 times on DeepSeek V4.1-Flash, and a throughput increase of up to 81% when serving many users at once with texts 64,000 tokens long. It also outperformed competing models by between 10% and 31.5% on long-context and agent tasks.",
+  "The model was released for free, along with its weights and training code, so developers can use it with their own models or train it for new ones. As more applications rely on models that read long documents and write huge amounts of code, this kind of acceleration could become a core part of AI service infrastructure.",
+  "Simply put: a small model guesses the next words and shares the large model's memory instead of consuming new memory, so it answers faster and at lower cost — will this approach become the standard in every AI service?",
+  "And how much will the cost of running smart models drop thanks to this technique?"
+ ]
+}

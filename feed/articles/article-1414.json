@@ -1,0 +1,24 @@
+{
+ "id": 1414,
+ "slug": "article-1414",
+ "title": "🔒 “‘Bullet Raider’ Campaign Poisons More Than 7,600 Repositories on GitHub”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “‘Bullet Raider’ Campaign Poisons More Than 7,600 Repositories on GitHub”",
+  "Security researchers have uncovered a malicious campaign linked to North Korea, called “Bullet Raider”, that has compromised more than 7,600 repositories on GitHub, turning the platform developers trust into a channel for distributing malware through the software supply chain.",
+  "The campaign lures developers through fake recruitment interfaces and bogus hiring portals with names such as “Block Novas”, “Acora Soft Hire” and “Hunt Roll”, then uses the compromised devices and misleading “ClickFix” windows to steal GitHub access tokens and tamper with the code of projects.",
+  "The campaign has been active since February 2025. In earlier stages it used techniques such as “EtherHiding” and the “Guide Snow” loader, while its latest wave relies on a Python loader that runs JavaScript code to contact the command server, along with a technique called “Null Receiver” that extracts infrastructure information from Ethereum wallet transactions.",
+  "Among the projects recently hit by the campaign are “Neutralinojs”, “InstaWP Connect” and “FXHash”, meaning ordinary users and companies could install compromised software without knowing it, simply because they downloaded a project they trusted.",
+  "Simply put: imagine an open-source project you trust turning into a carrier of malware without its name changing — do you check the safety of the projects you install?",
+  "And how often have you reviewed the permissions of the tokens you grant to apps?"
+ ]
+}

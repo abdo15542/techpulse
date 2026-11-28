@@ -1,0 +1,24 @@
+{
+ "id": 1421,
+ "slug": "article-1421",
+ "title": "🎬 “Magi-2: An AI Video Model That Makes 30 Seconds With Synchronized Sound”",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎬 “Magi-2: An AI Video Model That Makes 30 Seconds With Synchronized Sound”",
+  "Sand AI launched its new AI video generation model, Magi-2, on November 24, 2026 — a massive model with 480 billion parameters that generates clips of up to 30 seconds at 1080p and 25 frames per second, with sound created in the same process: dialogue with matching lip movement, sound effects, and ambience and music.",
+  "The model stands out for its ability to understand timing written in the prompt, starting and cutting shots at the specified moments. It can also combine twenty references in a single request — ten images, five video clips, and five audio clips — keeping the same character and appearance across different scenes.",
+  "Generating video through the company’s API costs $0.08 per second, or $2.40 for a full 30-second clip. The model also scored strongly in independent evaluations, averaging over 1,150 points on the video analysis arena, well ahead of the preview version released in August.",
+  "Even so, the model’s weights are still not publicly available, and the company has promised to release them along with a technical report without setting a date. Very fast motion can also produce continuity errors, and there is no lower resolution for cheap drafts — every clip is produced at full 1080p.",
+  "Simply put: type a description of a scene and it turns into a 30-second video with synchronized sound and dialogue — will content creators soon be able to produce short films without a camera?",
+  "And how much will the future of video production change with these models?"
+ ]
+}

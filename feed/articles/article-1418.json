@@ -1,0 +1,24 @@
+{
+ "id": 1418,
+ "slug": "article-1418",
+ "title": "🌵 “Cacti Zero-Day Flaw Turns Guest Access Into Full Control”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌵 “Cacti Zero-Day Flaw Turns Guest Access Into Full Control”",
+  "Security researchers have uncovered a chain of zero-day vulnerabilities in the open-source network monitoring tool Cacti, dubbed “4HTTP2SHELL” and “4HTTP2ROOT”, which allow remote command execution with guest access alone — just four web requests are enough for an attacker to take complete control of the monitoring server.",
+  "The attack begins by abusing guest privileges to write an unvalidated value into the “Preview Graphs Per Page” setting through the profile update page. That value then becomes a second-order SQL injection when the graph view page loads, and from there the attacker reaches the instant graphs page and executes commands stored in the database.",
+  "The researchers confirmed that exploitation is already happening in the wild, with attackers using database manipulation to execute commands — and they can even disable the monitoring itself by altering poller data, hiding their later activity from security teams.",
+  "The irony is that a tool designed to alert organizations to faults and intrusions can itself become the way into the network — and a tool for hiding the attack once it happens.",
+  "Simply put: a network monitoring tool becomes a flaw that lets an attacker take over the server in four clicks — will you review guest account privileges in your tools?",
+  "And how many tools in your network have broader permissions than they need?"
+ ]
+}

@@ -1,7 +1,207 @@
 {
- "count": 1402,
- "generated": "2026-11-27T21:52:03.142423Z",
+ "count": 1422,
+ "generated": "2026-11-28T16:43:16.799823Z",
  "articles": [
+  {
+   "id": 1422,
+   "slug": "article-1422",
+   "title": "🤖 “XPeng Unveils an Automated Production Line for Its Iron Robot — One Robot Every Two and a Half Minutes”",
+   "date": "2026-11-28",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1421,
+   "slug": "article-1421",
+   "title": "🎬 “Magi-2: An AI Video Model That Makes 30 Seconds With Synchronized Sound”",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1420,
+   "slug": "article-1420",
+   "title": "🔒 “Kinado Malware Planted in Android Devices Before Sale — Over 220,000 Devices Infected”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1419,
+   "slug": "article-1419",
+   "title": "🔒 “Wave Lotus Group Breaches Government and Military Bodies in Thailand and the Philippines”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1418,
+   "slug": "article-1418",
+   "title": "🌵 “Cacti Zero-Day Flaw Turns Guest Access Into Full Control”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1417,
+   "slug": "article-1417",
+   "title": "🧅 “Flaw in Tor Browser Could Reveal Your Real Address on the Internet”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1416,
+   "slug": "article-1416",
+   "title": "🔒 “Critical Flaw in Juniper Devices Actively Exploited, Giving Attackers Root Access”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1415,
+   "slug": "article-1415",
+   "title": "💻 “‘Easy Shell’ Malware Spies on Linux and Mac and Supports a New Architecture”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1414,
+   "slug": "article-1414",
+   "title": "🔒 “‘Bullet Raider’ Campaign Poisons More Than 7,600 Repositories on GitHub”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1413,
+   "slug": "article-1413",
+   "title": "🔒 “‘Godfather Tech’: A Fraud Tool Targeting Customers of 182 Banks and 38 Crypto Platforms”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1412,
+   "slug": "article-1412",
+   "title": "🤖 “SOLVE: A Robot Arm That Works Without Training and Succeeds at 88% of Tasks”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1411,
+   "slug": "article-1411",
+   "title": "🧠 “Z.AI’s Flagship Model Delayed Amid Chip Restrictions and an Anti-Distillation Campaign”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1410,
+   "slug": "article-1410",
+   "title": "🔒 “State-Backed Hackers Use the Smart ARTEX Framework to Carry Out Cyberattacks”",
+   "date": "2026-11-27",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1409,
+   "slug": "article-1409",
+   "title": "📱 “Oppo Considers Charging for Extra Use of AI Features in ColorOS 17”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1408,
+   "slug": "article-1408",
+   "title": "🧪 “A New Framework Predicts Material Properties Faster and at Lower Cost”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1407,
+   "slug": "article-1407",
+   "title": "🇨🇦 “Canada Adds $700 Million to Smart Computing Fund”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1406,
+   "slug": "article-1406",
+   "title": "💾 “New Memory with Double Density Challenges the Memory Giants”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1405,
+   "slug": "article-1405",
+   "title": "⚡ “New Model Speeds Up Long-Form AI by Up to 81%”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1404,
+   "slug": "article-1404",
+   "title": "🤖 “An AI Model Rebuilds Its Own API by Itself”",
+   "date": "2026-11-27",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1403,
+   "slug": "article-1403",
+   "title": "🔒 “AI-Assisted Hack Hits Business Communications Servers in Minutes”",
+   "date": "2026-11-27",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1402,
    "slug": "article-1402",

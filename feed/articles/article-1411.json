@@ -1,0 +1,25 @@
+{
+ "id": 1411,
+ "slug": "article-1411",
+ "title": "🧠 “Z.AI’s Flagship Model Delayed Amid Chip Restrictions and an Anti-Distillation Campaign”",
+ "date": "2026-11-27",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 “Z.AI’s Flagship Model Delayed Amid Chip Restrictions and an Anti-Distillation Campaign”",
+  "Chinese company Z.AI has missed the launch date of its new flagship model, GLM-5.5, which was due out in November and has still not arrived, at a time when Chinese AI labs face simultaneous pressure from US chip restrictions and a crackdown on distillation.",
+  "The new model is built with around 3 trillion parameters, and the company had hoped to finish training it and launch it before the end of the year, but the new computing restrictions could delay its launch to the first quarter of 2027 or later, according to sources familiar with the matter.",
+  "Distillation is a technique in which developers train a model using answers produced by stronger models, and this method helped Chinese companies build competitive models at a much lower cost. But OpenAI and Anthropic have tightened detection and prevention of the practice: in September, Anthropic detected around 200 million exchanges with its models linked to suspected distillation campaigns attributed to Chinese developers including Alibaba, Moonshot and Z.AI.",
+  "The second pressure came from a new US Commerce Department rule that took effect on November 19, requiring licenses for Chinese companies’ access to large amounts of computing power from advanced US chips in data centers outside the United States, above a threshold equivalent to around 750 H100 chips, with a 90-day grace period for current operators to obtain licenses.",
+  "Rival company Moonshot is particularly exposed because it rents the computing power to train its models and relies on external providers, and it internally expects the gap between its major releases to stretch from six months to 12 months or more if it loses access to external computing entirely, which could delay its next flagship model, Kimi K4, until around mid-2027. The company also cancelled a $150 million deal for access to Blackwell chips through a data center in Indonesia, and has begun renting computing power in Europe and turning to Google and Meta models as an alternative source for training.",
+  "Simply put: Chinese companies were building powerful AI models quickly and cheaply by relying on answers from strong US models and on renting powerful chips abroad, and now both doors have closed and their models are delayed — will they succeed in finding local alternatives?",
+  "And does this mean the next powerful open models coming from China will arrive slower and cost more?"
+ ]
+}

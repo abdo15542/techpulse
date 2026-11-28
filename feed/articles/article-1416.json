@@ -1,0 +1,23 @@
+{
+ "id": 1416,
+ "slug": "article-1416",
+ "title": "🔒 “Critical Flaw in Juniper Devices Actively Exploited, Giving Attackers Root Access”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “Critical Flaw in Juniper Devices Actively Exploited, Giving Attackers Root Access”",
+  "Security agencies have warned of a critical flaw in the “Automated Provisioner” service within Juniper’s “Session Smart Conductor” platform, tracked as “CVE-2026-103406”, which allows a remote attacker to execute arbitrary commands with root privileges, turning an exposed control device into a complete foothold inside the network.",
+  "The flaw can be exploited through a carefully crafted “Salt Minion” identifier, giving the attacker the highest system privileges without needing any login credentials. Researchers confirmed that attackers are actively exploiting this flaw in ongoing attacks, and the US Cybersecurity and Infrastructure Security Agency has added it to its list of known exploited vulnerabilities and ordered federal agencies to patch it within three days.",
+  "The fix is available in versions 7.2.3, 7.1.7 and 7.0.5, but the risk remains for any organisation using the platform that has not updated yet, since the compromised device is itself the controller that manages network connections — compromising it means full control over the organisation’s traffic.",
+  "Simply put: a single flaw hands an attacker the key to your entire network within minutes — do you update your network devices as soon as patches are released?",
+  "And how many times have you delayed installing a security update, thinking it was not urgent?"
+ ]
+}

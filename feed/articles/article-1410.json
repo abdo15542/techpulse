@@ -1,0 +1,25 @@
+{
+ "id": 1410,
+ "slug": "article-1410",
+ "title": "🔒 “State-Backed Hackers Use the Smart ARTEX Framework to Carry Out Cyberattacks”",
+ "date": "2026-11-27",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “State-Backed Hackers Use the Smart ARTEX Framework to Carry Out Cyberattacks”",
+  "Microsoft has documented state-backed hacking groups using a smart framework called ARTEX to carry out cyberattacks, in a report published this week by its Threat Intelligence unit. ARTEX is an open-source, language-model-based penetration-testing framework, published on GitHub in July 2026, that makes attacks nearly automatic.",
+  "The framework works differently from traditional tools: the operator only specifies the target, and specialized AI agents then handle planning and execution — from exploring systems to guessing passwords, hacking web applications and documenting results — with almost no human intervention.",
+  "According to the report, Microsoft had observed by November 2026 six groups integrating the framework into their tooling, including Chinese and North Korean groups as well as financially motivated ones. Among the most prominent names are “Salt Typhoon”, linked to a long-running espionage campaign against telecom companies, and “Storm-0940”, a state-backed group.",
+  "The numbers show how fast this tool is: in one campaign, “Storm-0940” logged more than 151,000 failed login attempts against Microsoft 365, peaking at 2,900 attempts per minute, and moved from initial targeting to privileged access in under three hours. In another case, an AI agent went from searching for exposed secrets to pulling data from a cloud vault in just five minutes.",
+  "Microsoft explained that the framework does not invent new attack techniques; it simply accelerates known ones at machine speed, so detecting it depends on behavior rather than fixed indicators — such as a stream of varied, repeated requests in a short time. The UK’s National Cyber Security Centre also warned that these tools “replace stealth with speed”, making them easier to detect now, but possibly stealthier in the future.",
+  "Simply put: an AI tool designed to test the security of systems has become a weapon in hackers’ hands, carrying out attacks in minutes instead of days — can defense teams keep up with machine speed?",
+  "And will AI become the biggest threat to cybersecurity in the years ahead?"
+ ]
+}

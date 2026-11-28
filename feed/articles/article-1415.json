@@ -1,0 +1,24 @@
+{
+ "id": 1415,
+ "slug": "article-1415",
+ "title": "💻 “‘Easy Shell’ Malware Spies on Linux and Mac and Supports a New Architecture”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💻 “‘Easy Shell’ Malware Spies on Linux and Mac and Supports a New Architecture”",
+  "Security researchers have uncovered a new spyware written in Rust, called “Easy Shell”, that targets Linux and Mac systems and is among the first publicly documented malware to support the Chinese “LoongArch” processor architecture.",
+  "Researchers linked this spyware to a wider family of multi-platform malware of the same name, designed to stay quiet inside the infected device while giving attackers direct control over it. Once installed, it can open a remote command window, steal files, and act as a proxy server to route other malicious traffic through the victim’s device.",
+  "The spyware tries to stay hidden by checking whether it is running inside a virtual environment and by renaming itself to look like innocent operating-system processes, making it harder to detect during routine checks of servers and developers’ machines.",
+  "That means a single compromised endpoint could become a gateway for deeper data theft across the whole internal network, especially since the spyware targets systems that developers and servers rely on in their daily work.",
+  "Simply put: malware that disguises itself as an innocent system process and opens a back door in your device — do you regularly check for strange processes on your device?",
+  "And do you think Linux and Mac systems are immune to this kind of attack?"
+ ]
+}

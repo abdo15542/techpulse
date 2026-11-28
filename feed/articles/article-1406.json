@@ -1,0 +1,25 @@
+{
+ "id": 1406,
+ "slug": "article-1406",
+ "title": "💾 “New Memory with Double Density Challenges the Memory Giants”",
+ "date": "2026-11-27",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Companies"
+ ],
+ "body": [
+  "💾 “New Memory with Double Density Challenges the Memory Giants”",
+  "Researchers at Huawei have unveiled a new high-bandwidth memory (HBM) design with a data-pin density twice that of products currently produced by Samsung and SK Hynix, the two companies that dominate the market for this type of memory. The company will present more details about its design at the ISSCC 2027 conference in San Francisco in February 2027.",
+  "The new design features a data interface with 64 channels and 4,096 data pins, twice the 2,048-bit interface width of current memory products. It relies on a five-layer hybrid bonding technology that merges memory controllers directly with stacked memory layers, allowing more data to be transferred to the processor at the same time with lower power consumption.",
+  "This step comes at a time when AI companies in China are struggling to secure memory supplies because of U.S. export restrictions, to the point that the company asked customers of its new Ascend 960DT accelerator, due in early 2027, to supply the memory themselves. Memory is a key element in AI accelerator performance, since the speed of training and running models depends on its capacity and bandwidth.",
+  "Despite the design's promise, it is still at the research stage, and the company has not yet proven its ability to produce it commercially or at large scale. Experts point out that the gap between proving a technology in a research paper and producing it in large quantities remains wide, especially given the difficulty of multi-layer hybrid bonding technology without access to the latest manufacturing techniques.",
+  "Samsung and SK Hynix together account for more than 80% of global high-bandwidth memory revenue, and both companies are themselves working on custom designs using hybrid bonding techniques. Huawei plans to launch at least one new AI accelerator every year until 2029, making local memory a decisive element in its plans.",
+  "Simply put: a new memory that moves twice as much data at once, but it is still a design on paper — will the company succeed in turning it into a real product?",
+  "And can China break the Korean companies' monopoly over the AI memory market?"
+ ]
+}

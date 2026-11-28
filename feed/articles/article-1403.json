@@ -1,0 +1,26 @@
+{
+ "id": 1403,
+ "slug": "article-1403",
+ "title": "🔒 “AI-Assisted Hack Hits Business Communications Servers in Minutes”",
+ "date": "2026-11-27",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “AI-Assisted Hack Hits Business Communications Servers in Minutes”",
+  "A security team has revealed that attackers exploited previously unknown vulnerabilities in the MyCollab business communications platform in a data-theft campaign, before the developer announced its patches.",
+  "The attackers planted a backdoor in one victim's systems on November 15, just one day before the patches were announced on November 16, and exploited five flaws in the voice, web, and video-conferencing component, all of them exploitable without logging in, while two critical ones allow remote code execution.",
+  "The speed of the attack was striking: the attackers ran their first commands on the server just twelve minutes after the first request, gained root privileges within half an hour, then collected additional credentials, and after about twenty hours reached the backup servers and internal databases.",
+  "The investigation revealed another worrying angle: the attackers' infrastructure communicated with two unnamed commercial AI interface services, and that contact resumed after eight hours of silence at the very second the attackers sent the authentication-bypass request, suggesting that some of the malicious activity was supported by AI tools, with no conclusive proof of how they were used.",
+  "The targeted platform makes the attack worse, since it is often exposed to the internet and connected to the corporate directory, making it an attractive target. The U.S. cybersecurity agency has added all five vulnerabilities to its list of known exploited vulnerabilities, with a deadline of November 28 for four of them and December 9 for the last, while the researchers have not linked the attack to any known criminal group and believe it is part of an extortion campaign.",
+  "Anyone using this platform is now advised to check the indicators of compromise and make sure their servers were not breached before installing the patches, because patching alone is not enough if the attackers left backdoors inside the network.",
+  "Simply put: imagine a thief breaking into your company's communications system and stealing its files in just half an hour — do you think your company's systems are updated enough to stop that?",
+  "And do you trust that your organization regularly checks for vulnerabilities that have not yet been discovered?"
+ ]
+}
