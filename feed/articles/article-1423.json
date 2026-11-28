@@ -1,0 +1,24 @@
+{
+ "id": 1423,
+ "slug": "article-1423",
+ "title": "🔒 “pCloud Pass Password Manager Hacked After Suspicious Login Alerts”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “pCloud Pass Password Manager Hacked After Suspicious Login Alerts”",
+  "The company confirmed that its password manager had come under a cyberattack, and that its team contained the attack quickly after alerts began reaching users. It all started when a number of users in different countries received emails informing them that a new device had signed in to their password manager accounts.",
+  "The alerts pointed to a strange device named “pd” connecting from an address in Luxembourg, which users said belonged to the company's own infrastructure. Stranger still, some users received the alert despite having two-factor authentication enabled, while others found no strange device at all when they checked the list of devices connected to their accounts.",
+  "The company explained that a small number of users' email addresses had leaked, that login attempts had been made on those addresses, and that the system sends an automatic alert with every attempt of this kind. It added that the attack was limited to the password manager, and that the cloud storage service was not affected.",
+  "The company confirmed that passwords, notes and saved information were not breached, because they are encrypted on users' devices and can only be decrypted with the master password. But it did not clarify whether the attackers had reached encrypted copies of the vaults, and it warned users about phishing messages, stressing that it will never ask for the master password or recovery words by email, phone or chat.",
+  "Simply put: a password manager is like a steel vault that keeps all your keys in one place — so if someone reaches the vault's address and tries to open it, is two-factor authentication alone enough to protect everything inside?",
+  "Will you review the devices connected to your account and change your master password today, or will you wait for another alert?"
+ ]
+}

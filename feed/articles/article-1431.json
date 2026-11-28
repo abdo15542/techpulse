@@ -1,0 +1,24 @@
+{
+ "id": 1431,
+ "slug": "article-1431",
+ "title": "☁️ “Hackers Breach Cloud One, the U.S. Air Force’s Cloud Platform”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "☁️ “Hackers Breach Cloud One, the U.S. Air Force’s Cloud Platform”",
+  "News reports say hackers breached “Cloud One”, the U.S. Air Force’s main cloud computing platform, according to three people familiar with the matter. The breach was discovered last month during system upgrade work and caused widespread disruption across the platform.",
+  "The platform launched in 2017 as a single hub for the Air Force’s technology needs, combining resources from four major companies to run dozens of applications managing personnel and payroll data, logistics and aircraft maintenance. Among its applications are systems that collect air defence radar data and systems that track munitions at more than 200 locations around the world.",
+  "One source said the attackers exploited a software vulnerability to reach the platform’s “dashboard”, the management layer that can be compared to a master control panel, which in theory allows viewing aircraft status and spare parts movement. It is still unclear who the attackers are, how large the full breach is, or whether any data was actually stolen.",
+  "Discovering the breach halted efforts to move administrative applications onto the platform and blocked updates to the applications running on it, preventing staff from applying important security fixes, and admin privileges were also revoked from some users. The military’s Cyber Command was called in to assess the damage, while the incident comes amid a series of cyber incidents that have hit several U.S. government institutions recently.",
+  "Simply put: it is like a thief reaching the central control room of a huge building — is changing the locks enough, or does every room in the building need to be checked?",
+  "Do you trust that the largest cloud platforms are immune to hacking?"
+ ]
+}

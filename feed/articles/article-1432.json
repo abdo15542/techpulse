@@ -1,0 +1,24 @@
+{
+ "id": 1432,
+ "slug": "article-1432",
+ "title": "💻 “Microsoft Ends the Microsoft 365 Companion Apps Over Heavy Memory Use”",
+ "date": "2026-11-28",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Microsoft"
+ ],
+ "body": [
+  "💻 “Microsoft Ends the Microsoft 365 Companion Apps Over Heavy Memory Use”",
+  "Microsoft has confirmed it will retire the “Microsoft 365” companion apps — Calendar, Contacts and Files — on Windows 11, because of their heavy memory use and reliability problems. The confirmation came during a question-and-answer session at the company’s annual conference, after an attendee asked why some users open the companion Files app instead of File Explorer.",
+  "The company said these apps “were a source of a lot of memory consumption and problems, and although they offered some functions, their cost was far too high.” Independent tests showed that apps built on web-rendering technology can consume more than one gigabyte of RAM, while repeating functions other apps already provide.",
+  "The retirement was announced in September 2026, and the three apps stop working on 16 December 2026, while their updates and security fixes have already stopped. The company began installing these apps automatically on business devices with “Microsoft 365” updates in late October 2025, and their sudden appearance on the taskbar upset many users.",
+  "Users will not lose any data when the apps are removed, because files, events and contacts are stored in “Microsoft 365” services rather than inside them. They can be removed from Settings, then Installed apps, or by right-clicking them from the search box, while apps such as Outlook, Teams and File Explorer do the same jobs.",
+  "Simply put: it is like placing three copies of the same book on your desk — do you need them all, or is one book that does the job enough?",
+  "Have you ever noticed these apps appearing on your device without installing them yourself?"
+ ]
+}

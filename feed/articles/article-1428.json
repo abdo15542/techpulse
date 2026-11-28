@@ -1,0 +1,24 @@
+{
+ "id": 1428,
+ "slug": "article-1428",
+ "title": "🔒 “Open Database Exposes Nearly Two Billion Stolen Login Records”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “Open Database Exposes Nearly Two Billion Stolen Login Records”",
+  "A security researcher discovered a huge database freely available on the internet with no password and no encryption, containing nearly two billion stolen login records. The data was spread across more than 8,000 folders, some sorted by country, and the passwords were stored in plain text that could be read directly.",
+  "The leaked data included email addresses, usernames, passwords and login links, plus cookies and session tokens that keep users logged in. It also included device and operating system data, autofill information and cryptocurrency wallet data.",
+  "Evidence suggests most of the data was collected by malware that steals whatever is stored on victims’ devices, including around 400,000 files belonging to specific individuals in precise detail. The database held hundreds of millions of accounts from email, social media, shopping and gaming services, plus tens of millions of government and education accounts.",
+  "The researcher could not identify the database’s owner, so he reported it to the hosting company, which closed public access to it after a few days. No one knows how long it had been exposed, or whether others had copied its contents before it was shut down, making changing passwords and enabling two-step verification an urgent necessity.",
+  "Simply put: imagine the keys to millions of people’s homes placed in an open box on the street — is changing your front door’s lock enough, or should you check all your keys first?",
+  "When was the last time you changed your main email password?"
+ ]
+}

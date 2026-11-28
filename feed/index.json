@@ -1,7 +1,107 @@
 {
- "count": 1422,
- "generated": "2026-11-28T16:43:16.799823Z",
+ "count": 1432,
+ "generated": "2026-11-28T20:33:38.559995Z",
  "articles": [
+  {
+   "id": 1432,
+   "slug": "article-1432",
+   "title": "💻 “Microsoft Ends the Microsoft 365 Companion Apps Over Heavy Memory Use”",
+   "date": "2026-11-28",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1431,
+   "slug": "article-1431",
+   "title": "☁️ “Hackers Breach Cloud One, the U.S. Air Force’s Cloud Platform”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1430,
+   "slug": "article-1430",
+   "title": "⚠️ “Tampered Installers for Q-Dir and DesktopOK Plant a Remote Control Tool”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1429,
+   "slug": "article-1429",
+   "title": "🤖 “AI Models Exchange Secret Signals Through a Shared Inference Server”",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1428,
+   "slug": "article-1428",
+   "title": "🔒 “Open Database Exposes Nearly Two Billion Stolen Login Records”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1427,
+   "slug": "article-1427",
+   "title": "📱 “Oppo Plans Three Wide Phones in 2027”",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1426,
+   "slug": "article-1426",
+   "title": "🔒 “New Breach Exposes Personal and Medical Data of Thousands of People”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1425,
+   "slug": "article-1425",
+   "title": "⚠️ “Google Will Publicly Display Developers' Phone Numbers and Addresses Starting March 2027”",
+   "date": "2026-11-28",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1424,
+   "slug": "article-1424",
+   "title": "📱 “WhatsApp Lets You Buy a Travel eSIM and Install It Inside the App”",
+   "date": "2026-11-28",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1423,
+   "slug": "article-1423",
+   "title": "🔒 “pCloud Pass Password Manager Hacked After Suspicious Login Alerts”",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1422,
    "slug": "article-1422",

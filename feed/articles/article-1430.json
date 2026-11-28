@@ -1,0 +1,24 @@
+{
+ "id": 1430,
+ "slug": "article-1430",
+ "title": "⚠️ “Tampered Installers for Q-Dir and DesktopOK Plant a Remote Control Tool”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚠️ “Tampered Installers for Q-Dir and DesktopOK Plant a Remote Control Tool”",
+  "Security researchers have uncovered a software supply-chain attack affecting the installers of Q-Dir, a file manager, and DesktopOK, a tool for saving desktop icon layouts, distributed through the developer’s official website. Some of the files were tampered with to include malicious code, reaching users both through direct download and when updating previously installed clean copies.",
+  "The modified files run the original program normally so the user suspects nothing, while in the background they download a Python-based remote control tool from an external server. Confirmed infected versions include Q-Dir 12.85, 12.84 and 12.83, and DesktopOK 12.85 and 12.82.",
+  "Once installed, the malicious tool can execute system and Python commands, move files to and from the device, take screenshots and collect system information, all on the attacker’s orders through a control server. It also installs itself through a scheduled task disguised as a well-known browser to stay hidden, and checks which security software is running on the device.",
+  "It is not yet known how the official files were replaced, and the attack has not been attributed to any known group, although Chinese-language comments were noticed in the code. Experts advise users of both programs to check the fingerprints of downloaded files and scan their devices fully, because simply deleting the program and reinstalling it does not remove the malicious tool.",
+  "Simply put: it is like buying a new lock for your door from the official store, only to discover that someone put a copy of your key inside it — will you trust any program again just because it comes from an official source?",
+  "Do you check an installer’s fingerprint before running it?"
+ ]
+}

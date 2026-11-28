@@ -1,0 +1,24 @@
+{
+ "id": 1426,
+ "slug": "article-1426",
+ "title": "🔒 “New Breach Exposes Personal and Medical Data of Thousands of People”",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “New Breach Exposes Personal and Medical Data of Thousands of People”",
+  "Boston Scientific, a company specialising in medical devices, has begun sending data breach notifications to people affected by a cyberattack on its systems. According to the official notice, the attacker used voice phishing, calling by phone and pretending to be a trusted person to obtain login credentials for the company's cloud infrastructure.",
+  "The unauthorised access lasted from 7 to 12 May, and the company discovered it on the last day of that period. After an investigation lasting months, the company concluded on 5 November that a data breach had indeed occurred.",
+  "The exposed data included full names, addresses, dates of birth, Social Security numbers and government ID numbers such as passports, in addition to medical information and health insurance details. The number of those affected reached 117,789 people across several US states, according to official records that published details of the incident.",
+  "The company explained that patients' medical records, remote monitoring system data and connected medical devices were not breached. It also confirmed that manufacturing, orders and product safety were not affected, that it had contained the incident and notified law enforcement. This is the company's second security incident in 2026, and it confirmed it is unrelated to last August's attack.",
+  "Simply put: imagine a thief calling an employee and pretending to be from the tech department, and being handed the keys to the company's vault — is a single password enough to protect data this sensitive?",
+  "What would you do if you received a notice that your medical data had leaked?"
+ ]
+}
