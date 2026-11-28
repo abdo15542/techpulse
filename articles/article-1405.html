@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>⚡ “New Model Speeds Up Long-Form AI by Up to 81%” | TechPulse</title>
+<meta name="description" content="⚡ “New Model Speeds Up Long-Form AI by Up to 81%” Tencent has released DFly2, an open-source draft model designed to speed up text generation in large language models, es…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1405.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="⚡ “New Model Speeds Up Long-Form AI by Up to 81%” | TechPulse">
+<meta property="og:description" content="⚡ “New Model Speeds Up Long-Form AI by Up to 81%” Tencent has released DFly2, an open-source draft model designed to speed up text generation in large language models, es…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1405.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r325-w325-03.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/ai.html">Artificial Intelligence</a> / <span>⚡ “New Model Speeds Up Long-Form AI by Up to 81%”</span></nav>
+  <article>
+    <a class="badge" href="../categories/ai.html">Artificial Intelligence</a>
+    <h1>⚡ “New Model Speeds Up Long-Form AI by Up to 81%”</h1>
+    <p class="article-meta"><time datetime="2026-11-27">27 November 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r325-w325-03.jpg" alt="⚡ “New Model Speeds Up Long-Form AI by Up to 81%”" width="1200" height="675"></figure>
+    <div class="article-body"><p>Tencent has released DFly2, an open-source draft model designed to speed up text generation in large language models, especially when handling long contexts and agentic tasks. The new model targets models such as DeepSeek V4.1-Flash, GLM-5.3-Flash, and the company&#x27;s own Hy4 Flash.</p><p>The idea relies on a technique called speculative decoding, in which a small, fast model proposes several tokens at once, then the large model verifies them in a single step, so the answer gets faster without changing its quality. The usual problem with this technique is that the small model needs its own memory, which competes with the large model for resources, especially with long texts.</p><p>DFly2 stands out because it keeps no memory of its own, instead sharing the target model&#x27;s own memory and the attention positions it has already chosen, so its memory footprint stays near zero no matter how long the text gets. The model consists of only five layers and about 0.85 billion parameters, and it ships inside the Hy4 Flash model, which has a total capacity of 220 billion parameters and a context of one million tokens.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>Tests showed strong results: the model achieved an overall speed of up to 2.97 times on DeepSeek V4.1-Flash, and a throughput increase of up to 81% when serving many users at once with texts 64,000 tokens long. It also outperformed competing models by between 10% and 31.5% on long-context and agent tasks.</p><p>The model was released for free, along with its weights and training code, so developers can use it with their own models or train it for new ones. As more applications rely on models that read long documents and write huge amounts of code, this kind of acceleration could become a core part of AI service infrastructure.</p><p>Simply put: a small model guesses the next words and shares the large model&#x27;s memory instead of consuming new memory, so it answers faster and at lower cost — will this approach become the standard in every AI service?</p><p>And how much will the cost of running smart models drop thanks to this technique?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#AI</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%E2%9A%A1%20%E2%80%9CNew%20Model%20Speeds%20Up%20Long-Form%20AI%20by%20Up%20to%2081%25%E2%80%9D%20https%3A//abdo15542.github.io/techpulse/articles/article-1405.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%E2%9A%A1%20%E2%80%9CNew%20Model%20Speeds%20Up%20Long-Form%20AI%20by%20Up%20to%2081%25%E2%80%9D%20https%3A//abdo15542.github.io/techpulse/articles/article-1405.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1405.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1405.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1404.html">← Previous: 🤖 “An AI Model Rebuilds Its Own API by Itself”</a><a class="next" href="article-1406.html">Next: 💾 “New Memory with Double Density Challenges the Memory Giants” →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "⚡ “New Model Speeds Up Long-Form AI by Up to 81%”", "inLanguage": "en", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1405.html", "image": "https://abdo15542.github.io/wamdalibya/images/r325-w325-03.jpg", "articleSection": "Artificial Intelligence"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
