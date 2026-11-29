@@ -1,7 +1,307 @@
 {
- "count": 1432,
- "generated": "2026-11-28T20:33:38.559995Z",
+ "count": 1462,
+ "generated": "2026-11-28T22:37:24.959357Z",
  "articles": [
+  {
+   "id": 1462,
+   "slug": "article-1462",
+   "title": "📱 «Infinix Smart Power 5G Appears in Certification Database — a Phone with a Bigger Battery Is Coming Soon»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1461,
+   "slug": "article-1461",
+   "title": "🇯🇵 «Japan's Education Ministry Procurement System Hacked — Data of 164,000 Companies May Have Leaked»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1460,
+   "slug": "article-1460",
+   "title": "📖 «A Malicious Recipe Hacks KindleEar — and Runs Code with Root Privileges Inside the Container»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1459,
+   "slug": "article-1459",
+   "title": "📧 «The Alleged Gmail Flaw Is No Flaw at All — It Is a Fake Extension Spying on Your Mail»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1458,
+   "slug": "article-1458",
+   "title": "🏢 «SAP Confirms Security Incident in GitHub Environment — Employee Tokens Stolen and Source Code Altered»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1457,
+   "slug": "article-1457",
+   "title": "📹 «A Published Password Opens Security Cameras: 9.8-out-of-10 Flaw in the Kerberos Agent»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1456,
+   "slug": "article-1456",
+   "title": "🔢 «DeepSeek Tests Showing the Token Cost of Every Chat — Chatting Stays Free»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1455,
+   "slug": "article-1455",
+   "title": "⚖️ «42 US States Object to Selling Chats of 21 Million Users in Character AI Bankruptcy Auction»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1454,
+   "slug": "article-1454",
+   "title": "💳 «OpenAI Fixes Billing Error in GPT-6.2 — Users Hit Their Limits 40% Faster»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1453,
+   "slug": "article-1453",
+   "title": "🧠 «DeepMind Hands AI Agents Part of Its Compute to Test Upcoming Gemini Models»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1452,
+   "slug": "article-1452",
+   "title": "💰 «AI prices fall: an open model loses two-thirds of its price in a week»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1451,
+   "slug": "article-1451",
+   "title": "💬 «WhatsApp finally lets you schedule messages.. send them even with your phone off»",
+   "date": "2026-11-28",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1450,
+   "slug": "article-1450",
+   "title": "🌐 «179 countries agree on global priorities for AI and Moon communications»",
+   "date": "2026-11-28",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1449,
+   "slug": "article-1449",
+   "title": "💻 «HP launches the OmniBook Ultra 16 with 128 GB of memory.. a portable AI computer»",
+   "date": "2026-11-28",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1448,
+   "slug": "article-1448",
+   "title": "📱 «An app with no permissions at all reaches root on Galaxy S23 and S26.. and the flaw is fixed»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1447,
+   "slug": "article-1447",
+   "title": "🔬 «A Harvard chip makes ultraviolet light 120 times stronger.. to shrink quantum computers»",
+   "date": "2026-11-28",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1446,
+   "slug": "article-1446",
+   "title": "🎥 «AI-generated video threatens Amazon, Microsoft and SpaceX.. and all the footage is fake»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1445,
+   "slug": "article-1445",
+   "title": "🎬 «An Amazon chip makes a video with sound in 23 seconds.. and rivals a paid service»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1444,
+   "slug": "article-1444",
+   "title": "🤖 «GigaChat 4: a giant open-weights model with a license that allows commercial use»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1443,
+   "slug": "article-1443",
+   "title": "⚠️ «A second Drupal flaw is being actively exploited.. and sites that fixed the first one are still at risk»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1442,
+   "slug": "article-1442",
+   "title": "📱 «Leak: vivo X500s with a Custom 2 nm Processor and an 8000 Battery»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1441,
+   "slug": "article-1441",
+   "title": "🍏 «iOS 28 May Fully Redesign the Notification Center.. and Siri as a Standalone Agent»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1440,
+   "slug": "article-1440",
+   "title": "🤖 «Samsung Prepares a Private Cloud for Galaxy AI.. Your Requests Without Revealing Your Identity»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1439,
+   "slug": "article-1439",
+   "title": "📱 «Galaxy A58 and A38 Appear on Geekbench.. New Processors and Android 17»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1438,
+   "slug": "article-1438",
+   "title": "📱 «Leak: realme 17 Ultra Appears for the First Time.. 200 MP Camera and 9000 Battery»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1437,
+   "slug": "article-1437",
+   "title": "🏥 «An Authentication Settings Error Exposes Data of Health Grant Applicants in California»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1436,
+   "slug": "article-1436",
+   "title": "💰 «Binance Lifts All Withdrawal Limits a Month After the Biggest Crypto Theft Ever»",
+   "date": "2026-11-28",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1435,
+   "slug": "article-1435",
+   "title": "🍏 «Leak: iPhone 20 Pro May Come in a Limited Ceramic Edition in 2027»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1434,
+   "slug": "article-1434",
+   "title": "📱 «Leak: OnePlus Nord N7 Pro Appears with a 9000 Battery and a 120 Hz Display»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1433,
+   "slug": "article-1433",
+   "title": "📱 «X Finally Lets You Schedule Posts from the Android App.. Up to 18 Months in Advance»",
+   "date": "2026-11-28",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1432,
    "slug": "article-1432",
