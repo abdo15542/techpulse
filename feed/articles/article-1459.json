@@ -1,0 +1,27 @@
+{
+ "id": 1459,
+ "slug": "article-1459",
+ "title": "📧 «The Alleged Gmail Flaw Is No Flaw at All — It Is a Fake Extension Spying on Your Mail»",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gmail"
+ ],
+ "body": [
+  "📧 «The Alleged Gmail Flaw Is No Flaw at All — It Is a Fake Extension Spying on Your Mail»",
+  "Researchers have revealed that what the developer of the Rimus malware promoted as a Gmail zero-day flaw is no flaw in Google at all, but a fake browser extension.",
+  "The developer began on November 8 promoting a claimed ability to read victims' mail even after passwords were changed and sessions revoked, but independent analyses published on November 24 exposed the truth.",
+  "The capability arrives as a script file that installs a Chrome extension disguised as Google Sheets, borrowing the description of the Google Docs Offline extension, and requesting access to all sites.",
+  "The file edits Chrome profile files to register the extension, and switches on Developer Mode, which unpacked extensions require, thereby bypassing the restrictions of recent browser versions.",
+  "Once activated, the extension scans unread mail every minute, across up to 10 accounts, and sends the subject, text, sender, and the victim's address to the attackers' server.",
+  "The extension stays installed after a password change, resuming its reading as soon as the user signs in again on the infected device, while Google has confirmed there is no flaw in Gmail or Google.",
+  "Researchers advise checking Chrome's extensions page for unknown entries or a Developer Mode the user never switched on, and cleaning the device from a trusted machine before signing in again.",
+  "Simply put: changing your password does not evict a thief living in your browser — so do you check your Chrome extensions regularly?",
+  "Do you trust every extension installed in your browser, or are some of them working without you noticing?"
+ ]
+}

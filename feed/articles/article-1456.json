@@ -1,0 +1,26 @@
+{
+ "id": 1456,
+ "slug": "article-1456",
+ "title": "🔢 «DeepSeek Tests Showing the Token Cost of Every Chat — Chatting Stays Free»",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DeepSeek"
+ ],
+ "body": [
+  "🔢 «DeepSeek Tests Showing the Token Cost of Every Chat — Chatting Stays Free»",
+  "Since November 26, some DeepSeek users have started seeing a new detail after each chat round, showing the number of tokens consumed and their estimated cost, in a limited test on the website and the phone app.",
+  "A coin icon appears below each reply, opening a breakdown page that shows the tokens and prices, along with a ring showing how much of the context window was used in the conversation.",
+  "The cost is calculated at off-peak API prices: cached input tokens at 0.02 yuan per million tokens, uncached input at 1 yuan, and outputs at 4 yuan per million tokens.",
+  "In one documented sample, a single round consumed about 198,470 tokens at a cost of about 0.0215 yuan, most of it cached input, while the largest share of the cost came from the small uncached portion.",
+  "Reports confirm that the personal chat service remains free, that the displayed figure is a cost estimate rather than a bill, and that the company has announced no paid plan or date for one.",
+  "The test reveals a simple truth: caching makes a token fifty times cheaper, so the length of a chat and its history determine the cost more than the reply itself.",
+  "Simply put: every reply has a hidden price, and the company is now showing it to you — so will that change how you write long chats?",
+  "Did you know that a long chat history consumes most of the cost, or had you never thought about it before?"
+ ]
+}

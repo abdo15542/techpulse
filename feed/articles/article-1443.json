@@ -1,0 +1,24 @@
+{
+ "id": 1443,
+ "slug": "article-1443",
+ "title": "⚠️ «A second Drupal flaw is being actively exploited.. and sites that fixed the first one are still at risk»",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚠️ «A second Drupal flaw is being actively exploited.. and sites that fixed the first one are still at risk»",
+  "Drupal's security team warned of a new critical flaw in the core of the content management system, CVE-2026-136716, and confirmed it is being actively exploited to take over live sites.",
+  "The new flaw comes just one week after a first flaw in the system's installer was fixed, as it turned out the first fix did not close every case, leaving sites in unusual or incomplete install states, including working sites, open to takeover through the installer file.",
+  "The team explained the problem may not show up in the admin interface, and a hacked site may not look compromised at all, so it asked site managers to check logs for any unauthorized access, make sure the email of the main account is under their control, and change its password.",
+  "The fix was released in versions 10.6.23, 11.3.23, and 11.4.14, and the update file must be run after upgrading to fix the install state, while older end-of-life versions will get no fix. Statistics point to around 55,800 Drupal sites visible on the internet, including around 31,500 on branches affected by the first flaw.",
+  "Simply put: The flaw is like a back door left open after the front door was fixed, so do you review your site's settings even after installing updates?",
+  "Do you trust that your site is safe just because you installed the latest update, or do you check the logs yourself?"
+ ]
+}

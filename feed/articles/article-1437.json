@@ -1,0 +1,24 @@
+{
+ "id": 1437,
+ "slug": "article-1437",
+ "title": "🏥 «An Authentication Settings Error Exposes Data of Health Grant Applicants in California»",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏥 «An Authentication Settings Error Exposes Data of Health Grant Applicants in California»",
+  "California's Department of Health Care Access and Information announced a possible leak of personal data belonging to applicants for health grants and student loans, after discovering on May 27 that application links in its online funding portal had appeared in search engine results due to an error in the multi-factor authentication settings.",
+  "The possible leak covers applicants through the portal between 2017 and May 27, 2026. Some application links, each with a unique identifier, appeared in the results of major search engines, and anyone clicking one of them could see the full details of the application. The department confirmed that what happened was not a cyberattack, that there is no evidence the data was misused, and that the chance of anyone accessing it is low.",
+  "The data that may have been exposed includes the name, driver's license or ID number, demographic information, address, email, and any attachments uploaded with the application, and may also include the Social Security number, military ID number, or medical information if it was among what the applicant attached.",
+  "After discovering the problem, the department closed the portal the same day, fixed the authentication settings, and ran extensive tests to confirm the problem was solved, then reopened the portal on May 29. The department is now contacting those affected and offering them free credit monitoring through a specialized company, and advises them to review their credit reports and place a fraud alert with the credit bureaus.",
+  "Simply put: the error is like a personal file left on a table in a public place where any passerby can read it — is free credit monitoring enough after a leak like this?",
+  "What would you do if you received a notice that your personal data had appeared in search results?"
+ ]
+}

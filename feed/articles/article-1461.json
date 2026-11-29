@@ -1,0 +1,26 @@
+{
+ "id": 1461,
+ "slug": "article-1461",
+ "title": "🇯🇵 «Japan's Education Ministry Procurement System Hacked — Data of 164,000 Companies May Have Leaked»",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🇯🇵 «Japan's Education Ministry Procurement System Hacked — Data of 164,000 Companies May Have Leaked»",
+  "Japan's Ministry of Education, Culture, Sports, Science and Technology announced that an intruder breached a server in its government procurement information system, in a statement issued on November 25.",
+  "The ministry said it detected the unauthorized access on October 1, and after an investigation with outside experts it emerged that data stored in the server's database may have been stolen.",
+  "The potentially leaked data includes company names and the names of their representatives, for up to 163,953 companies registered in the procurement system, plus up to 1,778 email addresses of ministry employees.",
+  "The ministry halted the affected system's internal and external communications, notified Japan's Personal Information Protection Commission, and is still investigating the cause of the breach with other parties.",
+  "So far there is no evidence that the data has been published or misused, but the ministry has not explained how the attacker got in, nor why eight weeks passed between the discovery of the breach and its announcement, nor who is behind it.",
+  "Reports warn suppliers dealing with the ministry about scam messages impersonating the ministry, because real company names and addresses make phishing messages look convincing, especially requests to change bank details.",
+  "Simply put: a flaw in a government system could expose the data of thousands of companies — so would you trust a message asking you to change bank details even if it came under an official name?",
+  "Do you verify any financial request you receive by email before acting on it, or do you trust the sender's name?"
+ ]
+}

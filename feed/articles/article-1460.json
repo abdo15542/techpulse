@@ -1,0 +1,26 @@
+{
+ "id": 1460,
+ "slug": "article-1460",
+ "title": "📖 «A Malicious Recipe Hacks KindleEar — and Runs Code with Root Privileges Inside the Container»",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Kindle"
+ ],
+ "body": [
+  "📖 «A Malicious Recipe Hacks KindleEar — and Runs Code with Root Privileges Inside the Container»",
+  "Researchers have disclosed a remote code execution flaw in the open-source tool KindleEar, which gathers news and articles and sends them to Kindle devices, designated CVE-2026-135436 and scored 8.7 out of 10.",
+  "The flaw affects versions 3.0.0 through 3.5.3: a signed-in user, without admin privileges, can upload a malicious recipe — a file describing a news source they want to follow.",
+  "The problem is that the tool passes the recipe's source to a Python execution function without any isolation, turning an uploaded file that describes a news source into code running inside a Docker container with root privileges.",
+  "From there, the attacker reaches the passwords stored in the container and can run any commands they want, even though they held only an ordinary account in the tool.",
+  "The flaw was published on November 23 with a fix for the issue, and everyone running the tool is advised to update to the latest version immediately and make sure that uploading recipes is limited to trusted users.",
+  "No actual exploitation of the flaw has been reported so far, and it has not entered the US emergency patch list, but its ease of exploitation makes updating a priority for self-hosters.",
+  "Simply put: a file describing a news source turned into a key to the whole device — so do you review what users upload to your tools before it is executed?",
+  "Do you trust an open-source tool just because it is free, or do you check its security updates first?"
+ ]
+}

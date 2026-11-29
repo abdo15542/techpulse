@@ -1,0 +1,24 @@
+{
+ "id": 1448,
+ "slug": "article-1448",
+ "title": "📱 «An app with no permissions at all reaches root on Galaxy S23 and S26.. and the flaw is fixed»",
+ "date": "2026-11-28",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Samsung"
+ ],
+ "body": [
+  "📱 «An app with no permissions at all reaches root on Galaxy S23 and S26.. and the flaw is fixed»",
+  "Security researcher Lucas Mar revealed a complete attack chain that lets an ordinary app with no permissions at all reach root privileges on Galaxy S23 and Galaxy S26 phones, including devices sold in stores with locked bootloaders.",
+  "The chain starts with a flaw in the \"Knox Dual DAR\" service, an extra encryption feature for work files, as the service loses the identity of the calling app when passing commands, so any app can load a software library inside the privileged encryption service.",
+  "From there, the attacker exploits a second flaw in the kernel driver, CVE-2026-21102, which leaves a freed memory page writable, reaching kernel memory reading and writing, then disables the SELinux protection system and bypasses kernel protection.",
+  "The researcher reported both flaws to Samsung on 17 June, which fixed the first in the August update and the second in the September 2026 update, so users are advised to make sure their phone is on the September update or newer, as other Galaxy phones in the S and Z series may also be affected.",
+  "Simply put: The attack is like a receptionist handing the safe key to any visitor, so do you update your phone as soon as security updates arrive?",
+  "Do you check the date of the latest security update on your phone regularly?"
+ ]
+}

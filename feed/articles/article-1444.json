@@ -1,0 +1,24 @@
+{
+ "id": 1444,
+ "slug": "article-1444",
+ "title": "🤖 «GigaChat 4: a giant open-weights model with a license that allows commercial use»",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 «GigaChat 4: a giant open-weights model with a license that allows commercial use»",
+  "Sber, Russia's largest bank, unveiled the AI model \"GigaChat 4\", a huge open-weights model with 708 billion parameters, only 41 billion of which activate when processing each token, and its weights were published under the permissive MIT license that allows commercial use.",
+  "The model combines two modes in a single version: fast instant replies, and longer reasoning on difficult problems, with a context window of more than one million tokens, allowing huge documents to be entered in one go.",
+  "According to the company's own figures, the model scored 80.89 points in a well-known coding test in reasoning mode, figures no independent party has yet confirmed, while its results were weaker in other general-knowledge tests.",
+  "The surprise is that running the full version needs 16 H100 graphics cards spread across two machines, so in practice it remains within reach of large institutions, while developers may rely on smaller compressed versions released later.",
+  "Simply put: The model is like a huge library open to everyone, but reading it needs a whole hall full of computers, so do open models help you if running them costs this much?",
+  "Do you prefer an open model that needs massive hardware, or a ready service over the internet?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 1452,
+ "slug": "article-1452",
+ "title": "💰 «AI prices fall: an open model loses two-thirds of its price in a week»",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💰 «AI prices fall: an open model loses two-thirds of its price in a week»",
+  "Weekly data from the OpenRouter platform's catalog showed that prices for using open AI models keep falling, as 4 of 17 tracked models moved in the week ending on 23 November, most of them toward cheaper prices.",
+  "The biggest move belonged to the \"GPT-OSS 120B\" model, whose price fell from $0.15 to $0.05 per million input tokens, and from $0.60 to $0.25 per million output tokens, down by about two-thirds, in its first change since tracking began ten weeks ago.",
+  "In contrast, the \"DeepSeek V4.1 Flash\" model reversed a sudden increase recorded last week, returning to $0.0498 for inputs and $0.1992 for outputs, while the Chinese \"Qwen 3.6\" model also fell to $0.05 for inputs, bringing five cheap models together between $0.04 and $0.05.",
+  "The catalog itself grew from 468 to 477 models during the week, with new families added such as \"GPT-6.2\" and the \"Gemini 4 Neon\" model, noting that these figures track the catalog's listed prices and are not official prices from the companies.",
+  "Simply put: The price war between models is like store sales, so do you benefit from it as a user, or is quality more important than price?",
+  "Do you choose an AI model by its price or by the quality of its answers?"
+ ]
+}

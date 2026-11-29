@@ -1,0 +1,24 @@
+{
+ "id": 1447,
+ "slug": "article-1447",
+ "title": "🔬 «A Harvard chip makes ultraviolet light 120 times stronger.. to shrink quantum computers»",
+ "date": "2026-11-28",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🔬 «A Harvard chip makes ultraviolet light 120 times stronger.. to shrink quantum computers»",
+  "A team led by Harvard University developed a microscopic device that generates ultraviolet light at 4.2 milliwatts directly on the chip, about 120 times the power of the best previous devices of the same kind, and the results were published in the journal Nature Communications.",
+  "The device relies on thin lithium niobate material, converting two red-light photons inside the crystal into a single higher-energy ultraviolet photon, instead of trying to pass ultraviolet light through tiny channels where it quickly loses power.",
+  "The team invented a new technique it called \"lateral poling\", placing tiny metal electrodes beside the light channel with precision of about 50 nanometers, reversing the direction of the crystal's regions across the whole cross-section, which greatly raised the conversion efficiency.",
+  "The achievement matters for quantum computers that use trapped atoms, which need near-ultraviolet light to operate them, and the bulky light source had been an obstacle to shrinking them. The device could also help ultra-precise atomic clocks and environmental sensors.",
+  "Simply put: The device is like a giant lamp shrunk until it fit inside a chip, so is the quantum computer getting closer to our daily lives?",
+  "Do you think quantum computers will ever reach our homes?"
+ ]
+}

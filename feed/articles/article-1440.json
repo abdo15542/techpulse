@@ -1,0 +1,24 @@
+{
+ "id": 1440,
+ "slug": "article-1440",
+ "title": "🤖 «Samsung Prepares a Private Cloud for Galaxy AI.. Your Requests Without Revealing Your Identity»",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 «Samsung Prepares a Private Cloud for Galaxy AI.. Your Requests Without Revealing Your Identity»",
+  "An examination of the code in the beta version of the \"One UI 9.5\" update, based on Android 17, revealed that \"Samsung\" is working on a new private cloud computing environment to process \"Galaxy AI\" requests, aiming to offer stronger privacy to its users. The beta includes a new software package named \"SPAC\", a possible abbreviation of \"Samsung Private AI Cloud\".",
+  "The new package will act as an intermediary between the phone and the cloud: AI requests first pass through an external relay, so the company can monitor the requests without identifying their source. The phone also verifies the authenticity of \"Samsung\" servers and that their software has not been tampered with before sending any data, and the server software is recorded in a public log that cannot be changed silently.",
+  "The phone gets anonymous one-time tokens to verify the device's authenticity without revealing the user's identity, while the code also points to an \"unverified\" mode that may allow bypassing some checks, most likely intended for internal testing at the company. The package also mentions open AI models such as \"Gemma 4\", \"Qwen 3.6\", and the image generation model \"Flux 2\".",
+  "The new package appeared inside the photo editing, voice assistant, smart capture, and photo remaster apps — apps the previous \"One UI 9\" version did not mention. The idea resembles the private cloud computing environment \"Apple\" introduced for its devices' AI, in a race between the two companies to process AI requests without revealing the user's identity.",
+  "Simply put: the private cloud is like sending a letter with no sender's name that still arrives safely at its destination — would you trust cloud processing of your data if your identity were hidden?",
+  "Would you prefer your AI requests to be processed on your phone or in a private cloud?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 1445,
+ "slug": "article-1445",
+ "title": "🎬 «An Amazon chip makes a video with sound in 23 seconds.. and rivals a paid service»",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎬 «An Amazon chip makes a video with sound in 23 seconds.. and rivals a paid service»",
+  "Engineers at the Hugging Face platform succeeded in running the video-generation model \"LTX 2.5\" on Amazon's AI chip \"Trainium 3\", producing a 10-second clip with sound in just 22 to 23 seconds, on half of one machine.",
+  "The experiment started with difficulty: the first attempt took about 5 minutes and 20 seconds to produce a small clip, because the model was not running on the chip's cores at all, so the team had to split it across several cores and speed up work on the host machine.",
+  "After five days of optimization, generating the clip at 2048 by 1024 pixels became about 14 times faster, roughly matching the speed of the paid service itself, which needs 23.7 seconds for the same clip.",
+  "The team used a file describing the film shot by shot, making complete short films about a seal, a fox, and a goat, with the same character kept across shots. The model still makes mistakes in details sometimes, no shot exceeds 20 seconds, and sound does not carry between shots.",
+  "Simply put: The result is like a race car fixed in five days to catch up with its rivals, so will Amazon's chips become a real rival to graphics cards in video generation?",
+  "Would you try generating video with AI, or wait until it becomes faster and more accurate?"
+ ]
+}

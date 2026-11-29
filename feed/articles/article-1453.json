@@ -1,0 +1,26 @@
+{
+ "id": 1453,
+ "slug": "article-1453",
+ "title": "🧠 «DeepMind Hands AI Agents Part of Its Compute to Test Upcoming Gemini Models»",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 «DeepMind Hands AI Agents Part of Its Compute to Test Upcoming Gemini Models»",
+  "Koray Kavukcuoglu, vice president of research at Google DeepMind and the lead behind Gemini, revealed in the company's podcast that AI agents now control part of the lab's compute budget.",
+  "The agents choose which experiments to run on upcoming Gemini models, manage their resources, and carry them out without human approval at every step, though the company has not said how large the share they manage is.",
+  "This comes as part of a broader shift at the lab: instead of separate teams for projects such as AlphaFold and nuclear fusion research, the lab now relies on a single general algorithm serving science and products together.",
+  "Kavukcuoglu explained that each generation of Gemini is built by hand as a unique version rather than from a fixed architecture, while parallel teams work on the following generations at the same time.",
+  "For safety, DeepMind does not reward the agents' chains of thought during training, so their intentions stay unfiltered and reviewable in plain language before any experiment is run.",
+  "He stressed that full recursive self-improvement, where a system keeps improving itself on its own, is still very far away, even though agents have now become part of the research loop itself.",
+  "Simply put: AI is no longer just a tool in researchers' hands — it now chooses its own experiments, so are we looking at a machine researcher or just a faster assistant?",
+  "Does it reassure you that an agent's thinking stays readable and reviewable, or does the real danger lie in what we cannot see?"
+ ]
+}

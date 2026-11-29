@@ -1,0 +1,26 @@
+{
+ "id": 1454,
+ "slug": "article-1454",
+ "title": "💳 «OpenAI Fixes Billing Error in GPT-6.2 — Users Hit Their Limits 40% Faster»",
+ "date": "2026-11-28",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "OpenAI"
+ ],
+ "body": [
+  "💳 «OpenAI Fixes Billing Error in GPT-6.2 — Users Hit Their Limits 40% Faster»",
+  "OpenAI has announced it fixed a billing error that had been undercounting usage of its GPT-6.2 Astra and Sol models since their launch on November 17.",
+  "The error was revealed by Thibaut Sutto, who works on ChatGPT and Codex, in a post on X on November 26, saying the company has now fixed the error and that the same work will consume a larger share of a plan.",
+  "As a result of the fix, Astra users will reach their plan limits 40% faster than last week, and Sol users 25% faster, with the other models unchanged.",
+  "The company confirmed it will not charge retroactively for the earlier usage difference, and will grant one stored reset per account on the Go, Plus, Pro, and Business plans.",
+  "The correction comes ahead of another change in December, when the Plus, Pro, and Business plans will share a single allowance across ChatGPT and Codex, measured by the tokens the model processes and produces.",
+  "Usage beyond the limits, paid for with credits, will also cost three times the standard price until February 28, 2027, and six times from March 1.",
+  "Simply put: the price has not changed, but what the same price buys is now less — so are you paying for the model or for the way your usage is counted?",
+  "Have you cut back on the most powerful models after this correction, or are you using them just as before?"
+ ]
+}

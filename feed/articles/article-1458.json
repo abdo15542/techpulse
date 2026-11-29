@@ -1,0 +1,27 @@
+{
+ "id": 1458,
+ "slug": "article-1458",
+ "title": "🏢 «SAP Confirms Security Incident in GitHub Environment — Employee Tokens Stolen and Source Code Altered»",
+ "date": "2026-11-28",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SAP"
+ ],
+ "body": [
+  "🏢 «SAP Confirms Security Incident in GitHub Environment — Employee Tokens Stolen and Source Code Altered»",
+  "German enterprise software giant SAP has confirmed that it spotted suspicious activity in its technical environment and took urgent steps to protect its customers, without specifying which environments were affected.",
+  "Der Spiegel reported, citing an internal memo, that the company is dealing with a cyberattack it is tracking internally under the codename Project Granite, and asked employees to keep the details confidential.",
+  "According to sources inside the company, the attackers breached SAP's private GitHub environment, stole employee authentication tokens, and used them to copy and alter the source code, possibly with the help of AI tools.",
+  "The company responded by restricting access to GitHub, temporarily halting automated development operations, replacing signing keys, and asking employees to review and change their credentials.",
+  "SAP said that so far there is no evidence of unauthorized access to customers' business data, but it declined to say whether customers who download code from its repositories should take any action.",
+  "The company employs 110,000 people in 157 countries, serves more than 300 million subscribers, and earns more than $40 billion in annual revenue, making any tampering with its code a risk to thousands of companies worldwide.",
+  "The incident follows a warning from the German Federal Office for Information Security about offensive AI tools, including Artix, amid reports of AI-assisted attacks in Switzerland and Italy.",
+  "Simply put: the attackers did not just steal data — they reached the code that enterprise software is built on, so is it enough for the company to say customer data is safe?",
+  "Would you trust a software update coming from a repository that was breached, or would you wait for further confirmation?"
+ ]
+}
