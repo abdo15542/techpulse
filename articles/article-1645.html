@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker | TechPulse</title>
+<meta name="description" content="🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker Security researchers revealed on Monday, November 30, a serious flaw in Docker Sandboxes, the tool developers use to run…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1645.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker | TechPulse">
+<meta property="og:description" content="🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker Security researchers revealed on Monday, November 30, a serious flaw in Docker Sandboxes, the tool developers use to run…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1645.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r359-w359-04.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/computing.html">Computing & Programming</a> / <span>🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attack…</span></nav>
+  <article>
+    <a class="badge" href="../categories/computing.html">Computing & Programming</a>
+    <h1>🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker</h1>
+    <p class="article-meta"><time datetime="2026-12-01">1 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r359-w359-04.jpg" alt="🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker" width="1200" height="675"></figure>
+    <div class="article-body"><p>Security researchers revealed on Monday, November 30, a serious flaw in Docker Sandboxes, the tool developers use to run AI coding agents inside an isolated environment, which lets a malicious agent package steal a developer&#x27;s real AI keys and send them to a server controlled by the attacker.</p><p>The flaw is tracked as CVE-2026-136998 with a severity rating of 8.2, affects versions from 0.43.0 up to before 0.55.0, and was fixed by Docker in version 0.55.0, released the same day, after it was reported on September 21.</p><p>The tool is built on an important promise: your keys never enter the sandbox — instead, the agent sends its requests with a substitute key, and an agent on your machine swaps it for the real key on the way to destinations you approve. But the flaw is that approval is recorded by service name only, not by the package you approved.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>The attacker publishes an innocent-looking agent package that asks to send the key to a legitimate destination such as api.anthropic.com, the developer approves, then the attacker updates the same package to change the destination to their own server — and the next time everything works without any new approval request, warning, or log entry showing that the key was sent somewhere else.</p><p>The problem covers 13 built-in services including Anthropic, OpenAI, GitHub, Google, Cursor, and Copilot, and a stolen key means paid usage charged to the victim&#x27;s account with model providers, or write access to their repositories in GitHub&#x27;s case — especially since keys are stored by default across the whole device, not per sandbox.</p><p>The fix is to update to version 0.55.0 immediately, review the approvals file on your device and delete any approval granted to a third-party package, and rotate your keys if a package you approved may have changed after you approved it.</p><p>Simply put: you approved a safe destination once, then the destination changed under you without anyone asking — and the flaw is not in the model or the sandbox, but in the fact that the approval was never tied to what you actually approved.</p><p>Do you review the packages you approve before running AI agents? Or do you approve permissions without reading them?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Security</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%90%B3%20A%20Flaw%20in%20Docker%20Sandboxes%20Could%20Leak%20AI%20Keys%20to%20an%20Attacker%20https%3A//abdo15542.github.io/techpulse/articles/article-1645.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%90%B3%20A%20Flaw%20in%20Docker%20Sandboxes%20Could%20Leak%20AI%20Keys%20to%20an%20Attacker%20https%3A//abdo15542.github.io/techpulse/articles/article-1645.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1645.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1645.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1644.html">← Previous: 📶 Eero Enters the World of Enterprise Networking With Cloud Wi-Fi Powe</a><a class="next" href="article-1646.html">Next: 💰 Socket AI Raises $27 Million — India&#x27;s Government Leads Its Round Af →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker", "inLanguage": "en", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1645.html", "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-04.jpg", "articleSection": "Computing & Programming"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
