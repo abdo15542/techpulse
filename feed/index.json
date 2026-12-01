@@ -1,7 +1,187 @@
 {
- "count": 1603,
- "generated": "2026-12-01T05:32:44.066526Z",
+ "count": 1621,
+ "generated": "2026-12-01T06:32:27.880274Z",
  "articles": [
+  {
+   "id": 1621,
+   "slug": "article-1621",
+   "title": "🚀 «AI Coding Startup Rocket to Close on 31 December… After a Funding Round Collapses»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r354-w354-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1620,
+   "slug": "article-1620",
+   "title": "🏢 «Automattic Lays Off More Than 30 Employees in November… and the Turmoil Continues After an Attempt to Oust Its Founder»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r354-w354-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1619,
+   "slug": "article-1619",
+   "title": "🔐 «Google Opens a New Door to Recover Your Account by Text Message… After a Wrong Closure That Sparked Debate»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r354-w354-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1618,
+   "slug": "article-1618",
+   "title": "🔊 «Smarter Siri Finally Arrives on HomePod Mini 2: Third Beta Enables It a Month After the Speaker's Launch»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r353-w353-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1617,
+   "slug": "article-1617",
+   "title": "📱 «Samsung Ends Free Screen Protector Replacements on Its Foldables: $39 From Today»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1616,
+   "slug": "article-1616",
+   "title": "🌊 «Cyber Avengers Evolves From Defacing Screens to Tampering With Safety Controls at Water Plants»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1615,
+   "slug": "article-1615",
+   "title": "📷 «Insta360 Ace Pro 3 Camera Revealed Today: Variable Aperture and Interchangeable Lenses»",
+   "date": "2026-12-01",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1614,
+   "slug": "article-1614",
+   "title": "📱 «Fairphone 6 Gets Android 17 in the Company's Fastest Update Ever.. and Fairphone 5 Skips 16 Entirely»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1613,
+   "slug": "article-1613",
+   "title": "🔍 «Spyware Hid for Six Months in Apple's Store: the 'MySport' App Records Your Voice and Reads WhatsApp»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1612,
+   "slug": "article-1612",
+   "title": "🇨🇦 «Canada Reveals a Government Breach Using AI Tools: the 'NEXCOL' Export System at the Heart of the Incident»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1611,
+   "slug": "article-1611",
+   "title": "🛒 «Black Friday 2026: AI Agents Reach Checkout.. and Sales Break a Record»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1610,
+   "slug": "article-1610",
+   "title": "🎙️ «Nothing's 'Essential' App Arrives on 8 December: All Your Voice Recordings in One Library»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1609,
+   "slug": "article-1609",
+   "title": "🤖 «\"Kira\" Assistant Reaches 21 Motorola Phones: the Full List — and Who Is Left Out?»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1608,
+   "slug": "article-1608",
+   "title": "🇮🇳 «Claimed Leak of Indian Parliament MPs' Data: 10 GB of Files and No Official Confirmation»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1607,
+   "slug": "article-1607",
+   "title": "✈️ «\"WhatsApp\" Sells You a Travel SIM Inside the App: Internet in Any Country Without Visiting a Telecom Store»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1606,
+   "slug": "article-1606",
+   "title": "📱 «\"Motorola Signature 27\" Arrives in India on 9 December: a 200-Megapixel Camera and a 7,000 mAh Battery»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1605,
+   "slug": "article-1605",
+   "title": "🥽 «\"Pico Space Pro\" Appears Tomorrow: a Mixed-Reality Headset With a Separate Processor and a Price That Is Still a Mystery»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1604,
+   "slug": "article-1604",
+   "title": "🎵 «\"Seed Audio 1.5\": a New Audio Model That Builds a Whole Film Score From a Video Clip»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1603,
    "slug": "article-1603",
