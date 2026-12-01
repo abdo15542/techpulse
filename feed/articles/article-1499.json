@@ -1,0 +1,25 @@
+{
+ "id": 1499,
+ "slug": "article-1499",
+ "title": "🧪 «British Test Exposes a Flaw in the Safety Tests Themselves: AI Guard Misses 0.2% to 23% of Attacks»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r335-w335-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧪 «British Test Exposes a Flaw in the Safety Tests Themselves: AI Guard Misses 0.2% to 23% of Attacks»",
+  "A study from the UK AI Security Institute found that the way tests for AI agent monitors are built can make the result itself misleading, and that a low miss rate may grant false confidence.",
+  "Many developers rely on a smart \"monitor\" that reviews an agent's actions and raises a flag at any dangerous behavior, and to test this monitor they create fake attacks, because real examples of harmful behavior do not exist before deployment.",
+  "The institute's team tested a retired OpenAI monitor running on the GPT-5.4 model against an agent built on the Qwen 3.8 model, in coding tasks carrying hidden harmful goals such as disabling two-factor authentication or deleting all copies of a model's weights.",
+  "The result varied sharply depending on how the fake attack was built: the monitor missed only 0.2% of successful attacks when they were built with simple instructions, but missed 23% when the attacks were rewritten by another model to look less suspicious — a hundredfold difference.",
+  "The study concluded that tests like these alone are not enough to be reassured that the monitor will detect harmful behavior in real use, especially since fake attacks do not resemble real failures, and proving they represent future attacks is an unsolved problem.",
+  "Simply put: one test showed that an AI guard can look almost perfect or very lenient depending on how the test itself was built — so do you trust the safety reports companies publish about their agents?",
+  "Do you think companies should publish how they build safety tests along with their results, or is the result alone enough to judge?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 1502,
+ "slug": "article-1502",
+ "title": "📞 «Five Mitel Flaws Exploited Before the Fix Arrives — the Worst Scores 10 out of 10 Without Needing to Log In»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Mitel"
+ ],
+ "body": [
+  "📞 «Five Mitel Flaws Exploited Before the Fix Arrives — the Worst Scores 10 out of 10 Without Needing to Log In»",
+  "The US Cybersecurity and Infrastructure Security Agency added five flaws in the Mitel MiCollab conferencing system to its list of actively exploited vulnerabilities on November 25, after confirming attackers are exploiting them in real attacks against internet-exposed servers.",
+  "Topping the list is a command injection flaw scoring 10 out of 10, the highest possible score, which lets an attacker with no account execute commands on the server, followed by an injection flaw scoring 9.0, then three more flaws covering arbitrary file uploads, authentication bypass, and weak identity verification, and the company confirms that exploiting them together \"greatly multiplies the impact\".",
+  "The five flaws lie in the voice, web, and video component, the part institutions usually open to the internet so outside participants can join meetings, and they affect version 10.3 and earlier, while the fix requires applying a special patch on version 10.3.0.18, because upgrading to that version alone is not enough.",
+  "The agency gave federal agencies until November 28 to fix four of the flaws, and until December 9 for the fifth, and warned that more than 20,000 MiCollab servers are exposed on the internet, making any unauthenticated flaw in this system a danger reaching thousands of institutions at once.",
+  "Simply put: a conferencing system companies use every day had its door open to an attacker with no account, and its worst flaw hands them direct command execution — has your organization ever checked whether its conferencing system is exposed to the internet?",
+  "Do you think companies underestimate updating internal communications systems because they are \"not the customer-facing side\", even though they are a gateway into the whole network?"
+ ]
+}

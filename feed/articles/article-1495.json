@@ -1,0 +1,25 @@
+{
+ "id": 1495,
+ "slug": "article-1495",
+ "title": "🔐 «Has AI Broken Encryption? Experts Warn of Hidden Mathematical \"Bombs\" That Could Shake Banks and Governments»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r335-w335-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 «Has AI Broken Encryption? Experts Warn of Hidden Mathematical \"Bombs\" That Could Shake Banks and Governments»",
+  "A British newspaper reported on Saturday, November 28, that major AI labs may be hiding \"explosive\" mathematical discoveries in codebreaking that could threaten the foundations of digital security banks and governments rely on within months.",
+  "The warning rests on theoretical computer scientist Scott Aaronson of the University of Texas, who said he is \"almost certain\", from multiple reliable sources, that the labs hold one or more major undisclosed breakthroughs in encryption.",
+  "But so far there is no confirmation that encryption has been broken; the announced discoveries so far concern abstract mathematical problems, and they may also prove there is no shortcut to breaking encryption, meaning current systems may be stronger than assumed.",
+  "The warning came after a series of mathematical announcements from AI companies in recent weeks, including results from DeepMind in November that revealed weaknesses in an old version of 1024-bit RSA encryption, without threatening the larger modern keys used in banks and messaging.",
+  "Bank of England Governor Andrew Bailey warned on November 26 that the models' mathematical progress threatens the encryption protecting the financial system, and asked financial institutions to prioritize updating their systems, while experts said governments and banks have been preparing for years for encryption that resists quantum computers, but progress may come faster than they expected.",
+  "Simply put: nobody has broken encryption yet, but trusted experts say AI labs may hold a major unpublished discovery — so do you trust that your passwords and bank transfers are as safe as they were?",
+  "Do you think banks should update their encryption now before any breakthrough appears, or is waiting until the danger is confirmed the right decision?"
+ ]
+}

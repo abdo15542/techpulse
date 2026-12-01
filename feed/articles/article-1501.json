@@ -1,0 +1,24 @@
+{
+ "id": 1501,
+ "slug": "article-1501",
+ "title": "🏛️ «Pentagon Adopts \"ACME\" System — AI Decides What Is Secret and What Is Not for More Than 5 Million People»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Pentagon"
+ ],
+ "body": [
+  "🏛️ «Pentagon Adopts \"ACME\" System — AI Decides What Is Secret and What Is Not for More Than 5 Million People»",
+  "The US Department of Defense announced on Monday, November 23, the adoption of a new system called \"ACME\" that uses AI to help classify documents and declassify them, in a task that had been done manually for decades and costs the department about $15 billion a year to manage records.",
+  "The project began in 2025 inside the Air Force under the name \"Battering Ram\", aiming to search more than 4,000 security classification guides that set the secrecy level of each project and system and how long it stays secret, before it became \"ACME\" and was chosen last October as a department-wide solution, with initial funding of $2.35 million.",
+  "The system covers more than 5 million military personnel, civilians, and contractors working in the department, and aims to speed up the classification of new documents and the declassification of old ones, and turn the classification guides into a unified digital language that is easy to compare and share between departments.",
+  "But military experts warned that bringing AI into secrecy decisions raises hacking risks, because a classification error could expose sensitive information or lock away information that should have been shared, and the department has not yet revealed which AI tools or models the system will use, or when it will be fully operational.",
+  "Simply put: a machine will decide what is \"top secret\" and what is \"unclassified\" in the world's largest military institution, faster than a human but without its intuition and context — so do you trust a machine's judgment on a country's secrets?",
+  "Do you think speeding up document classification is worth the risk of the machine misjudging the secrecy of a sensitive document?"
+ ]
+}
