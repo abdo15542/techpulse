@@ -1,0 +1,26 @@
+{
+ "id": 1549,
+ "slug": "article-1549",
+ "title": "🤖 «China Puts Licences on Exports of Legged Robots and Their Software From 29 December.. and Humanoids Are Exempt»",
+ "date": "2026-12-01",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "China"
+ ],
+ "body": [
+  "🤖 «China Puts Licences on Exports of Legged Robots and Their Software From 29 December.. and Humanoids Are Exempt»",
+  "China announced on Monday 30 November new export controls on certain legged robots and wheeled-legged robots, plus integrated joints, dexterous hands and related software and technologies, in a move taking effect on 29 December.",
+  "China's Ministry of Commerce and the General Administration of Customs, which issued the announcement jointly, said the aim is to protect national security, and that the covered items are dual-use, civilian and military, including reconnaissance and bomb disposal, and exporters will need a licence from the ministry before shipping any covered item.",
+  "The controls cover robots meeting any of seven thresholds: a weight of 80 kilograms or more with the battery, or 65 kilograms without it, or the ability to operate in extreme temperatures outside the range of minus 30 to 55 degrees, or carrying wireless or satellite communications, or a top speed of 20 kilometres per hour or more, or a range of 15 kilometres, or a jump of 60 centimetres or climbing an obstacle of 30 centimetres.",
+  "Strikingly, two-legged humanoid robots are exempt from the hardware controls, unless they can be assembled into another controlled form, but the software and technology controls are far wider: they cover robot operating systems, virtual simulation environments, cloud-edge-device collaboration platforms, and data collection and model training systems, plus the design of arms and dexterous hands, multimodal sensing, motion control, navigation, human-robot interaction and coordinating swarms of robots.",
+  "The controls also cover integrated joints designed specifically for these robots when their torque exceeds 200 newton metres and their torque density exceeds 100 newton metres per kilogram, and the ministry said qualifying applications will be accepted, but industry experts warned the measure adds a new bureaucratic layer and reminds foreign buyers of the risks of relying on Chinese suppliers.",
+  "The step is part of a series of Chinese measures to protect its expertise in robotics and AI: in early November the authorities blocked the Chinese part of SoftBank's $5.375 billion acquisition of ABB's robotics division, and in April ordered Meta to back away from acquiring an AI startup founded by Chinese nationals.",
+  "Simply put: China says its advanced robots and software are a national asset to be protected, so it is putting a licence on their export, but the famous humanoid robots stay outside the controls — will China manage to protect its technology without losing its customers abroad?",
+  "Do you think export controls will protect China's lead in robotics, or push the world to build alternatives faster? And why?"
+ ]
+}

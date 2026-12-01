@@ -1,0 +1,25 @@
+{
+ "id": 1550,
+ "slug": "article-1550",
+ "title": "🎓 «Turnitin Confirms Names and Emails of Students Leaked in a Breach That Lasted Seven Weeks.. and the Research Itself Was Untouched»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎓 «Turnitin Confirms Names and Emails of Students Leaked in a Breach That Lasted Seven Weeks.. and the Research Itself Was Untouched»",
+  "Turnitin, owner of the best-known plagiarism detection tool in universities, confirmed that attackers gained unauthorised access to some of its systems between 1 October and 23 November, in an update published on Monday 30 November about a cyberattack it first disclosed on 23 November.",
+  "The company said access covered the systems supporting its four integrity products: Similarity, SimCheck, iThenticate and Turnitin Feedback Studio, and that the data that may have been exposed is limited to names and email addresses of a group of users.",
+  "The company reassured students that it has so far found no sign the attackers reached submitted research and papers, and that other tools of its own, such as ExamSoft, Gradescope, LiftUpp and ProctorExam, were unaffected by the incident, and that its platforms do not collect government IDs or financial data of institutions.",
+  "The company added that it has identified and fixed the vulnerabilities the attackers exploited, that its systems are now fully operational and safe to use, that it has brought in Kroll, a firm specialising in cyber investigations, and that it will send each affected institution a formal notice with specific details by 14 December.",
+  "Institutions will have until 8 January 2027 to decide whether they want Turnitin to notify affected individuals on their behalf or to do so themselves, while the company has not yet specified the total number of those affected; it serves about 16,000 educational institutions in 185 countries and about 71 million students.",
+  "Simply put: the best-known tool for checking students' research suffered a breach that lasted seven weeks, and what was stolen was only names and emails — the research itself was untouched. Is that enough to reassure, or is any leak from an education platform serious?",
+  "Do you trust that your university research is safe on education platforms after this breach? What would you do if you received a notice that your email had leaked?"
+ ]
+}

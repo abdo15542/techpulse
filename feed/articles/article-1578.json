@@ -1,0 +1,27 @@
+{
+ "id": 1578,
+ "slug": "article-1578",
+ "title": "🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified»",
+  "Canadian domain registrar EasyDNS has disclosed a breach that exposed the AWS keys its customers store with it, their contact details, and the password hashes of its EasyMail email service, in an incident reported to about one hundred thousand active users.",
+  "The story began on the morning of Wednesday, November 26, when the company detected unauthorized access to its own AWS account — the same morning customers reported unauthorized use of the keys they had stored with it for EasyRoute 53, the service that syncs domain records with Amazon's Route 53.",
+  "The company posted an urgent alert the same day, written in capital letters: 'Change your AWS keys immediately', then officially announced the breach on Thursday, November 27, after finding during the investigation that the breach had gone 'beyond the AWS keys', and published a new update on Monday, November 30.",
+  "The exposed data varies from customer to customer, and may include name, email address, postal address, phone and fax numbers, and limited billing data, in addition to the password hashes of 28,941 mailboxes across 14,780 domains, and an old file containing 6,413 passwords for outgoing mail servers belonging to inactive accounts.",
+  "The most dangerous point is that the email password hashes were stored with the SHA-256 algorithm without salt — a fast algorithm designed for speed, not for storing passwords — which means weak passwords could be cracked easily, because the attacker can try huge numbers of guesses offline, without a salt to distinguish between users.",
+  "What was not stolen includes full credit card numbers, control panel passwords, API keys, dynamic DNS tokens, and security questions and recovery codes. Even so, the company is forcing a control panel password reset at the next login as a precaution.",
+  "Since Sunday, email passwords have been stored with the SHA-512 crypt algorithm with a unique salt and 50,000 rounds, which protects new passwords, but does nothing for the hashes already exposed — so changing the password remains necessary — while the Route 53 integration remained down, expected to return later the same day, and cryptocurrency payments were suspended until further notice.",
+  "Simply put: a company that holds your cloud keys and email passwords found someone inside its vault, and the stolen keys keep working until their owners change them. So do you leave your cloud account keys with another company?",
+  "Do you store important access keys with an outside service, or do you prefer they stay in your hands alone? And why?"
+ ]
+}

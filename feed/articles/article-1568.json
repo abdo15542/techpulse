@@ -1,0 +1,26 @@
+{
+ "id": 1568,
+ "slug": "article-1568",
+ "title": "🔒 «An AI model finds an 18-year-old flaw in the software running the world's servers — before anyone could exploit it»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 «An AI model finds an 18-year-old flaw in the software running the world's servers — before anyone could exploit it»",
+  "Anthropic revealed on Monday, November 30, that an unpublished internal research model of its own had discovered a serious security flaw in EDK II, the open-source project that underpins most of the world's server firmware, which had stayed hidden for 18 years despite reviews, audits, and automated testing.",
+  "The flaw, tracked as CVE-2026-97631, lets an unauthorized attacker execute code remotely while a server boots over the network — a method used in data centers to install systems and reconfigure servers. All it takes is a carefully crafted network error message to corrupt the firmware's memory and run the attacker's code before the operating system loads, and before Secure Boot can block any untrusted software.",
+  "The faulty code dates back to April 2008 and was present in every release of the project until the fix was merged. The project's maintainers rate it 9.5 out of 10 — critical — because the flaw operates before the operating system, where the operating system's own protections do not yet exist.",
+  "The team began analyzing the networking code with the model in early September. The model questioned the logic of a loop that copies error messages into a fixed 504-byte field and asked what would happen if an error message arrived larger than usual — a case human reviewers usually assume never happens. The team then reproduced the flaw in a lab and confirmed code execution, and the model also wrote the patch and the tests.",
+  "The polished fix was merged into the project's reference code on October 15, and the official advisory was published on October 22. Meanwhile, a team at Google found the same flaw independently, at almost the same time, using one of its own models — a sign that others with similar tools could have found it too.",
+  "The company is now working with the project's maintainers and vendors, including AMI, Insyde, AMD, Intel, Dell, and Supermicro, to roll out the fix, but it expects reaching the servers actually in service to take months, because the fix passes through chip makers, firmware providers, and server manufacturers.",
+  "Simply put: an 18-year-old flaw was hiding at the heart of almost every server, and an AI found it because it asked a question humans never asked: what if the error message is bigger than we expect? So has AI become the best security inspector — or does its discovery mean attackers will find flaws faster than we do?",
+  "Do you trust AI to protect our systems, or do you fear attackers will use it to find flaws before we do? And why?"
+ ]
+}

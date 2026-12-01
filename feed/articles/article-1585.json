@@ -1,0 +1,26 @@
+{
+ "id": 1585,
+ "slug": "article-1585",
+ "title": "📮 «A wave of breaches in Korea: Korea Post leaks data of 730,000 people and the stock exchange is hacked»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📮 «A wave of breaches in Korea: Korea Post leaks data of 730,000 people and the stock exchange is hacked»",
+  "Shares of cybersecurity companies in South Korea rose on the morning of Monday, December 1, after a wave of successive breaches hit public, financial, and university institutions, revealed by reports on the same day.",
+  "Korea Post said on November 30 that personal data of about 730,000 people had leaked from the 'Change Recipient Delivery Location' service in the electronic post office, between November 17 and 24 — a figure more than six times higher than the previously announced number, which was about 113,000 people affected by a leak in a single day.",
+  "The Korea Exchange was also hacked: it said on its website on November 30 that some of the personal data it holds had leaked after malicious code was planted in the listing disclosure system on November 27, and the leak affected two types of information, including company names and phone numbers, for about 138 people.",
+  "The wave did not stop at the post office and the exchange: the Korea Financial Investment Association detected an external hacking attempt during the weekend that began on November 27 and notified the financial regulator, while the Financial Security Institute confirmed a data leak from a continuous security assessment website via unauthorized external access.",
+  "A later investigation into the breach of the 'Voice of the Customer' system at Samsung Securities found the number of affected people had risen from 8,241 to 12,168, and the breaches also hit universities in the city of Daegu and North Gyeongsang Province.",
+  "The market reflected the concern immediately: shares of ICTK rose by 16.59%, SBSoft by 9.09%, Axgate by 6.95%, and AhnLab, the leading cybersecurity company, by 1.29% in morning trading.",
+  "Simply put: in a single week, the mail of 730,000 people, a whole country's stock exchange, and bank and university data were stolen — so investors bought shares in protection companies, because attacks have become daily news, and protection has become the most in-demand commodity.",
+  "Do you worry when you hear about a wave of breaches in another country, or do you feel it is far from you? And why?"
+ ]
+}

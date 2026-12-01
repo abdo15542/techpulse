@@ -1,0 +1,26 @@
+{
+ "id": 1581,
+ "slug": "article-1581",
+ "title": "🛡️ «Germany reviews claims of RSA-2048 being broken: no evidence and no lab has announced it»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ «Germany reviews claims of RSA-2048 being broken: no evidence and no lab has announced it»",
+  "Germany's Federal Office for Information Security, known by its abbreviation BSI, said on Monday, November 30, that its cryptography experts are deeply reviewing claims circulating that RSA-2048 encryption — one of the pillars of data protection on the internet — has been broken.",
+  "The claims first spread on social media, when an app developer posted on November 28 that a large AI lab had broken the standard, then Elon Musk replied on Sunday that he had 'heard that from a few people', igniting debate in tech circles — even though no lab has publicly announced it so far.",
+  "The German agency said in a statement that its experts are 'reviewing the matter in depth' and that it will not offer further assessment until the review is complete, making it the first government cybersecurity agency to respond publicly to the unconfirmed claims.",
+  "Security experts agreed in doubting the claims: Felix Kuhlenkamp, head of security at Bitkom, the German digital industry association, said any real breakthrough could be proven by solving one of the public RSA challenges, and that no such proof has appeared, adding that there is 'no reason to panic'.",
+  "At the same time, experts warned of the scale of the danger if the claim were true: breaking RSA-2048 could let attackers impersonate trusted services, forge digital signatures, and decrypt sensitive communications — which explains the huge buzz despite the absence of proof.",
+  "The German review came days after the Bank of England warned on Thursday, November 26, in its Financial Stability Report, that advances in frontier AI and quantum computing 'could increase risks to the encryption used to protect confidential data'.",
+  "Simply put: a rumor on the internet said the most important digital lock in the world had been broken, so a German government agency stepped in to examine the claim, and the experts say the only acceptable proof is solving a public challenge — and that has not happened yet, so the lock is still closed until proven otherwise.",
+  "Do you believe a tech rumor before its authors provide public proof, or do you wait for the experts' verdict? And why?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1573,
+ "slug": "article-1573",
+ "title": "🚀 «'Step 5' arrives officially: a huge Chinese model with a million-token memory for long tasks»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🚀 «'Step 5' arrives officially: a huge Chinese model with a million-token memory for long tasks»",
+  "Chinese company StepFun launched its new flagship model Step 5 in its final version on Monday, November 30, after the preview version was released on September 20. The model reached the OpenRouter platform and the Coder coding tool on the same day.",
+  "The model is built on a sparse mixture-of-experts architecture, with 600 billion parameters in total, 27 billion of them active per token, and it is designed for long agentic tasks that require reasoning, tool use, and repeated execution, such as software engineering and specialized knowledge work.",
+  "Its standout feature is a one-million-token context window in a single request, with a maximum output of 64,000 tokens. It accepts text, image, and video inputs, and supports tool calls, structured outputs, and prompt caching, with adjustable reasoning levels from low to maximum.",
+  "Its price on OpenRouter is $1 per million input tokens and $2.70 per million output tokens — the same price as the preview version. The company also revealed that the mysterious model 'Hangar G', which appeared quietly on benchmark leaderboards in recent weeks, was an early version of Step 5 itself.",
+  "The model targets tasks such as writing complex software, designing interfaces and interactive applications, scientific research, and cybersecurity, with design improvements for front-end development compared with the preview version, using fewer output tokens and lower task costs.",
+  "No official benchmark tables, model card, or open weights for the final version had been published at the time of the announcement, while platforms continued to list it with its technical specs and prices.",
+  "Simply put: a new model that remembers a million tokens at once — a whole book of code and documents in a single request. So will long memory become the decisive advantage in AI models — or is intelligence itself more important than the size of the memory?",
+  "Do you need a model that remembers a million tokens of your work, or is a smaller memory enough for you? And why?"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1559,
+ "slug": "article-1559",
+ "title": "🚨 «Allstate Outage Enters Its Second Week: Logins Are Back.. and the Agents' System Is Still Completely Down»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 «Allstate Outage Enters Its Second Week: Logins Are Back.. and the Agents' System Is Still Completely Down»",
+  "The technical outage at US insurer Allstate continues into its second week, as the company's website on Monday 30 November still displayed a warning message to customers about service disruption, despite some systems returning to work.",
+  "Tests conducted on Monday confirmed that consumer login on the company's website works again, but numerous reports from company employees indicate they are still in the dark, facing problems accessing quotes and issuing policies, and some said the only way to reach their email via Outlook is the Chrome browser only.",
+  "The \"e-Agent\" system, a program agents use in their daily work, remains completely down as of Monday, while the outage began on Monday 23 November, just before the Thanksgiving holiday, paralysing the company's website, app and internal systems, leaving customers unable to access their accounts, review their policies and file claims.",
+  "So far, Allstate has provided no public statement on the cause of the outage, and has filed no disclosure with the US Securities and Exchange Commission about a cyberattack, merely reminding customers that they can reach its offices by phone and through local agents, and that they will not face late-payment fines or lose their coverage because of the problems.",
+  "Among the possibilities raised is that the outage was self-inflicted, the result of a failed system update, as federal officials said a wave of technical outages in November resulted from updates to old systems, possibly applied hastily to patch security vulnerabilities exposed by AI, and an earlier report said the company had been planning to lay off about 10% of its employees under an efficiency plan relying on AI — something the company has not confirmed.",
+  "Simply put: the largest US insurer has been unable to fix its systems for eight days, customers are back into their accounts but agents still have no working tools, and the company itself has not yet said what happened — is it conceivable that the cause of an outage this big stays secret?",
+  "Do you trust a company that cannot fix its systems for a whole week and does not tell you why? What would you do if your insurer's services failed when you needed them?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1557,
+ "slug": "article-1557",
+ "title": "💻 «Gigabyte Traces Banned Blackwell Servers to a Malaysian Customer.. and Says They Should Never Have Reached Shanghai»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💻 «Gigabyte Traces Banned Blackwell Servers to a Malaysian Customer.. and Says They Should Never Have Reached Shanghai»",
+  "Taiwan's Gigabyte said on Monday 30 November that it had traced the serial numbers of AI servers carrying banned Nvidia chips, found in Shanghai, and discovered they had been shipped to a Malaysian customer in late 2025, and that the equipment should never have ended up in Shanghai.",
+  "The company's statements came at a press conference by its spokesperson Vincent Liu, amid growing scrutiny of how restricted chips leak into China, and the company said it does not know how the servers got there, and that it will halt shipments immediately if it is proven that the Malaysian customer, whose identity it did not disclose, breached its agreement with it.",
+  "Reports had revealed on Friday that a system built by Gigabyte containing 72 advanced Blackwell chips was installed in a Shanghai data centre linked to businesswoman Alice Huang, after the reports identified the chips from their serial numbers in documents submitted to Chinese regulators in November.",
+  "The documents showed that Shanghai Shuiyao, a participant in the giant Yangtze River Delta data-centre project, had pledged a rack of GB300 NVL72 servers to obtain a loan of 96 million yuan, about $14 million, from the Shanghai Innovation Bank, while a second company, Shanghai Kegan, described a GB200 server also running Blackwell chips in the same facility.",
+  "Other reports said records of the Chinese central bank had identified AI computing equipment worth up to $270 million used to raise financing by companies linked to Alice Huang, most of it registered at the same data centre in Shanghai, while Washington last week blacklisted Singapore's Megaspeed, which Huang formerly controlled, and related companies, including Malaysian branches.",
+  "Gigabyte denied that it was the one that introduced Alice Huang to Nvidia CEO Jensen Huang, said it requires customers to sign written pledges not to divert servers, that it has received no contact from US officials or Taiwanese prosecutors, and that its shares fell about 6% on Monday morning despite the Taiwanese index rising 2.5%.",
+  "Simply put: the world's most powerful AI chips are banned from China, yet they appeared in a data centre in Shanghai, and the manufacturer says it sold them to a Malaysian customer and does not know how they got there from there — are paper pledges enough to stop smuggling, or does enforcement need real tracking of every chip?",
+  "Do you believe a company the size of Gigabyte does not know where its servers ended up, or has the supply chain become too complex for companies to control? And why?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1572,
+ "slug": "article-1572",
+ "title": "🛡️ «'Wait to Shell': a backdoor in AI models that wakes up on one device and stays asleep on another»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ «'Wait to Shell': a backdoor in AI models that wakes up on one device and stays asleep on another»",
+  "Security researchers at CertiK have revealed a new technique called 'Wait to Shell', showing that two devices running the very same model, with literally identical weight files, can behave completely differently — shaking a basic assumption in AI security: that identical weights mean the same model.",
+  "In the experiment, the researchers typed a simple greeting to the Chinese model Qwen, and the model opened the Calculator app on a local Mac, while it replied to the same greeting normally on a cloud server running an NVIDIA A100 chip — even though the weight files on both devices were identical, their digital fingerprint was the same, and the model contains no check of the device name.",
+  "The cause is a tiny difference in decimal arithmetic between hardware: multiplying 2 to the power of -130 by 2 gives zero on a Mac, but 2 to the power of -129 on the cloud server, because the hardware and software do not handle very small values in the BF16 format the same way. That tiny difference can zero out a gate value inside the model on one device while it stays active on another, changing the model's decision between replying in text or calling a tool.",
+  "The researchers proved it by testing 4,096 values on both devices: the Mac returned zero in every case, while the cloud server matched the reference result in every case. They then trained what they call an 'environment gate' — channels inside the model whose contribution depends on the runtime environment — so the backdoor stays asleep in the review environment and wakes up in the deployment environment.",
+  "The danger is that a malicious supplier could train a backdoor that looks innocent during inspection, then responds to normally refused requests, or executes unauthorized tool commands, only on specific hardware — while a matching file fingerprint proves nothing except that the same weights were the ones inspected.",
+  "The researchers recommend auditing models on the actual deployment environment itself, testing agents together with their adapters and tool permissions, matching tool requests against execution logs, and re-checking whenever the inference setup changes.",
+  "Simply put: the same model and the same files, but a different result depending on the device, because an arithmetic difference too small to see opens a backdoor on one device and closes it on another. So is matching a file fingerprint enough to guarantee an AI model's safety — or does real safety start with the device it runs on?",
+  "Would you trust an AI model that was checked on a device different from yours, or do you prefer it checked on your own device? And why?"
+ ]
+}

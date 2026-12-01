@@ -1,0 +1,26 @@
+{
+ "id": 1562,
+ "slug": "article-1562",
+ "title": "🌍 «Google Unveils 'GenFocal': AI That Turns Coarse Climate Forecasts Into Precise Local Weather»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Climate"
+ ],
+ "body": [
+  "🌍 «Google Unveils 'GenFocal': AI That Turns Coarse Climate Forecasts Into Precise Local Weather»",
+  "Google Research revealed on Monday 30 November a new framework called \"GenFocal\", which uses AI to turn coarse global climate simulations into precise local weather forecasts, in research published in the journal Nature Machine Intelligence.",
+  "The problem is that global climate models run on coarse grids of about 100 kilometres, hiding coastlines, mountain valleys and hurricanes, while cities, electricity grids and hospitals need to know local risk probabilities precisely: how often hurricane-force winds will strike a given coast, or when peak electricity demand will coincide in neighbouring cities.",
+  "GenFocal solves the problem in three steps: first, a generative model matches the statistical distribution of coarse daily climate outputs, on a grid of about 150 kilometres, with historical reanalysed weather data from ERA5, without needing matching dates, while preserving the physical links between heat, humidity and wind.",
+  "Second, a conditional diffusion model adds the fine details shaped by terrain and coastlines, turning daily fields into weather maps every two hours on a grid of about 25 kilometres, and third, modelling multi-day sequences instead of separate snapshots, to capture day and night cycles and storm paths lasting a week.",
+  "In testing, the team trained the model on data from 1980–1999 and tested it on simulations from 2010–2019 from a global ensemble of 100 members: while the coarse simulation showed only 17 distorted storms over ten years, GenFocal generated 80 tropical cyclones, very close to the 78 actually observed, matching in areas of origin, path lengths, wind speeds and landfall points.",
+  "The model also cut the error of the extreme heat index by more than 35%, and reduced simultaneous heat and humidity errors by 44%, compared with the most widely used statistical methods today, and Google made the model's code open source, with ready trained models, evaluation benchmarks and downscaled climate datasets.",
+  "Simply put: climate models see the world from afar and lose the details, and GenFocal zooms in with AI until you can see your city, your storm and the coming heatwave — will climate forecasts finally become accurate enough to build cities that can withstand the future?",
+  "Do you trust climate forecasts made by AI, or is the weather too precise for a machine to predict? And why?"
+ ]
+}

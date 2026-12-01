@@ -1,0 +1,25 @@
+{
+ "id": 1564,
+ "slug": "article-1564",
+ "title": "🔊 «Alibaba Unveils 'Qwen Audio 3.1 Live': a Voice Model That Talks and Works at the Same Time»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔊 «Alibaba Unveils 'Qwen Audio 3.1 Live': a Voice Model That Talks and Works at the Same Time»",
+  "Alibaba Cloud unveiled a new voice model called \"Qwen Audio 3.1 Live\", announced on Monday 30 November, that can hold a live voice conversation while getting work done in the background, without the conversation stopping.",
+  "The core feature is full two-way interaction, like a phone call rather than a walkie-talkie: both sides speak and listen at the same time, so while the model searches for your request, checks stock or changes a travel booking, it keeps talking to you and updates you on progress and results as they come.",
+  "The model accepts text and voice as inputs and returns text and voice as outputs, and supports function calling — meaning it can carry out actions inside business software instead of merely talking about them — and it works in two modes: a \"Client\" mode where your application takes over the task, and a \"Responses\" mode where the model calls a backend model you specify, such as Qwen 4 Max.",
+  "As for pricing, it is charged by the second, not the word: $0.00071 per second in Singapore, and $0.000471 in Beijing — about $2.56 per hour in Singapore — with a minimum of 3 seconds per session, and the model accepts up to 65,536 tokens for instructions and function settings, and allows a maximum of five simultaneous WebSocket connections.",
+  "The model competes directly with offerings from OpenAI and Google in the market for real-time voice assistants, and Alibaba targets it at practical tasks such as tracking orders, managing stock and changing travel bookings, where the customer needs an answer while the work is being done, not after it.",
+  "Simply put: a voice assistant that does not ask you to wait \"a moment\" while it searches, but talks to you while searching — will voice become the next interface for business, or is voice conversation slower than clicking and typing?",
+  "Would you call a customer service where AI talks and works at the same time, or would you rather wait on the line until a human answers? And why?"
+ ]
+}

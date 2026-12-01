@@ -1,0 +1,26 @@
+{
+ "id": 1577,
+ "slug": "article-1577",
+ "title": "🔑 «Google Authenticator update crashes the moment it opens on iOS 27 and traps login codes inside the app»",
+ "date": "2026-12-01",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🔑 «Google Authenticator update crashes the moment it opens on iOS 27 and traps login codes inside the app»",
+  "A new update to Google Authenticator has caused a widespread problem for iPhone users: the app crashes the moment it opens on devices running iOS 27, blocking users from reaching their two-step verification codes and locking them out of their accounts.",
+  "The problem began after Google released version 5.2.2 of the app on the App Store on Monday, November 30. Users reported that the app shows its logo for a brief moment, then closes and returns to the home screen, on phones running versions 27.0, 27.2.1, and the 27.3 beta.",
+  "A tech publication confirmed the problem itself: the updated app worked normally on a phone running iOS 26, then started crashing immediately after the same device was upgraded to iOS 27, while more than 300 users reported the same problem in a single thread on Google's support forums.",
+  "None of the usual fixes worked: restarting the phone, reinstalling the app, and running it without an internet connection all failed to fix the crash. Google has not yet confirmed the cause of the problem, while one user suggested, after analyzing a crash report, that it could be a compatibility issue with the scene lifecycle requirements in iOS 27.",
+  "The danger is that the app generates the temporary verification codes needed to log in to bank accounts, government services, and work accounts, so anyone without an alternative verification method stays locked out of their accounts. One affected user reported having about 50 unsynced codes he could neither access nor export.",
+  "Experts strongly advise those affected not to delete the app, because codes stored locally without syncing to a Google account could be lost forever if deleted. Instead, they can use previously saved backup codes, another verification method, or another device carrying the codes, and anyone who has not updated yet should wait until a fix is released.",
+  "Simply put: a single update turned the key to your accounts into a locked door, with the codes trapped inside it, and the only safe fix is not to touch the app until the fix arrives. So do you still trust a single app to hold all your keys?",
+  "Do you keep a backup of your two-step verification codes, or do you rely on a single app? And why?"
+ ]
+}

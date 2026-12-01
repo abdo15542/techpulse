@@ -1,0 +1,27 @@
+{
+ "id": 1582,
+ "slug": "article-1582",
+ "title": "🐛 «'Polin Raider' worm poisons 7,609 GitHub repositories and rewrites developers' commits»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐛 «'Polin Raider' worm poisons 7,609 GitHub repositories and rewrites developers' commits»",
+  "Security researchers have revealed that an espionage campaign called 'Polin Raider' has poisoned at least 7,609 repositories on GitHub belonging to 2,330 accounts, in one of the widest software supply-chain poisoning operations.",
+  "The surprise is that the victims are not fake accounts: researchers say 86% of the infected repositories — 6,541 repositories — belong to personal accounts more than a year old with real activity, while only 16 accounts appear to be throwaway accounts created by the attackers.",
+  "The worm spreads from an infected developer's machine to every repository they can push to, rewriting their old commits while keeping the author name, message, and date, so the changes look completely legitimate, and hiding a small payload in files developers pass over every day without reading them, such as build configuration files and test files.",
+  "In the latest wave, simply opening a project folder in VS Code and accepting the usual trust prompt is enough to run the payload, while a Python version of the payload, no more than 58 lines long, hides in a small tool package or in a test file, and starts working as soon as the file is imported.",
+  "The danger of the payload lies in how it connects: it reads the latest transaction an Ethereum wallet sent to itself, decrypts the control server address hidden in the transaction data, and then executes the code — so if defenders shut down a server, the attackers publish a single blockchain transaction and every infected copy moves to the new server without any update.",
+  "After installation, the later stages steal browser passwords, cookies, cryptocurrency wallets, work environment secrets, and GitHub keys, then use the stolen key to spread to other repositories. Researchers have observed 1,949 repositories being reinfected after being cleaned.",
+  "Researchers link the campaign to North Korean groups, and consider it a branch of the 'Contagious Interview' operation, in which scammers posing as recruiters lure developers into running poisoned technical tests. Among the affected projects are Neutralinojs, InstaWP Connect, and FXHash.",
+  "Simply put: a worm that does not attack you directly, but steals a developer's keys and rewrites their work history by their own hand, then calls its orders from a blockchain that cannot be shut down — so cleaning an infected machine does not help, because the worm rewrites the cleaning itself.",
+  "Do you check the configuration files in your projects before running them, or do you trust them because they come from known accounts? And why?"
+ ]
+}

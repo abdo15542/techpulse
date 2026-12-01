@@ -1,0 +1,27 @@
+{
+ "id": 1583,
+ "slug": "article-1583",
+ "title": "🌐 «12,830 websites built with 'ChatGPT Sites' open to everyone: sales dashboards and sensitive data»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌐 «12,830 websites built with 'ChatGPT Sites' open to everyone: sales dashboards and sensitive data»",
+  "Security researchers have found that thousands of websites built by employees with ChatGPT Sites — the tool that turns a few sentences into a ready-made web app — have become exposed to the whole internet, with some of them containing sensitive company data.",
+  "The researchers examined public archives, code repositories, and search engines, and found in about ten minutes, using free tools, 16,666 websites built with the tool — and it turned out that 12,830 of them, or 77%, expose their page to any visitor without logging in.",
+  "Most of the pages were not empty: manual inspection confirmed sensitive data leaks at 27 organizations, including a sales dashboard for a Fortune 500 company containing 207 booked meetings with customer names, shipping quotes for a freight company containing 1,185 quotes for customers, and a presentation from a sensor supplier revealing unannounced store closure plans for a European retail chain.",
+  "Among the cases was also a list of residents of a housing complex containing 425 residents with their phone numbers and dates of birth, and the large company restricted access to its dashboard after the researchers notified it of the leak.",
+  "The problem is that employees use the tool to build quick internal tools, such as sales dashboards, and upload real data to them, while a single sharing setting is enough to make the website public, even though new websites are private to their owner and workspace managers only at first.",
+  "The researchers warn of a subtler point: some apps embed their data inside the page's code itself, so every visitor downloads it to their browser before any password screen appears — the screen hides the data from the eye without protecting it.",
+  "The researchers advise companies to inventory the websites their employees have published and review their contents, restrict public publishing where possible, share internal tools only with specific people or the workspace, use login, and delete unused websites.",
+  "Simply put: a tool that builds you a website in minutes led employees to upload their companies' secrets to the internet with a single click, and a website that looks locked behind a password may have already handed its data to the visitor before asking for it.",
+  "Do you use AI tools to build work tools that carry real data? And why?"
+ ]
+}

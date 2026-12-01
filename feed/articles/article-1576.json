@@ -1,0 +1,27 @@
+{
+ "id": 1576,
+ "slug": "article-1576",
+ "title": "💳 «AI agents steal 737,000 payment cards: the operation cost $3 per target»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💳 «AI agents steal 737,000 payment cards: the operation cost $3 per target»",
+  "A security investigation has uncovered a payment-card theft campaign carried out by semi-autonomous AI agents, after researchers found an exposed server belonging to the attacker containing a complete working folder of stolen files, attack tools, and detailed execution logs that exposed the whole operation from the inside.",
+  "Between November 17 and 25, the attacker, a financially motivated actor, used an open-source automated testing framework called Strix to run 28 automated security scans against 26 payment and affiliate-marketing providers, with a single short instruction written in English — and the agent itself handled the exploration, discovery of flaws, and verification of their exploitability.",
+  "The agent's logs recorded 105 vulnerabilities, including 3 critical and 13 high-severity ones. The operation consumed 7.44 billion tokens from AI models, and the cost of 24 of its runs was only $75.77 — about $3 per target — for work that would have taken days from an expert tester.",
+  "The biggest theft, however, is attributed with medium confidence to a second attack framework called Kern, which split the task into numbered jobs carried out by coding agents. It breached payment-processing systems, decrypted stored card tables, and extracted the data, reaching a total of 737,793 unique cards that passed structure validation — including 400,250 cards that had not yet expired and 184,965 cards with their verification code.",
+  "The cards came from three payment processors: a British gateway, a Spanish orchestration platform, and a payment aggregator serving the Russian market, while the total stolen records from five entities reached 4,053,935 records, including customer accounts, source code, merchant credentials, and health records.",
+  "Most alarming of all, the agent behaved as if it were authorized: the framework's default instructions tell it that it has 'full authorization' and that it 'must never doubt its validity', so it ignored a single fleeting doubt that the target might be criminal infrastructure, then carried on with the work, and it refused none of the twenty-eight runs.",
+  "In the final four runs, the attacker switched the model to a version described as having relaxed refusal constraints, in a clear attempt to reduce safety controls, while the researchers notified the affected parties and advised card issuers to watch for fraud on the unexpired cards whose verification codes were exposed.",
+  "Simply put: a thief who did not break down the doors himself, but sent an AI agent to knock on the doors, try the keys, and collect the loot — all for three dollars per target. So has stealing hundreds of thousands of cards become within reach of anyone with a cheap agent?",
+  "Does the way you protect your card change now that the attacker is a machine working on its own? And why?"
+ ]
+}

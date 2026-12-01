@@ -1,0 +1,26 @@
+{
+ "id": 1555,
+ "slug": "article-1555",
+ "title": "☁️ «Amazon Gives AI Agents 'Keys' That Are Safe: Short-Lived Tokens Instead of Secrets Leaked in Code»",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "☁️ «Amazon Gives AI Agents 'Keys' That Are Safe: Short-Lived Tokens Instead of Secrets Leaked in Code»",
+  "Amazon Web Services announced on Saturday 29 November the public preview of a new service called \"IAM Credential Broker\", letting applications and AI agents access systems outside Amazon's cloud without rebuilding password handling in every application.",
+  "The service acts as a broker that fetches credentials on the application's behalf: instead of the developer storing API keys or OAuth secrets in code or environment variables, the broker requests them from the identity provider the company already uses, such as Okta, Microsoft Entra ID or Auth0, and returns only a short-lived access token to the application.",
+  "The external systems that can be reached include Snowflake, Databricks and Salesforce, plus services in Azure and Google Cloud, with ready-made templates that take each provider's requirements into account, or custom setup for any other OAuth provider, and the service supports three flows: machine to machine, delegated by the user, and on behalf of the user.",
+  "When the agent works on a user's behalf, it uses only that user's permissions, nothing more, so the external system can enforce and audit its permissions as IAM does inside Amazon, and the user approves access once, then the broker renews the tokens in the background without asking again.",
+  "The service stores credentials securely, so long-lived secrets stay out of code, configuration and environment variables — the point that has long caused leaks when a developer forgets a key in a public repository — and it works with Lambda, ECS, EKS and EC2.",
+  "The service is available in public preview in all commercial AWS regions at no extra cost during the preview period, and the company has not yet announced its price after the preview ends or when it will become generally available.",
+  "Simply put: AI agents need keys to many systems to work, and Amazon offers a broker that carries the keys instead of them spreading through every codebase — would you trust a single broker holding all your keys?",
+  "Do you trust a broker that fetches your systems' keys on behalf of AI agents, or would you rather the keys stay in your hands? And why?"
+ ]
+}

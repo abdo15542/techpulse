@@ -1,0 +1,26 @@
+{
+ "id": 1553,
+ "slug": "article-1553",
+ "title": "🔐 «The Target Now Has a Name: 'ML-KEM'.. and Experts Say Breaking the Standards Is 'Far From Happening'»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 «The Target Now Has a Name: 'ML-KEM'.. and Experts Say Breaking the Standards Is 'Far From Happening'»",
+  "New developments on Monday 30 November revealed a sharper picture of the encryption story that worried banks and governments last week: the alleged target is not today's encryption, but the \"ML-KEM\" standard — encryption designed to resist future quantum computers.",
+  "Reports said Anthropic is preparing to announce a quantum algorithm affecting the ML-KEM standard, the main standard for key exchange approved by the US National Institute of Standards and Technology in August 2024, and used by messaging apps, cloud companies, virtual private networks and government bodies.",
+  "Applied cryptographer Nadim Kobeissi said he had seen a copy of the result the company intends to publish this week, describing it as \"very important\", and confirming that it \"has nothing to do with RSA\" and that the rumour of breaking RSA-2048 was \"absurd from the start\", while the circulating title of the paper matches digital fingerprints published by him and the founder of Cardano.",
+  "Late on Monday, the Cryptography Incident Review Group, which includes 21 cryptographers, said Anthropic had shared the alleged algorithm with some of its members, described the scale of attack needed at current standards as hugely large, and said it is \"far from touching current standards\", while computer scientist Scott Aaronson said the result, if true, means the structured lattice problems the standards rest on \"are no longer considered quantum-hard\", but poses no imminent danger.",
+  "The reason is that the alleged algorithm, if it exists, needs a large error-corrected quantum computer to run it — a machine that does not exist today — and the paper's title does not specify which lattice problem was solved exactly, or whether the small ranks it addresses include the ranks used in real keys, while the German cybersecurity agency is reviewing claims of breaking RSA-2048 with no public evidence appearing.",
+  "Anthropic had not published the paper or confirmed anything by Monday evening, while sources said an announcement is expected \"soon\", and the story recalls that the largest RSA number factored publicly to date is RSA-896, on 19 September, and that the Chrome browser has paired ML-KEM with an older standard since version 131 — meaning the encryption protecting your connections today has not changed.",
+  "Simply put: nobody has broken your encryption today, the alleged target is a new standard for the quantum future, and experts say breaking it needs a quantum computer that does not exist — do the fears subside, or is the real question what will happen when that computer exists?",
+  "Do these clarifications reassure you that your encryption is safe, or does the mere existence of the result worry you? And why?"
+ ]
+}

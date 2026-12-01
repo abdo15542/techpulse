@@ -1,0 +1,26 @@
+{
+ "id": 1587,
+ "slug": "article-1587",
+ "title": "🛵 «DoorDash Cuts Its AI Search Bill by 98%: It Separated Searching from Thinking»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛵 «DoorDash Cuts Its AI Search Bill by 98%: It Separated Searching from Thinking»",
+  "DoorDash has revealed that a new engineering gateway cut the cost of searching in its AI system for understanding user queries by more than 98%, without losing any accuracy.",
+  "The problem is that search built into AI models ties a team to a single provider and stops it controlling cost, speed, caching and provider choice, so the company built a gateway called «Decoupled Search Grounding» that separates the step of fetching evidence from the step of the model thinking, and works through the Model Context Protocol, so any model that uses tools can use it.",
+  "Behind the gateway sit interchangeable search providers, such as Serper, Bright Data, Firecrawl, Exa and Tavily, as well as the search built into the models themselves as another option; every request passes through a cache for literal and semantic matches before turning to an external provider, with a chain of fallbacks if one fails.",
+  "The figures come from the company's own tests: on 7,988 general retail queries, the gateway with Gemini Flash and Serper achieved 93.90% accuracy against 93.40% for Google's built-in search, while the cost fell from $7.90 to $0.11 per thousand queries, and on 2,335 synthetic rare queries accuracy reached 87.79% against 87.62%, with the cost falling from $10.37 to $0.146.",
+  "With a warm cache, the hit rate jumped from 6.2% to 99.4%, average response time fell from 4,570 to 1,465 milliseconds, and the cost dropped to $0.0045 per thousand queries — figures that cover search only and do not include the cost of calling the model itself.",
+  "The evaluation acknowledges limits: on general-question tests the gateway scored between 83% and 86% accuracy against 87.7% for built-in search, and built-in search still wins on questions that depend on fresh news; increasing retrieval depth from two results to six raised accuracy from 78.7% to 84.9%, while increasing it to ten results added only 0.6 points.",
+  "Simply put: DoorDash used to pay its model to search for itself every time, so it built it a shared library to ask first; most questions now find their answer ready, the bill has fallen to almost nothing, and accuracy stayed the same, because good cheap search replaces expensive search.",
+  "Would you rather have the AI model search for itself, or is a cheaper middleman gateway enough? And why?"
+ ]
+}

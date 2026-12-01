@@ -1,0 +1,25 @@
+{
+ "id": 1561,
+ "slug": "article-1561",
+ "title": "🤖 «Claude Projects Comes to Teams and Businesses: One Conversation Runs a Whole Project With Parallel Threads»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 «Claude Projects Comes to Teams and Businesses: One Conversation Runs a Whole Project With Parallel Threads»",
+  "Anthropic announced on Monday 30 November the arrival of the redesigned \"Claude Projects\" feature to the Team and Enterprise plans, in a beta that lets teams manage an entire large piece of work from a single conversation instead of dozens of scattered conversations.",
+  "The idea rests on a main conversation called the \"Coordinator\", in which you describe the work required, and Claude splits the work into threads that run in parallel — for example, when preparing a product launch, one thread builds the launch page, another writes the support FAQs, and a third drafts the announcement message, and each thread inherits the project's instructions and memory and keeps working in the cloud even after the computer is closed.",
+  "Until now, projects were just folders grouping conversations, files and instructions, and the user started each conversation himself; now every new project has a coordinating conversation that manages the work until it is complete, and progress can be followed from that conversation or by opening any thread to steer the details, and the feature works on the web and on desktop and phone apps.",
+  "Old projects, now called \"Classic Projects\", keep working as they are, and upgrading to them is optional, and only the member who created a project can upgrade it, and some shared projects cannot be upgraded, and the feature is not available to organisations with special settings, such as HIPAA-compatible configuration, zero data retention, customer-managed encryption keys, or access via an external provider such as Amazon Bedrock.",
+  "As for management, projects in the Team plan start working automatically on 9 December unless the owner chooses to keep them disabled, while they stay disabled in the Enterprise plan until the owner enables them, and a project consumes the plan's limits faster than a single conversation because several threads work together, without prices changing, and in Enterprise, tags can be added to projects, such as cost codes, to track spending.",
+  "Simply put: Claude has become a project manager: you give it the whole task once, it distributes it to teams working in parallel and collects the results — does this really make teams' work easier, or does managing work need a human eye AI does not have?",
+  "Would you rather AI split your project into parallel tasks, or do you trust managing each task yourself more? And why?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 1588,
+ "slug": "article-1588",
+ "title": "📈 «Anthropic Study with 58 Companies: AI's Value Is in Raising Output, Not Cutting Staff»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📈 «Anthropic Study with 58 Companies: AI's Value Is in Raising Output, Not Cutting Staff»",
+  "The Anthropic institute published a study on 23 November titled «Working with AI», built on 66 interviews with 58 of the company's corporate clients, to understand how companies actually adopt AI, what holds them back, and how employers are reorganising human expertise around models.",
+  "The researchers analysed around 300 AI applications described by the companies, and found that most of the value comes from raising output rather than cutting costs: increased output accounted for 55% of the value cases, against 19% for cost reduction, 7% for benefits the employees themselves gained, such as more enjoyable work or lighter burdens, and 19% with no confirmed impact.",
+  "The highest value came when companies changed the way they work itself: they expanded employee roles so one person or a small team handles a whole workflow, redeployed staff towards tasks models cannot do, such as reviewing code, talking to customers and making strategic decisions, built infrastructure that lets non-programmers write software, and opened business data to everyone.",
+  "One of the clearest patterns is that coding agents are now bringing programming power to non-technical roles: the researchers described 100 software projects built by employees using AI, of which 80% automated manual work and 20% replaced software the companies used to buy on subscription, such as an accountant who built a pension-transfer audit tool that took 80 hours of work, and a dental company that added an automated after-hours reply service.",
+  "As for the effect on hiring, it was calmer than many expect: the researchers recorded very few cases of local layoffs caused by AI automation, and automation eliminated a whole job in only two companies, while ten companies said they hired more because of AI, in implementation and technical support roles.",
+  "But the wider picture is different: two thirds of the companies said they are hiring less because of AI, mostly hiring that would have been needed for growth, and six startups said they would have needed four times as many employees without AI, while nine companies cut contractor agreements, especially overseas, in software development, customer service, legal work and office tasks.",
+  "The researchers warn that these cuts may be an early warning for the international business services sector, because outsourced jobs are built on standardised, easily moved tasks, making them the easiest to replace, while the sample is not random and does not represent all companies.",
+  "Simply put: companies do not profit from AI by firing people, but by producing more with the same people after reorganising their work, and the jobs disappearing first are not in company offices, but in remote-work contracts that performed standardised tasks.",
+  "Do you think AI will raise your company's output without laying anyone off, or is reduced hiring coming no matter what? And why?"
+ ]
+}

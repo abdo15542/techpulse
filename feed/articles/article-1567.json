@@ -1,0 +1,26 @@
+{
+ "id": 1567,
+ "slug": "article-1567",
+ "title": "💾 «Nvidia and Its Partners Build AI Factories in Israel With More Than 200,000 Chips by 2030»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💾 «Nvidia and Its Partners Build AI Factories in Israel With More Than 200,000 Chips by 2030»",
+  "Nvidia announced on Monday 30 November a huge plan to build AI infrastructure in Israel, in cooperation with its partners Crusoe, HiRise AI, Nebius and SDS AI, deploying more than 200,000 Blackwell and Rubin chips in AI factories entering service in phases until 2030.",
+  "The company said construction is already under way, and that it will greatly expand Israel's computing capacity, so researchers, developers, startups and institutions can train and run advanced AI models locally, instead of relying on data centres abroad.",
+  "The roles are divided among the four partners: Crusoe deploys tens of thousands of Rubin chips in AI factories with local partners, HiRise AI cooperates with local infrastructure company Kardan to bring Blackwell and Rubin capabilities, while Nebius owns more than 200 megawatts of contracted capacity and deploys tens of thousands of chips.",
+  "SDS AI adds 30,240 Rubin chips during 2027 to meet growing demand, and plans to expand its infrastructure to 100,000 chips in phases expected to enter service by 2029.",
+  "These factories run on the integrated DSX platform, and include Grace and Vera processors, ultra-fast networking and software supporting training and inference at large scale, and the company did not disclose the project's total cost, while industry reports estimate it at several billion dollars.",
+  "The announcement comes as Israel has set a national target of nearly 300,000 AI chips, including about 100,000 for local needs in universities, government services and startups, and 200,000 to support the growth of tech companies and data centres.",
+  "Simply put: a whole country is building AI factories the way countries build car factories, with more than 200,000 chips entering service within four years — has computing power become the new infrastructure by which countries' strength is measured, like electricity and roads?",
+  "Do you think every country will need its own AI factories, or is global cloud computing enough for everyone? And why?"
+ ]
+}

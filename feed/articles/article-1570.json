@@ -1,0 +1,26 @@
+{
+ "id": 1570,
+ "slug": "article-1570",
+ "title": "⌨️ «Cursor becomes 'Grok Build': a new name and a coding tool three times faster for teams»",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Coding"
+ ],
+ "body": [
+  "⌨️ «Cursor becomes 'Grok Build': a new name and a coding tool three times faster for teams»",
+  "SpaceX announced on Monday, November 30, that the popular coding tool Cursor is officially now Grok Build, a move that unifies its AI coding products under one brand, after the company completed its acquisition of Cursor last August.",
+  "Under the change, the Cursor desktop app becomes the Grok Build app, with performance improvements and new features to help teams collaborate, while the terminal app becomes Grok Build TUI, its companion, now running on the Cursor agent engine with support for models from other companies, including Anthropic and Google, as well as open models.",
+  "The most important technical change is a complete rebuild of the Agents window, the main interface for coding with agents. The company says it is now three times faster to respond, uses less memory, and loads faster, after dropping its reliance on VS Code's internal components, and it was designed from the ground up to manage dozens or hundreds of agents working in parallel.",
+  "The web version of Grok Build now runs on the same foundation, so cloud agents and projects in the browser work just as efficiently as on the desktop, and agents can open a desktop app to check whether a change looks right, whether on the user's computer or on a cloud machine.",
+  "The new Agents window is available in open beta starting today, with a wider rollout over the coming weeks, and existing users' projects, sessions, and chosen models stay unchanged.",
+  "The practical change teams need to watch is that mentioning the agent in apps such as Slack, GitHub, Linear, and Jira will change from @Cursor to @Build starting December 7.",
+  "Simply put: the most famous AI coding tool changes its name after being acquired by the space giant, and rebuilds its interface to handle hundreds of agents working together. So does the name of a tool matter to the user — or are speed and the ability to manage agents what really decide?",
+  "Do you care when your favorite tools change names after a company acquires them, or does it only matter that the tool keeps working as you are used to? And why?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1584,
+ "slug": "article-1584",
+ "title": "📊 «'Top-MC' consulting test: the strongest AI models do not exceed 58%»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📊 «'Top-MC' consulting test: the strongest AI models do not exceed 58%»",
+  "Platforms ExpertCrowd and HAD released a new test on Monday, December 1, called Top-MC, which measures AI agents' ability to do real consulting work — and the results were modest even for the strongest models in the world.",
+  "The test places the agent in a simulated consulting assignment that usually includes 8 to 12 realistic business documents, and asks it to produce a recommendation memo graded against weighted criteria, across 100 tasks covering 52 companies, 30 industries, and 18 consulting fields, with more than half of the tasks built on masked public files so models cannot rely on memorization.",
+  "Nine leading models took part in the test, from Anthropic, xAI, OpenAI, Google, Alibaba, and DeepSeek, and the tasks were prepared by seasoned management consultants who worked at firms such as Bain, BCG, McKinsey, PwC, Deloitte, EY, and KPMG.",
+  "No model exceeded 58% in the overall score, and no model scored 80% or more in more than 11 out of 100 tasks at most: Claude Opus 5.5 achieved the highest overall score at 58.0%, followed by GPT-6 Astra at 53.5%, then Claude Sonnet 5.5 at 50.3%, while Gemini 3.8 Flash came last at 31.3%.",
+  "Each model made five attempts at each task to measure performance consistency, and one error repeated across all models: the agent realized the available evidence was insufficient, then offered a recommendation with more confidence than the results justified — a failure of judgment under uncertainty, not of gathering information.",
+  "The test is the second of its kind within the partnership between the two platforms, after the ExpertCrowd-SWE coding test in October, and the first since the launch of Toptal AI. It focuses on judgment under uncertain conditions, unlike other tests that measure professional work by different standards.",
+  "Simply put: they put the smartest models in a real consulting office with incomplete papers and a client waiting for a decision, and almost all of them failed — not because they do not know, but because they overstate their confidence when they do not know, and that is exactly the trait no client wants from their consultant.",
+  "Would you trust an AI recommendation when it admits itself that the evidence is incomplete? And why?"
+ ]
+}

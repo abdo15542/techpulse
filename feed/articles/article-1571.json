@@ -1,0 +1,26 @@
+{
+ "id": 1571,
+ "slug": "article-1571",
+ "title": "🛑 «OpenAI shuts down 'Agent Builder', 'Evals', and the 'Prompts' API: the end of tools thousands of projects were built on»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛑 «OpenAI shuts down 'Agent Builder', 'Evals', and the 'Prompts' API: the end of tools thousands of projects were built on»",
+  "OpenAI shut down three developer services in one go on Monday, November 30: the visual agent builder Agent Builder, the model evaluation platform Evals — including its dashboard, API, and evaluation tools — and the reusable prompt objects API /v1/prompts, after announcing their retirement on June 3, about six months earlier.",
+  "Agent Builder had launched in beta in October 2025 as part of Agent Kit, so it lived for only about fourteen months. It let developers build agent workflows by dragging boxes and connecting them on a visual canvas, without writing full code, but the company decided that the future of building agents is code itself, not a visual canvas.",
+  "The company advises developers to export their workflows from the code menu inside the builder and convert them into code using the Agents SDK in TypeScript or Python, or move them to Workspace agents inside ChatGPT for those who do not write code. It also advises moving evaluation tests to an open-source tool called Promptfoo, and embedding prompt texts directly in the application's code.",
+  "What keeps working unchanged is the embeddable chat window ChatKit, the Agents SDK, the main Responses API, and the newer Agents API launched in September 2026. The company did not say how many developers are affected by the shutdown.",
+  "These shutdowns are part of a wider wave of retiring old services on the same day at several major companies: models and services at Anthropic and Google also expire between November 30 and December 15, in a collective retirement schedule that leaves developers with a tight deadline to migrate.",
+  "The company stresses that every retired service had a previously announced shutdown date, and that any request to it after that date will not be accepted, so anyone who built their project on these tools must move their work before everything stops.",
+  "Simply put: a tool that entire projects were built on shuts down after only fourteen months, because the company decided code is better than a visual canvas. So is it fair to shut down a platform developers depend on this quickly — or should a developer always own their code and never hand their project to a platform?",
+  "Do you build your project on a ready-made platform's tools, or do you prefer to own the code yourself even if it is harder? And why?"
+ ]
+}

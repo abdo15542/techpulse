@@ -1,0 +1,27 @@
+{
+ "id": 1580,
+ "slug": "article-1580",
+ "title": "🔐 «Anthropic publishes lattice cryptography papers: a 'galactic' quantum algorithm that does not break today's encryption»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔐 «Anthropic publishes lattice cryptography papers: a 'galactic' quantum algorithm that does not break today's encryption»",
+  "Anthropic published four research papers on lattice cryptography on Monday, November 30 — the branch of mathematics behind the encryption standards resistant to quantum computers — days after rumors claimed that AI models of its own had found a way to break the encryption protecting the internet.",
+  "The company says the results were discovered by an unpublished internal research model from the Claude family, and that AI models then wrote the mathematical proofs in a machine-checkable formal format, before the results were shared in draft with outside cryptography experts and with the US government on November 16, then published in full with the proofs for everyone to examine.",
+  "The main paper, 283 pages long, presents a quantum algorithm that theoretically solves some of the mathematical problems behind the ML-KEM and ML-DSA standards in quasi-polynomial time, faster than any previously known method — but the company itself describes the algorithm as 'galactic', meaning it only outperforms at enormously large key sizes far beyond those used in reality.",
+  "At real key sizes, the company says, its method is still far slower than existing methods, and it tested whether it could be developed into a practical threat to deployed protection systems — and found that it cannot — and that the encryption used today is not at risk.",
+  "That was backed by the Cryptanalysis Incident Review Group, a body of 21 cryptographers including Dan Boneh, Matthew Green, and Chris Peikert, which said in its first statement on November 30 that the attack is 'about as far as possible from touching the current standards', that its computational cost is enormous even at the smallest standards, and that the move to quantum-resistant encryption should continue.",
+  "The other three papers go in the opposite direction: the company says they raise overall confidence in unstructured lattices — a kind of mathematics that does not rely on the structure the new attack exploits — and strengthen the links between hard problems and the problems actually used in encryption.",
+  "The company recommends continuing the move to quantum-resistant encryption, using hybrid and agile systems that can be switched quickly if a flaw appears in any method, while Cloudflare said that 73% of the human traffic passing through its network is already encrypted with quantum-resistant encryption, and described the papers as 'purely theoretical'.",
+  "Simply put: an AI found a theoretical flaw in the mathematics of future encryption, but a flaw that only works in an imaginary mathematical world with sizes that do not exist in reality — so the encryption protecting your accounts and messages today is still sound, and the real news is that the machine has started discovering mathematics on its own.",
+  "Does it reassure you that the experts say today's encryption is safe, or does the mere existence of a theoretical flaw make you worry? And why?"
+ ]
+}

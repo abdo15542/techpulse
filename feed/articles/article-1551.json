@@ -1,0 +1,27 @@
+{
+ "id": 1551,
+ "slug": "article-1551",
+ "title": "🧠 «OpenAI Proposes a Cap on Superintelligence: 'We'd Rather Never Build It Than Lose Control of It'»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 «OpenAI Proposes a Cap on Superintelligence: 'We'd Rather Never Build It Than Lose Control of It'»",
+  "OpenAI published on Monday 30 November a proposal titled \"Humans Must Remain in Control of the Future\", signed by its CEO Sam Altman and president Greg Brockman, calling on all leading AI labs to agree on shared limits on how intelligent superintelligence may become.",
+  "The proposal rests on two principles: first, that there should be evolving limits on how intelligent superintelligence may become compared with humans, which can be widened as confidence grows in safety, security and alignment techniques and in humans' own capabilities; and second, that progress above each threshold of capability should require proof of adequate safeguards before crossing it.",
+  "The proposal says that even AI fully aligned with humans, if it becomes smarter than us beyond our understanding, could also slip beyond our control, and so the company proposes a shared measure of capabilities called \"perplexity\" — how hard text is to predict — describing it as \"the closest approximation of a model's intelligence\".",
+  "The measure draws on figures published by the company's chief scientist Jakub Pachocki on 22 November: GPT-3.5 was at 0.99 and could converse fluently, GPT-4 at 0.91 could do chain-of-thought reasoning, below 0.8 transformative capabilities appeared in cybersecurity and mathematics, at 0.76 models began achieving leading results on open mathematical problems, and Pachocki expects a new wave of capabilities in the range between 0.68 and 0.70, possibly in 2027.",
+  "The company revealed that in September it paused training and evaluation of its most powerful models to carry out safety and security work, \"at real competitive cost\", without knowing whether other labs work to similar standards, which is why it wants shared standards that do not put the cautious at a competitive disadvantage.",
+  "The proposal ends with a pledge the company asks every lab to commit to: \"We would rather never build superintelligence than build it in a way that hands over humanity's control of its future\" — but it sets no initial number for the threshold, no timeline and no enforcement mechanism, leaving the question \"how far may superintelligence surpass humans\" for society to answer.",
+  "The proposal came on the same day a rival company announced a six-week delay to training its next model, a sign that the world's two biggest labs are now moving in the same direction: slowing the race at the boundaries, not stopping it.",
+  "Simply put: OpenAI says superintelligence could become smarter than us beyond our understanding, so it asks everyone to agree on a cap on its intelligence before building it — will rivals agree to restrain themselves, or is the race stronger than any agreement?",
+  "Do you support putting a cap on superintelligence before building it, or should the race continue without limits? And why?"
+ ]
+}
