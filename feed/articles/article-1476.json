@@ -1,0 +1,26 @@
+{
+ "id": 1476,
+ "slug": "article-1476",
+ "title": "🏢 «Google Wants More SpaceX Compute — on Top of a $920 Million-a-Month Contract»",
+ "date": "2026-11-29",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🏢 «Google Wants More SpaceX Compute — on Top of a $920 Million-a-Month Contract»",
+  "Elon Musk wrote on X on Saturday, November 28, that Google has expressed interest in renting more compute from SpaceX, without revealing any new agreement or details about the size, price, or timing.",
+  "Neither Google nor SpaceX responded to requests for comment, but the current multi-year contract between the two companies has Google paying $920 million a month from October 2026 through June 2029, under an agreement announced in June 2026.",
+  "The capacity includes about 110,000 Nvidia graphics processors, plus processors, memory, and related components.",
+  "In May, Anthropic said it had reached an agreement to use SpaceX compute, and in a regulatory filing in June, SpaceX disclosed compute agreements with Anthropic and Google worth more than $70 billion in total.",
+  "Musk also said the average rental price per graphics processor from SpaceX compute is rising, a sign of the heavy demand for this capacity.",
+  "SpaceX is expanding its capacity beyond Memphis with an investment of more than $74 billion in two new facilities in Texas and Arizona.",
+  "Simply put: the rocket company has also become one of the world's largest compute landlords, and Google wants more — so is the AI race turning into a race over who owns the computers?",
+  "Do you expect this competition to make AI services cheaper, or more expensive?"
+ ]
+}

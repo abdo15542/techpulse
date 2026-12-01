@@ -1,0 +1,26 @@
+{
+ "id": 1474,
+ "slug": "article-1474",
+ "title": "💻 «TSMC Lets AI Design Chips — Design Cycle from 18 Months to 12 Months»",
+ "date": "2026-11-29",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "TSMC"
+ ],
+ "body": [
+  "💻 «TSMC Lets AI Design Chips — Design Cycle from 18 Months to 12 Months»",
+  "TSMC has launched a new kit called the AI Design Kit that lets AI agents generate place-and-route flows qualified for its A14 manufacturing process, starting from a written instruction in natural language.",
+  "The kit comes because the A14 process is far more complex than its predecessors: it has 3.6 times as many design rules as the N5 family, and 4.6 times as many standard cells.",
+  "The stated goal is ambitious: raise digital design efficiency by 3 to 5 times, and analog and radio-frequency design by up to 6 times, and cut the development cycle of a typical chip from about 18 months to under 12 months.",
+  "The kit works with electronic design agents such as Cadence InstaQ, Synopsys Implementation Agent, and the Siemens Calibre platform for verification, and version 0.9 of the A14 design kit is expected in late November 2026.",
+  "Pilot production is expected in late 2027, and volume production in late 2028, and the kit complements the traditional design kit rather than replacing it; it is limited to physical implementation, not architecture or logic design, and there is no fully independent flow from specifications to manufacturing without humans.",
+  "The kit is also exclusive to TSMC for now, according to the company, which deepens customers' dependence on its ecosystem.",
+  "Simply put: AI has started designing the very chips it runs on — so will faster and cheaper phones and computers reach us soon?",
+  "Would you trust a chip designed by an AI agent, or does chip design still need a human mind?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 1482,
+ "slug": "article-1482",
+ "title": "🏛️ «China Proposes Rules for AI Training Data — Pay for the Data and Keep Your Rights»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "China"
+ ],
+ "body": [
+  "🏛️ «China Proposes Rules for AI Training Data — Pay for the Data and Keep Your Rights»",
+  "China's National Data Administration put forward on November 26 a draft of new rules defining who may use data to train AI models, how it is paid for, and who bears responsibility if a problem appears later.",
+  "The draft contains 12 measures across three pillars: expanding the lawful use of data in training and inference, protecting the rights of data owners and commercial partners including payment for data, and defining responsibility, resolving disputes, and improving the security of data circulation.",
+  "The draft distinguishes three rights over data: the right of possession, the right of use, and the right of operation — whoever holds the right of use may train models, and whoever holds the right of operation may supply the data to others, all on condition of not violating the law, contracts, or the rights of others.",
+  "Companies may also use data they collect legally in their daily business to train their models, and the draft regulates \"derived data\" — data created by processing original data until it changes fundamentally and gains value — which may be used for training.",
+  "The draft encourages paying for high-quality data through purchase, data exchange, or exchanging models for data, and encourages AI companies to create dedicated data departments, and to return part of the value to creators.",
+  "Whoever follows reasonable measures to protect their model's outputs may have their legal liability reduced or waived, while whoever neglects precautions bears full responsibility, and if training data is later proven infringing, the company keeps the rights to its model while bearing legal responsibility for the data.",
+  "The draft is open for public comment until December 6, to be applied after that through pilot projects, and it is not yet a law in force.",
+  "Simply put: China wants data to become a commodity with a price and clear rights — so will paying for training data become the rule everywhere in the world?",
+  "Do you think data owners, including writers and artists, deserve to be paid when models are trained on their work?"
+ ]
+}

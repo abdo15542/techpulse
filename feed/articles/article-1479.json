@@ -1,0 +1,28 @@
+{
+ "id": 1479,
+ "slug": "article-1479",
+ "title": "🧠 «The Smartest Models Fail the Easy Questions! A New DeepMind Test Exposes a Reliability Gap»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DeepMind"
+ ],
+ "body": [
+  "🧠 «The Smartest Models Fail the Easy Questions! A New DeepMind Test Exposes a Reliability Gap»",
+  "Google DeepMind has launched a new benchmark called the First Humanity Exam on November 24 on Kaggle, to measure AI models' ability to answer simple questions that humans find easy, correctly and consistently.",
+  "The benchmark includes 544 text and image questions spread across 20 core capabilities, organized into 136 families, each family consisting of an original question and three variations of it.",
+  "The technical report evaluates 18 models, and the highest single-answer accuracy was 97.8% for GPT-6.2 Astra, but its family reliability — answering every variation of a family correctly — did not exceed 92.4%.",
+  "The top 5 models on the family reliability scale were: GPT-6.2 Astra at 92.4%, then GPT-6.2 Sol at 86.9%, then Gemini 4 Neon at 85.8%, then GPT-6 Astra at 83.4%, then Gemini 4 Carbon at 80.5%.",
+  "The gap between solving a family at least once and answering it correctly every time ranged from 7.6 to 80.1 percentage points across the eighteen models.",
+  "About 73% of wrong answers were due to problems with visual perception, most notably misjudging positions and paths at 31%, and counting objects at 23%.",
+  "Only 112 questions were published publicly, while 432 questions were withheld for private evaluation to prevent training on them, and the Kaggle competition is open until December 15 to collect new questions.",
+  "The name is a deliberate reply to the Last Humanity's Exam benchmark, which contains 2,500 expert questions, while the new benchmark tests skills that humans find easy.",
+  "Simply put: a model may answer correctly once and get the same question wrong in another wording — so do you trust an assistant that cannot stick to one answer?",
+  "Have you ever asked an AI assistant the same question twice and got two different answers?"
+ ]
+}

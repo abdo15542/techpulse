@@ -1,0 +1,25 @@
+{
+ "id": 1480,
+ "slug": "article-1480",
+ "title": "🔬 «Stanford Physicist Proposes a Quantum Gravity Theory with AI Help — and Scientists Object»",
+ "date": "2026-11-29",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🔬 «Stanford Physicist Proposes a Quantum Gravity Theory with AI Help — and Scientists Object»",
+  "A physicist from Stanford University published a research paper on November 25 proposing a new mathematical framework to describe quantum gravity, after months of working with an advanced AI model.",
+  "The paper is authored by Venkatesa Chandrasekaran alone, runs to 83 pages, and says in its acknowledgments that he developed a number of calculations and proofs through extended work with the model, consuming about 400 million tokens, and that the company behind the model provided the computing power for that work.",
+  "The new framework claims to calculate with extreme precision the probability of forming a pair of gravitons — the hypothetical particles that carry gravity — and also derives the famous black hole entropy formula with its logarithmic correction, and Einstein's semiclassical equations as the low-energy limit.",
+  "But the paper is still an initial draft that has not undergone independent peer review, and prominent physicists have objected to it: a professor at University College London published a lengthy critique on November 26 saying the paper does not prove a quantum theory of gravity and does not solve known problems in the field.",
+  "The framework addresses gravity in a vacuum only, without any matter, which means it is far from describing the real universe as we know it, and the paper itself leaves open questions about whether different ways of building quantum space give the same theory.",
+  "Simply put: AI helped a physicist write a paper about one of the hardest problems in physics, but \"help\" is not \"solution\", and scientists are still checking — so do you trust a scientific paper that AI helped write?",
+  "Do you think AI will solve the great puzzles of physics, or will its role stay that of an assistant to scientists?"
+ ]
+}

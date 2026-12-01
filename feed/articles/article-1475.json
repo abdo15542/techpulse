@@ -1,0 +1,26 @@
+{
+ "id": 1475,
+ "slug": "article-1475",
+ "title": "📱 «Telegram Warns iPhone Users: \"You Are Being Hacked on a Large Scale\" — Update Your Phone Now»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Telegram"
+ ],
+ "body": [
+  "📱 «Telegram Warns iPhone Users: \"You Are Being Hacked on a Large Scale\" — Update Your Phone Now»",
+  "Telegram founder Pavel Durov warned iPhone users that they are being hacked on a large scale, writing on X on November 27 that merely opening a website is enough to hack the phone.",
+  "Telegram has begun sending an in-app security alert to all users on old versions of iOS, urging them to update their phones immediately.",
+  "But Durov did not specify which vulnerabilities are being exploited, which versions are affected, or how many victims there are, and Apple has not announced a new large-scale attack, issued no fix in response to the post, and has not classified the vulnerabilities mentioned as actually exploited.",
+  "Apple had fixed more than 30 flaws in the WebKit engine in the iOS 27.2 update in late October, some of which allow code execution through malicious web content.",
+  "The latest versions available now are iOS 27.2.1, iOS 26.7.3, and iOS 18.7.12, depending on the device generation, all released on November 9.",
+  "The numbers show the scale of the security effort this year: Apple fixed 707 distinct iPhone vulnerabilities in 2026 so far, compared with 334 in all of 2025 and 302 in 2024 — more than both years combined — and issued iOS security updates on 13 separate dates during 2026.",
+  "Simply put: the warning is serious even if Apple has not confirmed a mass attack, and updating is the first line of defense — so have you updated your phone to the latest version?",
+  "Do you usually delay your phone's updates, or do you install them as soon as they come out?"
+ ]
+}
