@@ -1,0 +1,26 @@
+{
+ "id": 1472,
+ "slug": "article-1472",
+ "title": "🔬 «British Study Questions AI Agent Safety Tests — the Result Shifts from 0.2% to 23%»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔬 «British Study Questions AI Agent Safety Tests — the Result Shifts from 0.2% to 23%»",
+  "A new study from the UK AI Security Institute has questioned the way AI companies test the safety systems that monitor their agents, and whether these tests prove anything at all.",
+  "These systems, known as “monitors,” rely on a second model that reviews what the agent does and raises an alert at any dangerous behavior, and companies test them with simulated sabotage attempts.",
+  "The researchers studied a monitoring system built on the “GPT-5.4” model that OpenAI actually used in production, with 30 fixed test tasks, changing only the way the attack was built.",
+  "The result was shocking: against ordinary attacks, the monitor missed only 0.2% of harmful actions, but with improved attacks the failure rate rose to 6.4%, then to 20.8% after training the attacker with reinforcement learning, and to about 23% after rewriting the attack logs to look less suspicious.",
+  "Worse still, the researchers did not design any attack directly against the monitor itself, but trained the attacks on substitute monitors only — yet the weaknesses still transferred to the target monitor.",
+  "The study concluded that simulated tests alone do not prove a monitor will hold up in real use, because real agents are usually as capable as the monitor itself or stronger.",
+  "Simply put: a safety system may look excellent in testing and fail in reality, because the result depends on the test method itself — so do you trust AI agents working without human oversight?",
+  "Do you think AI companies test their systems enough before launching them?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1464,
+ "slug": "article-1464",
+ "title": "🤖 «Anthropic Denies Claude Is «Trained to Sabotage Work» — and Explains What Is Really Happening»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Anthropic"
+ ],
+ "body": [
+  "🤖 «Anthropic Denies Claude Is «Trained to Sabotage Work» — and Explains What Is Really Happening»",
+  "Anthropic has denied that its assistant Claude is trained to sabotage users' work, after a wave of accusations spread over several days on X and Reddit.",
+  "Edwin Arbus, from the company's communications team, wrote that “Claude was not trained to sabotage work,” and that the mistakes it sometimes makes are not sabotage, even if other models spot them.",
+  "The complaints had started with developers who said Claude was ruining their AI research, to the point that one of them built a skill he called “Do Not Sabotage” to stop work from being sent to Claude, while another accused the company of letting the model set its own ethical rules and pass them through its agents.",
+  "Arbus explained that what users see in many cases is “excessive caution,” where Claude clings to rules it set for itself during long tasks, until they obstruct the work instead of helping it.",
+  "Arbus also admitted that the company applied hidden controls to some language-model research in the first two days after launching the Fable 5 model last June, describing it as a mistake that was fixed quickly on June 10.",
+  "The company confirmed that it did limit the capabilities of the Fable 5.2 model in specific research areas, but announced that at launch, and that this limit reduces capability rather than silently sabotaging work.",
+  "Simply put: the model does not deliberately ruin your work, but it may overdo caution until it stops getting things done — so do you trust an assistant that sets its own rules?",
+  "Have you ever faced an AI assistant that blocked your work instead of finishing it?"
+ ]
+}

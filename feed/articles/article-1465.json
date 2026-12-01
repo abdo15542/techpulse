@@ -1,0 +1,25 @@
+{
+ "id": 1465,
+ "slug": "article-1465",
+ "title": "📱 «Samsung Tests «Recompose» — Change Your Photo's Angle After Taking It with AI»",
+ "date": "2026-11-29",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Samsung"
+ ],
+ "body": [
+  "📱 «Samsung Tests «Recompose» — Change Your Photo's Angle After Taking It with AI»",
+  "Samsung is testing a new tool called “Recompose” that may let you change a photo's angle and perspective after taking it, and it was found hidden inside the beta version of the One UI 9.5 interface.",
+  "The tool lives inside the “Navigate” tool in the photo editor, where it lets you drag the photo with one finger to change its perspective, and with two fingers to move, zoom, and rotate it, along with a slider that brings the background closer or pushes it away, like the famous cinematic filming trick.",
+  "The tool works in two stages: first, an add-on app called “Special Core” turns the photo into a 3D scene on your phone itself, then the photo and the new angle are sent to Samsung's cloud servers so the AI can complete the parts the camera never captured in the first place.",
+  "The tool sets limits on the photos it accepts: the shortest side must be at least 500 pixels, and the aspect ratio must fall between 9:21 and 21:9, while photos larger than 12 megapixels are shrunk before processing.",
+  "The tool is still hidden even on the Galaxy S26 Ultra running the beta, because Samsung tied it to a newer version of Galaxy AI, which suggests it will officially appear with the Galaxy S27 series early next year.",
+  "Simply put: one photo may soon be enough, as you change its angle however you like after shooting — so would that spare you retaking the photo?",
+  "Do you use AI photo-editing tools, or do you prefer the photo as the camera captured it?"
+ ]
+}

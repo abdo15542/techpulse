@@ -1,0 +1,26 @@
+{
+ "id": 1466,
+ "slug": "article-1466",
+ "title": "🏦 «US Banks Tighten Oversight of Their AI Agents — an Identity for Every Agent and an Emergency Stop Button»",
+ "date": "2026-11-29",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏦 «US Banks Tighten Oversight of Their AI Agents — an Identity for Every Agent and an Emergency Stop Button»",
+  "Major and mid-sized US banks are tightening security measures around the AI agents they built themselves, after incidents exposed gaps in the current protection controls.",
+  "The new measures include restricting agents' access to passwords and security logs, reviewing emergency stop plans, and isolating test environments from live operating systems, so a mistake in an experiment does not reach customers' money.",
+  "At JPMorgan, the internal platform “LLM Suite” is used in a thousand workplace applications and by 200,000 employees, with 15 security controls applied to it, including verifying the agent's identity and its access permissions, focusing on identity and privileged-access management and isolating environments.",
+  "Goldman Sachs, meanwhile, applies the “zero trust” principle to its agents, meaning an agent gets no permission automatically, but passes through security checkpoints before carrying out any transaction, with binding operating rules for every task.",
+  "JPMorgan also tested security controls at the level of the transaction itself, so that the approved transaction authorization is tied to the agent's public key, verified before execution, with an auditable record remaining.",
+  "These steps come after UK regulators published recommended practices for managing AI-related cybersecurity risks, along with an exercise scheduled in December to test the collective response to AI-powered cyber incidents.",
+  "Simply put: banks are no longer content with keeping outside agents out of your accounts — they are now restricting their own agents with an identity, permissions, and a stop button, so do these controls reassure you about your money?",
+  "Do you trust an AI agent moving money, or does money always need a human's approval?"
+ ]
+}
