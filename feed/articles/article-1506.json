@@ -1,0 +1,26 @@
+{
+ "id": 1506,
+ "slug": "article-1506",
+ "title": "🔐 «College Board Hacked with AI Tools Changes Students' Passwords on Thanksgiving — Financial Aid Form Down Before the Deadline»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r337-w337-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 «College Board Hacked with AI Tools Changes Students' Passwords on Thanksgiving — Financial Aid Form Down Before the Deadline»",
+  "The College Board, the organization behind university admission tests in America, has confirmed it was hacked after students reported their account passwords being changed without their knowledge on Thanksgiving, as the attackers reached the systems for creating new accounts and submitting financial aid applications.",
+  "The organization said in a security update published on Friday, November 27, that its initial assessment indicates the activity \"involved advanced AI tools recently used to access the systems of other large institutions around the world\", and it told a specialist security site that the attackers used these tools to discover a flaw in the registration page for professional accounts.",
+  "The breach allowed the attackers to view basic information of some users, such as names and email addresses, and start password reset operations in some cases, while students received messages saying their password had been changed from a device in North Bergen, New Jersey, without them doing so.",
+  "The organization temporarily suspended the creation of new accounts and access to the CSS Profile financial aid form, while current users can still log in to their accounts; it has not yet determined the number of affected accounts or when the service will be fully restored.",
+  "The organization also revealed that an outside vendor that stores submitted financial aid information was hit by a separate breach at the same time, believed to be linked to the attack, and the investigation is still ongoing to find out whether the attackers reached sensitive documents, such as Social Security numbers, income, and tax returns.",
+  "The attack comes at the peak of the university application season, with financial aid deadlines falling on December 1 and the SAT test scheduled for Saturday, December 5. The organization said it will soon issue password resets for affected students and for test supervisors, confirming that the score repository and test questions were untouched.",
+  "Simply put: attackers used AI itself to find a flaw in a registration page, changed students' passwords on Thanksgiving, and shut down the financial aid form days before its deadline — so have you changed the passwords of your important accounts recently?",
+  "Do you think the use of AI in attacks makes every site vulnerable to hacking, no matter how strong its protection?"
+ ]
+}

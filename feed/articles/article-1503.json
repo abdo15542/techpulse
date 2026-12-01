@@ -1,0 +1,24 @@
+{
+ "id": 1503,
+ "slug": "article-1503",
+ "title": "🖥️ «9.8-out-of-10 Flaw in RealVNC — an Attacker with No Account Could Run Code with Root Privileges Through a Single Connection»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖥️ «9.8-out-of-10 Flaw in RealVNC — an Attacker with No Account Could Run Code with Root Privileges Through a Single Connection»",
+  "A critical flaw was disclosed on November 27 in the remote-access software RealVNC, scored 9.8 out of 10, allowing an attacker without any account to execute code remotely or crash the program, through special network packets sent to the program's connections that run on the UDP protocol.",
+  "The flaw, designated CVE-2026-137738, lies in code that handles UDP connections, where it writes incoming data beyond the bounds of the memory allocated for it, crashing the program or executing the attacker's code — code that may run with root privileges, the system's highest privilege level, on some platforms.",
+  "The flaw affects RealVNC Server from version 6.4.0 through 7.19.0, as well as the viewer software, the connect app and the phone apps, while version 7.19.1 fixes it for the server and newer versions fix it for the viewer and apps. There is no confirmed exploitation so far, but the flaw's severity makes updating a priority.",
+  "The software is widely used to control computers remotely in companies and homes, and direct connections that rely on TCP only are not exposed, while cloud connections and manually configured direct connections are within the danger zone.",
+  "Simply put: software that lets you control your computer from afar could also let a stranger control it — without logging in or knowing a password — so have you updated your remote-access software recently?",
+  "Do you think remote-control software deserves a periodic security review, just like any other back door into your computer?"
+ ]
+}

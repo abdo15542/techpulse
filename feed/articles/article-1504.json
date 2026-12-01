@@ -1,0 +1,24 @@
+{
+ "id": 1504,
+ "slug": "article-1504",
+ "title": "🧩 «9.8-out-of-10 Flaw in WP Rocket Plugin Actively Exploited — Millions of WordPress Sites in the Line of Fire»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "WordPress"
+ ],
+ "body": [
+  "🧩 «9.8-out-of-10 Flaw in WP Rocket Plugin Actively Exploited — Millions of WordPress Sites in the Line of Fire»",
+  "Attackers began on November 25 exploiting a critical flaw in the popular WP Rocket plugin for speeding up WordPress sites, and within a single day the attacks turned into organized automated campaigns, recording tens of thousands of blocked attempts on November 26 alone.",
+  "The flaw is designated CVE-2026-125812 and scored 9.8 out of 10, and it allows an attacker without logging in to execute code on the site, through a public measurement endpoint to which the plugin sends page performance reports: the plugin does not check the links in them carefully enough, so the attacker tricks it into downloading a file from their server and saving it as a program file that executes on the site.",
+  "The flaw only works on sites running a version older than 3.24.2 with one of two features enabled: lazy loading of CSS background images or hosting Google fonts locally — two features that are off by default but common on performance-optimized sites — while the plugin has more than 5.5 million installations.",
+  "The biggest danger is that updating to 3.24.2 stops new attacks but does not remove files the attacker already planted, so site owners should check their folders for strange program files, such as files starting with \"wp-media-\" in the content and uploads folders.",
+  "Simply put: a famous speed-up plugin turned into a back door: one fake performance report is enough to plant malicious code on your site, and updating alone does not clean up what was planted — so do you know the versions of the plugins your site runs?",
+  "Do you think website speed-up plugins deserve all this trust, when a single flaw in one of them opens millions of sites at once?"
+ ]
+}

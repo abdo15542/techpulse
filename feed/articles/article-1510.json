@@ -1,0 +1,26 @@
+{
+ "id": 1510,
+ "slug": "article-1510",
+ "title": "🛡️ «Microsoft Warns: AI Has Turned Hackers Into \"Attack Factories\"... and Vulnerability Reports Have Jumped Ninefold»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Microsoft"
+ ],
+ "body": [
+  "🛡️ «Microsoft Warns: AI Has Turned Hackers Into \"Attack Factories\"... and Vulnerability Reports Have Jumped Ninefold»",
+  "A senior security official at Microsoft has warned that AI has completely changed the rules of cybersecurity: attackers can now build what he called 'attack factories' — automated systems working at unprecedented speed — after attacks used to be slow, manual work that needed whole teams of people.",
+  "The official said, in an interview published on Saturday, November 28, that the number of reports reaching the company's security response center has jumped ninefold on average since last March, when advanced security capabilities began appearing in the latest AI models — and that other major companies such as Apple and Google have recorded the same trend, with the number of vulnerabilities discovered today running five to nine times higher than at the start of the year.",
+  "He explained that the greatest danger is not entirely new attack tools, but that AI gives attackers huge productivity: where hackers once reused the same tools again and again, today they can develop a custom tool for each target — and vulnerabilities are no longer a rare resource that is hard to find, but are now discovered and turned into attack tools easily and at far lower cost.",
+  "In defense, the official revealed that the company itself uses AI: it has built an internal tool called 'M-Dash' that coordinates hundreds of AI agents searching for vulnerabilities, and in just a month or two it discovered a number of flaws equal to about 66% of everything the company found throughout last year — including flaws in core components of Windows networks that would have cost hundreds of thousands of dollars to find through bug bounty programs.",
+  "He added that the company has also built a threat-detection platform based on AI agents split into three groups: 'red' agents that simulate attacks to find flaws before the attackers do, 'blue' agents that review alerts and investigate them with accuracy close to a human expert, and 'green' agents that carry out fixes and develop detection rules — adding that some customers have handed over the operations of their entire security centers to the AI agents during the trial phase.",
+  "The official stressed that humans will remain at the heart of the decision, because an agent may match an expert in some investigations with accuracy ranging from 95% to 99%, but a seasoned expert notices the wider context and steers the investigation in new directions — likening the situation to a self-driving car that still needs a driver to watch the journey and guarantee its safety.",
+  "Simply put: AI has handed hackers an automated production line for attacks, pushing vulnerabilities up ninefold, and Microsoft is answering with the same weapon: hundreds of AI agents hunting for flaws and fixing them — will defense catch up with attack this time?",
+  "Do you think AI will make the internet safer or more dangerous in the coming years?"
+ ]
+}
