@@ -1,0 +1,26 @@
+{
+ "id": 1547,
+ "slug": "article-1547",
+ "title": "💰 «Gemini 4 Prices Double From Today: Carbon and Argon at $4 for Input and $20 for Output»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gemini"
+ ],
+ "body": [
+  "💰 «Gemini 4 Prices Double From Today: Carbon and Argon at $4 for Input and $20 for Output»",
+  "The big price rise for Google's Gemini 4 Carbon and Gemini 4 Argon models took effect today, Tuesday, December 1, after the introductory pricing period ended on November 30 — doubling the cost of every million tokens in every tier, bad news for every developer building apps on these two models.",
+  "According to the Gemini API pricing page, standard input rose from $2 to $4 per million tokens, and output — including thinking tokens — from $10 to $20, while cached input doubled from $0.10 to $0.20, batch and flex prices from $1 and $5 to $2 and $10, and priority prices from $3.60 and $18 to $7.20 and $36.",
+  "Google had announced since the launch of Carbon on November 10 that introductory prices end on November 30, then rise to $4 for input and $20 for output — the same price paid by users of Anthropic's Claude Opus 5.5 model — while the prices of the family's other two models did not change: Neon at $3 for input and $15 for output, and Hydrogen at $1.50 and $7.50.",
+  "The pricing page did not specify the start hour or time zone, so if it began at midnight UTC it reached developers at 7 p.m. Monday Eastern time, and if it began on Pacific time it arrived at 3 a.m. Eastern — but the result is the same: a doubled bill for anyone relying on Carbon or Argon.",
+  "The small detail reveals a saving opportunity: from today, batch usage on Carbon or Argon costs exactly what standard usage cost yesterday — $2 and $10 — so anyone who can defer non-urgent requests to batches saves half, while Hydrogen stays the cheapest in the family, and Flash 3.8 prices stay at $0.75 and $3.75 until January 1, 2027, when they too double to $1.50 and $7.50.",
+  "The rise comes as competition over advanced-model prices heats up: Google still recommends Argon for most coding and knowledge work, while Carbon is the deeper-thinking model, consuming about 2.8 times the average model's output tokens per task — meaning its real bill could be higher than the figures alone suggest.",
+  "Simply put: the price of Google's two strongest models doubled overnight, so a developer who paid $100 now pays $200 for the same work — so would you pay double the price for deeper thinking, or switch to a cheaper model?",
+  "Will you switch to a cheaper model after Gemini 4 prices doubled? And why?"
+ ]
+}

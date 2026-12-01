@@ -1,0 +1,26 @@
+{
+ "id": 1543,
+ "slug": "article-1543",
+ "title": "🔒 «Google Finally Backs Down: Keep Your Search History — and Stop It Being Used to Train AI»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🔒 «Google Finally Backs Down: Keep Your Search History — and Stop It Being Used to Train AI»",
+  "Google announced on Monday, November 30, a new setting giving users finer control over their data: you can now keep your search history switched on, while at the same time stopping your future activity from being used to train generative AI models — a reversal of a controversial policy that forced you to choose between two things with no third option.",
+  "The problem began last June, when Google launched the 'Search Services History' setting, which collects your activity in Search, Maps, Shopping, Translate, Trips and News, and uses it to train its models. The only way to prevent that was to switch off saving history entirely — losing your search history, your personal results, and everything you had saved over the years.",
+  "A report by the Electronic Frontier Foundation and Consumer Reports said this linking of the two choices was unfair, and a law firm opened an investigation into the matter on August 26, so the new setting came to separate the two decisions: the first, whether Google saves your activity in your account; the second, whether it uses that activity to train AI. Now you can say yes to the first and no to the second.",
+  "The new setting covers the search services Google names, including Search, Maps and Shopping, plus Trips, Hotels, News and Translate according to its help pages, and the feature will reach users around the world gradually over the coming months. You can find it in the 'Search Services History' page in your account settings, next to the button that switches history on.",
+  "But mind the limits of the new setting: it covers only your future activity, and does not erase what Google collected before or what was already used in training. Training data may also be kept separately from your account for up to four years, so if you want to clean up the past, you must delete your old history yourself or switch on auto-delete after 3, 18 or 36 months.",
+  "The new setting does not cover other apps such as Chrome, Gemini, Google Assistant and YouTube, each of which has its own saving settings, but it is an important step because it returns a button that was missing: keeping your search memory without becoming fuel for training models you do not own.",
+  "Simply put: Google used to tell you either delete your whole search history or allow it to be used in training, and now you can keep the history and block training together — so is this climbdown enough to win back trust?",
+  "Will you switch on the no-training option as soon as it reaches your account? And why?"
+ ]
+}

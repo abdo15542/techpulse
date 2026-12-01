@@ -1,0 +1,26 @@
+{
+ "id": 1546,
+ "slug": "article-1546",
+ "title": "🤖 «Datadog Launches an Agent That Fixes Outages on Its Own: It Detects the Problem and Solves It in Two Minutes — at 10 Times Less Cost»",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Datadog"
+ ],
+ "body": [
+  "🤖 «Datadog Launches an Agent That Fixes Outages on Its Own: It Detects the Problem and Solves It in Two Minutes — at 10 Times Less Cost»",
+  "Datadog announced on Monday, November 30, new capabilities for its AI agent Bits AI, making it able to detect technical outages, investigate them and fix them completely on its own, from the first alert until the service is back — a shift from assistive AI to autonomous operations.",
+  "The new agent works like a first responder for systems: when an alert fires, the agent triages alerts as they happen, investigates the important ones with evidence from the company's own environment, then drives each problem toward a solution — suggesting actionable next steps, opening pull requests containing code fixes, and executing one-click actions such as updating a Kubernetes deployment — all within limits the team itself sets, so some actions happen automatically and some need human approval.",
+  "The agent relies on the specialised Scout 1.0 model, which the company trained with reinforcement learning on a simulation built from real incidents and actual measurement data, so one investigation now takes an average of two minutes and costs $2.50, after costing $25 a year ago — ten times cheaper, letting the agent investigate more alerts and start earlier on every incident.",
+  "The company also announced its new AI Control Panel, which helps teams analyse the behaviour of the agents they keep building, improve their quality, and control their risks and costs, so teams trust the outputs of their systems. Bits also became expandable through the company's own MCP server, bringing its production expertise into other coding agents such as Claude Code and Codex.",
+  "'Autonomous operations' in Bits AI became generally available today — you only need to define a scope for one operations channel and set suitable limits, then expand the scope gradually as you see how the agent investigates and fixes, while other capabilities entered preview, including autonomous monitoring that detects gaps in monitoring, creates new monitors, and alerts about the problems it spots.",
+  "The company's CEO, Olivier Pomel, said the two new launches enable autonomy from two directions: 'Bits AI capabilities that work on behalf of the engineering team, and an AI control panel with new features that provide visibility and control over the AI systems teams build so they trust their outputs.'",
+  "Simply put: an AI agent watches your company's servers night and day, and when something breaks it detects it and fixes it by itself in two minutes — so does the human operations engineer become a supervisor of agents instead of fixing outages by hand?",
+  "Would you trust an AI agent to fix your company's systems without asking you? And why?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1548,
+ "slug": "article-1548",
+ "title": "🧪 «AI and an Automated Lab Discover a New Chemical Reaction in One Month — and Humans Saved the Experiment»",
+ "date": "2026-12-01",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧪 «AI and an Automated Lab Discover a New Chemical Reaction in One Month — and Humans Saved the Experiment»",
+  "An AI system working with an automated lab succeeded in proposing a new chemical reaction, planning it, carrying it out and analysing its results in about one month, in an experiment published as a scientific preprint on the ChemRxiv platform and reported on Monday, November 30 — testing a big question: can AI come up with scientific ideas by itself, not just carry out human tasks?",
+  "The project began on October 2, when Polish company Molecule.one connected Google's Gemini 4 Argon model to its Maria platform, linked to its automated lab, and asked the pair to propose a promising chemical direction, as a professor would guide a graduate student. Within three days the system proposed a specific idea: removing a single nitrogen atom from a molecule, in a precise process chemists call 'skeletal editing' and the team describes as 'the holy grail of organic chemistry' — linking two common molecular building blocks with a carbon-carbon bond in a single pot.",
+  "On October 12, Maria spent about 30 minutes planning 384 experiments to test whether the reaction was viable. Human chemists reviewed the plan and adjusted it, then the automated lab ran the experiments two days later, and the model analysed the results six days later — but the first round did not achieve the goal: the experiments produced promising intermediate products without removing the nitrogen atom as planned.",
+  "The human chemists found the problem: two components used in almost every experiment were incompatible — a conflict neither the AI nor the humans had noticed before the experiment. But one experiment the system designed succeeded because it did not contain the problematic component, so the humans ran their own experiments and returned the system to planning after changing the component and resetting the conditions. The automated system succeeded 37 times out of 96 attempts, and in a final round the lab ran seven experiments in a single pot, producing the desired change six times.",
+  "By November 1 — a month after the start — the reaction was proven to work across a wide range of starting compounds, making it commercially important because the resulting structure appears in many medicines and drug candidates, with a total of 1,728 mini-experiments in two stages, plus tests on nine pairs of compounds at lab scale, though yields remained modest and performance depended heavily on the starting compounds.",
+  "But the experiment also revealed AI's limits: researchers reported hallucinations in the model's reading of the scientific papers it cited, and its failure to detect the component conflict — meaning fully independent science has not arrived yet, and automated labs may speed up the discovery of new medicines and materials, but humans are still the ones who save the experiment when it stalls.",
+  "Simply put: AI proposed a new chemical reaction and an automated lab carried it out in one month, but a small mistake in the components nearly ruined everything, and humans saved it — so will discovering medicines become much faster when AI and automated labs work together?",
+  "Do you trust a medicine discovered by AI and an automated lab? And why?"
+ ]
+}
