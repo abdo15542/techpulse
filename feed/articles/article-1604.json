@@ -1,0 +1,27 @@
+{
+ "id": 1604,
+ "slug": "article-1604",
+ "title": "🎵 «\"Seed Audio 1.5\": a New Audio Model That Builds a Whole Film Score From a Video Clip»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎵 «\"Seed Audio 1.5\": a New Audio Model That Builds a Whole Film Score From a Video Clip»",
+  "Seed's team at ByteDance announced on Sunday 30 November the launch of \"Seed Audio 1.5\", a new audio-generation model designed specifically for professional production in films, ads, audiobooks and podcasts.",
+  "The new model can generate dialogue, sound effects, ambience and music straight from a video reference, building the complete soundtrack in sync with what appears on screen: lip movement decides when a person speaks, colliding objects suggest a short sound effect, and a scene change hints at a shift in ambience or music.",
+  "The model can also split the sound into separate tracks after generation, outputting voices, effects and ambience on independent tracks, and even separating each character's voice on its own, or each type of sound, so an editor can lower the music or replace an effect without regenerating the whole scene.",
+  "Generation time in a single run now extends to a full six minutes instead of two in the previous version, with precise timing control covering every element of sound: dialogue, music, effects and ambience, so a creator can decide when each sound starts and ends on a single timeline.",
+  "The model also supports dubbing in more than 30 languages, translating speech and adapting sentences and pauses to the original speaker's timing, while preserving tone of voice and emotions, and even details such as breathing and laughter, and it accepts up to six reference audio clips in a single request.",
+  "In the evaluations published by the team, the pass rate when separating voices alone exceeded 96%, and exceeded 85% on timing-control tasks, with a clear improvement in multilingual audio generation compared with the previous version — though the team itself admitted the model may ignore part of the instructions in long, complex clips, and that track separation may leave faint audio residue.",
+  "The model is now available on Dreamina and CapCut, with an API launching within the same week, bringing it straight into creators' tools.",
+  "Simply put: instead of writing a long text description of what you want to hear, give the model a video clip and it builds its full sound for you: dialogue, music and effects, each on its own track, for up to six minutes.",
+  "Do you trust AI-generated sound to replace a sound engineer in your next film, or is the human touch still irreplaceable? And why?"
+ ]
+}

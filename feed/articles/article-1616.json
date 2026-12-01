@@ -1,0 +1,26 @@
+{
+ "id": 1616,
+ "slug": "article-1616",
+ "title": "🌊 «Cyber Avengers Evolves From Defacing Screens to Tampering With Safety Controls at Water Plants»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌊 «Cyber Avengers Evolves From Defacing Screens to Tampering With Safety Controls at Water Plants»",
+  "A new report published by Palo Alto Networks' Unit 42 on Sunday 30 November, in cooperation with Siemens' product security team, revealed that the Cyber Avengers group has evolved over 18 months from visible vandalism to hidden tampering with industrial control systems.",
+  "The group, known technically as TGR-STA-1128 and tracked by Microsoft as Storm-0784, targets internet-exposed industrial control systems belonging to water and wastewater organisations in the United States and an energy sector organisation in the United Kingdom.",
+  "In late 2023, the group's approach was loud and simple: breaking into internet-exposed programmable logic controllers, often with default passwords, and displaying ideological messages on operator screens. Today it works in silence: extracting project files, modifying or deleting control and safety logic, and tampering with the values shown on monitoring screens.",
+  "The report documented infrastructure the group had prepared in advance over months: virtual servers rented from European providers, identical ready-to-run copies of Windows systems, and legitimate commercial industrial software packages — to the point that the attackers were running what looked like a complete engineering workshop from the cloud.",
+  "The report draws on a joint advisory from the US Cybersecurity and Infrastructure Security Agency and its partners, which says the attackers modified control and safety logic and weakened alarm systems, causing a loss of visibility and control — results that could have serious physical consequences — while the researchers stress that the access came through internet-exposed devices, not through a vulnerability in the companies' own products.",
+  "In a single day, 24 November 2025, researchers observed nine hosts carrying out 4,423 scans across 2,268 ports against 16 organisations — a sign of how broad and organised the campaign is.",
+  "Simply put: a group that used to settle for defacing screens is now tampering with water valves and safety alarms from afar, and the flaw is not in the devices but in leaving them exposed on the internet.",
+  "Do you think critical infrastructure like water plants is protected well enough, or does connecting it to the internet make it an easy target? And why?"
+ ]
+}

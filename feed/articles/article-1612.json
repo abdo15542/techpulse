@@ -1,0 +1,25 @@
+{
+ "id": 1612,
+ "slug": "article-1612",
+ "title": "🇨🇦 «Canada Reveals a Government Breach Using AI Tools: the 'NEXCOL' Export System at the Heart of the Incident»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Canada"
+ ],
+ "body": [
+  "🇨🇦 «Canada Reveals a Government Breach Using AI Tools: the 'NEXCOL' Export System at the Heart of the Incident»",
+  "The Canadian government revealed unauthorised activity in its digital networks over the past few weeks, saying in a statement issued on Monday that the activity 'appears to be the work of malicious cyber threat actors using AI-powered tools', and that investigations are still under way to determine the scale of what happened.",
+  "In a separate disclosure, Foreign Minister Anita Anand confirmed a breach at Global Affairs Canada that affected the 'NEXCOL' electronic export controls system, saying the department learned of the breach on Tuesday 25 November, after unauthorised activity was spotted inside government networks.",
+  "The minister explained that the system was taken offline temporarily as a precaution and for checks, then brought back online on Friday 28 November, and that she had instructed her officials to contact affected users while the investigation and mitigation continue.",
+  "A statement from the Office of the Chief Information Officer warned that some public web pages and services may stop temporarily while security patches are applied, and promised that any organisation or individual whose information is affected will be notified as quickly as possible.",
+  "The authorities have not yet revealed who carried out the breach, which government departments were affected, or whether any data was stolen, while the Canadian Centre for Cyber Security has noted a growing number of attackers using automated and AI-powered tools to link and repeat attack stages across many targets.",
+  "Simply put: a government breach in Canada suspected of being aided by AI, an electronic export system down for three days before returning, and the investigation still open with no knowledge of who did it or what was stolen.",
+  "Do you think AI will make government breaches faster and harder to detect, or will defence learn just as fast? And why?"
+ ]
+}

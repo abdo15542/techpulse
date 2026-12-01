@@ -1,0 +1,25 @@
+{
+ "id": 1619,
+ "slug": "article-1619",
+ "title": "🔐 «Google Opens a New Door to Recover Your Account by Text Message… After a Wrong Closure That Sparked Debate»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r354-w354-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🔐 «Google Opens a New Door to Recover Your Account by Text Message… After a Wrong Closure That Sparked Debate»",
+  "Google has announced it will expand the use of text message verification to help users recover accounts suspended by its automated systems, with the expansion set to start reaching users from the first day of December.",
+  "The decision came after a software developer posted on 29 November that his account had been suddenly closed; his post spread very quickly and thousands of users interacted with it, until the company's CEO himself replied and confirmed that the account had been restored to him.",
+  "The company explained that the closure had nothing to do with using AI tools, but came from automated systems monitoring signals that could indicate an attempt to steal the account, and that they misjudged the situation this time.",
+  "Under the new change, a user whose account is temporarily suspended can confirm their identity with a text message sent to their phone and recover their account within seconds, instead of waiting for a review of an appeal request that could take a long time.",
+  "The company confirmed that a temporary suspension does not delete messages, photos or files, and that full access returns as soon as verification succeeds or the appeal is accepted, and it also explained that breaking the rules of its AI tools leads first to a warning, then to suspending that tool alone, not the whole account.",
+  "Simply put: your account may be closed by mistake because of an automated system, and now you can reopen it with a text message instead of waiting for a review.",
+  "Has your account ever been suddenly closed without a clear reason? How did you get it back?"
+ ]
+}

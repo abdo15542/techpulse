@@ -1,0 +1,26 @@
+{
+ "id": 1613,
+ "slug": "article-1613",
+ "title": "🔍 «Spyware Hid for Six Months in Apple's Store: the 'MySport' App Records Your Voice and Reads WhatsApp»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apple"
+ ],
+ "body": [
+  "🔍 «Spyware Hid for Six Months in Apple's Store: the 'MySport' App Records Your Voice and Reads WhatsApp»",
+  "Italy's Osservatorio Nessuno digital rights group revealed, in a report published on Sunday 30 November, that spyware called 'Ultramob' hid inside an app in Apple's store for about six months before researchers exposed it.",
+  "The app, called 'MySport', presented itself as a tool for checking call quality, internet speed and network stability, while hiding full spyware capabilities: switching on the microphone to record surrounding sounds, tracking location continuously, and accessing contacts, photos and video.",
+  "The newest versions of the app showed a more dangerous capability: reading WhatsApp messages, shared media and group information on some older iPhones, by exploiting a flaw in the operating system that bypasses the isolation between apps — a flaw Apple fixed in August 2026.",
+  "Remarkably, the spyware features did not work as soon as the app was installed, but needed a code for the 'Pro' version to be entered, which researchers believe was sent to targeted people by text message or phone call — suggesting the operators chose their victims one by one.",
+  "Researchers traced the program to the Italian surveillance company Robco, which appears to sell its technology to government bodies, while the app was registered under another company, MKV, and business records linked the two companies through a shared address and director.",
+  "Apple removed the app from its store in September after the researchers reported it, confirming it contained hidden code collecting users' data without telling them, while Sensor Tower data indicates fewer than 5,000 people downloaded it, and no confirmed victims have been found so far.",
+  "Simply put: an app that looks like an innocent network-checking tool lived for six months in Apple's store while recording and tracking those its operators chose, and the lesson is that permissions that seem reasonable may hide something else entirely.",
+  "Do you trust network and call-checking apps after this revelation, or do you now check permissions before installing any app? And why?"
+ ]
+}
