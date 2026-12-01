@@ -1,0 +1,27 @@
+{
+ "id": 1637,
+ "slug": "article-1637",
+ "title": "⚙️ Italian Startup 'NewTwine' Raises €7.5 Million: Physical AI Living Inside Chips, Watching Motors Moment by Moment",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚙️ Italian Startup 'NewTwine' Raises €7.5 Million: Physical AI Living Inside Chips, Watching Motors Moment by Moment",
+  "Italian startup NewTwine announced on Tuesday, December 1, that it raised €7.5 million in a new funding round, to make its 'Twin Fabrica' platform the preferred solution for building what is known as physical AI inside the electronic chips themselves.",
+  "The round was led by Future Energy Ventures, partly funded by the European Union's recovery plan 'NextGenerationEU,' with participation from the Orano Venture fund, as well as previous investors including Join Capital and the CDP Venture Capital fund, bringing the company's total raised to about €14.5 million since its first round of €7 million in 2023.",
+  "NewTwine, which started in 2020 from the University of Padua, develops embedded intelligence software that lets devices monitor and predict their own internal physical state in real time, without additional sensors or a cloud connection.",
+  "The 'Twin Fabrica' platform works by turning complex physical simulation models into lightweight models that run inside the product while it is in use, measuring variables that sensors cannot measure directly, predicting the device's behaviour, and helping to control it better.",
+  "With this technology, an electric motor can manage its own internal temperature, a power converter can deliver higher performance within its safe limits, a battery system can track its thermal state precisely, while a data-centre power supply can raise its reliability and thermal efficiency.",
+  "The company today works with major customers including semiconductor company Infineon and truck maker Iveco, and serves customers and partners in China, Korea, the United States, and Europe, focusing on power electronics and electric motors, and expanding toward batteries.",
+  "The company will use the new funding to expand the platform's capabilities and its scope on microcontrollers, deepen its partnerships with semiconductor companies and manufacturers, and expand its engineering and commercial teams around the world.",
+  "Simply put: instead of a device sending its data to the cloud to understand what is happening inside it, intelligence now lives inside the chip itself, watching the motor and the battery moment by moment, and acting before a fault happens.",
+  "Do you trust AI that works inside your device without an internet connection, or do you prefer processing to stay in the cloud?"
+ ]
+}

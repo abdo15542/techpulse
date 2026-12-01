@@ -1,0 +1,25 @@
+{
+ "id": 1646,
+ "slug": "article-1646",
+ "title": "💰 Socket AI Raises $27 Million — India's Government Leads Its Round After Investors Turned It Down",
+ "date": "2026-12-01",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💰 Socket AI Raises $27 Million — India's Government Leads Its Round After Investors Turned It Down",
+  "The Government of India led a $27 million seed funding round for Bengaluru startup Socket AI, which builds AI models made for India, after the company spent two years trying to convince private investors without success.",
+  "The round includes around $21 million in government support through the India AI Mission, mostly compute and storage resources: $17.6 million for compute, $1.8 million for storage, and around $1.6 million in cash, plus $6 million in private investment from Bajaj Finserv, Pennant Technologies, and Finvolve.",
+  "The support gives the company access to around 1,536 Nvidia H100 graphics processors for a year through data center company Yotta, and the company has used between 40% and 50% of its compute allocation so far, while the cash is released gradually as it uses its compute hours.",
+  "Thanks to this support, the company developed the Eka-1 model with 26.3 billion parameters, unveiled last month and released with its weights free under an open license. It is designed for math, coding, and precision tasks, is fluent in 22 Indian languages and around 20 other languages from the Global South, and runs on an ordinary laptop.",
+  "The company, founded in 2019 with just 20 employees, targets defense, banking, and cybersecurity, where relying on foreign models is a risk. It is currently negotiating to raise more than $200 million and is working on a 120-billion-parameter model in the first quarter of 2027.",
+  "Simply put: when investors said 'you are in the wrong game,' the government stepped in as a partner with computers instead of money — and now a small company has a model that runs on an ordinary laptop.",
+  "Can governments build AI models that compete with Silicon Valley's giants? Or does only private capital build big models?"
+ ]
+}

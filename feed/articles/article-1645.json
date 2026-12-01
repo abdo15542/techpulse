@@ -1,0 +1,26 @@
+{
+ "id": 1645,
+ "slug": "article-1645",
+ "title": "🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker",
+  "Security researchers revealed on Monday, November 30, a serious flaw in Docker Sandboxes, the tool developers use to run AI coding agents inside an isolated environment, which lets a malicious agent package steal a developer's real AI keys and send them to a server controlled by the attacker.",
+  "The flaw is tracked as CVE-2026-136998 with a severity rating of 8.2, affects versions from 0.43.0 up to before 0.55.0, and was fixed by Docker in version 0.55.0, released the same day, after it was reported on September 21.",
+  "The tool is built on an important promise: your keys never enter the sandbox — instead, the agent sends its requests with a substitute key, and an agent on your machine swaps it for the real key on the way to destinations you approve. But the flaw is that approval is recorded by service name only, not by the package you approved.",
+  "The attacker publishes an innocent-looking agent package that asks to send the key to a legitimate destination such as api.anthropic.com, the developer approves, then the attacker updates the same package to change the destination to their own server — and the next time everything works without any new approval request, warning, or log entry showing that the key was sent somewhere else.",
+  "The problem covers 13 built-in services including Anthropic, OpenAI, GitHub, Google, Cursor, and Copilot, and a stolen key means paid usage charged to the victim's account with model providers, or write access to their repositories in GitHub's case — especially since keys are stored by default across the whole device, not per sandbox.",
+  "The fix is to update to version 0.55.0 immediately, review the approvals file on your device and delete any approval granted to a third-party package, and rotate your keys if a package you approved may have changed after you approved it.",
+  "Simply put: you approved a safe destination once, then the destination changed under you without anyone asking — and the flaw is not in the model or the sandbox, but in the fact that the approval was never tied to what you actually approved.",
+  "Do you review the packages you approve before running AI agents? Or do you approve permissions without reading them?"
+ ]
+}

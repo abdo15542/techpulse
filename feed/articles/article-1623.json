@@ -1,0 +1,26 @@
+{
+ "id": 1623,
+ "slug": "article-1623",
+ "title": "🛰️ AI Watches Buildings From Space… and Predicts Their Collapse Before It Happens",
+ "date": "2026-12-01",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r355-w355-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ AI Watches Buildings From Space… and Predicts Their Collapse Before It Happens",
+  "An Israeli startup called Kylos Space has raised $3 million in a seed funding round to develop AI that monitors buildings, bridges, and roads from space and predicts their collapse before it happens.",
+  "The company was founded by two former officers who each spent around six years in the military analyzing satellite and drone imagery with AI, then decided to use the same expertise for civilian purposes.",
+  "The company's technology relies on analyzing satellite images to detect extremely small movements in soil, rocks, and buildings, with precision down to two millimeters, and comparing them against a database of geological failure patterns to determine whether these movements signal a real danger.",
+  "The company says its models would have detected signs of instability before the collapse of the Champlain Towers South in Florida in 2021, which killed 98 people, more than a year in advance — as well as problems at the Millennium Tower in San Francisco, which tilted and sank, forcing its owners to spend around $100 million fixing its foundations.",
+  "It is worth noting, though, that these results are retrospective analyses of events that already happened, not predictions made before the disasters — and that is the real challenge the company still has to prove.",
+  "The company currently works with data from existing satellites that pass over each point every six days, has three paying customers including a major insurance company, and plans to launch its own satellites, saying just four satellites would be enough to monitor any building in the world.",
+  "Simply put: instead of sending engineers to inspect every building, a building's address might be enough for a satellite to tell you whether it is in danger.",
+  "Would you trust an AI prediction about a building's safety? Or do you always prefer a human inspection?"
+ ]
+}

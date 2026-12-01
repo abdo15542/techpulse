@@ -1,0 +1,26 @@
+{
+ "id": 1649,
+ "slug": "article-1649",
+ "title": "🔒 A Chatbot That Answers Without Ever Reading Your Question — Bel-Zero Is 70 Times Slower and 600 Times More Expensive",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔒 A Chatbot That Answers Without Ever Reading Your Question — Bel-Zero Is 70 Times Slower and 600 Times More Expensive",
+  "Belgian company Belfort Labs launched a chatbot called Bel-Zero on Monday, November 30, which answers your questions without ever reading them: your question stays encrypted from your device until the answer comes back encrypted to you.",
+  "The technology is called fully homomorphic encryption, which lets a computer perform calculations on encrypted data without decrypting it — so the server runs the model on text it cannot read. It is an idea proven in theory in 2009 that had never reached a full language model until today.",
+  "But privacy comes at a steep price: the model writes around two words per second compared with around 140 words in an ordinary chatbot — 70 times slower — its running cost is more than 600 times higher, and it needs eight Nvidia B200 cards to run a small model of 8 billion parameters.",
+  "The model itself is limited: it does not remember what you said moments ago, it accepts only short questions, and its answers are less accurate than large models — it is a research demo available to try for three days, not a finished product.",
+  "And most importantly, the current demo is not truly private: generating an encryption key for each user takes an hour, so all users share a single key stored on the company's server — and the company itself warns: do not send any secrets to the demo.",
+  "The company plans a production version called Bel-1 in 2027 with a larger model, aiming to reach a speed of around 40 tokens per second, and for encrypted computing to become cheaper than buying local graphics cards by 2029.",
+  "Simply put: a chatbot that answers you without knowing what you asked — but it is slow, like someone typing with one finger, and today its key is shared by everyone. A great idea still at the very start of the road.",
+  "If your own chatbot never read your questions, would you accept it answering very slowly? Or is speed more important than privacy?"
+ ]
+}

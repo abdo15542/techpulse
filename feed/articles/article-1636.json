@@ -1,0 +1,25 @@
+{
+ "id": 1636,
+ "slug": "article-1636",
+ "title": "🎙️ Korean Startup 'Artoud' Raises Seed Funding: Voice AI That Works Amid Factory Noise, Without Internet",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ Korean Startup 'Artoud' Raises Seed Funding: Voice AI That Works Amid Factory Noise, Without Internet",
+  "South Korean startup Artoud has announced a seed funding round led by Mashup Ventures, to expand its voice AI software that runs on-device in noisy industrial maintenance sites, according to an announcement dated December 1.",
+  "The company specialises in speech recognition in environments where cloud AI fails, such as aircraft and defence maintenance sites, where noise is intense and networks are closed — so its software runs on the device itself, with no need for the internet.",
+  "The technology relies on specialised training on maintenance terminology, and on separating speakers' voices from one another, so it understands commands accurately amid machine noise — letting a technician ask about a maintenance procedure or document their work by voice without stopping work with their hands.",
+  "The company will use the funding to improve speech-recognition performance in extremely noisy environments, deepen the link between its voice AI and technical maintenance documents, and expand beyond aviation and defence into new sectors such as shipbuilding and energy.",
+  "The company was founded by Kim Jung-ho, its CEO, and Yoo Jin-seon, its CTO, and its products focus on voice conversational agents that run directly on-device, at a time when the world is moving toward AI that works locally instead of relying fully on the cloud.",
+  "Simply put: in a noisy factory nobody hears you, and no internet reaches you, but Artoud makes your device hear you and understand your work's terminology — without your data ever leaving the site.",
+  "Do you trust a voice assistant that works without the internet, or do you prefer the more powerful cloud assistants?"
+ ]
+}

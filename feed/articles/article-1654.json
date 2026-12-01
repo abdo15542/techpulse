@@ -1,0 +1,25 @@
+{
+ "id": 1654,
+ "slug": "article-1654",
+ "title": "🛡️ The FBI Launches Countershift — a 90-Day Campaign Against AI-Powered Hackers",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ The FBI Launches Countershift — a 90-Day Campaign Against AI-Powered Hackers",
+  "The US Federal Bureau of Investigation launched a new national campaign on Monday, 30 November, called Countershift. It will run for 90 days, until 1 March 2027, involving all 55 of its field offices, with expertise from the Cybersecurity and Infrastructure Security Agency and the National Security Agency.",
+  "The campaign, which the Bureau's director described as the first of its kind, builds on an earlier campaign called Operation Winter Shield. It targets companies, utilities, banks, local governments and police departments, offering practical guidance for defence — not new laws.",
+  "The direct trigger was a warning issued in November about an AI-powered attack tool called Artix, which automates break-ins — to the point that, in some cases, attackers went from targeting a victim to full access in less than three hours.",
+  "The campaign is built around six shifts, each paired with a defensive action: defend at machine speed, secure machine identities, secure the software you trust, secure AI and put it to work, verify who gets access, and keep working through disruption.",
+  "The campaign was announced by the FBI's cyber division operations director in a video message, urging organisations to report any suspected breach to their nearest field office or through the Internet Crime Complaint Center website.",
+  "Simply put: when attackers started breaking in in under three hours with the help of AI, the FBI responded with a full national campaign, because slow defence is no longer enough.",
+  "Can a guidance-only campaign stop attacks that move at machine speed? Or does the real answer lie in defensive tools that are just as fast?"
+ ]
+}

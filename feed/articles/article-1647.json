@@ -1,0 +1,25 @@
+{
+ "id": 1647,
+ "slug": "article-1647",
+ "title": "⚖️ A Cyberattack Sends Chicago's Courts Back to Paper — Hand-Filed Cases After the System Goes Down",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "⚖️ A Cyberattack Sends Chicago's Courts Back to Paper — Hand-Filed Cases After the System Goes Down",
+  "The courts of Cook County in Chicago are back to paper and pen: since Monday, November 30, every filing is accepted by hand, after a cyberattack disabled the case management system on Thanksgiving Day, November 26.",
+  "The attack hit the court's public portal and the Enterprise Justice case management system, so the portal stopped accepting electronic filings, and a judge issued an emergency order requiring the clerk's office to accept paper filings in every type of case — civil, criminal, family, and traffic.",
+  "Hearings are running on schedule as usual, but staff are logging filings and record requests by hand, which means longer waits and delays in processing until the systems return — and the court has not announced a date for their return.",
+  "The clerk's office confirmed there is no indication so far of personal data having leaked, and that an internal team is working with external partners to investigate the incident and restore services, without disclosing the nature of the attack or who is behind it.",
+  "These are the largest courts in the state of Illinois, with around 400 judges serving 5.2 million people, and more than a million cases filed there every year — so disabling their electronic system effectively stops the heart of justice in Chicago.",
+  "Simply put: when the digital system falls, Chicago's biggest courts return to the age of paper — a file in your hand, a queue, and a stamp.",
+  "If the digital systems in your country stopped for a single day, would your institutions return to paper this fast? Or would they stop completely?"
+ ]
+}

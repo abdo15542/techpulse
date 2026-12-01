@@ -1,0 +1,27 @@
+{
+ "id": 1659,
+ "slug": "article-1659",
+ "title": "🔐 Four Fake Apps in the Microsoft Store Steal Your Codes and Weaken Windows Protection",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 Four Fake Apps in the Microsoft Store Steal Your Codes and Weaken Windows Protection",
+  "Security researchers have uncovered four malicious apps published in the Microsoft Store between September and November 2026, disguised as two-factor authentication apps and an AI photo enhancer, which stole data from hundreds of victims.",
+  "The apps are 2FA Code Engine, Vilora Auth, Vispera Auth and Ascalora. The first of them operated from 22 September to 15 October before being removed from the Store, then the operator moved on to other methods, and there were at least 220 confirmed victims in the Vilora and Vispera campaigns.",
+  "The trick was that the apps genuinely worked: they generated valid verification codes or genuinely enhanced photos, but the first code a user generated triggered the first contact with the attacker's servers, via Telegram channels and two malicious domains, registering the device with the attacker without its owner realising.",
+  "The apps also exploited the runFullTrust permission to escape the Store apps' sandbox and run with the user's full privileges, and they bypassed SmartScreen because the installer package is signed by Microsoft itself. Victims reached the real Store pages through malicious ads and manipulation of search results.",
+  "Worse still, they weakened Windows protection itself: if Windows Defender was the only protection, they ran a hidden command excluding the entire C: drive from scanning, and they requested administrator privileges — but they stopped immediately if they found third-party protection such as Falcon or SentinelOne.",
+  "The apps also stole device identifiers, from the motherboard serial number to the processor, host name and user name, and persisted through scheduled tasks and startup keys, contacting the attacker's servers every 180 seconds.",
+  "The researchers warn: any authentication account added to these apps should be treated as compromised, so passwords must be rotated and two-factor authentication re-enrolled in a trusted app.",
+  "Simply put: an authentication app from the official Store itself was generating your correct codes with one hand, while stealing them and disabling your device's protection with the other.",
+  "Do you still trust any authentication app you find in the official Store? Or do you check the publisher's name before installing anything that touches your accounts?"
+ ]
+}

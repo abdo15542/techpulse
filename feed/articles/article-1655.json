@@ -1,0 +1,25 @@
+{
+ "id": 1655,
+ "slug": "article-1655",
+ "title": "🖨️ A QR Code on a Printer Leads to a Porn Site — Xerox Replaces Its Printer Stickers in the UK",
+ "date": "2026-12-01",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Companies"
+ ],
+ "body": [
+  "🖨️ A QR Code on a Printer Leads to a Porn Site — Xerox Replaces Its Printer Stickers in the UK",
+  "Xerox has begun replacing service stickers on some of its printers in the UK, after customers discovered that the QR code printed on them leads to a porn site instead of the support page.",
+  "The cause is an old domain called Arena Group Service, which belonged to the Arena Group — a company Xerox acquired in 2020. It used to host support resources and downloads, but it expired and was re-registered by someone new on 12 October 2026, and now displays Chinese-language pornographic content.",
+  "The complaint first came from readers who contacted a security website last week, saying the codes on their organisations' printers were redirecting them to an adult site. One of those organisations runs a few hundred Xerox printers, and a company engineer told it to remove the stickers.",
+  "The problem could affect devices across the country, including in schools. Xerox has confirmed what happened, said it was not a hack of its systems or accounts, advised affected customers not to use the QR codes, and started a programme to replace the stickers, urging people to use the usual official support channels.",
+  "The company did not reveal which printer models are affected, how many there are, or the replacement timetable, and the security website did not verify the QR redirection itself — it only confirmed the content of the current domain.",
+  "Simply put: the company forgot about an old domain, it expired, someone else bought it and turned it into a porn site, and the support code on the printer started sending staff to the wrong place.",
+  "Does your company check the links printed on its devices before they turn into an embarrassing surprise? Or is a small sticker not worth all this attention?"
+ ]
+}

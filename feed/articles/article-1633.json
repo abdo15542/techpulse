@@ -1,0 +1,26 @@
+{
+ "id": 1633,
+ "slug": "article-1633",
+ "title": "📱 Perplexity CEO: AI Inside Your Device Could Threaten the Throne of Data Centers",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📱 Perplexity CEO: AI Inside Your Device Could Threaten the Throne of Data Centers",
+  "Aravind Srinivas, CEO of Perplexity, said that AI running inside device chips themselves could pose the biggest threat to traditional data centers, in remarks published on Tuesday, December 1.",
+  "Srinivas believes the future of AI may not lie in huge remote servers, but in your own device: when a phone or computer chip takes over inference — running a task after the model has been trained — there is less need to send every question to a distant data center and wait for the answer.",
+  "Srinivas also spoke about autonomous AI agents that carry out tasks on their own, about the role of browsers in AI infrastructure, and about the difference between human curiosity and the limits of artificial systems, which answer quickly but do not wonder the way humans do.",
+  "This vision reflects a major shift in thinking: for years, powerful AI was the preserve of giant data centers consuming the electricity of entire cities, but today small chips grow more powerful year after year, until some of them can now run full AI models without an internet connection.",
+  "That means practical benefits for users: faster answers without waiting on the network, higher privacy because your data never leaves your device, and the ability to use AI in places with no connection — advantages that data centers cannot match, however large they grow.",
+  "But the road is not easy: the most powerful models still need giant computers to train them, and small chips are limited by memory and battery, so many believe the future will be a mix: light, fast tasks on your device, and heavy, complex tasks in the cloud.",
+  "Simply put: if Srinivas's vision proves right, AI could shift from a service you rent from afar into a capability that lives inside your device, just as computing moved from big rooms into your pocket.",
+  "Do you prefer AI that works on your device directly, or does it not matter where it runs as long as it answers fast?"
+ ]
+}

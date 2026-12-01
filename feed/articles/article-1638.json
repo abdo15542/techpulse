@@ -1,0 +1,26 @@
+{
+ "id": 1638,
+ "slug": "article-1638",
+ "title": "🧬 Swiss Startup 'Visium' Raises $9 Million After 8 Years With No Outside Funding: AI Agents for Pharma and Chemistry",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Pharma"
+ ],
+ "body": [
+  "🧬 Swiss Startup 'Visium' Raises $9 Million After 8 Years With No Outside Funding: AI Agents for Pharma and Chemistry",
+  "Swiss company Visium announced on Tuesday, December 1, that it raised $9 million in its first institutional funding round ever, after eight full years relying only on its clients' money, with no outside funding.",
+  "The round was led by Columbus Venture Partners and Concentric, with participation from founders of well-known companies including Hugging Face founder Thomas Wolf, Silo AI founder Peter Sarlin, QuantumBlack founder Sam Burton, and Frontier Car Group founder Peter Lindholm.",
+  "The company has grown quietly since it was founded in 2018, reaching annual revenue of nearly $20 million, and completing more than 250 AI projects for more than 30 companies in life sciences and specialty chemicals, including major pharma, perfume, and flavour companies.",
+  "Visium specialises in deploying AI agents inside the systems companies already work with, such as quality, laboratory, and manufacturing systems, where the agent works within clear limits, hands every step to a human expert who signs it off, and all data stays inside the client's own environment without relying on a single provider.",
+  "The company's first product is 'Divia,' an AI agent for managing quality deviations in regulated industries, which came out of stealth development on November 11, and in its first uses cut in half the time users spend investigating deviations.",
+  "The company today employs more than 125 people in Zurich, Lausanne, Munich, Barcelona, Valencia, and Sarajevo, and will use the funding to expand AI in core regulated operations inside pharma and chemistry companies, and to expand in Europe and the United States.",
+  "Simply put: in drug manufacturing there is no room for random experimentation — every step needs a human signature — and Visium built AI agents that work inside these strict rules, not outside them, which is why its clients trusted it for eight years before investors did.",
+  "Do you trust an AI agent making decisions inside a drug factory, or should the human signature stay on every step?"
+ ]
+}

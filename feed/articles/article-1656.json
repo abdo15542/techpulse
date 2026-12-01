@@ -1,0 +1,26 @@
+{
+ "id": 1656,
+ "slug": "article-1656",
+ "title": "🍓 Raspberry Pi Now Builds a Fresh Version of Its System Every Day — and Both Browsers Are Out of the Picture",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🍓 Raspberry Pi Now Builds a Fresh Version of Its System Every Day — and Both Browsers Are Out of the Picture",
+  "The Raspberry Pi Foundation has announced that Raspberry Pi OS images are now rebuilt from scratch every day, after previously being updated only once every few months, when there were major changes.",
+  "The reason, as the Foundation explained, is that AI tools now let even inexperienced attackers find and exploit vulnerabilities, dozens of new software issues appear every day, and most vulnerabilities are in browsers, which are updated weekly.",
+  "With this change, anyone downloading the system today gets fixes released in just the past two days, instead of a version months old, and the Foundation said continuing to offer old versions for download \"would be irresponsible\".",
+  "The change also included another decision: the Chromium and Firefox browsers have left the system images. They are no longer preinstalled, the first-run setup wizard now offers installing one of them or neither, and a small tool appears in their place when any link is opened.",
+  "The version number has also disappeared from the boot screen, and a new page called About, inside the Control Center, now shows the system version, the original download date and the date of the last update.",
+  "Even so, the Foundation still advises updating the device about once a day, either from the update icon on the desktop or with two simple commands in the terminal.",
+  "Simply put: when attackers started finding a vulnerability on the very day it appeared, Raspberry Pi decided to build a fresh version of its system every morning, and to take the browsers out of the picture so users can choose for themselves.",
+  "Do you really update your small devices every day? Or does daily updating seem like overkill until you hear about a new vulnerability?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1644,
+ "slug": "article-1644",
+ "title": "📶 Eero Enters the World of Enterprise Networking With Cloud Wi-Fi Powered by AI",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Networking"
+ ],
+ "body": [
+  "📶 Eero Enters the World of Enterprise Networking With Cloud Wi-Fi Powered by AI",
+  "Amazon's Eero unit launched Eero Enterprise on Monday, November 30 — a cloud-managed Wi-Fi and networking system for medium and large businesses — in the company's biggest move since Amazon acquired it in 2019, taking on networking giants like Cisco.",
+  "The new system includes wireless access points mounted on walls, ceilings, and in open spaces, a gateway connecting the building to the internet, a cellular backup device for outages, and Eero's first dedicated network switches — boxes mounted in racks that wired devices connect to.",
+  "The new switches come in 24- and 48-port versions, with the option of power over the network cable or without it, priced at $1,299, $1,799, $2,299, and $2,799, and will ship in large quantities early next year, while the company also launched the Directional 7 access point, which directs coverage along narrow warehouse aisles, where long metal shelves block and scatter Wi-Fi signals.",
+  "Businesses buy the hardware and pay a single subscription per device covering cloud management software, security features, and AI tools built on Amazon Bedrock, which answer IT teams' questions about network problems in a chat window, flag anomalies, and suggest fixes — plus round-the-clock support and a limited lifetime warranty.",
+  "The system is already proven in a tough environment: a year ago it ran on just 20 access points in a single Amazon warehouse, and today 12 Amazon fulfillment centers run their Wi-Fi entirely on Eero, with around a thousand access points at each site relied on by thousands of robots carrying shelves to workers, while Amazon offices, the Boston Celtics, a number of Five Guys restaurants, and Whole Foods stores also use it.",
+  "Eero enters a market dominated by Cisco with a 39% share, followed by HPE at 17% and Ubiquiti at 13%, while global spending on enterprise Wi-Fi equipment reached $10.5 billion in 2025.",
+  "Simply put: the company that made home Wi-Fi work at the touch of a button now wants to do the same for an entire warehouse full of thousands of robots — and it tested the system in its own warehouses before selling it to anyone.",
+  "Can Eero succeed against the networking giants? Or will big companies prefer the old names?"
+ ]
+}

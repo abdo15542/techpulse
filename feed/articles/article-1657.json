@@ -1,0 +1,25 @@
+{
+ "id": 1657,
+ "slug": "article-1657",
+ "title": "🔑 Issuerd, an Open-Source Alternative to Keycloak, Passes the Official OpenID Tests With Zero Errors",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🔑 Issuerd, an Open-Source Alternative to Keycloak, Passes the Official OpenID Tests With Zero Errors",
+  "A new open-source identity server called Issuerd has achieved a striking result: it passed the OpenID Foundation's official conformance tests across 11 complete profiles, covering sign-in, session management and logout types, without a single failure.",
+  "Issuerd is an identity and sign-in server written in Rust, built as an alternative to the well-known Keycloak system. It comes as a single, self-contained executable with no Java, follows Keycloak's own model for realms and its admin API, and is free under the Apache 2.0 licence.",
+  "It was designed by developer Dmitri Andreev, and it can import a full Keycloak realm export — including users, groups, clients, roles and scopes — while existing passwords stay valid without being reset, because the system keeps the same hashing algorithms for every record.",
+  "The project is subject to strict testing: a continuous testing environment with a live Keycloak 26.7.1 checks sign-in, claims, restarts and two-node operation, alongside code fuzzing, scans of the code and libraries, signed releases and private reporting of vulnerabilities.",
+  "But the article itself warns: the project still needs a second active maintainer, mandatory independent review for security-sensitive changes, and an independent design and code audit with penetration testing, and its author advises a controlled trial before relying on it in critical systems.",
+  "Simply put: a small alternative written in a modern language, in a single file without Java, passed every official identity test — but it is still waiting for an independent audit before large companies can trust it.",
+  "Would you trust an open-source alternative that passed every official test? Or would you wait until it has been independently audited first?"
+ ]
+}

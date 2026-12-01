@@ -1,0 +1,28 @@
+{
+ "id": 1627,
+ "slug": "article-1627",
+ "title": "☁️ Amazon Rebuilds Amplify… Your App From Code to a Live Link in Under a Minute",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Amazon"
+ ],
+ "body": [
+  "☁️ Amazon Rebuilds Amplify… Your App From Code to a Live Link in Under a Minute",
+  "Amazon Web Services announced on Monday, November 30, at the opening of its annual re:Invent conference, a complete rebuild of the Amplify platform, bringing everything an app needs together in one place and working with AI coding agents from the ground up.",
+  "With a single command, a developer can now turn code into a live app on a public link in under a minute, with managed hosting, a PostgreSQL database, a secure login method, and a data interface built automatically — and updates then appear within seconds.",
+  "The problem the platform solves is that generating code has become easy with agents, but running what they build is still complicated: a live app needs somewhere to run, a database, and a login system, and the developer had to assemble these pieces from different companies, with an account, a bill, and a failure point for each one.",
+  "The new Amplify works with the coding agents developers already use, such as Kiro, Claude Code, Codex, and Cursor, and its tools explain themselves to the agents so they don't have to guess, giving them a single interface to launch the app, review logs, and roll back a change, along with tools that set limits on what an agent is allowed to do.",
+  "Among the security features: preview environments with separate databases to test changes away from real customer data, rolling back any version in a single step, and support for 18 popular frameworks, such as Next.js, Nuxt, Astro, and SvelteKit.",
+  "As for pricing, it is a single fixed monthly fee covering hosting and the backend for the whole team, with no extra charge per member, plus a free starter plan with no time limit, and the option for the developer to set a cap on extra usage themselves, so no surprise bill arrives.",
+  "The service is available at launch in nine regions, including Northern Virginia, Ohio, and Oregon in the US; Ireland, London, and Stockholm in Europe; and Mumbai, Sydney, and Tokyo in Asia-Pacific.",
+  "At the same conference, Amazon unveiled Kiro Crew for shared memory between programming teams, and a limited preview of Project C2, which combines agents with automated reasoning to catch concurrency bugs in code.",
+  "Simply put: writing an app became fast thanks to AI, and now deploying it is fast too, without needing to be an infrastructure expert.",
+  "Do you use coding agents to build your apps? And what's the hardest step after writing the code?"
+ ]
+}

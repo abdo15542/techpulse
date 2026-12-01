@@ -1,0 +1,25 @@
+{
+ "id": 1651,
+ "slug": "article-1651",
+ "title": "🛡️ Claude Mythos 5.2 Reaches the U.S. Government Cloud — Anthropic's Strongest Security Model, for Defenders Only",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛡️ Claude Mythos 5.2 Reaches the U.S. Government Cloud — Anthropic's Strongest Security Model, for Defenders Only",
+  "Anthropic announced on Monday, November 30, that its strongest security model has reached the U.S. government cloud: Claude Mythos 5.2 is now available to government cybersecurity teams via Amazon Bedrock in the AWS GovCloud region.",
+  "This is the first time Mythos — the model specialized in cybersecurity and life sciences research — has been available inside an isolated government cloud, dedicated to work requiring strict controls and run by American staff.",
+  "Access is not for everyone: it is limited to U.S. public-sector security teams that pass Anthropic's cyber verification program, because the model retains powerful dual-use capabilities that could be misused if they fell into the wrong hands.",
+  "The company says Mythos 5.2 finds more vulnerabilities than its previous models and reproduces and fixes them more efficiently, and a group of institutions in the limited-access program disclosed more than 129,000 documented vulnerabilities between April and July 2026.",
+  "It also brings the Opus 5.5 and Sonnet 5.5 models for cyber defense in the same cloud — a step that gives teams protecting critical services, from payments to public health, frontier AI without giving up their mission controls.",
+  "Simply put: the strongest AI weapon for cyber defense enters the U.S. government cloud — but its door is closed. Only vetted teams get in; everyone else waits outside.",
+  "Should the strongest cybersecurity models stay reserved for governments and vetted teams? Or would opening them to everyone make the internet safer?"
+ ]
+}

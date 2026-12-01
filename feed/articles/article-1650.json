@@ -1,0 +1,25 @@
+{
+ "id": 1650,
+ "slug": "article-1650",
+ "title": "🎵 A 2012 iPod Nano Runs iPhone Software All the Way to iOS 10 — but Downloads Were Pulled After Devices Bricked",
+ "date": "2026-12-01",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apple"
+ ],
+ "body": [
+  "🎵 A 2012 iPod Nano Runs iPhone Software All the Way to iOS 10 — but Downloads Were Pulled After Devices Bricked",
+  "An unofficial project by a developer called New Frontier Zero has brought a music player from 2012 back to life: the seventh-generation iPod Nano now runs iPhone software, from the very first release up to iOS 10.",
+  "The device, launched by Apple in 2012 with a 2.5-inch screen and just 64 megabytes of memory, was never meant to run iPhone apps — but the project modified the system kernel and compressed memory, so it now runs apps like Calendar, Photos, and Notes, and even the game Doodle Jump.",
+  "Speed is the problem: iPhone OS 3 boots in around a minute, iOS 6 in around five minutes, while iOS 10 needs around 11 minutes to reach the home screen — then the apps refuse to open.",
+  "The developer announced the project on Saturday, November 28, and it spread quickly among longtime Apple fans — but some devices bricked and got stuck on the Apple logo after rebooting, so the developer temporarily pulled the downloads until the problem is fixed and a rescue tool is released.",
+  "The device weighs just 31 grams, making it — on paper — the lightest iOS device in the world, and it runs on an old graphics processor from the second-generation iPod touch, with support for touch, an accelerometer, and audio, and even internet access via a Bluetooth hotspot.",
+  "Simply put: a tiny music device from 2012 runs a full iPhone system — but so slowly that you wait 11 minutes to see the home screen. A dazzling engineering feat, and practically almost unusable.",
+  "Would you try running a modern system on an old device you own, even if it were slow? Or do old devices belong in the drawer?"
+ ]
+}

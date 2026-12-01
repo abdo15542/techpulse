@@ -1,0 +1,25 @@
+{
+ "id": 1648,
+ "slug": "article-1648",
+ "title": "🎮 The European Switch 2 Fixes Itself With an Ordinary Screwdriver — iFixit Raises Its Score to 5 Out of 10",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎮 The European Switch 2 Fixes Itself With an Ordinary Screwdriver — iFixit Raises Its Score to 5 Out of 10",
+  "iFixit experts took apart the revised European version of the Switch 2 and found that Nintendo designed it to be repaired easily: the battery is no longer glued in place — it lifts out with an ordinary screwdriver.",
+  "In the original version, reaching the battery was a battle: strong glue, special tools, and a chemical solvent. In the new version there are screw openings under the Joy-Con controllers and ordinary screws under the kickstand, then the battery lifts out without disconnecting fragile cables or any struggle.",
+  "The batteries in the Joy-Con controllers are also now held by screws instead of glue, so the repairability score rose from 3 out of 10 to 5 out of 10 — though repair is still far from fully easy.",
+  "The two USB-C ports are still soldered to the motherboard, replacing the fan requires removing the heat pipe first, replacing the screen takes effort, and the new battery is slightly smaller: 5,172 versus 5,220 milliamp-hours, while the device is about 10 grams heavier.",
+  "The change is due to a new European law that takes effect on February 18, 2027, requiring batteries in portable devices to be replaceable by the user. The revised version is sold only within Nintendo Europe's region and can be identified by a serial number starting with 'HL'.",
+  "Simply put: a single European law made a game console's battery replaceable with a screwdriver from your kitchen drawer, instead of a session with glue and chemical solvent.",
+  "Would you prefer a device whose battery you can replace yourself, even if it were slightly heavier? Or does ease of repair not matter to you at all?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 1632,
+ "slug": "article-1632",
+ "title": "🧠 'Fawn' Raises $10 Million to Stop AI Agent Mistakes Before They Reach Decision-Makers",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 'Fawn' Raises $10 Million to Stop AI Agent Mistakes Before They Reach Decision-Makers",
+  "Startup Fawn announced on Monday, November 30, that it raised $10 million in a seed funding round, to build a verification layer that stops AI agents inside companies from delivering wrong numbers to decision-makers.",
+  "The round was led by investors Nat Friedman, the former CEO of GitHub, and Daniel Gross, co-founder of Safe Superintelligence, with participation from Shine Capital and Twine Ventures, along with executives including the CEO of Vercel, the COO of Linear, and the founder of Streamlit.",
+  "The company was founded by Will Bunting and Forest Fang, two former Stripe engineers, after they noticed a problem growing with the spread of AI: the agent answers quickly, but its answer may rely on a wrong definition of revenue or an outdated customer list, so a manager ends up basing a decision on an incorrect number.",
+  "Fawn works as a guard before execution: when a data agent writes a query, the company checks it against the official definitions approved by the data team, blocks it from running if it uses a wrong definition or expired data, and then shows the problem to the data team so they can fix its root cause.",
+  "The company calls this problem the 'verification tax,' noting that research by Workday shows that for every ten hours AI saves, about four are lost fixing its outputs, while around half of financial professionals in the US spend 15 hours a week or more on verification alone.",
+  "The danger of an error grows as it spreads: a single wrong number about profit or cost can ruin a decision or an entire quarter, and when thousands of employees use agents every day, a rare error becomes a daily event, even if the agent is right 99% of the time.",
+  "Fawn will use the funding to expand its team, build its sales infrastructure, and develop more checks on agent answers, at a time when the world is expected to pour more than $461 billion into AI software and agents before the end of 2026.",
+  "Simply put: AI now writes reports and crunches numbers, but nobody checks its math, and Fawn wants to be the reviewer that stops the error before it becomes a decision.",
+  "Do you check AI numbers before relying on them, or do you trust them directly?"
+ ]
+}
