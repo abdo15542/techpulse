@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified» | TechPulse</title>
+<meta name="description" content="🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified» Canadian domain registrar EasyDNS has disclosed a breach that exposed the AWS keys its customers store with it, their co…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1578.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified» | TechPulse">
+<meta property="og:description" content="🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified» Canadian domain registrar EasyDNS has disclosed a breach that exposed the AWS keys its customers store with it, their co…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1578.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r346-w346-03.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/security.html">Cybersecurity</a> / <span>🌐 «EasyDNS breach exposes AWS keys and unsalted email passwo…</span></nav>
+  <article>
+    <a class="badge" href="../categories/security.html">Cybersecurity</a>
+    <h1>🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified»</h1>
+    <p class="article-meta"><time datetime="2026-12-01">1 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r346-w346-03.jpg" alt="🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified»" width="1200" height="675"></figure>
+    <div class="article-body"><p>Canadian domain registrar EasyDNS has disclosed a breach that exposed the AWS keys its customers store with it, their contact details, and the password hashes of its EasyMail email service, in an incident reported to about one hundred thousand active users.</p><p>The story began on the morning of Wednesday, November 26, when the company detected unauthorized access to its own AWS account — the same morning customers reported unauthorized use of the keys they had stored with it for EasyRoute 53, the service that syncs domain records with Amazon&#x27;s Route 53.</p><p>The company posted an urgent alert the same day, written in capital letters: &#x27;Change your AWS keys immediately&#x27;, then officially announced the breach on Thursday, November 27, after finding during the investigation that the breach had gone &#x27;beyond the AWS keys&#x27;, and published a new update on Monday, November 30.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>The exposed data varies from customer to customer, and may include name, email address, postal address, phone and fax numbers, and limited billing data, in addition to the password hashes of 28,941 mailboxes across 14,780 domains, and an old file containing 6,413 passwords for outgoing mail servers belonging to inactive accounts.</p><p>The most dangerous point is that the email password hashes were stored with the SHA-256 algorithm without salt — a fast algorithm designed for speed, not for storing passwords — which means weak passwords could be cracked easily, because the attacker can try huge numbers of guesses offline, without a salt to distinguish between users.</p><p>What was not stolen includes full credit card numbers, control panel passwords, API keys, dynamic DNS tokens, and security questions and recovery codes. Even so, the company is forcing a control panel password reset at the next login as a precaution.</p><p>Since Sunday, email passwords have been stored with the SHA-512 crypt algorithm with a unique salt and 50,000 rounds, which protects new passwords, but does nothing for the hashes already exposed — so changing the password remains necessary — while the Route 53 integration remained down, expected to return later the same day, and cryptocurrency payments were suspended until further notice.</p><p>Simply put: a company that holds your cloud keys and email passwords found someone inside its vault, and the stolen keys keep working until their owners change them. So do you leave your cloud account keys with another company?</p><p>Do you store important access keys with an outside service, or do you prefer they stay in your hands alone? And why?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Cybersecurity</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%8C%90%20%C2%ABEasyDNS%20breach%20exposes%20AWS%20keys%20and%20unsalted%20email%20passwords%3A%20one%20hundred%20thousand%20users%20notified%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1578.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%8C%90%20%C2%ABEasyDNS%20breach%20exposes%20AWS%20keys%20and%20unsalted%20email%20passwords%3A%20one%20hundred%20thousand%20users%20notified%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1578.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1578.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1578.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1577.html">← Previous: 🔑 «Google Authenticator update crashes the moment it opens on iOS 27 a</a><a class="next" href="article-1579.html">Next: 🛡️ «US cybersecurity agency warns: AI attack frameworks are hitting go →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🌐 «EasyDNS breach exposes AWS keys and unsalted email passwords: one hundred thousand users notified»", "inLanguage": "en", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1578.html", "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-03.jpg", "articleSection": "Cybersecurity"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

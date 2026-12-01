@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🐛 «&#x27;Polin Raider&#x27; worm poisons 7,609 GitHub repositories and rewrites developers&#x27; commits» | TechPulse</title>
+<meta name="description" content="🐛 «&#x27;Polin Raider&#x27; worm poisons 7,609 GitHub repositories and rewrites developers&#x27; commits» Security researchers have revealed that an espionage campaign called &#x27;Polin Raider&#x27; has poisoned at least 7,609 reposito…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1582.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🐛 «&#x27;Polin Raider&#x27; worm poisons 7,609 GitHub repositories and rewrites developers&#x27; commits» | TechPulse">
+<meta property="og:description" content="🐛 «&#x27;Polin Raider&#x27; worm poisons 7,609 GitHub repositories and rewrites developers&#x27; commits» Security researchers have revealed that an espionage campaign called &#x27;Polin Raider&#x27; has poisoned at least 7,609 reposito…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1582.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r347-w347-03.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/security.html">Cybersecurity</a> / <span>🐛 «&#x27;Polin Raider&#x27; worm poisons 7,609 GitHub repositories and…</span></nav>
+  <article>
+    <a class="badge" href="../categories/security.html">Cybersecurity</a>
+    <h1>🐛 «&#x27;Polin Raider&#x27; worm poisons 7,609 GitHub repositories and rewrites developers&#x27; commits»</h1>
+    <p class="article-meta"><time datetime="2026-12-01">1 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r347-w347-03.jpg" alt="🐛 «&#x27;Polin Raider&#x27; worm poisons 7,609 GitHub repositories and rewrites developers&#x27; commits»" width="1200" height="675"></figure>
+    <div class="article-body"><p>Security researchers have revealed that an espionage campaign called &#x27;Polin Raider&#x27; has poisoned at least 7,609 repositories on GitHub belonging to 2,330 accounts, in one of the widest software supply-chain poisoning operations.</p><p>The surprise is that the victims are not fake accounts: researchers say 86% of the infected repositories — 6,541 repositories — belong to personal accounts more than a year old with real activity, while only 16 accounts appear to be throwaway accounts created by the attackers.</p><p>The worm spreads from an infected developer&#x27;s machine to every repository they can push to, rewriting their old commits while keeping the author name, message, and date, so the changes look completely legitimate, and hiding a small payload in files developers pass over every day without reading them, such as build configuration files and test files.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>In the latest wave, simply opening a project folder in VS Code and accepting the usual trust prompt is enough to run the payload, while a Python version of the payload, no more than 58 lines long, hides in a small tool package or in a test file, and starts working as soon as the file is imported.</p><p>The danger of the payload lies in how it connects: it reads the latest transaction an Ethereum wallet sent to itself, decrypts the control server address hidden in the transaction data, and then executes the code — so if defenders shut down a server, the attackers publish a single blockchain transaction and every infected copy moves to the new server without any update.</p><p>After installation, the later stages steal browser passwords, cookies, cryptocurrency wallets, work environment secrets, and GitHub keys, then use the stolen key to spread to other repositories. Researchers have observed 1,949 repositories being reinfected after being cleaned.</p><p>Researchers link the campaign to North Korean groups, and consider it a branch of the &#x27;Contagious Interview&#x27; operation, in which scammers posing as recruiters lure developers into running poisoned technical tests. Among the affected projects are Neutralinojs, InstaWP Connect, and FXHash.</p><p>Simply put: a worm that does not attack you directly, but steals a developer&#x27;s keys and rewrites their work history by their own hand, then calls its orders from a blockchain that cannot be shut down — so cleaning an infected machine does not help, because the worm rewrites the cleaning itself.</p><p>Do you check the configuration files in your projects before running them, or do you trust them because they come from known accounts? And why?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Cybersecurity</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%90%9B%20%C2%AB%27Polin%20Raider%27%20worm%20poisons%207%2C609%20GitHub%20repositories%20and%20rewrites%20developers%27%20commits%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1582.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%90%9B%20%C2%AB%27Polin%20Raider%27%20worm%20poisons%207%2C609%20GitHub%20repositories%20and%20rewrites%20developers%27%20commits%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1582.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1582.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1582.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1581.html">← Previous: 🛡️ «Germany reviews claims of RSA-2048 being broken: no evidence and n</a><a class="next" href="article-1583.html">Next: 🌐 «12,830 websites built with &#x27;ChatGPT Sites&#x27; open to everyone: sales  →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🐛 «'Polin Raider' worm poisons 7,609 GitHub repositories and rewrites developers' commits»", "inLanguage": "en", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1582.html", "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-03.jpg", "articleSection": "Cybersecurity"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
