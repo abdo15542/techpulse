@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access» | TechPulse</title>
+<meta name="description" content="🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access» Security researchers revealed on Monday 30 November the third in a series of serious flaws affecting the «N-central» rem…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1596.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access» | TechPulse">
+<meta property="og:description" content="🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access» Security researchers revealed on Monday 30 November the third in a series of serious flaws affecting the «N-central» rem…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1596.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r349-w349-03.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/security.html">Cybersecurity</a> / <span>🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand…</span></nav>
+  <article>
+    <a class="badge" href="../categories/security.html">Cybersecurity</a>
+    <h1>🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access»</h1>
+    <p class="article-meta"><time datetime="2026-12-01">1 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r349-w349-03.jpg" alt="🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access»" width="1200" height="675"></figure>
+    <div class="article-body"><p>Security researchers revealed on Monday 30 November the third in a series of serious flaws affecting the «N-central» remote network management platform — a flaw numbered «CVE-2026-125958» that allows commands to be executed with root privileges on platform devices, with no fix available yet.</p><p>The flaw lies in the platform&#x27;s upgrade agent, which accepts update packages in «NSP» format without verifying the manufacturer&#x27;s signature, settling for checking a verification file found inside the package itself — a file an attacker can easily forge along with the malicious package.</p><p>An attacker with an admin account on the platform can upload a fake update package containing a malicious script, which the system extracts and executes with root privileges through the system service, without ever checking that the package actually came from the company.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>Worse still, this flaw is the final link in a complete exploitation chain: the first two flaws in the chain, «CVE-2026-86206» and «CVE-2026-86207», let an attacker without an account reach the platform, then the third flaw completes the path to full control of the device, and a working proof of concept demonstrating the full chain against a device running version 2026.3.1.10 has already been published.</p><p>The companies had disclosed the first two flaws on 8 September with their fix in update «2026.3 Hotfix 3», while the manufacturer had been told about the full chain since late August, and disclosure of the third flaw was requested to be delayed until 30 November.</p><p>The manufacturer issued a security bulletin about the new flaw, but has not confirmed a fix for it yet, only advising customers to update to the latest available version and contact their support representative to assess their exposure.</p><p>The «N-central» platform is used by managed service providers and technology institutions to monitor and manage large networks from a single central dashboard, making its compromise a gateway to reaching many clients&#x27; networks at once.</p><p>Simply put: a network management system accepts update packages without confirming their source, so a single fake package is enough for an attacker to gain the highest privileges on the device; the two flaws that open the door have been fixed, but the flaw that completes the breach still has no fix.</p><p>Do you trust remote management systems that run whole networks from one place, or is a single flaw in them enough to shake that trust? And why?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Cybersecurity</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%94%90%20%C2%ABN-central%20Flaw%20with%20No%20Fix%3A%20Unsigned%20Update%20Packages%20Hand%20Attackers%20Root%20Access%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1596.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%94%90%20%C2%ABN-central%20Flaw%20with%20No%20Fix%3A%20Unsigned%20Update%20Packages%20Hand%20Attackers%20Root%20Access%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1596.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1596.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1596.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1595.html">← Previous: 💬 «WhatsApp Ends Support for Old iPhones: Update Your System or Lose t</a><a class="next" href="article-1597.html">Next: 🛡️ «Claude Security Checks Pull Requests on GitHub and Blocks Merging  →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access»", "inLanguage": "en", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1596.html", "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-03.jpg", "articleSection": "Cybersecurity"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
