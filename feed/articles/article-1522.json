@@ -1,0 +1,26 @@
+{
+ "id": 1522,
+ "slug": "article-1522",
+ "title": "🤖 «Robots That Remember Places and Never Get Lost Again: Two Open-Source Models Give Robots a Spatial Memory»",
+ "date": "2026-11-29",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r339-w339-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robots"
+ ],
+ "body": [
+  "🤖 «Robots That Remember Places and Never Get Lost Again: Two Open-Source Models Give Robots a Spatial Memory»",
+  "The company 'Robby Ant', part of the 'Ant' Group, announced on Thursday, November 27 the open-sourcing of two new AI models aimed at solving two old problems in robot movement: the accumulation of mapping errors over long distances, and the robot forgetting a place after each task.",
+  "The first model, 'LingBot Map 2.0', builds a 3D map while the robot moves, correcting its own errors during operation itself — inspired by the memory re-consolidation mechanism in the human brain — without needing external place-recognition units.",
+  "In a test of a long urban route of 5.2 kilometers and about 19,000 frames, the average route error fell from 31.12 meters in the first version to just 4.72 meters — a reduction of about 85% — at an inference speed of 27.51 frames per second on a single graphics card, and the model topped three benchmarks for 3D reconstruction.",
+  "The second model, 'LingBot Navi', adds a permanent spatial memory that carries over between tasks: instead of the robot wiping its map after each task, it keeps data about objects and locations, plans direct routes through places it knows without re-exploring them, and its execution speed increases with each run.",
+  "In simulation tests, the model achieved a 68.60% success rate in choosing targets and navigating to them under the 'GoToBench' benchmark, beating the best six compared methods by 10.36 percentage points, and it supports on-device operation, keeping user commands and scene data local to protect privacy and reduce response time.",
+  "The team made the technical reports, source code, model weights, and a dataset of 511 real scenes available for community research, as part of the company's push toward what it calls a 'comprehensive brain for embodied AI' serving logistics, delivery, elderly care, medical assistance, and household tasks.",
+  "Simply put: robots now draw an accurate map as they move and remember it the next time instead of getting lost and re-exploring from scratch — do you expect a delivery robot that knows your home from its first visit?",
+  "If a delivery robot came to your home, what is the first task you would ask it to do? And why?"
+ ]
+}

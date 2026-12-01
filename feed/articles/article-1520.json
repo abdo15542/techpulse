@@ -1,0 +1,25 @@
+{
+ "id": 1520,
+ "slug": "article-1520",
+ "title": "🎨 «Open-Source Design Model Tops the Free Models: 'Ming Image 0.2' Draws Interfaces and Store Images From a Single Sentence»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r339-w339-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 «Open-Source Design Model Tops the Free Models: 'Ming Image 0.2' Draws Interfaces and Store Images From a Single Sentence»",
+  "'Inclusion AI', an initiative of the 'Ant' Group, has launched a new image-generation model called 'Ming Image 0.2 Design', specialized in visual design and open source under a license that allows commercial use, in a release whose weights were published on November 25 and announced on November 26.",
+  "The model has 6 billion parameters, and it is designed not to draw general images, but to generate ready-made designs from a single text prompt: hero images for online stores, user-interface drafts, posters, and architectural and interior drawings, with a noticeable improvement in composing complex scenes, lighting, and writing text inside the image compared with the previous version.",
+  "According to the model card, 'Ming Image 0.2' topped the open-weight models in the overall ranking of the 'Artificial Analysis' platform for text-to-image generation, scoring 1095 points and clearly ahead of its closest free rivals, while ranking 24th in the overall ranking that also includes closed models.",
+  "The model can also work with another coding model to turn design concepts into interactive web pages, and it breaks designs down into transparent editable layers, paving the way to turn them into presentations or animated elements.",
+  "But running the model is not for everyone: the tested configuration requires a single graphics card with 80 GB of memory, and the recommended settings are a 2048 by 2048 pixel image, 12 generation steps, and 'BF16' precision — meaning it is aimed at professionals and companies more than the ordinary user.",
+  "Simply put: a new free model beats every free model in generating designs — drawing a store interface or a poster from a single sentence — but it needs powerful hardware to run, so will open models change the future of design?",
+  "Would you trust a design drawn by AI for your store or project? And why?"
+ ]
+}

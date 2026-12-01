@@ -1,0 +1,26 @@
+{
+ "id": 1515,
+ "slug": "article-1515",
+ "title": "💻 «Solana Launches 'Playground' With AI: Write and Publish Blockchain Apps From the Browser Without Installing Any Software»",
+ "date": "2026-11-29",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Solana"
+ ],
+ "body": [
+  "💻 «Solana Launches 'Playground' With AI: Write and Publish Blockchain Apps From the Browser Without Installing Any Software»",
+  "The Solana network has launched a new version of its development platform, 'Solana Playground', letting developers write, edit, and publish blockchain programs directly from the browser, with the help of an AI agent that explains the code and edits it with them step by step.",
+  "The platform was announced on November 25 through Solana's developer account, then promoted by the network's main account on November 27. It runs at playground.solana.com, with a chat interface through which developers can give commands to the agent, start new projects, learn programming through guided lessons, or browse ready-made programs.",
+  "The highlight of the new version is the built-in AI agent: it does more than answer questions — it explains unclear parts of the code, suggests changes, and applies them inside the workspace itself, so developers stay aware of what they are publishing instead of copying code they do not understand.",
+  "The platform was built by a community developer known as 'Hoodies', and is based on an earlier open-source tool called 'Sol PG' that allowed programming from the browser since late 2022 — but the new version moves the experience to an official address and adds AI to it.",
+  "Developers can choose to build their project with the 'Anchor' framework or with Solana's native programming, and the platform includes three guided learning paths, including the 'Hello Anchor' project for beginners and the 'Lumberjack' project for intermediate users, plus ten ready-made programs developers can study before writing their first program, along with a browser wallet and test balance for experimenting without spending real money.",
+  "The launch comes as part of a wider Solana push toward AI: on November 23 the network launched the separate 'Solana.AI' platform, a hub for AI agent tools that lets them trade, manage wallets, and pay through the blockchain, and more than 120 teams are working on AI products inside the Solana ecosystem.",
+  "Simply put: Solana is opening the door to blockchain development for anyone from the browser, with an AI agent that explains the code and edits it with you — will learning blockchain programming become easier than ever?",
+  "Would you trust an AI agent to edit the code of a financial program, or would you rather review every line yourself?"
+ ]
+}

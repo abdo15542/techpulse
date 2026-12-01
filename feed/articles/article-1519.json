@@ -1,0 +1,25 @@
+{
+ "id": 1519,
+ "slug": "article-1519",
+ "title": "🎙️ «New Japanese Models Hear the 'Hmm' of Conversation and Don't Invent Speech From Noise»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r339-w339-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ «New Japanese Models Hear the 'Hmm' of Conversation and Don't Invent Speech From Noise»",
+  "The Japanese company 'DeNA' published on November 26 three free Japanese speech-recognition models, trained specifically on live spoken conversations, to fix two problems that bother everyone who uses a voice assistant: ignoring listening cues, and inventing speech from noise.",
+  "The first problem is what is known in Japanese as 'aizuchi' — those short words the listener says during a conversation, like 'yes', 'hmm', and 'right', to mean they are following along; most speech-recognition models miss them because they are short and quiet, making the voice assistant seem as if it does not hear the other person at all.",
+  "The second problem is 'noise hallucination': some models hear background noise or a moment of silence and invent words that were never spoken, confusing the conversation and turning an ordinary sentence into wrong commands.",
+  "The company gave its three models additional training on real conversations, and errors in missing listening cues dropped in the model built on 'Nemotron', while the two modified models based on 'Parakeet' and 'Haas' recorded zero false transcriptions in 40 clips of noise alone, compared with 6 hallucinations in the original model, and the character error rate in conversational sentences fell from 1.3% to 0.6% in the 'Haas' model.",
+  "The three models are available free on the 'Hugging Face' platform for anyone who wants to build a voice assistant, an automated customer service, or a Japanese conversation app — targeting natural voice interactions in particular, not clean studio recordings.",
+  "Simply put: new models understand that 'hmm' is an important word in conversation, and do not invent speech when the speaker goes silent or the noise rises — do you think voice assistants will one day become as natural as talking to a human?",
+  "What bothers you most about voice assistants today: misunderstanding or slow replies? And why?"
+ ]
+}
