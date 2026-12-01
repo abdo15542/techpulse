@@ -1,0 +1,26 @@
+{
+ "id": 1486,
+ "slug": "article-1486",
+ "title": "📖 «Donald Knuth Stops Accepting Error Reports for His Books — AI Flooded Him with Reports»",
+ "date": "2026-11-29",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Knuth"
+ ],
+ "body": [
+  "📖 «Donald Knuth Stops Accepting Error Reports for His Books — AI Flooded Him with Reports»",
+  "Famous computer scientist Donald Knuth, author of the encyclopedia \"The Art of Computer Programming\", has announced a temporary halt to accepting error reports for his books, because his readers now send them with the help of AI faster than he can read them.",
+  "Knuth, 88, professor emeritus at Stanford University, has received error reports from readers for more than fifty years, insisting on verifying every report himself before correcting it in new editions, and rewarding the first person to discover an error with $2.56.",
+  "He wrote on his Stanford page on November 26 that \"the rise of large language models has greatly increased my readers' productivity, so error reports are now sent much faster than I can read them\", and that \"the available time has become less than zero\".",
+  "Under the new temporary policy, Knuth will not look at any report sent after November 25, 2026, until he publishes an updated list of known errors in the book concerned, and the list of books currently accepting reports is completely empty.",
+  "The problem is not just the number, but the repetition: a random sample showed that the vast majority of reports sent in recent weeks repeat errors already reported by other readers.",
+  "Knuth apologized for the errors themselves and for his limited ability to handle more than one thing at a time, and promised to do his best to work through the accumulated reports as soon as possible.",
+  "Simply put: AI made readers faster at finding errors, but it flooded the author with duplicate reports — so have AI tools become a burden even for the people who build them?",
+  "Do you think human verification of every error is still necessary, or will machines soon take over the whole review?"
+ ]
+}

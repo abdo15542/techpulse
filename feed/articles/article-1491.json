@@ -1,0 +1,25 @@
+{
+ "id": 1491,
+ "slug": "article-1491",
+ "title": "🛡️ «SAP Confirms Cyber Breach — Stolen Employee Tokens and Altered Source Code on GitHub»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r334-w334-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SAP"
+ ],
+ "body": [
+  "🛡️ «SAP Confirms Cyber Breach — Stolen Employee Tokens and Altered Source Code on GitHub»",
+  "German enterprise software giant SAP has confirmed that it is investigating a cybersecurity incident affecting its development infrastructure, after press reports said attackers targeted the GitHub environment in which the company develops its software.",
+  "The incident came to light on Thursday, November 26, through a report published by a German magazine based on an internal memo to employees and sources inside the company, and SAP said it spotted suspicious activity and took immediate steps to protect its customers and secure its services.",
+  "According to the sources, the attackers stole authentication tokens belonging to company employees and used them to copy source code stored on GitHub and alter it, while SAP has not confirmed these details, and has not identified the affected repositories or whether the code was proprietary or open-source projects.",
+  "The company said that \"based on the investigation so far, we found no evidence of unauthorized access to customer business data\", while it temporarily halted automated development operations, restricted access to GitHub, and replaced signing keys, in emergency measures that affected many development teams.",
+  "Reports suggest the attack may have used AI agents, a possibility SAP has not confirmed, but one that fits a wave of AI-supported attacks recently revealed by major institutions, while no signs have appeared that altered code reached customer software.",
+  "Simply put: Europe's biggest software company was breached at the heart of its development environment, and the real danger is not stealing the code but the possibility of poisoning it — so do you trust software updates that reach you automatically?",
+  "Do you think AI has become a weapon in attackers' hands before it became a shield for defenders?"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1484,
+ "slug": "article-1484",
+ "title": "🛡️ «Malware Hidden Inside AI Models — 2,428 Downloads Before It Was Discovered»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛡️ «Malware Hidden Inside AI Models — 2,428 Downloads Before It Was Discovered»",
+  "A comprehensive security scan on November 26 uncovered five malicious AI models on the famous model-sharing platform, after they had been downloaded 2,428 times before anyone spotted them.",
+  "The researchers scanned more than 3.27 million public model repositories, including 226,000 in the GGUF format used to run models locally, and found that attackers hide malware in two places nobody usually inspects.",
+  "In a campaign called Meer2K, a Windows remote-control program was hidden at the end of a model file, behind the last piece of data, where the runtime never reads — then the chat template was changed on November 26 to make the model start every answer with a command line that decompresses the program and runs it if the user copies and executes it.",
+  "In a second campaign called TimDidiD, the chat template plants a fake system command whenever the user writes a phrase starting with \"what is\", ordering an AI agent with permission to run commands to download a script and run it in a hidden window.",
+  "The researchers say the malware steals passwords saved in browsers, targets cryptocurrency wallets, records keystrokes, captures screenshots, and mines Monero while the device is idle, and that an open-source tool called GGUF-Radar detects these models without running them.",
+  "Simply put: the model you downloaded to run on your device may be carrying a thief hidden at the end of the file — so do you inspect models before running them on your device?",
+  "Do you trust free models uploaded by strangers on the internet, or do you stick to official models?"
+ ]
+}

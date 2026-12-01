@@ -1,0 +1,26 @@
+{
+ "id": 1485,
+ "slug": "article-1485",
+ "title": "⚖️ «Japan Prepares Law Forcing AI Companies to Report Incidents — Fines and Inspections»",
+ "date": "2026-11-29",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Japan"
+ ],
+ "body": [
+  "⚖️ «Japan Prepares Law Forcing AI Companies to Report Incidents — Fines and Inspections»",
+  "A Japanese government committee submitted on November 27 a draft amendment to the AI law, turning safety from voluntary cooperation into binding duties, with fines and on-site inspections for violating companies.",
+  "The current law has been in force since September 2025, but it relies on cooperation and guidance only, with no fines at all, to the point that some government requests for information went unanswered — which pushed the government to close this gap.",
+  "Under the draft, providers of advanced AI services must take measures to prevent cyberattacks, refuse to answer questions about how to carry out attacks or make harmful materials, and report serious incidents and exploitable vulnerabilities.",
+  "The government starts with a recommendation to a company whose measures it finds lacking; if it does not comply, it issues a binding corrective order, and if it violates the order, penalties are imposed, with the possibility of inspecting company premises to verify compliance.",
+  "The rules also cover foreign companies if they have enough users in Japan, including OpenAI, Anthropic, Google, DeepSeek and Alibaba, and the government is also considering requiring identity verification for users of powerful models in cyberattacks.",
+  "The government aims to present the plan to a panel of experts before the end of 2026, then submit the bill to parliament in its regular session in 2027, while the size of the fines and the treatment of open-weight models have not yet been decided.",
+  "Simply put: Japan wants to hear about AI incidents before they turn into disasters, and to hold accountable anyone who hides them — so do you support forcing companies to report every incident?",
+  "Do you think these laws protect people, or could they slow down AI development?"
+ ]
+}
