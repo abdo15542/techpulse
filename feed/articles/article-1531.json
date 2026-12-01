@@ -1,0 +1,26 @@
+{
+ "id": 1531,
+ "slug": "article-1531",
+ "title": "🔐 «Google Admits It Was Wrong to Suspend a Developer's Account — and Expands SMS Verification from Tomorrow»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🔐 «Google Admits It Was Wrong to Suspend a Developer's Account — and Expands SMS Verification from Tomorrow»",
+  "Google admitted on Monday, November 30, that suspending a developer's entire account was a mistake by its automated systems, not a punishment for his use of AI tools, and announced it is expanding SMS verification so users can recover their own accounts within seconds instead of waiting for a manual review.",
+  "The story began on November 28, when a developer named Noah posted a screenshot showing his entire Google account disabled, with a message saying the account may have been created or used with other accounts to violate policies, possibly by automated software, and that it would be deleted from October 2027 — sparking a wave of concern among developers, because a single Google account usually guards email, photos, files and years of data.",
+  "The next day the account was returned to its owner, and Noah explained that the suspension was not linked to his use of the Antigravity coding tool, but because he had not used that account for a while and then activated a gifted trial period on it — a combination that triggered automated fraud signals.",
+  "Google said in an official statement that what happened was \"a mistake on our part, and has nothing to do with using AI\", explaining that its systems look for signs of hacking or abuse and can sometimes get it wrong, just as banks' fraud-detection systems do — and confirming that a temporary lock does not delete email, photos or files, and that full access returns after verification or a successful appeal.",
+  "CEO Sundar Pichai confirmed the incident the same day, saying the company is reviewing its systems to improve how it handles these cases, and announced that Google will begin expanding SMS verification from December 1 in such situations, so more users can solve the problem themselves without waiting for the company.",
+  "Google also settled developers' biggest fear: anyone who violates the rules of Gemini or Antigravity is warned first, then banned from that service alone, without the rest of their Google account being affected, because each service's rules are separate from the full account.",
+  "Simply put: a single automated mistake nearly closed an entire digital life — an account holding your email, photos and files deserves a quick recovery button in your own hand, not a long wait. Do you trust that automated protection systems protect you, or scare you more?",
+  "Has your account ever been closed by mistake? How did you get it back?"
+ ]
+}

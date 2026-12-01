@@ -1,0 +1,25 @@
+{
+ "id": 1532,
+ "slug": "article-1532",
+ "title": "📄 «Amazon Enters the Office Arena: \"Quick Docs\", \"Quick Sheets\" and \"Quick Slides\" with AI Agents»",
+ "date": "2026-12-01",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Amazon"
+ ],
+ "body": [
+  "📄 «Amazon Enters the Office Arena: \"Quick Docs\", \"Quick Sheets\" and \"Quick Slides\" with AI Agents»",
+  "Amazon Web Services announced on November 30, as its annual re:Invent conference opened in Las Vegas, three new AI-powered office apps inside its AWS Quick platform — a direct challenge to the dominance of Microsoft 365 and Google Workspace over everyday work software.",
+  "The three apps are Quick Docs for documents, Quick Sheets for spreadsheets and Quick Slides for presentations, designed from the start so humans and AI agents work together in the same file, from the first draft to the final version, instead of AI being just a side assistant that answers when asked.",
+  "The agents can update tables automatically when new data arrives, suggest changes for approval, reorganise slides, and turn the same document into an editable presentation, while files can be linked to sources such as cloud storage and databases, so the system suggests updates tied to the original data.",
+  "Quick Sheets supports more than 500 common spreadsheet functions, plus pivot tables, and runs on a calculation engine written in Rust to handle the huge financial models built by Amazon's own finance team, while all the apps run in the web browser with no installation.",
+  "Quick Docs will reach customers in preview during December 2026, while previews of Quick Sheets and Quick Slides begin in January 2027, with no announced date for general availability yet — although the technology itself is used by more than 150,000 Amazon employees every month, and the company also announced that Quick will come to selected HP smart computers during 2027.",
+  "Simply put: Amazon is not selling you a new writing program, but a smart work colleague that lives inside your document and updates it with you — the competition is no longer about who writes best, but who works with you best. Do you trust an AI agent to edit your work files?",
+  "Do you use office programs every day? What do you wish AI would do in them?"
+ ]
+}

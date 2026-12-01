@@ -1,0 +1,26 @@
+{
+ "id": 1529,
+ "slug": "article-1529",
+ "title": "🧠 «Anthropic Delays Training Its Next Model by Six Weeks — and Proposes a Legal \"Speed Limit\" for AI»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Anthropic"
+ ],
+ "body": [
+  "🧠 «Anthropic Delays Training Its Next Model by Six Weeks — and Proposes a Legal \"Speed Limit\" for AI»",
+  "Anthropic announced on Monday, November 30, that it is delaying training of its next artificial intelligence model by at least six weeks, from November to January, in an unusual move from a company competing in a heated race to build the most powerful models.",
+  "CEO Dario Amodei revealed the decision in a new essay titled \"Set the Pace of the Frontier, Part Two\", explaining that the delay is not due to any security incident, but a proactive decision to give the company's teams more time to improve protection of the model's weights against theft and raise the quality of its alignment — making sure it behaves as intended.",
+  "Amodei said six weeks is a very long time in a race where American AI companies are rarely more than a few months apart, and Chinese models only six to twelve months behind, stressing that the company will extend the delay if its internal safety and security goals are not met by January.",
+  "The step includes a new experiment: after finishing training any advanced model, the company will wait 14 days before allowing it to be used to develop stronger models, in an attempt to slow what is known as recursive self-improvement — when AI systems build smarter systems than themselves without human involvement.",
+  "Amodei also proposed a five-principle law to regulate advanced AI, including risk assessment before every training run, mandatory testing by the government or licensed bodies, monitors embedded inside companies, and a waiting period of 60 to 90 days before a much stronger new model can be used to build its successor, along with a federal agency that sets capability limits and blocks exceeding them without matching security improvements.",
+  "The essay revealed that the company has built heavily restricted computing environments to protect its model weights, fixed more than 18,000 security issues in its internal systems, and moved more than a hundred additional technical staff to its alignment, security and assurance teams — less than two weeks after its public offering, described as the largest in history.",
+  "Simply put: a major AI company is pressing the brakes itself before anyone asks it to — the race toward stronger models should not outrun the ability to secure and understand them. Will \"safe slowing down\" become the new standard in the world of AI?",
+  "Do you support AI companies delaying their models for safety, even if they fall behind their rivals? Why?"
+ ]
+}

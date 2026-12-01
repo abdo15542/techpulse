@@ -1,0 +1,26 @@
+{
+ "id": 1530,
+ "slug": "article-1530",
+ "title": "🪐 «Amateur Astronomers Find a Candidate Dwarf Planet with the Help of \"Claude\" — in Rubin Observatory Data»",
+ "date": "2026-12-01",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Astronomy"
+ ],
+ "body": [
+  "🪐 «Amateur Astronomers Find a Candidate Dwarf Planet with the Help of \"Claude\" — in Rubin Observatory Data»",
+  "Three amateur astronomers have found a new candidate dwarf planet on the edge of the solar system, using the Claude AI model to write a search program through public data from the Vera Rubin Observatory in Chile — a discovery that could open the door to a new wave of finds.",
+  "The team is made up of software engineers Joshua Wolk and Luke Varator, and AI researcher Will DeBo. They examined images of the southern sky taken by the observatory in April and May 2025 during its commissioning phase, looking for slow-moving objects in a crowded star region near the plane of the Milky Way — one of the hardest places to search because the stars there are so tightly packed.",
+  "The AI-written program picked up traces of the candidate object, then the team tested about 50 billion possible orbits against archival images from older telescope surveys, until they found a single orbit matching the observations — and the object then appeared in 13 archival images between 2013 and 2019, where it had been all along without anyone noticing.",
+  "The object's diameter is estimated at about 590 kilometres, which could make it large enough for its own gravity to pull it into a roughly spherical shape — a key condition for being classified as a dwarf planet. It orbits in a highly elliptical path ranging between 32 and 79 astronomical units from the Sun, takes 410 years to complete one orbit, and is currently near its farthest point, where sunlight takes about 11 hours to reach it.",
+  "Astronomer Mario Jurić from the University of Washington, who leads the Rubin Observatory's solar system operations team, examined the images and re-analysed the team's data through the observatory's own verification systems, concluding that the object is \"very likely real\", while the International Astronomical Union has not officially recognised it yet, and it has been submitted to the Minor Planet Center with no name so far.",
+  "The discovery comes just weeks after a professional team led by a Harvard University astronomer announced a different dwarf-planet candidate in the same data — found through a traditional search with computer algorithms, not AI — and Wolk believes his new object will rank around fiftieth among the largest known objects in the solar system by size.",
+  "Simply put: three amateurs, an AI, and free public data found what the professionals missed — the sky is now open to anyone who knows where to look and how to ask. Will discovering planets become a hobby for everyone soon?",
+  "Do you believe amateurs without huge telescopes can discover new planets? Why?"
+ ]
+}

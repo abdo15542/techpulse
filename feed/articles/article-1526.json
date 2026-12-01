@@ -1,0 +1,26 @@
+{
+ "id": 1526,
+ "slug": "article-1526",
+ "title": "🛰️ «Ukraine Used Israeli \"HiSky\" Communications in the Crimea Bridge Attack — an Alternative That Works Inside Russia»",
+ "date": "2026-11-29",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r340-w340-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Starlink"
+ ],
+ "body": [
+  "🛰️ «Ukraine Used Israeli \"HiSky\" Communications in the Crimea Bridge Attack — an Alternative That Works Inside Russia»",
+  "New reports have revealed that Ukrainian forces used the Israeli HiSky satellite communications system in the attack on the bridge linking occupied Crimea to Russia, after limits imposed on the military Starshield satellite service capped drone speeds.",
+  "The limits, in force since November 10 over Russian-occupied areas, cap the connection speed at the equivalent of 161 kilometres per hour, forcing drones to fly slowly so they are easier to intercept, and making it almost impossible to intercept Russian jet drones — some missions, including intercepting missiles, have even become impossible altogether.",
+  "The speed limits were first imposed in October, then lifted after protests, before returning again in November. Neither SpaceX nor the US government has admitted responsibility for them, while the company's founder said its satellites are not meant for strikes that kill people.",
+  "This is where HiSky comes in: the Israeli system works inside Russian territory too, unlike Starlink, and Ukrainian drone teams have also used it to track Russian ballistic missile launch platforms, according to people familiar with the matter.",
+  "But the alternative is not easy: the Israeli system requires greater technical expertise and specialists present during the mission, compared with Starlink's easy-to-use terminals, so it is expected to be used only for high-value missions, not the daily routine operations Ukraine needs.",
+  "Ukrainian forces are also trying other alternatives, such as mesh networks that relay signals between drones, cellular networks that are easy to jam, and the smaller and more expensive European Eutelsat OneWeb satellites — but analysts say there is still no complete replacement for Starlink.",
+  "Simply put: when the satellites limited their drones' speed, Ukraine found an Israeli alternative that works where nothing else does — but it needs experts beside it. Will future wars become a battle over who owns the connection?",
+  "Do you think relying on a single company for military communications is a strategic risk? Why?"
+ ]
+}
