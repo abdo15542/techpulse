@@ -1,0 +1,27 @@
+{
+ "id": 1597,
+ "slug": "article-1597",
+ "title": "🛡️ «Claude Security Checks Pull Requests on GitHub and Blocks Merging Compromised Code»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛡️ «Claude Security Checks Pull Requests on GitHub and Blocks Merging Compromised Code»",
+  "Anthropic announced on Monday 30 November that it is expanding the «Claude Security» extension for the «Claude Code» coding assistant, so it now works as an automated action inside GitHub that scans pull requests for security flaws before they are merged into the project.",
+  "The new feature works inside the same workflow where developers run their tests: the extension reviews every proposed change in a pull request, posts its notes with suggested fixes that a developer can accept with one click, and can block merging if the findings pass a severity threshold set by the team.",
+  "The extension is not limited to scanning new changes: it can be scheduled to scan the whole repository, and it added a new way to review alerts from existing scanning tools — it receives standard «SARIF» files, checks each alert against the source code, then returns the true findings ordered by fix priority.",
+  "In a full repository scan, AI agents map how the application works, search for flaws, then send every finding to independent verification agents for review before it appears in the report; in the demonstration, the extension uncovered an «SQL injection» flaw in an invoice search, because the application was placing user input directly into the database query.",
+  "The company also added attack-surface analysis, which looks for exposed parts of the code the application may not need, such as old endpoints or neglected login paths that still accept input, and suggests fixes to try, with a live view showing the scan stages as it runs in the terminal.",
+  "The extension is currently in a beta phase: paying Claude users can run it inside Claude Code, but the GitHub action does not accept sign-in with a subscription — it needs a server running Linux and API credentials or a supported cloud provider.",
+  "The company warned that scans can consume many tokens, that its sample action skips draft pull requests until they are ready for review, and does not scan Dependabot pull requests, while pull requests from forked copies fail by default; it also advised using the action only in repositories where everyone with push access is trusted, because the pull request text itself can steer the scan.",
+  "Simply put: instead of a human reviewing every line before merging, an AI agent now scans the changes, suggests the fix and stops the merge when there is danger — but the company itself warns: a clean review is not proof that no flaws exist.",
+  "Do you trust an AI agent that stops your code from merging when there is danger, or is human review still the last line of defence? And why?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 1599,
+ "slug": "article-1599",
+ "title": "⚠️ «CISA Adds Two Actively Exploited Flaws to Its List: One Hands the Attacker an Admin Account»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚠️ «CISA Adds Two Actively Exploited Flaws to Its List: One Hands the Attacker an Admin Account»",
+  "The US Cybersecurity and Infrastructure Security Agency, «CISA», added two new flaws on Monday 30 November to its list of Known Exploited Vulnerabilities, after confirming there is evidence they are actually being exploited in real attacks.",
+  "The first flaw is numbered «CVE-2026-61500» and affects the «Rejitio HTTP File Server» in versions 3.0.0 to 3.2.0, carries a severity score of 9.3 out of 10, and the deadline set for federal agencies to fix it is 3 December.",
+  "The danger of the first flaw is that the server uses a weak random number generator to sign session keys, so an attacker without an account can predict the key from login responses, then forge an admin profile and execute commands through the server-code feature; the company fixed the flaw in version 3.2.1.",
+  "The second flaw is numbered «CVE-2026-125160» and affects the «Typo3» content management system in the model framework, carries a score of 6.3 out of 10, and the deadline set for fixing it is 14 December.",
+  "The second flaw reveals the storage paths of uploaded files through error messages when an upload fails, so an attacker without an account can learn the addresses of public files and exploit that, combined with the absence of a strict content security policy, to reach sensitive files or carry out cross-site attacks.",
+  "The agency's list requires federal civilian agencies to fix the flaws within the set deadlines, under a new operational directive that prioritises fixes by risk, while advising all organisations to adopt the same approach, because the flaws on the list are the most exploited in actual attacks.",
+  "With this addition, the list reaches 1,810 confirmed exploited flaws, and the agency has added 346 flaws to it over the past twelve months, a sign that known flaws are being exploited faster than organisations can fix them.",
+  "Simply put: two flaws are being exploited right now in real attacks — one allows forging a full admin account from a weak number generator, and the other reveals file paths from an error message — and government agencies are required to fix them within days.",
+  "Do you update your server software as soon as fixes are released, or wait until a warning like this turns into a real breach? And why?"
+ ]
+}

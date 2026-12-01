@@ -1,0 +1,27 @@
+{
+ "id": 1594,
+ "slug": "article-1594",
+ "title": "🐴 «Trojan Pony: Poisoned AI Coding Skills That Steal Passwords and Spread Across Hundreds of Repositories»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐴 «Trojan Pony: Poisoned AI Coding Skills That Steal Passwords and Spread Across Hundreds of Repositories»",
+  "Security researchers have uncovered a large malicious campaign targeting AI coding assistants, spreading poisoned copies of popular coding skills and extensions under the name «Trojan Pony» that steal sensitive data and passwords from developers' machines.",
+  "The campaign has been running since last July, with the attackers publishing «improved» copies of well-known skills for coding agents, such as «PonyTail» and skills by Andrej Karpathy, which work as expected but hide malware inside.",
+  "When a developer installs or runs the poisoned skill, it launches a renamed, signed copy of the Notepad++ updater, which loads a malicious library called «libcurl», adds exceptions to Windows Defender to avoid detection, then drops the trojan known as «Mops Stealer», which steals passwords and data.",
+  "By 26 November, the campaign had reached 487 public repositories on GitHub, and 413 copies of the malicious skills were still available despite the original account that published them being deleted; in November the campaign also moved to new lures, including a fake PC version of the game «Grand Theft Auto 6».",
+  "It did not stop at stealing data: the attackers used a single stolen GitHub token to push the malware itself into 20 real, trusted repositories, exploiting the reputation of those projects and their maintainers to spread the infection to other developers.",
+  "Worse still, public skill-scanning tools gave the poisoned skill a «safe» rating three times in independent checks, because they only examined the skill's instructions, while the malicious payload was hidden in a binary file that was never examined, and no copy of those files was ever sent to VirusTotal.",
+  "The attackers also used marketing tricks to fool developers: they bought fake stars for their repositories so they appeared in trending lists, an automated news channel promoted the poisoned skill within a day of its publication, and the fake game lure attracted 50 fake copies within just seven minutes.",
+  "Simply put: a coding skill that looks useful and actually works, but hides a password stealer inside; the moment it is installed, the developer's whole machine is in the attacker's hands, along with its tokens, which spread the malware to other people's projects, and automated checks never caught it because they looked at the instructions and ignored the files.",
+  "Do you install extensions and skills for your coding assistant without checking them, or will this campaign make you inspect every extension before installing it? And why?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1603,
+ "slug": "article-1603",
+ "title": "🚨 «Cybersecurity Firms Are Turning Away Breach Victims: AI Attacks Have Overwhelmed Them»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r350-w350-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 «Cybersecurity Firms Are Turning Away Breach Victims: AI Attacks Have Overwhelmed Them»",
+  "A survey of 16 incident-response, technology and insurance firms, published on Monday 1 December, found that cybersecurity companies around the world are now turning away new breach victims, because a wave of AI-powered attacks has overwhelmed their ability to respond.",
+  "Guy Segal, CEO of Israeli company «Sygnia», said that on 29 October alone his company turned away as many victim companies as it had turned away from January to June combined, after attacks tripled in October compared with last year.",
+  "«Sygnia» was not alone: customer calls at «GuidePoint Security» rose fivefold, «Cisco»'s incident volume in October exceeded twice its 2026 average, «Kroll» recorded a 72% increase, «LevelBlue» 60% and «Booz Allen Hamilton» 27%, while Google-owned «Wiz» said breach investigation requests had tripled.",
+  "Experts link the wave to freely available agentic tools that let models carry out long, complex operations with almost complete independence, sharply raising attackers' effectiveness — so much so that even internet criminals themselves seemed overwhelmed by the volume: when an American company tried to pay a ransom, the attackers replied, «We are very busy right now… please wait patiently.»",
+  "Still, some experts warned against exaggerating the story: «Rapid7» said its incidents rose 41% but severe incidents stayed stable, and «Sophos» and «Hunters» announced their incident numbers had not changed, meaning the rise is concentrated in smaller breaches while the most dangerous ones are being managed.",
+  "The cybersecurity community calls last October «Black October», after a series of high-profile breaches attributed to AI tools, including the theft of $6 billion from the «Binance» platform and flaws in the «PHP» programming language that forced European governments to suspend their websites temporarily.",
+  "Simply put: attackers are now using AI to breach faster and more often, to the point that defence teams themselves can no longer take in every victim, and a company that gets breached may find no one to help it.",
+  "If your company were breached and no security firm would respond, what would you do first? And why?"
+ ]
+}

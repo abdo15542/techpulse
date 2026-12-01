@@ -1,0 +1,27 @@
+{
+ "id": 1591,
+ "slug": "article-1591",
+ "title": "💻 «GitHub Rebuilds Code Review with a Team of Reviewers: The New Max Tier with Eight Models»",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r348-w348-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "💻 «GitHub Rebuilds Code Review with a Team of Reviewers: The New Max Tier with Eight Models»",
+  "GitHub announced on Monday 30 November that it has rebuilt the code review tool in Copilot, so that a single pull request is now reviewed by several independent reviewers in parallel, along with a new tier called «Max» for the most important pull requests.",
+  "The idea rests on simple maths: if the chance that one reviewer spots a particular bug is 60%, running two independent reviewers in parallel raises the chance to 84%, and three reviewers to 94%, because only one of them needs to spot the bug.",
+  "But repeating the same reviewer has its limits, since the benefit drops after the third run, and each model has blind spots formed during its training, so there are bugs a given model struggles to spot however many times it reviews — which is why GitHub combines models from different companies to cover each other's weaknesses.",
+  "In its internal «ReviewBench» test, combining the models GPT-6.1 Sol and Claude Opus 5.5 raised the share of critical bugs found from 61.3% to 66.2% at a cost of $3 per pull request.",
+  "To merge the reviewers' findings into one coherent review without repetition or false alarms, the tool uses two methods: voting, where notes flagged by only a few reviewers are dropped, and agentic aggregation, where another agent checks every note and removes false positives and trivial remarks.",
+  "The three tiers are: «Lite» with four reviewers from GPT-5.6 Luna with voting, «Balanced» with three reviewers from GPT-6.1 Sol with agentic aggregation, and «Max» with eight reviewers — four from GPT-6.1 Sol, two from Claude Opus 5.5 and two from GPT-6 Astra — with agentic aggregation.",
+  "The tiers were designed after trials on 1.4 million pull requests between 16 September and 7 October, plus 30,000 internal reviews for the «Max» tier, with average costs of $0.19, $1.18 and $7.90, average times of 4, 4 and 12 minutes, while «Max» produces around two notes per review against about 1.1 for the other two tiers, and the company is working on dynamic review that routes each part of a request to the most suitable reviewer.",
+  "Simply put: instead of one smart reviewer that might miss a fatal bug, GitHub now sends a whole team of different reviewers, then another agent gathers their notes into one clean report, raising the chance of catching the bug before it reaches users.",
+  "Do you trust an automated review of your code before merging, or is the human programmer's eye still essential? And why?"
+ ]
+}

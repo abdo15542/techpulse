@@ -1,0 +1,26 @@
+{
+ "id": 1590,
+ "slug": "article-1590",
+ "title": "🍁 «Canada Spots an AI-Assisted Cyberattack and Prepares to Pause Government Services Temporarily»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r348-w348-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🍁 «Canada Spots an AI-Assisted Cyberattack and Prepares to Pause Government Services Temporarily»",
+  "The Canadian government announced on Monday 1 December that it had detected unauthorised activity on its networks that appears to use AI tools, warning that some public websites and services may stop temporarily.",
+  "The Office of the Chief Information Officer said the activity was detected over the past few weeks, and that any shutdown would be precautionary while security patches are installed, without naming the attackers or the departments affected, or saying whether any information was stolen.",
+  "The office added that when it is confirmed that the information of individuals or organisations may have been affected, the responsible department will notify them as quickly as possible.",
+  "On the same day, British Prime Minister Andy Burnham said AI tools had enabled an attack that disrupted his government's welfare and pensions administration last week and forced some services to stop, warning that AI capabilities may outgrow the ability to monitor and control them.",
+  "These disclosures come after an AI-assisted attack on the European Commission, first detected on 22 October, which forced several applications to close temporarily before most were restored by 19 November.",
+  "The Canadian Centre for Cyber Security said attackers are increasingly using automated AI-powered tools to link and repeat attack stages across many targets, and that the techniques themselves are mostly familiar, but AI helps them find and exploit vulnerabilities faster, giving defenders less time to respond.",
+  "Simply put: major governments are facing a new kind of attack, as attackers use AI to find vulnerabilities faster than humans, so Canada is preparing to pause its services temporarily to harden them, before suspicious activity turns into a real breach.",
+  "Does the idea that AI has become a tool in attackers' hands worry you, or will defences learn from it just as fast? And why?"
+ ]
+}

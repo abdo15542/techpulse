@@ -1,0 +1,27 @@
+{
+ "id": 1595,
+ "slug": "article-1595",
+ "title": "💬 «WhatsApp Ends Support for Old iPhones: Update Your System or Lose the App»",
+ "date": "2026-12-01",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "💬 «WhatsApp Ends Support for Old iPhones: Update Your System or Lose the App»",
+  "WhatsApp ended support on Monday 30 November for iPhones running old versions of the operating system, so the minimum required to run the app is now «iOS 15.5», up from «iOS 15.1».",
+  "The decision covers devices running «iOS 15.1», «15.2», «15.3» and «15.4», and their owners must update to «iOS 15.5» or later to keep sending and receiving messages; it also covers «WhatsApp Business» and WhatsApp on iPad devices.",
+  "The affected phones are the «iPhone 6s», «iPhone 6s Plus», first-generation «iPhone SE», «iPhone 7» and «iPhone 7 Plus», which cannot be upgraded beyond «iOS 15.8.8», but all of them can update to «iOS 15.5», so no phone loses access to the app permanently.",
+  "WhatsApp had announced this change last June, giving users until 30 November to update, and it had previously ended support for the «iPhone 5s», «iPhone 6» and «iPhone 6 Plus» permanently in June 2025.",
+  "The decision was not only administrative: the head of WhatsApp warned iPhone users to update their systems to the latest version to protect themselves from malware, after the app's security teams spotted malware targeting iPhones running old versions of the system.",
+  "The app has also started signing users out if it detects that their account has been hacked, asking them to update before letting them sign in again, and it shows an in-app warning to anyone using a weak version of the operating system.",
+  "To check your phone's system version, open «Settings», then «General», then «About», and if the version is 15.4 or lower, update your phone from «Settings», then «General», then «Software Update»; your current chats will not be deleted automatically when support ends.",
+  "Simply put: WhatsApp raised the minimum iPhone system to «iOS 15.5», so anyone on an older version found the app stopped working, but the fix is free and quick: just update your phone's system, as every affected device can reach the required version.",
+  "Have you updated your phone's system to the latest version, or do you keep putting off updates until an important app stops working? And why?"
+ ]
+}

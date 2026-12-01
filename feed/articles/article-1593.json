@@ -1,0 +1,28 @@
+{
+ "id": 1593,
+ "slug": "article-1593",
+ "title": "📊 «Hugging Face Autumn 2026 Report: Open Models Are Chasing Closed Ones at a Few Months' Lag and a Tenth of the Cost»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r348-w348-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📊 «Hugging Face Autumn 2026 Report: Open Models Are Chasing Closed Ones at a Few Months' Lag and a Tenth of the Cost»",
+  "Hugging Face published its report on the state of open source in autumn 2026 on Monday 30 November, and its conclusion was that open models are now chasing closed models with a lag of only a few months, at about a tenth of the cost.",
+  "The platform today hosts more than three million public models, a million datasets and a million and a half Spaces, after around two million repositories were added in just ten months of 2026.",
+  "The fastest-spreading model was «Qwen 3.8-27B» from Qwen, which gathered more than 13,000 likes in its first month — the fastest spread of any model in the platform's history — and passed 18,000 likes within three months, while most of the most-liked models now come from Chinese labs, such as Qwen, Kimi and DeepSeek.",
+  "The report puts the gap between open and closed models at two to five months in results, depending on the benchmark, with a huge price gap: the open model «GLM-5.2» beat the closed «Claude Fable 5» in a web page design test, while its token price was $4.40 per million against $50 for the closed model — about a tenth.",
+  "In coding, «Kimi K3» scored 93.5% on the «GPQA Diamond» science test, matching GPT-5.5, and «GLM-5.3» and «Kimi K3» solved 69% of the tasks in the «Deep SWE» software engineering test, against 70% for «Claude Fable 5», but at a cost of $3.99 per task against $13.41 — about 70% less for a single percentage point.",
+  "But the gap is still wide in scientific research: the best open model, «DeepSeek V4.1 Flash», scored only 13% on the «Terminal-Bench Science» test, which covers 70 research workflows, against 63% for «GPT-6 Astra», and most open models scored below 10%.",
+  "The open wave extends beyond chatbots: robotics and evaluation datasets grew fifteen-fold within a year, and robotics became the second largest category on the platform after text generation, while coding agents were responsible for one in every seven new repositories in September.",
+  "In the West, a strong autumn wave arrived: «Inkling-2-mini» from Thinking Machines gathered 6,921 likes in 13 days — the fastest Western debut on the platform — and «Nemotron 3.5 Lightning» from Nvidia tops Western downloads with 2.44 million downloads, while sovereign models, such as France's Mistral, Switzerland's Apertus and South Korea's models, have become a default partner for countries wanting greater control over their data.",
+  "Simply put: free open models are no longer a weak cheap alternative, but now compete with the strongest closed models in coding and writing at a tenth of the price, and the only remaining gap is deep scientific research, where closed models still lead by a wide margin.",
+  "Would you choose a free open model that comes close to the top, or a paid closed model that leads in science? And why?"
+ ]
+}

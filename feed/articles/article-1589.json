@@ -1,0 +1,26 @@
+{
+ "id": 1589,
+ "slug": "article-1589",
+ "title": "🔱 «Trident: A Three-Model AI Agent That Shuts the Door on Prompt Injection»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔱 «Trident: A Three-Model AI Agent That Shuts the Door on Prompt Injection»",
+  "Researchers have presented a new framework called «Trident» that splits an AI agent into three separate language models, in an attempt to solve the agents' most dangerous flaw: indirect prompt injection through untrusted data.",
+  "The problem is well known: an agent is most useful when its next step depends on external data, such as an email or a web page, but an attacker can hide a malicious instruction inside that data and the agent will carry it out, believing it to be legitimate instructions, and current defences only stop this with limits on planning and human approvals.",
+  "The new framework, published in a paper dated 25 November, divides the work: a planner model that never reads raw untrusted text, a data model that reads it but has no power to execute anything, and a policy model that writes the rules, while a deterministic reference monitor checks every model output before anything is executed.",
+  "The planner only learns from untrusted data through limited-scope answers and feedback, measured by two budgets — an influence budget and a feedback budget — so no matter what the attacker does, it can only choose between a limited number of visible paths, while every executed call passes through the root policy.",
+  "The researchers offer mathematical proofs of both guarantees, verified automatically in the formal language Lean, and evaluated the framework with four models on the «AgentDojo» and «RePlan-Inject» tests, a new test designed for tasks whose plans depend on the injected content itself.",
+  "Under attack, the framework completed between 54% and 74% of tasks, beating every other defence they compared it with on average, and with a human in the loop no tested attack succeeded at all.",
+  "Simply put: instead of one agent that reads everything and executes everything, we now have three: a mind that plans without reading suspicious messages, a reader that reads without touching anything, and a guard that writes the rules and checks every step, so a malicious instruction hidden in an email finds no hand to execute it.",
+  "Do you think splitting an agent into three models is the answer to the injection problem, or will the complexity itself become a new flaw? And why?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1600,
+ "slug": "article-1600",
+ "title": "🔍 «Korean Company Discovers a New Security Flaw Using Claude — and Registers It Officially»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔍 «Korean Company Discovers a New Security Flaw Using Claude — and Registers It Officially»",
+  "South Korean company «Xgate» announced on Tuesday 1 December that it had discovered a new security flaw using the AI model «Claude», and registered it officially in the Common Vulnerabilities and Exposures database, where it carries the number «CVE-2026-124747».",
+  "The company researches vulnerability analysis and AI-powered security verification, as a participant in the cyber verification programme run by Anthropic, a programme in which the company supports security experts in using «Claude» to analyse vulnerabilities and research ways to respond to cyber threats.",
+  "Red teams in this programme simulate real attacks from the attackers' own perspective, to discover weaknesses in systems before real criminals exploit them, and the new flaw was the fruit of this research.",
+  "The company plans to expand its efforts through periodic AI-powered penetration tests, security assessments, analysis of emerging attack techniques and improved defence techniques, as well as sharing threat information with the relevant bodies and global security communities.",
+  "The company also intends to use its research findings to improve its network security solutions, including next-generation firewalls, at a time when attacks and defences alike are accelerating thanks to AI.",
+  "A company official said AI is changing the speed of cyberattacks and defences alike, and that the company will keep expanding its AI-based security research.",
+  "Simply put: an AI model helps security experts discover flaws before attackers do, and this time a Korean company found a new flaw with «Claude» and registered it officially with a global number, in a race where attack and defence tools are accelerating together.",
+  "Do you think AI will make discovering flaws faster than attackers, or will attackers benefit from it just as fast? And why?"
+ ]
+}

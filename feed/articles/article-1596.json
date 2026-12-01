@@ -1,0 +1,27 @@
+{
+ "id": 1596,
+ "slug": "article-1596",
+ "title": "🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 «N-central Flaw with No Fix: Unsigned Update Packages Hand Attackers Root Access»",
+  "Security researchers revealed on Monday 30 November the third in a series of serious flaws affecting the «N-central» remote network management platform — a flaw numbered «CVE-2026-125958» that allows commands to be executed with root privileges on platform devices, with no fix available yet.",
+  "The flaw lies in the platform's upgrade agent, which accepts update packages in «NSP» format without verifying the manufacturer's signature, settling for checking a verification file found inside the package itself — a file an attacker can easily forge along with the malicious package.",
+  "An attacker with an admin account on the platform can upload a fake update package containing a malicious script, which the system extracts and executes with root privileges through the system service, without ever checking that the package actually came from the company.",
+  "Worse still, this flaw is the final link in a complete exploitation chain: the first two flaws in the chain, «CVE-2026-86206» and «CVE-2026-86207», let an attacker without an account reach the platform, then the third flaw completes the path to full control of the device, and a working proof of concept demonstrating the full chain against a device running version 2026.3.1.10 has already been published.",
+  "The companies had disclosed the first two flaws on 8 September with their fix in update «2026.3 Hotfix 3», while the manufacturer had been told about the full chain since late August, and disclosure of the third flaw was requested to be delayed until 30 November.",
+  "The manufacturer issued a security bulletin about the new flaw, but has not confirmed a fix for it yet, only advising customers to update to the latest available version and contact their support representative to assess their exposure.",
+  "The «N-central» platform is used by managed service providers and technology institutions to monitor and manage large networks from a single central dashboard, making its compromise a gateway to reaching many clients' networks at once.",
+  "Simply put: a network management system accepts update packages without confirming their source, so a single fake package is enough for an attacker to gain the highest privileges on the device; the two flaws that open the door have been fixed, but the flaw that completes the breach still has no fix.",
+  "Do you trust remote management systems that run whole networks from one place, or is a single flaw in them enough to shake that trust? And why?"
+ ]
+}
