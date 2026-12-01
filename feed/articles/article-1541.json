@@ -1,0 +1,26 @@
+{
+ "id": 1541,
+ "slug": "article-1541",
+ "title": "🧠 «Amazon Sells Trainium AI Chips Outside Its Own Cloud for the First Time — in Direct Competition With Nvidia»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Amazon"
+ ],
+ "body": [
+  "🧠 «Amazon Sells Trainium AI Chips Outside Its Own Cloud for the First Time — in Direct Competition With Nvidia»",
+  "Amazon is preparing to sell its Trainium AI chips directly to companies outside its Amazon Web Services cloud, in a historic move putting it in direct competition with Nvidia, AMD and Google, according to a report published on Saturday, November 29.",
+  "Until today, the only way to access Trainium was to rent it inside Amazon's cloud, but the company is now testing the chips in data centres it did not build, and checking their compatibility with different kinds of external networking equipment, in preparation for shipping ready-to-use systems to customers' own data centres, instead of selling the chips on their own.",
+  "External shipments are set to begin in late 2027, and may be followed by sales of the company's Graviton server processors, while CEO Andy Jassy confirmed in the October 29 earnings call that customers 'still encourage us to make them available outside Amazon Web Services' and that the company 'intends to do that in late 2027' — without naming any external buyer or revealing prices yet.",
+  "The company says its custom-chip business, which includes Trainium and Graviton, has passed an annual revenue run rate of $25 billion and is growing at triple-digit rates. Jassy estimated that selling chips, including those used inside Amazon itself, could be a $50 billion-a-year business, and possibly $100 billion by late 2027 if growth continues at the same pace.",
+  "But the road is not easy: Trainium 3 processors rely on TSMC's 3-nanometre manufacturing process in Taiwan, crowded production capacity that Nvidia, Apple, AMD and Google are also competing for, meaning Amazon cannot flood the market with its systems quickly. Most developers are also used to Nvidia's CUDA software platform and need time to switch to an alternative.",
+  "The move comes as Amazon prepares to announce more details about Trainium 3 and the next generation, Trainium 4, at its annual re:Invent conference, which opened in Las Vegas on November 30 and runs until December 4, at a time of strong demand from major customers including Anthropic and OpenAI.",
+  "Simply put: Amazon spent a whole decade making chips that only it used, and now it is opening the door to sell them to everyone. Competition for AI chips is no longer Nvidia's alone — so is a lower price enough to break Nvidia's dominance?",
+  "Would your company buy AI chips from Amazon instead of Nvidia if the price were lower? And why?"
+ ]
+}

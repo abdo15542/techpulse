@@ -1,0 +1,25 @@
+{
+ "id": 1538,
+ "slug": "article-1538",
+ "title": "🔍 «Mistral Launches Klistral: An Open Model That Searches Images, Video and Text Together»",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Mistral"
+ ],
+ "body": [
+  "🔍 «Mistral Launches Klistral: An Open Model That Searches Images, Video and Text Together»",
+  "French company Mistral launched its Klistral model on Monday, November 30 — officially named Mistral Multimodal Embed — an open-weights model that unifies images, video clips and texts in multiple languages into a single search space, letting you search an entire media library with one question.",
+  "The model has 1.24 billion parameters, spread across a vision encoder of 409 million parameters, a video encoder of 50 million, and a text encoder of 783 million. It represents every image, clip or text as a list of 1,024 numbers, compares those lists to measure similarity, and shows the closest match to your question first.",
+  "In the company's tests, the model topped search results among the open models it was compared with, up to 4 billion parameters, with first-correct-result accuracy of 80.2% in image search and 64% in video search, after being evaluated on 37 benchmarks against 14 other open models — figures from the company that no independent party has yet verified.",
+  "The weights, inference code and technical report were released on Hugging Face under the Apache 2.0 licence, which allows free commercial use, and the model runs on a single H100 or H200 graphics card, so developers can run it inside their own companies next to data that can never leave.",
+  "The model targets developers and companies with huge image and video libraries, such as stores and news agencies: just type a text description to find the matching image or clip, or upload an image to find similar ones, without needing to tag every file by hand.",
+  "Simply put: instead of searching for a photo by its file name, search for it by what is in it — type 'sunset over the sea' and the model finds it for you. Search now understands content, not just names, so will these models change the way we organise our photos forever?",
+  "Do you have thousands of photos that are hard to find anything in? How do you search them now?"
+ ]
+}

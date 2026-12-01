@@ -1,0 +1,26 @@
+{
+ "id": 1540,
+ "slug": "article-1540",
+ "title": "💻 «Nvidia Tightens Export Controls Ahead of Huang's Appearance Before Congress — and Tracks Its Chips Around the World»",
+ "date": "2026-12-01",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Nvidia"
+ ],
+ "body": [
+  "💻 «Nvidia Tightens Export Controls Ahead of Huang's Appearance Before Congress — and Tracks Its Chips Around the World»",
+  "Nvidia announced on Monday, November 30, a sweeping expansion of its export-control and national-security programmes, one day before CEO Jensen Huang appears before three committees of the U.S. House of Representatives, in an attempt to reassure lawmakers that its advanced AI chips are not reaching China through smuggling or diversion.",
+  "The move includes creating three new leadership roles reporting directly to Huang: a chief compliance officer, a chief security officer, and a vice president for global intelligence and national security, plus a permanent board committee to oversee export controls — after the board formed a similar committee last week and Huang returned to his post on November 23 after an 11-day resignation.",
+  "The company will require specialised cloud providers outside the United States, known as 'neoclouds', to use its Fleet Intelligence tool, which verifies the identity and location of Nvidia chips and provides information for audits carried out by the U.S. Commerce Department's Bureau of Industry and Security. The company will also apply the department's new remote-access rules worldwide.",
+  "Huang said in a statement that the company is 'expanding compliance programmes and safeguards while working with Congress and the administration to protect American technology and preserve America's ability to compete and lead', as he faces questions about the effectiveness of U.S. export controls, after federal investigations into Singaporean cloud company Megaspeed since 2024 over suspected diversion of Nvidia chips to China.",
+  "Huang will appear on Tuesday, December 1, in closed sessions before the House Intelligence, Foreign Affairs and Select Committee on the Chinese Communist Party, while the company's general counsel, Tim Teter, appears before the same committees on Wednesday, December 2. Huang then returns to the Capitol on Thursday, December 3, for a public session before the Senate Banking Committee, also attended by Commerce Secretary Howard Lutnick.",
+  "These steps come after weeks of controversy around the company: on November 26, Nvidia halted shipments of AI servers to four countries in Southeast Asia in compliance with new U.S. export restrictions, while lawmakers from both parties push for tougher legislation, including a bill requiring Nvidia and other companies to track the locations of chips they send abroad.",
+  "Simply put: the world's biggest chip company is trying to prove to Congress that it knows where every chip it sells goes — a smuggled chip could become a weapon — so is tracking chips enough to stop them reaching those they should not reach?",
+  "Do you think tracking chip locations will actually stop smuggling? And why?"
+ ]
+}

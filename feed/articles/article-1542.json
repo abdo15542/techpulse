@@ -1,0 +1,25 @@
+{
+ "id": 1542,
+ "slug": "article-1542",
+ "title": "💾 «Startup Founded by Former Apple Engineers Raises $200 Million — to Build a New Processor for AI Data Centres»",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Novacore"
+ ],
+ "body": [
+  "💾 «Startup Founded by Former Apple Engineers Raises $200 Million — to Build a New Processor for AI Data Centres»",
+  "Chip startup Novacore announced on Monday, November 30, that it is closing a Series A funding round worth over $200 million, at a valuation above $2.2 billion, to fund building an entirely new central processor for AI data centres — one of the biggest early funding bets on a company that has not produced a single chip yet.",
+  "The round was led by investment firm Coatue, with a planned strategic investment from Arm, owner of the chip architecture the new Novacore chip will be built on. Coatue co-founder Thomas Laffont joined the company's board of directors — a rare sign of investor confidence, as he usually avoids board seats at companies in their early stages.",
+  "The company was founded in April 2026 in Santa Clara, California, by a team of former Apple engineers led by CEO Gerard Williams — the same team that founded Nuvia and sold it to Qualcomm for $1.4 billion in 2021, and previously designed Apple's famous processors, which explains the high valuation even though the project is still in a very early design stage.",
+  "The company says its new chip, named Warp Core, will be an energy-efficient general-purpose processor built on the Arm architecture, targeting high performance on a single task — exactly what AI agent workloads demand — using the latest manufacturing processes, and it plans to reach around 200 employees and launch its first chip within less than two years.",
+  "But the fine print deserves attention: the company itself describes the round as 'in the process of closing', the Arm investment as 'planned', and the valuation as 'at closing' — meaning the final figures are still conditional on the deal completing, while other reports described the round as already done, a difference that reflects the market's excitement about the chip race more than settled news.",
+  "Simply put: a team that designed Apple's processors is back to build a new processor for the AI era, and investors are paying $200 million for a promise that has not yet come true — so is a strong track record enough to build a new chip giant?",
+  "Would you invest in a startup with no product if its team made Apple's processors? And why?"
+ ]
+}

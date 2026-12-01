@@ -1,0 +1,26 @@
+{
+ "id": 1534,
+ "slug": "article-1534",
+ "title": "🔒 «\"Bell-0\": the First Language Model That Runs on Fully Encrypted Data — Without Ever Reading Your Question»",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Bell0"
+ ],
+ "body": [
+  "🔒 «\"Bell-0\": the First Language Model That Runs on Fully Encrypted Data — Without Ever Reading Your Question»",
+  "Belgian company Belfort Labs launched on Monday, November 30, the Bell-0 model, the first language model that runs entirely on encrypted data — answering your question without ever decrypting it on the server — in a step that could change how AI is used with sensitive information.",
+  "The technology is based on what is known as fully homomorphic encryption, a method that lets a computer perform calculations on encrypted information without knowing its content at all: your question is encrypted on your device before it is sent, the model runs its calculations on the encrypted text, then returns an encrypted answer that only the key holder can decrypt.",
+  "Bell-0 runs on the open-weights Llama 3.1 model with eight billion parameters, on eight Nvidia B200 data-centre GPUs, at a speed of about two tokens per second — the first word arrives after about five seconds, and an answer of about 100 tokens, roughly 75 English words, takes a full minute.",
+  "But the public demo is still far from full privacy: generating an encryption key for each user takes about an hour, so all demo users share the same key stored by the company — meaning demo conversations can be decrypted — and the company itself warns against entering any real secrets into it. It also forgets each question after answering it and does not accept questions longer than 128 tokens.",
+  "The paradox lies in the cost: full privacy comes at a steep price, as the model runs about 70 times slower than the same model without encryption, and its running costs are hundreds of times higher. The company plans to release a production version called Bell-1 during 2027, with a proprietary 27-billion-parameter model designed for encrypted computing, plus custom chips targeting these operations.",
+  "The company says its clients include Google, and that it works with LG, Swift and NATO, and it grew out of the COSIC cryptography lab at the University of Leuven — the same lab where the AES encryption standard used all over the world was designed.",
+  "Simply put: imagine asking a doctor about your illness while he is blindfolded, and he answers you without ever seeing your question — that is what Bell-0 does, but it is very slow and very expensive for now. Is absolute privacy worth that price?",
+  "Do you use AI with sensitive information such as work files or contracts? Why?"
+ ]
+}
