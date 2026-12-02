@@ -1,7 +1,407 @@
 {
- "count": 1621,
- "generated": "2026-12-01T06:32:27.880274Z",
+ "count": 1661,
+ "generated": "2026-12-01T13:24:06.311481Z",
  "articles": [
+  {
+   "id": 1661,
+   "slug": "article-1661",
+   "title": "📱 Xiaomi 18 Pro Finally Returns to India — a Secondary Rear Screen and a Leica Camera in Early 2027",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1660,
+   "slug": "article-1660",
+   "title": "📱 Vivo V80 FE Leaks in an India-Exclusive Red — Three 50MP Cameras With Zeiss Lenses",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1659,
+   "slug": "article-1659",
+   "title": "🔐 Four Fake Apps in the Microsoft Store Steal Your Codes and Weaken Windows Protection",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1658,
+   "slug": "article-1658",
+   "title": "🔍 Google Wants to Turn Search Into a Personal AI Agent — One That Knows Your Subscriptions and Gets Things Done",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1657,
+   "slug": "article-1657",
+   "title": "🔑 Issuerd, an Open-Source Alternative to Keycloak, Passes the Official OpenID Tests With Zero Errors",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1656,
+   "slug": "article-1656",
+   "title": "🍓 Raspberry Pi Now Builds a Fresh Version of Its System Every Day — and Both Browsers Are Out of the Picture",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1655,
+   "slug": "article-1655",
+   "title": "🖨️ A QR Code on a Printer Leads to a Porn Site — Xerox Replaces Its Printer Stickers in the UK",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1654,
+   "slug": "article-1654",
+   "title": "🛡️ The FBI Launches Countershift — a 90-Day Campaign Against AI-Powered Hackers",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1653,
+   "slug": "article-1653",
+   "title": "📱 Three OnePlus Pad Go 2R Tablets Appear on Google Play — India Launch on 9 December",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1652,
+   "slug": "article-1652",
+   "title": "🚀 A Chinese Rocket Launches From the Sea for the First Time — Lijian-1 Puts Three Navigation Satellites Into Orbit",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1651,
+   "slug": "article-1651",
+   "title": "🛡️ Claude Mythos 5.2 Reaches the U.S. Government Cloud — Anthropic's Strongest Security Model, for Defenders Only",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1650,
+   "slug": "article-1650",
+   "title": "🎵 A 2012 iPod Nano Runs iPhone Software All the Way to iOS 10 — but Downloads Were Pulled After Devices Bricked",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1649,
+   "slug": "article-1649",
+   "title": "🔒 A Chatbot That Answers Without Ever Reading Your Question — Bel-Zero Is 70 Times Slower and 600 Times More Expensive",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1648,
+   "slug": "article-1648",
+   "title": "🎮 The European Switch 2 Fixes Itself With an Ordinary Screwdriver — iFixit Raises Its Score to 5 Out of 10",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1647,
+   "slug": "article-1647",
+   "title": "⚖️ A Cyberattack Sends Chicago's Courts Back to Paper — Hand-Filed Cases After the System Goes Down",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1646,
+   "slug": "article-1646",
+   "title": "💰 Socket AI Raises $27 Million — India's Government Leads Its Round After Investors Turned It Down",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1645,
+   "slug": "article-1645",
+   "title": "🐳 A Flaw in Docker Sandboxes Could Leak AI Keys to an Attacker",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1644,
+   "slug": "article-1644",
+   "title": "📶 Eero Enters the World of Enterprise Networking With Cloud Wi-Fi Powered by AI",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1643,
+   "slug": "article-1643",
+   "title": "🌍 LoftyInc Closes a $60 Million Fund to Back Startups Across Africa",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1642,
+   "slug": "article-1642",
+   "title": "💼 Aries Global Raises $500 Million to Buy Software Companies and Supercharge Them With AI",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1641,
+   "slug": "article-1641",
+   "title": "🛡️ 'Rifle Security' Emerges From Stealth With $10 Million in Funding: Cybersecurity AI Agents You Only Pay For When They Succeed",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1640,
+   "slug": "article-1640",
+   "title": "🚀 Indian Startup 'Astropis' Raises $75 Million: Reusable Rockets Following in SpaceX's Footsteps",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1639,
+   "slug": "article-1639",
+   "title": "📰 'Every' Raises $17.5 Million: A Platform Bringing Media, Software, and Services Under One Roof",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1638,
+   "slug": "article-1638",
+   "title": "🧬 Swiss Startup 'Visium' Raises $9 Million After 8 Years With No Outside Funding: AI Agents for Pharma and Chemistry",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1637,
+   "slug": "article-1637",
+   "title": "⚙️ Italian Startup 'NewTwine' Raises €7.5 Million: Physical AI Living Inside Chips, Watching Motors Moment by Moment",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1636,
+   "slug": "article-1636",
+   "title": "🎙️ Korean Startup 'Artoud' Raises Seed Funding: Voice AI That Works Amid Factory Noise, Without Internet",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1635,
+   "slug": "article-1635",
+   "title": "👓 Britain Considers Restricting Camera-Equipped Smart Glasses — Sales to Blind People Only on the Table",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1634,
+   "slug": "article-1634",
+   "title": "🎬 Indian Startup 'Neural Garage' Raises $3 Million: AI That Dubs Films and Adjusts Actors' Expressions",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1633,
+   "slug": "article-1633",
+   "title": "📱 Perplexity CEO: AI Inside Your Device Could Threaten the Throne of Data Centers",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1632,
+   "slug": "article-1632",
+   "title": "🧠 'Fawn' Raises $10 Million to Stop AI Agent Mistakes Before They Reach Decision-Makers",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1631,
+   "slug": "article-1631",
+   "title": "💳 UAE's Ziina Raises $52 Million… and Shifts From Payments to a Full Digital Bank for Arabs",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1630,
+   "slug": "article-1630",
+   "title": "⚛️ Riverlane Raises $140 Million… and Becomes the Latest Quantum Unicorn Valued Over $1.2 Billion",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1629,
+   "slug": "article-1629",
+   "title": "🎵 Amazon Music Launches Delivered 2026… Your Whole Year as a Music Festival Named After You",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1628,
+   "slug": "article-1628",
+   "title": "🎵 Apple Music Launches Replay 2026… and a Dashboard Showing Everything You've Heard Since Your First Song",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1627,
+   "slug": "article-1627",
+   "title": "☁️ Amazon Rebuilds Amplify… Your App From Code to a Live Link in Under a Minute",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1626,
+   "slug": "article-1626",
+   "title": "🛡️ UK Prime Minister Confirms: The Attack on the Pensions System Was AI-Powered",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1625,
+   "slug": "article-1625",
+   "title": "🏢 Nvidia Considers Replacing Its Entire Board… After the Crisis of Huang's Firing and Return",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1624,
+   "slug": "article-1624",
+   "title": "🎮 A Hack Shuts Down RuneScape… and the Company Tells Players to Change Their Passwords Immediately",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r355-w355-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1623,
+   "slug": "article-1623",
+   "title": "🛰️ AI Watches Buildings From Space… and Predicts Their Collapse Before It Happens",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r355-w355-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1622,
+   "slug": "article-1622",
+   "title": "❤️ Apple Brings Back the Red After Three Years… Five New Devices to Fight AIDS",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r355-w355-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1621,
    "slug": "article-1621",
