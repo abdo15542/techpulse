@@ -1,0 +1,27 @@
+{
+ "id": 1778,
+ "slug": "article-1778",
+ "title": "🧪 \"At NeurIPS 2026: Samsung Trains Models on Different Cards Together — and Never Cuts Inference Memory by 70%\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧪 \"At NeurIPS 2026: Samsung Trains Models on Different Cards Together — and Never Cuts Inference Memory by 70%\"",
+  "Korean companies and universities have unveiled new research at NeurIPS 2026, the world's largest academic AI conference, held in Sydney, Australia, focused on cutting the cost of training and running models.",
+  "Samsung, together with Seoul National University and the company Moreh, presented a new communications library called HeatCCL, which lets large language models be trained on graphics cards from different companies in a single training job.",
+  "The problem the library solves is that today's training frameworks are tied to a single vendor: Nvidia cards use one library, AMD cards use another, and they cannot be mixed in one job, forcing companies to buy cards from a single vendor even when cheaper cards from another are available.",
+  "The new library unifies the vendors' programming interfaces and enables direct communication between cards without modifying the drivers, reaching up to 97% efficiency compared with training on cards from a single vendor, with speedups of up to 1.38 times compared with Nvidia cards alone and 2.69 times compared with AMD cards alone.",
+  "In the same direction, Never presented a technique called FastKVZip for compressing inference memory in language models, deleting up to 70% of the key-value cache memory while keeping the model's accuracy almost intact.",
+  "The technique relies on lightweight controllers that learn which parts of memory matter and which can be deleted, and it is trained with forward passes only, without costly backpropagation — training a 14-billion-parameter model takes less than one hour on a single card.",
+  "The technique also achieved about a 5x speedup in processing long contexts of up to 170,000 tokens, while cutting peak memory consumption to about a third.",
+  "Simply put: at NeurIPS 2026, Korea offered two ways to cut AI costs: training models on different cards together at 97% efficiency, and deleting 70% of inference memory without losing accuracy.",
+  "Would you rather companies mix different cards to save cost? Or are cards from a single vendor simpler and more reliable?"
+ ]
+}

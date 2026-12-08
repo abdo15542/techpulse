@@ -1,0 +1,26 @@
+{
+ "id": 1780,
+ "slug": "article-1780",
+ "title": "📱 \"December Android Update Fixes 21 Flaws, 3 of Them Critical — One Through a Paired Bluetooth Device, With No Tap From You\"",
+ "date": "2026-12-08",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Android"
+ ],
+ "body": [
+  "📱 \"December Android Update Fixes 21 Flaws, 3 of Them Critical — One Through a Paired Bluetooth Device, With No Tap From You\"",
+  "Google has published the Android security bulletin for December 2026, fixing 21 flaws, including three rated critical in a system component, and none of them has been seen exploited in attacks so far.",
+  "The most dangerous of these flaws, known as CVE-2026-55268, is a bug in the Bluetooth service that could let a previously paired device gain higher privileges inside the phone, without needing extra permissions or any interaction from the user.",
+  "The second flaw, CVE-2026-58820, is an integer overflow that could lead to out-of-bounds reading and writing, and the third, CVE-2026-59062, could block cell broadcast messages — the messages that carry emergency alerts.",
+  "The bulletin covers two patch levels: level 2026-12-01 covers platform and system flaws, while level 2026-12-05 adds fixes for ARM, Imagination and Qualcomm components, covering all 21 flaws, and the affected versions are Android 15, 16 and 17 depending on the flaw.",
+  "The separate Pixel bulletin added two critical flaws in the pKVM virtualization technology, CVE-2026-95406 and CVE-2026-95407, as well as a bug in the EdgeTPU processor driver.",
+  "To check that your phone is protected, open Settings, then Security — or Security & Privacy — and look for the security patch date: if it is 2026-12-01 or later, you are protected from the critical flaws, and if it is 2026-12-05 or later, you are protected from everything in the bulletin — and install the latest update your phone's manufacturer offers.",
+  "Simply put: the December update fixes 21 flaws in Android, including 3 critical ones, the worst of them through a paired Bluetooth device, and checking the patch date in Settings is what determines your protection.",
+  "Have you updated your phone to the December patch? And when did you last check the security patch date on your phone?"
+ ]
+}

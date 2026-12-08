@@ -1,0 +1,26 @@
+{
+ "id": 1784,
+ "slug": "article-1784",
+ "title": "🧬 \"Google's 'MedGemma 2': an Open Medical Model That Calls Tools Itself and Runs Offline on a Phone\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🧬 \"Google's 'MedGemma 2': an Open Medical Model That Calls Tools Itself and Runs Offline on a Phone\"",
+  "Google has launched a new open medical model called \"MedGemma 2,\" built on Gemma 4, to help developers of clinical tools, in a general release that began on December 3.",
+  "What is new in it is not answering medical questions, but that it decides by itself when it needs additional information and calls the right tool: it queries electronic health records through the FHIR standard, writes code to calculate clinical scores according to approved guidelines, and searches medical literature such as PubMed or hospital protocols, showing the supporting passages so a doctor can check the basis of the answer.",
+  "The model comes in two sizes: a 26-billion-parameter mixture-of-experts model that activates only about 4 billion parameters at inference, so it runs efficiently on hospital servers, and a small, effectively 4-billion-parameter model that runs fully offline on phones, tablets and laptops — and it also accepts recorded medical dictation.",
+  "Google says the larger model beat Gemma 4 on clinical tests: on MedAgentBench it improved by 6%, on Agent EHR by 31%, and on MedCalc-Bench by 10%, while the small model improved even more on some of them — and these are the company's own evaluations.",
+  "The model arrives after the first MedGemma was downloaded more than 10 million times in 18 months, with more than 1,000 specialized variants built on it, and among its users are Jacaranda Health in Tanzania, which adapted the model to run a maternal-health platform in local languages, and the All India Institute of Medical Sciences in New Delhi, which is developing triage and skin-screening apps.",
+  "The model is available now on Hugging Face, LiteRT-LM, llama.cpp and Ollama, and through Model Garden for cloud customers, with health-AI-specific terms of use, and Google warns that its outputs are preliminary and need verification and adaptation before any clinical use, and must not be used to make direct treatment decisions.",
+  "Simply put: MedGemma 2 is an open clinical assistant that decides by itself when to call up records, literature or calculations, and works offline on a phone — but it is a tool for developers under doctors' supervision, not a replacement for them.",
+  "Would you trust a model that decides by itself when to search your health record? And what should stay a purely human decision?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1788,
+ "slug": "article-1788",
+ "title": "🛡️ \"New Insurance Covers AI Agents' Mistakes Alone — Each Agent Priced Differently by Its Risks\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛡️ \"New Insurance Covers AI Agents' Mistakes Alone — Each Agent Priced Differently by Its Risks\"",
+  "British AI-risk specialist Redberry has launched a new liability insurance policy called \"SAIL,\" covering mistakes by autonomous AI agents working on behalf of companies, often without step-by-step human review.",
+  "The policy covers the operations of a named, registered agent against third-party claims arising from what the agent did, said or failed to do, plus supplementary payments for the company's own costs after an incident: direct financial loss, fixing the agent, hiring human staff while it is being fixed, and regulatory fines where they can be insured.",
+  "The new idea is the pricing: instead of a flat price, each policy is priced according to the individual agent's risks, based on the company's own data on how agents fail, without needing to see the client's code, and each agent is tested against 32,000 failure patterns to determine its risks and suggest fixes that lower the risk and the price together.",
+  "The company says current professional liability and cyber insurance policies were designed around human error, technical faults and breaches, while its policy covers what they were not designed for: an agent erring on its own, without human error, a breach, a malfunction or a licensed specialist's signature, and legal liability for the agent's actions stays with the company that deployed it.",
+  "The company tracks emerging risks early and alerts policyholders, and the policy responds to potential claims before they turn into lawsuits, and it is aimed at companies using agents in customer-facing or regulated roles, such as legal, accounting and financial services.",
+  "The company was founded by Dr. Sofia Kalanovska and Dr. Charles Higgins, both holders of doctorates in AI, and its leadership team includes Craig Dunn, former head of cybersecurity at Hiscox Europe, and Alex Tsitsinikos, former head of insurance at Tesla, and it plans to open its first U.S. office in New York in early 2027.",
+  "Simply put: a British company sells insurance for AI agents against their own mistakes, priced differently for each agent according to its risks, letting companies run agents more independently without fearing the bill.",
+  "Would you buy insurance for an AI agent working for you? And when do you trust an agent working without human review?"
+ ]
+}

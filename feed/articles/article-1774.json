@@ -1,0 +1,27 @@
+{
+ "id": 1774,
+ "slug": "article-1774",
+ "title": "🏛️ \"Hack Halts the U.S. State Department's Payments System Worldwide — the Entry Point Was a Phishing Email\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phishing"
+ ],
+ "body": [
+  "🏛️ \"Hack Halts the U.S. State Department's Payments System Worldwide — the Entry Point Was a Phishing Email\"",
+  "A cyberattack has forced the U.S. State Department to shut down a global payments system used by its embassies around the world, after the breach was discovered about two weeks ago.",
+  "The system, called the Secure Internet File Transfer System and known by its acronym SHIFTS, moves money around the world to cover essential payments such as housing, transport, schools and the salaries of diplomats and American staff abroad.",
+  "The system was shut down soon after the breach was discovered, and it is still offline while officials patch the vulnerabilities, with a temporary workaround in place to keep payments moving at the required speed.",
+  "A department official said the breach was detected quickly and every necessary step was taken to protect sensitive information, including patching the flaw, and work is underway to identify and patch any other vulnerabilities.",
+  "The system is also used to process payments for Central Intelligence Agency, Federal Bureau of Investigation and Department of Defense staff working abroad, which raises the sensitivity of the incident.",
+  "Reports point to a phishing attack as the suspected cause of the breach, while the identity of the attackers and the full scale of the breach have not yet been determined.",
+  "The incident is part of a series of recently disclosed breaches hitting federal agencies, including the Air Force's cloud computing platform, the FBI's crime information center and an Agriculture Department payments database, alongside reports that CIA and FBI systems were breached last week.",
+  "Simply put: a breach through a phishing email shut down the State Department's SHIFTS payments system worldwide, and it is still offline while it is patched, amid a wave of breaches hitting American federal agencies.",
+  "Is a single phishing email enough to bring down an entire government system? And what is the first step you take to protect your inbox from phishing?"
+ ]
+}

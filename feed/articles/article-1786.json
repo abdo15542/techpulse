@@ -1,0 +1,26 @@
+{
+ "id": 1786,
+ "slug": "article-1786",
+ "title": "📊 \"Mixpanel Breach Through an Open-Source Flaw — and a Permanent End to API-Secret Authentication\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📊 \"Mixpanel Breach Through an Open-Source Flaw — and a Permanent End to API-Secret Authentication\"",
+  "Product analytics platform Mixpanel disclosed on Friday, December 4, a security breach in which attackers exploited a flaw in open-source software used by its web app, through a media upload point, forcing the company to reset passwords for all users.",
+  "The exploitation began on Thursday, November 26, the company spotted suspicious activity on Monday, November 30, and blocked an address linked to it, then identified the root cause and fixed it on Tuesday, December 1, and brought in outside response experts, before disclosing publicly on December 4 and starting to contact affected customers, then publishing an updated timeline on December 5.",
+  "The response included logging out all users and forcing them to re-authenticate, rotating internal credentials, revoking third-party app access through OAuth, clearing cached content, and — most importantly — permanently ending project-secret authentication for the Export and Query APIs, so customers using these secrets must move to service accounts immediately.",
+  "But the company refuses to answer the most important questions: it did not name the compromised open-source software or the flaw itself, did not say how many customers were affected or whether any data was stolen, and there is no CVE code for the flaw yet.",
+  "This is the company's second major security incident in just over a year, making the repeat harder to ignore, and raising a question mark over the supply chain: the flaw was not in the company's own code, but in an outside component it trusts — the same pattern that keeps repeating in many breaches this year.",
+  "If you use Mixpanel, rotate every API key, OAuth token and service-account credential that touched it, even without confirmation of data theft, move Export and Query integrations from project secrets to service accounts, and review what data you send to analytics platforms in the first place.",
+  "Simply put: Mixpanel suffered a breach through an unnamed open-source component, forced all users to reset their passwords and permanently ended an old authentication method, without disclosing the scale of the damage.",
+  "Would you trust an analytics platform that does not disclose what was stolen? And what do you do first when a supplier you rely on is breached?"
+ ]
+}

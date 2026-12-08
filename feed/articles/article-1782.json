@@ -1,0 +1,25 @@
+{
+ "id": 1782,
+ "slug": "article-1782",
+ "title": "⏳ \"Anthropic's CEO: No Unilateral Halt to AI Development — Unless a Global Deal Includes China\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Anthropic"
+ ],
+ "body": [
+  "⏳ \"Anthropic's CEO: No Unilateral Halt to AI Development — Unless a Global Deal Includes China\"",
+  "Dario Amodei, the CEO of Anthropic, said on Sunday evening that AI developers in the United States should keep working, and that he would only support a halt to development if it were \"a genuine, verifiable global pause that includes China.\"",
+  "Amodei admitted that the chances of reaching such an agreement and keeping it are very slim, but said the attempt is worth it, proposing instead a more realistic path: a global slowdown built on tighter regulation in democratic countries, stricter limits on advanced chip exports to China, and tighter security at AI labs.",
+  "He added other proposals: negotiating hotlines for AI incidents, and banning the most dangerous military uses of the technology, saying these measures together could buy \"at least another year or two\" for safety and alignment work — making models behave as intended.",
+  "His remarks came after an essay he published on November 30 revealing that his company had delayed starting training on its next model by at least six weeks, from November to January, to strengthen protection against theft of the model's files and improve its safeguards, while testing a 14-day waiting period after training each new model before using it to develop the following models.",
+  "Amodei's position comes in response to growing calls to slow AI development, including a U.S. congressional call to halt development of the most powerful models and ban chip sales to China, setting a clear condition: no unilateral American pause — a global pause, or nothing.",
+  "Simply put: Anthropic's chief rejects a unilateral pause on AI development and demands a global deal that includes China, proposing instead a global slowdown through regulation, export limits and lab security.",
+  "Do you agree with the China condition? Or should the slowdown start somewhere even without a global deal?"
+ ]
+}

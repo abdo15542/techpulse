@@ -1,0 +1,27 @@
+{
+ "id": 1775,
+ "slug": "article-1775",
+ "title": "🍫 \"Nestlé Investigates a Possible Breach After an $80 Million Ransom Demand — the Deadline Ends on December 26\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🍫 \"Nestlé Investigates a Possible Breach After an $80 Million Ransom Demand — the Deadline Ends on December 26\"",
+  "Swiss company Nestlé, the world's largest packaged-food company, is investigating signs of a cyber incident after hackers demanded an $80 million ransom in exchange for not publishing stolen data.",
+  "A hacking group calling itself Emperador said on the evening of Sunday, December 6, that it had stolen 360,000 files totaling 51 gigabytes, including about 988,000 employee records, 138,000 ID photos and 24.4 million payment records, and threatened to publish them.",
+  "The group gave the company a 20-day deadline, with a countdown ending in the files being published around December 26, and demanded payment in Bitcoin or Monero.",
+  "Nestlé told the French news agency AFP that it is currently investigating signs of the incident, and that it has brought in outside cybersecurity experts to assess its nature and scope, noting that so far there has been no impact on operations, which are running as usual.",
+  "But the numbers the group itself announced raise doubts: its leak site displays only 17 gigabytes, not the 51 gigabytes it claims, which means the real size of the theft has not yet been confirmed.",
+  "An independent observatory examined samples of the files published as proof and found 500 different Microsoft accounts, suggesting some of the data is real, without proving its full size.",
+  "Nestlé is not the first Swiss giant targeted by the same group: it had previously claimed to have stolen data from building-materials company Holcim last month, while drugmaker Roche faced a possible attack that exposed patient and employee data earlier in December.",
+  "Simply put: hackers are demanding $80 million from Nestlé in exchange for not publishing data they say includes employee records and ID photos, the company is investigating without confirming the theft, and its own leak site's numbers suggest the data size is exaggerated.",
+  "Should companies pay ransoms to save their data? Or does paying only encourage more attacks?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 1770,
+ "slug": "article-1770",
+ "title": "🔗 \"OpenAI, Nvidia, Microsoft and Notion Launch 'Interoperable Context' — Your Agent's Skills Travel With You Wherever You Go\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔗 \"OpenAI, Nvidia, Microsoft and Notion Launch 'Interoperable Context' — Your Agent's Skills Travel With You Wherever You Go\"",
+  "Four of the biggest AI companies have launched a joint initiative called \"interoperable context,\" aiming to make what a user builds around an AI agent portable to another agent.",
+  "The initiative, announced in a joint letter on December 7, covers the knowledge bases the agent relies on, the skills the user taught it, the connected add-ons and tools, the instructions and rules that shape how it works, and the documents it uses.",
+  "The idea is simple: the context you build inside an agent should belong to you, not to the platform it lives on, so you can move to the best agent for the job without rebuilding everything from scratch every time.",
+  "The initiative builds on standards developers already know, such as the Model Context Protocol, agent instruction file conventions, portable agent skills, and agent extensions.",
+  "But the letter draws a clear line around what the promise does not cover: past conversation records, memories, usage-based personalization, and the models' internal secrets may stay tied to each platform and not travel with the user.",
+  "Notion CEO Ivan Zhao said customers' context belongs to customers and should work across every model and every agent, while Microsoft vice president Charles Lamanna said customers should own and control the data that powers their agents.",
+  "Strikingly, the initiative is still at the promise stage, not the product stage: there is no new technical specification, no timeline, and no governing body yet — just a letter, a working group, a website, and an open invitation for other companies to join.",
+  "Simply put: four giant companies pledge to make an AI agent's skills, tools and instructions portable across platforms, but conversations and memories are excluded, and there is no specification or date yet.",
+  "Would you really move to another agent if you could take everything you taught your current one with you? And what would you want to carry over first?"
+ ]
+}

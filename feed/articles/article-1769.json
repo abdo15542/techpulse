@@ -1,0 +1,27 @@
+{
+ "id": 1769,
+ "slug": "article-1769",
+ "title": "🛡️ \"NSA Considers Strict Limits on AI Encryption Research — and Google, OpenAI and Anthropic Have Already Stopped\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ \"NSA Considers Strict Limits on AI Encryption Research — and Google, OpenAI and Anthropic Have Already Stopped\"",
+  "The U.S. National Security Agency is considering broad restrictions on encryption research that relies on artificial intelligence, amid growing concern that AI models could find weaknesses in the encryption algorithms that protect the digital economy.",
+  "The proposed rules would require researchers at AI companies working on sensitive encryption topics to hold government security clearances, limit the ability of commercial users to use models to hunt for encryption flaws, and give the agency a first look at any major discovery in the field.",
+  "The agency has shared its proposals with AI companies, but it is not yet clear whether they will become formal requirements, how they would be enforced, or which body would oversee them.",
+  "Meanwhile, the big companies have already stopped this kind of research: Google effectively froze its work in November, Anthropic stopped in October, and OpenAI has also paused similar research, after a request from the agency.",
+  "That came after OpenAI and Anthropic said in a joint statement on December 5 that they had found weaknesses in the mathematics behind some encryption, stressing that they do not affect post-quantum encryption standards and are not an immediate threat, while restricting access to the results and not publishing the methods or timelines.",
+  "On December 2, the agency, together with the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency, urged operators of national systems to speed up the move to post-quantum encryption, backed by eight major companies including Amazon, Apple, Microsoft, Cloudflare and Oracle.",
+  "Experts have criticized the direction, though: cybersecurity expert Christopher Soghoian said mathematics cannot be monopolized and foreign companies will keep researching freely, while the two companies warned that slowing legitimate research will not stop rivals from reaching similar discoveries.",
+  "Simply put: the NSA is considering restricting AI encryption research with security clearances and advance review, the three big companies have already stopped the work, and experts warn that mathematics cannot be monopolized.",
+  "Would these restrictions really protect national security? Or do they give rivals a chance to move ahead while American research stops?"
+ ]
+}
