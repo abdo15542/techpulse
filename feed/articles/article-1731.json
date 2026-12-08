@@ -1,0 +1,27 @@
+{
+ "id": 1731,
+ "slug": "article-1731",
+ "title": "🎵 \"YouTube Stops Paying Subscriptions for Fully AI-Generated Songs — and a New Tool Detects Cloned Singing Voices\"",
+ "date": "2026-12-08",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "YouTube"
+ ],
+ "body": [
+  "🎵 \"YouTube Stops Paying Subscriptions for Fully AI-Generated Songs — and a New Tool Detects Cloned Singing Voices\"",
+  "YouTube has announced that songs generated entirely by AI will no longer receive any share of music subscription money, a move aimed at directing subscribers' money toward the human artists who actually make music.",
+  "The decision covers YouTube Premium and YouTube Music subscriptions: when a subscriber pays their monthly fee, their share used to be distributed among the songs they listened to, including fully machine-generated songs; now that share will go only to human artists.",
+  "The new rule is precise: it targets songs made entirely by AI, while songs where AI helped only partly — such as a human voice over generated music — remain in a different category and are not fully excluded.",
+  "At the same time, YouTube has begun rolling out a new tool that detects imitation of singing voices: it automatically scans the platform for content mimicking the voice of an artist enrolled in the program, notifies them when it finds a match, and lets them choose to request removal or leave the clip as it is.",
+  "The tool extends an earlier one that detected face imitation in AI-generated videos, but now it deals with the singing voice itself — a step welcomed by major music companies and prominent artists.",
+  "The platform has also been adding labels since last October clarifying AI's role in a song — whether full, partial, or absent — and will push recommendations toward human songs and reduce the visibility of low-quality machine-generated content.",
+  "For anyone who thinks the door has closed completely: fully AI-generated songs can still earn advertising revenue in the free, ad-supported version — the exclusion applies to subscription money only.",
+  "Simply put: YouTube says subscribers' money should go to the humans who make music, and gives artists a tool to protect their voices from imitation, while the door stays open for AI experimentation.",
+  "Do you support excluding AI-generated songs from subscription revenue? Or does good music deserve its pay no matter who made it? And why?"
+ ]
+}

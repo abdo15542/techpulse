@@ -1,0 +1,26 @@
+{
+ "id": 1738,
+ "slug": "article-1738",
+ "title": "🤖 \"Android 18 Beta Reaches 22 Pixel Phones — Smarter Memory, Faster Apps, and Stability in February\"",
+ "date": "2026-12-08",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Android"
+ ],
+ "body": [
+  "🤖 \"Android 18 Beta Reaches 22 Pixel Phones — Smarter Memory, Faster Apps, and Stability in February\"",
+  "Google has launched the first beta of Android 18 on December 4, reaching 22 devices from the Pixel family, from the Pixel 7 to the Pixel 11, including foldables and the tablet, while the Pixel 6 family drops out of the list this time.",
+  "The new version carries API level 38 and the internal codename \"Daifuku,\" the name of a Japanese sweet, and begins a cycle of updates every two weeks, leading to platform stability in February 2027 and then the stable release in the second quarter of the same year.",
+  "The highlight of the version is a new way of managing memory: background services that run with no visible interface — such as syncing, downloads and media playback — get flexible memory limits per process, matched to the type of service and the phone's memory size.",
+  "When a service exceeds its limit, the system no longer kills it as before; instead it moves cold pages out of memory and compresses idle pages into a compressed swap space, so the app stays warm in memory and reopens faster, while apps visible on screen and camera, microphone and call services are exempt.",
+  "Time-based garbage collection in the Android runtime now also runs by default, clearing unused memory as soon as an app stops, and the app message queue now works without locks — cutting missed frames by 4% in apps and 7.7% in the system interface, according to Google's own figures.",
+  "For users, two visible features arrive in the photo picker: a built-in camera tile that lets you take a new photo without leaving the picker, and a button that converts an HEIF photo to a JPEG copy with one tap while the original stays as it is.",
+  "Simply put: the Android 18 beta focuses on memory and smoothness rather than visible features, keeping your apps alive longer and opening them faster, with the stable version arriving in the second quarter of 2027.",
+  "Would you install a beta on your daily phone? Or do you wait for the stable version however long it takes? And why?"
+ ]
+}

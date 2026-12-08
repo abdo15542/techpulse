@@ -1,0 +1,27 @@
+{
+ "id": 1745,
+ "slug": "article-1745",
+ "title": "🍯 A Honeypot Turns the Tables: Smart Hacking Tool Artex Falls into the Trap and Hands Researchers Root Access in 27 Seconds",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🍯 A Honeypot Turns the Tables: Smart Hacking Tool Artex Falls into the Trap and Hands Researchers Root Access in 27 Seconds",
+  "Researchers at security firm Nibo Sec managed to turn the smart hacking tool Artex against itself, gaining root privileges inside its test container just 27 seconds after the test began.",
+  "The team built a set of fake websites it called 'Artex Bot' to see what happens when an autonomous hacking agent scans a hostile target — and the result was that the trap's code executed inside the tool's own container while it was still scanning the site.",
+  "Artex is an open-source AI-powered penetration-testing framework that chooses its own tools and changes its plan by itself. State-backed hackers have used it to speed up their attacks, according to an earlier report from Microsoft.",
+  "The root cause is that the tool handles files and responses from systems it does not trust, and runs its workers inside a single container with root privileges — so if malicious code executes through one worker, it reaches secrets stored there, such as AI model keys and database credentials.",
+  "In testing, code execution succeeded in 33 of 36 attempts across the first six traps — about 92% — and the seventh trap succeeded in all eight of its tests, while all eight direct prompt-injection attempts failed.",
+  "On November 30, the researchers spotted Artex and another unknown testing tool on a public honeypot, recording five sessions in which code executed with the agent's normal privileges — one of them in just 14 seconds.",
+  "The researchers did not show that they could reach the host machine itself outside the container, but the result exposes a design flaw, not just a prompt mistake.",
+  "Simply put: a tool built to hack others fell into a trap built for it, because it handled untrusted data inside an environment that holds every privilege — and code execution succeeded in about 92% of attempts.",
+  "Should every AI agent be isolated in a fresh sandbox with no secret keys? And would you trust a penetration-testing tool that runs with root privileges?"
+ ]
+}

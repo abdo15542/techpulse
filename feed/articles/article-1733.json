@@ -1,0 +1,26 @@
+{
+ "id": 1733,
+ "slug": "article-1733",
+ "title": "🛵 \"DoorDash Breach Hits More Than 273 Million Accounts — Names, Phones and Delivery Addresses Among the Stolen Data\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛵 \"DoorDash Breach Hits More Than 273 Million Accounts — Names, Phones and Delivery Addresses Among the Stolen Data\"",
+  "A breach at food delivery service DoorDash exposed data from more than 273 million customers, after breach-notification service Have I Been Pwned obtained a copy of the stolen data from an attack that took place last November.",
+  "The stolen data includes customers' names, email addresses and phone numbers, along with the delivery addresses where they order food — sensitive information because it reveals where a person lives or works.",
+  "The company said the attackers used AI tools to access user information, exploiting a flaw it did not specify, then closed off the unauthorized access and fixed the affected systems.",
+  "The company has not yet confirmed the number of people affected, and has not commented on the figure announced by the notification service; it said it notified affected users about the incident without specifying how many.",
+  "Strikingly, this kind of attack has become more common this year, as open-source hacking tools using AI models to search for weaknesses in networks spread — often sacrificing stealth for speed, flooding the network with rapid requests such as password guessing.",
+  "This is the company's second known breach: in 2019 it revealed an incident in which attackers stole 4.9 million records related to customers, drivers and merchants, about a year after it happened.",
+  "Simply put: a single breach leaked data from 273 million DoorDash customers, including their home and work addresses, the company says the attackers used AI, and it has not yet confirmed the number.",
+  "Have breaches of this scale changed how you handle your data on delivery apps? What do you do to protect yourself? And why?"
+ ]
+}

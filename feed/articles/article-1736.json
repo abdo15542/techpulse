@@ -1,0 +1,27 @@
+{
+ "id": 1736,
+ "slug": "article-1736",
+ "title": "🧬 \"Google's CellGemma: An Open Model That Predicts How Cells Respond to Drugs — and Helped Tame Resistant Cancer Cells in the Lab\"",
+ "date": "2026-12-08",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧬 \"Google's CellGemma: An Open Model That Predicts How Cells Respond to Drugs — and Helped Tame Resistant Cancer Cells in the Lab\"",
+  "Google DeepMind has launched a new open model called CellGemma that predicts how human cells will respond to candidate treatments, helping researchers test thousands of drugs and gene targets virtually before reaching the lab bench.",
+  "The problem the model solves is that a single drug rarely does just one thing inside a cell: targeting one gene can trigger a chain of reactions across linked pathways, and the response differs by cell type, making the choice of the right drug a slow, costly guessing process.",
+  "The model was trained on more than 564 million cellular cases, and predicts cell responses to four main types of interventions: chemical drugs, immune signaling proteins, gene edits using CRISPR technology, and real treatments taken from patient tumor data.",
+  "The model is built on the Gemma 4E 4B architecture and designed to be light enough to run on a single graphics card in an ordinary workstation, not a server farm, within reach of biologists around the world.",
+  "One of the secrets of its power is that it gives every human gene its own token, about 20,000 gene tokens, instead of splitting gene names into pieces the way ordinary language models do, preserving each gene's identity and reading the cell as an ordered sentence of its active genes.",
+  "The practical result came from the lab itself: researchers used the model in more than a million virtual simulations to find drugs that raise levels of the GPNMB protein on resistant thyroid cancer cells; the candidate drugs succeeded in raising the protein, and when the cells were treated with them before exposure to CAR T immune therapy cells, the immune cells destroyed the cancer cells — while on their own they could not.",
+  "The model is now available under the open Apache 2.0 license, and can be tried, its weights downloaded and run locally, so researchers in cancer and other fields can use it to discover new treatment strategies.",
+  "Simply put: a small open model predicts how a cell will react to any drug or gene edit before the experiment, and proved itself in the lab by turning resistant cancer cells into cells that immune therapy can destroy.",
+  "Do you trust AI to choose candidate drugs before they are tested in the lab? Or does human experimentation remain the final judge? And why?"
+ ]
+}

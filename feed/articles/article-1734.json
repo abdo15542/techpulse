@@ -1,0 +1,26 @@
+{
+ "id": 1734,
+ "slug": "article-1734",
+ "title": "🛡️ \"A 10-out-of-10 Flaw in TeamViewer Allows Remote Commands With No Click at All — and the Urgent Update Is Out Now\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ \"A 10-out-of-10 Flaw in TeamViewer Allows Remote Commands With No Click at All — and the Urgent Update Is Out Now\"",
+  "TeamViewer has fixed a series of critical flaws in its remote-access software, which received the highest possible severity score, 10 out of 10, because they could let a network attacker run commands on a victim's device with no authentication and without the user clicking anything.",
+  "The flaw, registered as CVE-2026-125690, was reported through the company's bug bounty program, and the company has temporarily withheld the technical details to give users a chance to update before attackers learn how to exploit it.",
+  "The fix is available now in version 15.84.7 for desktop clients on Windows, Linux and Mac, along with updated mobile apps, and the company urges all users to update immediately without waiting.",
+  "So far there is no indication that the flaw has actually been exploited, and it was not publicly known before the security advisory was issued, according to the company.",
+  "As an extra precaution, the company activated server-side protection: devices running an outdated version will now accept only connections from partners who have connected to them before, while new connections will only work after updating — though this measure does not replace updating itself.",
+  "The company warns that the gap between a security update being released and attacks beginning on unpatched systems has become shorter than ever, and that enabling automatic updates is the fastest path to protection.",
+  "Simply put: a flaw of maximum severity in TeamViewer could give an attacker full control of your device over the network without you doing anything, the fix is out now, and updating immediately is the only reliable protection.",
+  "Have you updated TeamViewer on your devices? Do you enable automatic updates for your important software? And why?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1750,
+ "slug": "article-1750",
+ "title": "🔢 OpenAI Claims Its AI Solved a Math Puzzle Over a Century Old — and Verification Is Still Pending",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔢 OpenAI Claims Its AI Solved a Math Puzzle Over a Century Old — and Verification Is Still Pending",
+  "OpenAI says one of its internal reasoning models has disproved the generalized Poincaré conjecture in four dimensions — a problem in topology that has remained open for more than a hundred years.",
+  "The question, simply put: can there be two spaces that look like a four-dimensional sphere, yet one cannot be smoothly transformed into the other? The company says its model built infinitely many such shapes, called 'exotic spheres'.",
+  "The company published six research papers totaling 465 pages, along with formal verification code in Lean 4 — a language in which a computer checks proofs step by step — in its public mathematics repository on December 4.",
+  "It appears that one of the constructions has already been checked via Lean 4, but that does not mean the result is confirmed: a computer proof checks the soundness of the steps, while independent human verification remains the final judge of whether the idea is correct.",
+  "No independent review or scientific peer review has confirmed the result yet, and experts are examining the six papers now. If the result holds, it would be the first strong evidence that AI practices original mathematics, not just solving known problems.",
+  "And if it does not hold, it will be a lesson in how fast a big claim spreads before scrutiny catches up — and in the importance of distinguishing between 'the model says' and 'mathematics says'.",
+  "Simply put: OpenAI claims its model disproved a century-old mathematical conjecture and published 465 pages of proofs, but the result remains an unconfirmed claim until mathematicians examine it.",
+  "Does this claim change your view of AI's ability to make scientific discoveries? And would you trust a mathematical result no human has reviewed yet?"
+ ]
+}

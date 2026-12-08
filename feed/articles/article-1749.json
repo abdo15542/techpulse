@@ -1,0 +1,26 @@
+{
+ "id": 1749,
+ "slug": "article-1749",
+ "title": "🛡️ An AI Model Breaks the Toughest Government Penetration Test in 5 Hours for $50",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ An AI Model Breaks the Toughest Government Penetration Test in 5 Hours for $50",
+  "Britain's AI Security Institute announced that the model GPT-6.2 Astra broke the hardest penetration-testing simulation the institute has ever designed — in just five hours and at a computing cost of about $50.",
+  "Building the test environment took five full months of specialist work: a realistic fake corporate network was designed, with permission boundaries, protection layers, and deliberate vulnerabilities, and the evaluators expected it to hold out against the model for much longer.",
+  "The result means the barrier that used to protect medium-sized companies, hospitals, and startups has practically collapsed: what once needed weeks of work by professional hackers can now be done by a single model in one working afternoon, at a cost lower than a single hour of consulting.",
+  "The danger is not in the model alone, but in how fast it spreads: capabilities that appear today in frontier models usually reach open-weights and specialized models within a few months, narrowing the window of time available for defense.",
+  "That is why security teams have started recalculating: monthly patching of vulnerabilities is no longer enough, annual penetration testing is no longer enough, and relying on network complexity as a deterrent no longer works against a model that holds the diagrams of all networks in its memory.",
+  "The model did not stop at exploration: it chained small vulnerabilities, privilege chains, and application entry points, rewrote payloads whenever they failed, and moved between accounts without stopping or tiring — skills that used to belong only to elite teams.",
+  "Simply put: a government institute spent five months building its hardest penetration test, and an AI model broke it in five hours for $50 — a shift that turns cyber defense upside down and makes patching speed the first line of defense.",
+  "Can security teams in small and medium companies keep up with an attack at this cost? And what needs to change first in protection plans?"
+ ]
+}

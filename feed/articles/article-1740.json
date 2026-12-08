@@ -1,0 +1,26 @@
+{
+ "id": 1740,
+ "slug": "article-1740",
+ "title": "🤝 \"Four Big Companies Agree to Let AI Agents Share Skills and Add-ons\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤝 \"Four Big Companies Agree to Let AI Agents Share Skills and Add-ons\"",
+  "Four major tech companies announced on Monday, December 7, a joint plan to solve a problem anyone who uses more than one AI assistant knows: every agent lives on an isolated island, and what you build in one does not carry over to another.",
+  "The initiative is called the Shared Operational Context, and brings together OpenAI, Microsoft, Nvidia and Notion, with the four companies publishing an open letter inviting other tech companies to join them.",
+  "The idea is simple at heart: context is everything that makes an agent useful in your work — from the knowledge base and work instructions to skills, add-ons and documents — and it should travel with you when you switch agents, not force you to rebuild it from scratch every time.",
+  "The companies committed to supporting and expanding the open standards that already exist, such as the protocol for connecting models to external tools, the project instructions file, the reusable-skills format, the add-on package format, and working together on new standards where none exist yet.",
+  "But the letter also draws clear limits: conversation history, accumulated memories and personalization data may stay inside each platform — they are not part of the portability promise.",
+  "The initiative still has no fixed date, no new specification and no governing body; at this stage it is an open working group inviting others to join by email, and the real test will come when portability clashes with each company's interest in keeping its users inside its own system.",
+  "Simply put: four big companies promised that your skills, instructions and add-ons will move with you between AI agents instead of being trapped in one agent, but the promise is still on paper: no date and no new specification yet, and your conversation history and memories are outside the agreement.",
+  "Do you trust competing companies to actually cooperate on a standard that makes it easier for you to leave their platforms?"
+ ]
+}

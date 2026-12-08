@@ -1,0 +1,28 @@
+{
+ "id": 1741,
+ "slug": "article-1741",
+ "title": "🖥️ \"A Flaw in an Nvidia Graphics Card Driver Opens the Door to Breaching Korea's National AI Data Center\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖥️ \"A Flaw in an Nvidia Graphics Card Driver Opens the Door to Breaching Korea's National AI Data Center\"",
+  "South Korean company NHN Cloud confirmed that an attacker exploited a flaw in an Nvidia graphics card driver to breach the national AI data center in the city of Gwangju and install malware.",
+  "The first known breach attempt began at about 5:25 a.m. on November 29, and the company confirmed the breach on December 5 and announced it on December 6.",
+  "The flaw first gave the attacker access to a software container — an isolated environment for running applications — and malware was later found on some hypervisor systems that manage customers' virtual servers.",
+  "This escalation is dangerous, because breaching the hypervisor layer could expose the services of many customers running on the same server, not just one application.",
+  "Investigators spotted traces of external connections from some customers' virtual servers, and the company published two internet addresses linked to the attack and asked customers to check their logs for any contact with them.",
+  "As of December 7, the company had not confirmed any leak of personal data, but neither had it denied that data may have left the network, and the investigation is still determining the extent of the damage.",
+  "The company responded by blocking the attackers' addresses, isolating the systems used in the attack, applying patches and replacing credentials, and it notified the Korean Internet Security Agency and began informing affected customers.",
+  "The company did not specify the flaw's number or the driver version involved, nor did it name the malware or the party responsible for the attack.",
+  "Simply put: a flaw in a graphics card driver opened the door to breaching a national AI data center, and the investigation is still determining the extent of the damage, with no data leak confirmed so far.",
+  "Are graphics card drivers in data centers updated as fast as operating systems? And are current security checks enough to protect cloud infrastructure?"
+ ]
+}

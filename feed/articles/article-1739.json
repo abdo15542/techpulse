@@ -1,0 +1,27 @@
+{
+ "id": 1739,
+ "slug": "article-1739",
+ "title": "🔋 \"Cyberattack Halts Battery Production at 15 LG Energy Solution Plants Worldwide\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔋 \"Cyberattack Halts Battery Production at 15 LG Energy Solution Plants Worldwide\"",
+  "South Korean company LG Energy Solution discovered an external cyberattack on its systems in the early hours of the morning of December 6, and rushed to disconnect its networks from the internet to stop the attack from spreading.",
+  "That precautionary decision halted production at all fifteen of the company's plants around the world at the same time, including the Ochang 1 and 2 plants in South Korea, and plants in the United States, China, Poland, Canada and Indonesia.",
+  "The company is a key battery supplier to major carmakers such as Tesla, General Motors and Hyundai, making any halt in its production significant for electric vehicle supply chains.",
+  "By 3 p.m. Korea time on December 7, seven plants had completed safety checks and resumed production, while the other eight plants were still waiting their turn to return gradually.",
+  "South Korean press reports estimated the loss at about 65 billion won per day of the shutdown, while the company's shares fell when the news was announced.",
+  "The company has not yet confirmed the type of attack, the identity of the attackers, or whether any data was stolen, although Korean media suggested ransomware was the cause.",
+  "LG CNS, the group's IT arm, also revealed suspicious breach indicators in the cloud computer systems it manages for affiliated companies, and informed the Korean authorities and is investigating the incident with them.",
+  "Simply put: a single attack on a battery company's network forced it to halt all fifteen of its plants worldwide as a precaution, seven have returned to work while the other eight are still waiting, with no confirmation yet of the type of attack or any data theft.",
+  "Is disconnecting the entire network enough to protect companies when a breach is discovered? And are current inventories enough to shield car factories from delivery delays?"
+ ]
+}

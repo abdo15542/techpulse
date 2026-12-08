@@ -1,0 +1,27 @@
+{
+ "id": 1730,
+ "slug": "article-1730",
+ "title": "🔐 \"NSA Considers Restrictions on AI Encryption Research — and Google, OpenAI and Anthropic Pause Their Research for Now\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 \"NSA Considers Restrictions on AI Encryption Research — and Google, OpenAI and Anthropic Pause Their Research for Now\"",
+  "The U.S. National Security Agency has asked three of the biggest AI companies to temporarily pause their AI-powered encryption research while the agency considers formal restrictions on the field — and all three companies have already complied.",
+  "The research in question uses AI models to scan encryption algorithms and look for weaknesses in them — work that could one day reveal a way to break the protection systems the whole world relies on, from private messages to bank transactions.",
+  "The pause actually began before it was announced: Google effectively stopped its encryption research back in November, while Anthropic had stopped this kind of work since October.",
+  "The agency is considering three possible rules: government security clearances for people working on sensitive encryption research inside AI companies, limiting the ability of commercial systems to scan encryption algorithms for weaknesses, and giving the agency a first look at any major discovery in code-breaking.",
+  "If these rules are adopted, they could be the strictest U.S. restrictions on encryption technology since the 1990s, when the government restricted exports of strong encryption software.",
+  "The proposal has not gone unchallenged: cybersecurity experts argue that monopolizing mathematics is impossible, and that restricting research inside the U.S. will not stop researchers in other countries from reaching the same results.",
+  "The three companies, for their part, confirmed that modern encryption systems have known weaknesses, but face no immediate threat from AI at present.",
+  "Simply put: the U.S. government wants oversight of research that uses AI to test encryption, the big companies have paused their research while awaiting the new rules, and the dispute is: does restricting it protect national security, or does it delay science for no benefit?",
+  "Do you support government restrictions on AI encryption research? Or should science stay open to everyone? And why?"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": 1747,
+ "slug": "article-1747",
+ "title": "🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000",
+  "Google has fixed a flaw in its Formbox service for hosting online forms, which had allowed security researcher Simon Quick to execute Python code on a Google server without logging in.",
+  "Quick discovered the service while reviewing security settings in a YouTube blog, which pointed to a hosted form address on services.google.com. The service was also available via www.google.com.",
+  "The problem appeared when the service rejected an answer and displayed it again: instead of inserting the answer as plain text into a static page, the server interpreted it as instructions for Django, the program that builds the page.",
+  "This type of flaw is known as server-side template injection, and escaping special HTML characters did not prevent it, because the server had already treated the answer as instructions before producing the page.",
+  "From there, the researcher reached far beyond the form itself: he read application files, found production credentials embedded in the source code, and viewed settings for other forms outside the usual access checks.",
+  "He also obtained a service-account token that allows writing to the Datastore database that stores form definitions, and since the service executed parts of the stored form definition as Python code, access to the database turned into full code execution.",
+  "Quick counted 58 permissions granted to the service account, covering cloud storage, databases, and deployment tools — that is the number of permissions, not the number of systems he hacked, since he stopped before testing Google's internal systems.",
+  "He reported the flaw on August 31, Google accepted it on September 28, awarded him a $75,000 bounty, and fixed the issue on November 26. Quick published the details of the discovery on December 7.",
+  "This was a controlled test by a security researcher, not a confirmed attack by criminals, but it shows how a single error page can open a wide door.",
+  "Simply put: a simple online form was turning visitors' answers into commands the server executed, giving the researcher access to credentials and broad permissions — and Google fixed the issue and awarded him a $75,000 bounty.",
+  "Are the error pages in your services reviewed with the same care as the successful pages? And should form definitions stay as data only, never as executable code?"
+ ]
+}

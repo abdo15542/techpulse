@@ -1,0 +1,27 @@
+{
+ "id": 1746,
+ "slug": "article-1746",
+ "title": "📺 A Hisense TV Sends a Fingerprint of What You Watch Every 2.7 Seconds — and Turning Off Personalized Ads Doesn't Stop It",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "📺 A Hisense TV Sends a Fingerprint of What You Watch Every 2.7 Seconds — and Turning Off Personalized Ads Doesn't Stop It",
+  "An independent researcher published on December 6 the results of a close inspection of his Hisense smart TV, after jailbreaking it and examining what it does in the background. The result was surprising: the TV watches what you view and sends it to an advertising company every few seconds.",
+  "The TV examined is a British model running the Vidaa system. The researcher found software using automatic content recognition technology, which turns the audio of what is playing into a short digital fingerprint, then sends it to advertising company Nexen roughly every 2.7 seconds while audio is present.",
+  "The fingerprint itself cannot be played back as audio, and speech cannot be recovered from it, but it is enough to match it against a library of shows, movies, and ads, so the other side knows exactly what you are watching. It arrives with a persistent TV identifier, the app name, the input number, and the time.",
+  "More alarming is that the tracking is not limited to the TV's own apps: because it relies on the sound coming out of the speakers, it also covers any device you connect to the TV, such as a game console, laptop, or streaming device — so what you watch there is recorded too.",
+  "The second surprise is that turning off the 'personalized ads' option stopped nothing: the option was off throughout the test period, and the TV kept sending, because tracking and the ads setting are two completely separate switches.",
+  "What actually stopped the sending was revoking a different consent buried deep in the settings, called 'Enhanced Viewing Service'. Sending stopped within one second — but the software itself kept running in the background, which means any update or reactivation could bring it back.",
+  "The disclosure comes a year after the Texas attorney general sued five TV companies, including Hisense, over collecting viewing data and obtained a temporary court order against the company, while Nexen's advertising deal runs until at least 2029, and the company has invested about $60 million in the Vidaa system.",
+  "Simply put: the Hisense TV examined was turning the audio of everything you watch — even from devices connected to it — into a fingerprint sent to an advertising company every 2.7 seconds, and turning off personalized ads does not stop it; only a separate consent hidden in the settings does.",
+  "Have you ever checked the privacy settings on your smart TV, or do you trust the default settings?"
+ ]
+}

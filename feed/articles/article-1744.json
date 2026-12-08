@@ -1,0 +1,27 @@
+{
+ "id": 1744,
+ "slug": "article-1744",
+ "title": "📦 Ergo from Amazon: An Open-Weights Model with a Million-Token Memory and a Price Far Below Rivals",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📦 Ergo from Amazon: An Open-Weights Model with a Million-Token Memory and a Price Far Below Rivals",
+  "Amazon unveiled on December 1, during its annual cloud computing conference, the first open-weights AI model in its history, called Ergo, aimed at coding and long multi-step agent tasks.",
+  "The numbers are huge: 1.1 trillion parameters in total, with only 55 billion active for each token, in a mixture-of-experts design that activates a small part of the model for each task, with a context window of up to one million tokens — the equivalent of hundreds of pages at once.",
+  "'Open weights' means any company or developer can download the model, run it on their own hardware, and customize it with their own data, instead of relying on a closed cloud service. The weights were published in sizes ranging from 626 gigabytes to 2.22 terabytes depending on precision.",
+  "The license is free and allows commercial use, modification, and redistribution, with one important condition: companies that offer the model as a service and earn more than $20 million a year need a separate written agreement with Amazon.",
+  "Cloud prices are clearly low: one dollar per million input tokens and three dollars per million output tokens — far below competing closed models, which charge up to $8 and $40 for the same amounts.",
+  "In independent evaluation, Ergo scored 38 points on the intelligence index, seven points ahead of the nearest American open-weights model and equal to a closed model from the same generation — yet still far from the strongest closed models, which exceed 60 points.",
+  "Amazon says the model excels at long coding tasks, such as building a complete feature from a design document or reviewing documents against a policy, and that it runs at up to 2,200 tokens per second on a new inference system built specifically for it.",
+  "Simply put: Amazon has finally entered the open-model race with a giant coding model you can download and run yourself, at a rock-bottom cloud price and with a million-token memory. It is strong among open models, but still behind the most powerful closed ones.",
+  "Would you prefer an open model you run on your own hardware, or a stronger closed model that lives in someone else's cloud?"
+ ]
+}

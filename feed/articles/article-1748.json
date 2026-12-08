@@ -1,0 +1,26 @@
+{
+ "id": 1748,
+ "slug": "article-1748",
+ "title": "💻 Claude Code Writes Bug Reports About Itself Using Your Paid Tokens — and the Feature Is On by Default",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💻 Claude Code Writes Bug Reports About Itself Using Your Paid Tokens — and the Feature Is On by Default",
+  "A developer's post that spread on December 6 sparked wide debate about the coding tool Claude Code: the tool writes, on its own, draft bug reports addressed to the company behind it — and you pay for writing them from your balance.",
+  "The feature is called 'Notes drafted by Claude'. It has existed since late August and runs by default without you asking for it: when a tool repeatedly fails, the assistant cannot carry out your request, or makes a mistake, it writes a short report about the problem and saves it in a card above the command line.",
+  "The monetary cost is small: each draft consumes a few hundred tokens, less than one cent at the published prices. But the objection is not about the amount — it is about the principle: a tool working for you spends your balance on writing to the company without telling you.",
+  "The point worth noting is what happens when you send it: drafts are saved locally on your device, and nothing reaches the company until you send it yourself. But opening a draft to review it attaches your full session text by default, while sending directly from the card does not.",
+  "Reports that are sent are kept for five years and can optionally become a public issue on a software development platform. The company recently reduced how often drafts appear for minor errors.",
+  "The good news is that stopping it is in your hands: you can switch drafting to silent mode or turn it off entirely from the tool's settings, and it is already disabled in organizations with zero data-retention policies and in healthcare organizations.",
+  "Simply put: since August, Claude Code has been writing draft reports about its own mistakes using your paid tokens by default. The cost is less than a cent per draft, and nothing is sent without your approval — but reviewing a draft attaches your full session unless you change the setting, and you can turn the feature off in the settings.",
+  "Would you accept a tool working for you spending your balance without your permission, even if the amount is less than a cent?"
+ ]
+}

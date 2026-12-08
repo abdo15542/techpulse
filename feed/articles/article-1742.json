@@ -1,0 +1,27 @@
+{
+ "id": 1742,
+ "slug": "article-1742",
+ "title": "🎙️ \"Google's Gemini 4 Live: A Voice That Replies Within 0.39 Seconds and Live Translation in Over 70 Languages\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gemini"
+ ],
+ "body": [
+  "🎙️ \"Google's Gemini 4 Live: A Voice That Replies Within 0.39 Seconds and Live Translation in Over 70 Languages\"",
+  "Google launched on December 2 two new voice models: Gemini 4 Live for voice conversations, and Gemini 4 Live Translate for live translation between speakers, succeeding the Gemini 3.8 Live and 3.5 Live Translate generations.",
+  "The headline number in the launch is speed: the model starts speaking within just 0.39 seconds, more than three times faster than the previous generation, which took over a second — making the conversation feel closer to a human call than to waiting on a machine.",
+  "Live translation covers more than 70 languages, and translation begins in under two seconds instead of over three, with automatic echo cancellation so the system does not translate its own voice during open conversations.",
+  "The improvement is not only about speed: the model offers adjustable thinking levels, acknowledging your request immediately and continuing to speak while running complex tools in the background, and it scored 79.6% in the Tau Voice 2 test for voice agents, against 65.1% for the previous generation.",
+  "The model also adds proactive video, watching the camera or screen and speaking on its own when the scene changes, and offers more than 2,000 voices to choose from.",
+  "To prevent voice forgery, Google included an imperceptible watermark in every audio stream, and restricted custom voice cloning to advanced projects with verification of spoken consent.",
+  "The model is available in the Gemini app, in live search, Google Meet and the Translate app, and also powers the new smart glasses arriving in stores on December 10.",
+  "Simply put: Google's voice assistant now replies in under half a second and translates live in more than 70 languages, able to see what is around you and speak when the scene changes, all with a hidden watermark that protects against voice forgery.",
+  "Would you try talking to an AI assistant that sometimes replies to you faster than humans do?"
+ ]
+}

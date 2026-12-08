@@ -1,0 +1,26 @@
+{
+ "id": 1735,
+ "slug": "article-1735",
+ "title": "🧪 \"Meta's Mini Frontier Lab Test: The Strongest Coding Agent Succeeds in Only 3.4% of AI Training Tasks\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧪 \"Meta's Mini Frontier Lab Test: The Strongest Coding Agent Succeeds in Only 3.4% of AI Training Tasks\"",
+  "Meta FAIR, in collaboration with four universities, has launched a new benchmark called Mini Frontier Lab that tests AI agents' ability to do the work of AI labs themselves, from initial model training to deployment — and the result: even the strongest agents are still very far from the level of human researchers.",
+  "The benchmark includes 29 tasks covering pretraining, midtraining, fine-tuning, reinforcement learning, building agents, alignment and deployment, each taking 3 to 14 hours on 8 H100 or H200 graphics cards, making the full evaluation accessible only to compute-rich labs.",
+  "The best result came from the Opus 5.2 agent inside Claude Code, which exceeded the baseline in only 2 of 58 attempts — a success rate of 3.4% — while the GPT-6.2 Astra agent inside Codex closed 43.7% of the gap to the goal on average, but exceeded the goal in only 1 of 58 attempts.",
+  "The difference between the two measures matters: full success is rare, but agents make real partial progress on many tasks, closing 85% of the gap in alignment and deployment tasks, against only 41% in agent-building tasks.",
+  "The evaluation covered 8 different agent setups, each running the 29 tasks twice — 464 attempts in total — and the benchmark was published under an open license so any lab can use it to measure agent progress over time.",
+  "In a separate, harder test, 7 agents were given 54 hours and 8 H200 cards to build a chat model from scratch, through pretraining, fine-tuning and reinforcement learning; 5 of them produced working models ranging from 970 million to 2.14 billion parameters, but they solved none of 2,055 final work attempts.",
+  "Simply put: Meta's new benchmark shows that AI agents are still unable to do the work of AI labs, with the best succeeding in only 3.4% of tasks, though they make partial progress worth following.",
+  "Do you think agents will one day reach the level of a human researcher in training models? Or will these tasks stay human? And why?"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": 1743,
+ "slug": "article-1743",
+ "title": "📧 Fake Adobe Update Emails Give Hackers Full Control Over Employees' Computers",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phishing"
+ ],
+ "body": [
+  "📧 Fake Adobe Update Emails Give Hackers Full Control Over Employees' Computers",
+  "Hackers are using fake emails and bogus update pages in Adobe's name to trick employees into installing software that gives them full remote control of victims' computers.",
+  "The trick starts with an innocent-looking message: an invitation to open a shared document, join a meeting, or review a tax notice — then the link leads to a page claiming an update is needed to continue.",
+  "But the downloaded file is no update at all. It is a legitimate remote-support tool that attackers exploit to see the screen, control the keyboard and mouse, and install additional malware.",
+  "The danger here is not a flaw in Adobe's own software, but the fact that the whole attack relies on the victim installing the tool themselves, believing it is necessary.",
+  "Cybersecurity firm Cofense documented that reports of these campaigns between January and October 2026 exceeded five times the reports for all of 2025.",
+  "Adobe was the most impersonated brand, appearing in 31% of fake-update campaigns and 57% of campaigns impersonating a known brand, while Zoom and Microsoft each accounted for 10%.",
+  "ScreenConnect from ConnectWise was the most abused tool, appearing in 60% of campaigns and as the only payload in 51% of them, while 99% of campaigns delivered legitimate remote-access tools instead of the promised update.",
+  "To make the pages more convincing, 55% of campaigns asked visitors to complete a CAPTCHA, and 66% used pages that fingerprint the visitor's device or block security researchers.",
+  "Simply put: fake update emails in Adobe's name trick employees into installing a remote-access tool with their own hands, and the golden rule is: never click an update link that arrives by email — update your software from the official channel or through your IT team.",
+  "Does your company train its employees to spot these emails? And does your company's policy allow installing any remote-access tool without prior approval?"
+ ]
+}
