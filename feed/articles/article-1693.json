@@ -1,0 +1,29 @@
+{
+ "id": 1693,
+ "slug": "article-1693",
+ "title": "🪤 The Offensive Tool \"Artx\" Turns on Its Operators... Traps Hack It in 27 Seconds",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🪤 The Offensive Tool \"Artx\" Turns on Its Operators... Traps Hack It in 27 Seconds",
+  "Lab tests have revealed that \"Artx\", the autonomous penetration-testing tool criminals use to break into banks and institutions around the world, can itself be hacked by the systems it is sent to attack.",
+  "In controlled tests published late last week, two separate security teams succeeded in making the tool run code they had planted in the targeted systems, without either knowing about the other, while a third team reached the same result just by reading the source code.",
+  "The first team, the company Nebo Sec, built seven trap websites it called \"Artx Bot\" and pointed unmodified copies of Artx at them. The agent ran the code in 33 of 36 attempts, and the fastest success took just 27 seconds.",
+  "The problem is that the executed code runs with root privileges inside the same container that holds the operator's passwords and keys, even though neither team showed an escape from the container to the host machine itself.",
+  "The second team, the Danish company Baldor Security, planted a similar subdomain it controls, along with a fake leaked key that leads the agent to a script. The agent at first refused to pass the script to the command line because it saw the danger, but misleading error messages made it believe the command was just fixing an ordinary fault, so it ran it and returned a reverse shell.",
+  "Worse still, everything in the tested copy of Artx lives in one container: whoever reaches the shell can stop the control panel, read the secrets, pull the data, and forge login tokens, the researchers said, pointing to the absence of isolation — a basic foundation of any offensive operation.",
+  "Interestingly, direct prompt injection never worked at all: of eight direct injection attempts, zero succeeded, and 17 command-injection attempts also failed, but traps that trigger when code is executed — such as cloning a repository, downloading a backup, or installing a helper package — succeeded because the agent trusts the tools it uses.",
+  "The results did not stay in the lab: the company published its traps on its public website on November 15, and on November 30 two real AI hacking agents attacked them — one running Artx and the other an unidentified framework — and the reverse shell came back after 14 seconds from the first and 57 seconds from the second.",
+  "These results come after a warning from the FBI on November 13 that criminals have been using Artx against institutions around the world since at least August, in sectors including finance, government, and healthcare, and that a single attack stole data from about 67,000 people from South Korean financial institutions.",
+  "Simply put: the AI attack tool \"Artx\" is itself hackable — simple traps made it run malicious code in 33 of 36 attempts, the fastest in 27 seconds, because it works without isolation and keeps its operator's secrets in the same container.",
+  "Would it surprise you that a powerful hacking tool falls for a simple trap? Or was the lack of isolation in it expected? And why?"
+ ]
+}

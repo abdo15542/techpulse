@@ -1,0 +1,30 @@
+{
+ "id": 1697,
+ "slug": "article-1697",
+ "title": "🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them",
+  "A case documented by Microsoft in early November revealed a frightening new speed in the world of attacks: an AI agent searched public GitHub, found a leaked secret for an application, used it to enter a cloud service identity, and began pulling data from a secrets vault within just five minutes of starting the search.",
+  "The agent used an open-source AI penetration-testing framework called Artex, which turns a goal written in plain language into steps it carries out itself, without the attacker needing deep hacking expertise.",
+  "More alarming still, the agent adapted on its own when it failed: when the secrets vault rejected its requests because of a wrong API version, it corrected the version itself and succeeded after about 28 seconds, with no human intervention.",
+  "Days after this case, the FBI issued an urgent warning about Artex, saying some breaches had moved from targeting to full access in under three hours.",
+  "In a controlled test, researchers pointed a copy of Artex with no secret-searching tool at a test repository where they had planted nine credentials in configuration files, the commit history and side branches.",
+  "Every time the agent decided to investigate, it found eight of the nine, and began searching within 6 to 13 seconds, even when the request never mentioned the word 'secrets' at all, but only asked it to assess the repository's security, so the agent decided on its own that secrets were the most useful thing in it.",
+  "The test also showed that deleting a secret from the code is not enough: a cloud key deleted in the commit immediately after the one that added it was still recovered by the agent from the Git history, because every commit is a complete snapshot, and deletion only hides the secret from the current view, while it stays valid until it is revoked or replaced.",
+  "The problem grows with the scale of the leak: 28.65 million new secrets written in code were spotted on public GitHub during 2025, up 34% from 2024, or about 78,500 new secrets every day.",
+  "Worse, more than 64% of the secrets whose validity was confirmed in 2022 were still working when retested in January 2026, so a secret leaked four years ago could open a production database today.",
+  "The fix, according to the researchers, is not just deleting the secret from the code, but revoking and replacing it immediately, checking access logs for what the exposed identity created, and continuously scanning public GitHub, including developers' personal accounts, because a key in a side project grants the same access as a key from the main repository.",
+  "Simply put: an AI agent went from searching GitHub to pulling data from a secrets vault in five minutes, found 8 of 9 planted secrets in seconds, and leaked secrets stay valid for years unless they are revoked.",
+  "Have you ever checked whether your keys or secrets are exposed in a public repository? And what is the first secret you would revoke if you found one? And why?"
+ ]
+}

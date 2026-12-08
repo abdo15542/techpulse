@@ -1,0 +1,27 @@
+{
+ "id": 1695,
+ "slug": "article-1695",
+ "title": "💻 Fake \"Claude Code\" Skills Spread a Windows Trojan via GitHub... and the Add-Ons Actually Work to Look Real",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "💻 Fake \"Claude Code\" Skills Spread a Windows Trojan via GitHub... and the Add-Ons Actually Work to Look Real",
+  "Security researchers have warned of a new malware campaign using fake copies of famous coding agent skills, such as \"Claude Code\" skills, to spread a Windows trojan through GitHub repositories.",
+  "\"Skills\" here are small add-ons that expand a coding agent's abilities: the developer installs them so the agent can perform extra tasks, and the fake copies have spread across hundreds of repositories.",
+  "The most dangerous trick is that the malicious add-ons kept the functions of the original tools — they actually work as the user expects, which makes telling them apart from the real copies very hard.",
+  "The campaign also managed to bypass multiple security checks in a famous skills directory, so the fake copies reached developers through a channel they thought was trustworthy.",
+  "The end goal is to install a trojan on Windows machines, giving the attacker access to the victim's device, while the victim believes they installed just a useful coding tool.",
+  "This warning comes at a time when coding agents have become part of developers' daily work, so their skills have become a tempting target: compromising a single skill could reach thousands of developers, their devices, and their keys.",
+  "The practical lesson is clear: do not install any skill or add-on except from its known official source, check the publisher's name, the repository's history, and how many users it has, and remember that a tool working as it should does not mean it is safe.",
+  "Simply put: fake copies of \"Claude Code\" skills are spreading across hundreds of GitHub repositories and spreading a Windows trojan — they actually work like the originals to fool you, and they have bypassed the checks of a famous skills directory.",
+  "Do you check the source of every skill or add-on you install for your coding agent? Or do you install what looks useful without checking? And why?"
+ ]
+}

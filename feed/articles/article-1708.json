@@ -1,0 +1,28 @@
+{
+ "id": 1708,
+ "slug": "article-1708",
+ "title": "🛡️ A Critical Flaw in the 'cross-spawn' Library Threatens Millions of JavaScript Projects on Windows... and the Update Is the Fix",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ A Critical Flaw in the 'cross-spawn' Library Threatens Millions of JavaScript Projects on Windows... and the Update Is the Fix",
+  "A critical flaw has been revealed in the popular cross-spawn library in the JavaScript world, carrying the code CVE-2026-137199 and a critical rating of 9.2 out of 10.",
+  "The library is a small tool that helps programs run system commands, and it enters millions of projects because it comes implicitly with popular tools, even without the developer knowing it is there.",
+  "The problem lies in Windows only: when a batch file passes its arguments to another program, the command is parsed twice, so an attacker can craft a malicious argument that executes an arbitrary command on the victim's device.",
+  "Versions from 6.0.0 to 6.0.6 and from 7.0.0 to 7.0.6 are affected, while the fix is in versions 6.0.7 and 7.1.0, and Linux and Mac are not affected.",
+  "The scale of spread is huge: 343,285,877 downloads of the library were recorded in a single week from 23 to 29 November, many of them hidden copies deep inside projects' dependency trees.",
+  "The researchers proved the danger with a simple example: a carefully crafted argument runs the Calculator program, while a real attack could read the developer's files and login data, or reach repository and publishing secrets on build servers.",
+  "The flaw was reported by researcher Duong Bui Tai, while the first to point it out publicly was the user 'Mohammed Akram' in February 2025.",
+  "No actual exploitation of the flaw has been observed so far, and it is not listed in the known exploited vulnerabilities list, but updating remains the right step immediately.",
+  "Simply put: a critical flaw in a widely used JavaScript library could allow commands to be executed on Windows, and the fix is a single update to 6.0.7 or 7.1.0.",
+  "Do you update your projects' dependencies as soon as a security fix comes out? Or do you discover hidden libraries too late? And why?"
+ ]
+}

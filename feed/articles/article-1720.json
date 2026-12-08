@@ -1,0 +1,26 @@
+{
+ "id": 1720,
+ "slug": "article-1720",
+ "title": "🇨🇿 Czechia Halts Its Digital Government Services After a Cyberattack.. No Evidence of a Data Leak",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r369-w369-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🇨🇿 Czechia Halts Its Digital Government Services After a Cyberattack.. No Evidence of a Data Leak",
+  "Czech authorities halted three major digital government services after detecting an attempted cyberattack on the Citizen Portal on the morning of Saturday 29 November, as a precaution to protect citizens' data while the incident is examined.",
+  "The three services are the Citizen Portal, which gives access to official records, government email and document renewal requests, the Public Administration Portal, and the eDoklady app, which lets people prove their identity digitally from their phone instead of a plastic card.",
+  "The Czech Information and Digitization Agency said in an official notice that the initial examination found no evidence of a data leak, and that it did not reveal the attack method or the identity of the suspected party, while media reports said the portal page carried a signature reading \"Gothic Panda\", without the authorities confirming any attribution for the attack.",
+  "The agency added in a later update that it had identified how the attack was carried out and assessed the security risks linked to it, and that the services were technically ready to return, but officials preferred to apply additional security measures before restarting them, without setting a date for their return.",
+  "The halt comes amid a similar wave in Europe, as Poland previously stopped its ePUAP public services platform after detecting a cyberattack, showing that governments now prefer to stop a service themselves rather than risk a data leak.",
+  "Police advised citizens to carry paper identity documents until the digital services return, in a scene that recalls how digital identity, however convenient, remains hostage to the safety of the systems behind it.",
+  "Simply put: a single attempted attack halted Czechia's entire digital identity as a precaution, the data is safe so far, but the return awaits extra security.",
+  "Do you trust digital identity on your phone, or do you always keep the paper card as a backup? And why?"
+ ]
+}

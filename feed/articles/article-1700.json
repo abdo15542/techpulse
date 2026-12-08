@@ -1,0 +1,28 @@
+{
+ "id": 1700,
+ "slug": "article-1700",
+ "title": "🖥️ Nvidia Unveils the 'Vera RTX Pro' Server... Up to 200 Times Faster for AI Agents",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🖥️ Nvidia Unveils the 'Vera RTX Pro' Server... Up to 200 Times Faster for AI Agents",
+  "Nvidia has unveiled a new server called Vera RTX Pro, designed specifically to run AI agents, during its conference in Washington.",
+  "Agents are smart programs that do more than answer questions: they carry out tasks themselves, reading files, running tools, writing code and coordinating between other programs, which is why they run up to a hundred times more queries than traditional workflows, putting pressure on ordinary servers.",
+  "The new server claims to be up to 200 times faster than servers relying on ordinary processors only, when running CUDA-X library tools that agents depend on for simulation, design, analysis and scientific computing.",
+  "The server carries Vera processors, RTX Pro 6000 Blackwell Server Edition graphics cards, ConnectX-9 network cards and BlueField-4 data processing units, and comes in 2U and 4U sizes with two or eight cards, air-cooled.",
+  "It will be sold by Cisco, Dell, HPE and Lenovo starting in the first half of 2027.",
+  "Alongside the hardware, the company announced verified 'agent skills' that teach agents to use specialized CUDA-X tools, raising their accuracy in those tasks by 60%, available in the stores of Claude, Cursor, Databricks, ChatGPT and others.",
+  "The Grok 3 LPX platform has also entered full production, running agent safety models up to 20 times faster, with 256 language processing units and 128 gigabytes of on-chip static memory.",
+  "The company also expanded the open-source Open Shell project, a secure runtime that lets companies control what an agent can reach and do, after the project came under the sponsorship of the CNCF, and is adopted by companies including Anthropic, CrowdStrike, Palantir, ServiceNow, Databricks, IBM and Perplexity.",
+  "Simply put: Nvidia is building a new server that makes AI agents 200 times faster, teaching them to use its tools with 60% higher accuracy, and opening their monitoring tools to everyone, because an agent that works alone needs stronger hardware and clearer oversight.",
+  "Would you trust an AI agent running on a server this powerful, carrying out a hundred times what you do? Or is the speed itself the danger? And why?"
+ ]
+}

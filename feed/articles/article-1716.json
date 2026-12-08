@@ -1,0 +1,26 @@
+{
+ "id": 1716,
+ "slug": "article-1716",
+ "title": "🛡️ TZ RAT Malware Secretly Streams Your Phone Screen.. and Disguises Itself as Chrome",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ TZ RAT Malware Secretly Streams Your Phone Screen.. and Disguises Itself as Chrome",
+  "Security researchers have uncovered a new family of Android malware called TZ RAT, which can stream the victim's phone screen live to its attackers without permission and without any recording icon appearing.",
+  "The malware disguises itself as the Chrome browser app, and has so far been spotted on devices in Romania and the UAE, aiming to steal financial information, as it records what the user types, records the screen and steals data, and can even take photos with the camera, record with the microphone and track location.",
+  "Its danger lies in how it works: it exploits ADB, the developer tool that allows controlling the phone from a computer, and uses accessibility services to activate wireless pairing automatically behind a fake update, without the user noticing.",
+  "After pairing, it uses the legitimate scrcpy tool to stream the screen as live video to the attackers' server, so they see everything the victim does on their phone moment by moment, and the malware can also execute more than a hundred remote commands, including capturing the phone's unlock code or pattern, and reading text from any app.",
+  "The malware can navigate phone menus in thirty-eight languages, and handles twelve different versions of Android interfaces, which means no country or major brand is outside its reach, and its original method of spreading is still unknown.",
+  "The good news is that the malware was never on Google Play, and Google Play Protect, enabled by default, automatically protects against known copies of it, while researchers believe a Chinese-speaking group is behind it.",
+  "Simply put: a new malware disguises itself as Chrome and secretly streams your phone screen to attackers, so install apps only from the official store, and make sure Google Play protection is on.",
+  "Do you review app permissions on your phone regularly? Or do you trust any app that asks for them? And why?"
+ ]
+}

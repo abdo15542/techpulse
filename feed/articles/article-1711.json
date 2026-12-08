@@ -1,0 +1,27 @@
+{
+ "id": 1711,
+ "slug": "article-1711",
+ "title": "🤖 OpenAI's 'Codex' Gets a Browser and a Cloud Desktop... It Builds the App and Tests It Itself",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 OpenAI's 'Codex' Gets a Browser and a Cloud Desktop... It Builds the App and Tests It Itself",
+  "OpenAI has announced that its coding assistant Codex can now use a browser and a desktop inside Codex Cloud, to build features and test them itself instead of just writing code.",
+  "The idea is that the developer used to ask Codex to write the code and then test it himself, but now the agent can open the app in a real browser, click inside it, and reproduce errors itself.",
+  "The user can try the app Codex built through a special preview link, or connect to the virtual machine it runs on via SSH.",
+  "A task can start in a virtual environment without a repository, or in an environment linked to a repository on GitHub or GitLab, and the feature is available to subscribers of the Plus, Pro and Business plans.",
+  "The announcement came on 30 November, along with other updates: access to the virtual machine via SSH, short-lived credentials, database connection via Tailscale, support for GitHub Enterprise Cloud and GitLab, creating and editing environments from iOS, and HIPAA compliance eligibility.",
+  "The team's figures show cloud usage is growing fast: average tokens per task in the cloud are now 3.7 times their local counterpart, after being 0.8 times in launch week, while the first-connection time fell from 2.54 seconds to 1.52 seconds.",
+  "But the documentation notes that browser and computer use is not available in every cloud task, and no details were mentioned about prices or usage limits.",
+  "Simply put: Codex no longer just writes code, but opens the browser and tests what it built itself in the cloud, and the developer watches the result through a special link.",
+  "Would you trust a coding agent that tests its own app? Or is human testing still necessary? And why?"
+ ]
+}

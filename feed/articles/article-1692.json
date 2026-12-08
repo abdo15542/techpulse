@@ -1,0 +1,27 @@
+{
+ "id": 1692,
+ "slug": "article-1692",
+ "title": "🧠 \"DeepSeek R1\" Arrives Officially... An Open-Source Reasoning Model Challenging OpenAI's \"o1\"",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 \"DeepSeek R1\" Arrives Officially... An Open-Source Reasoning Model Challenging OpenAI's \"o1\"",
+  "Chinese company DeepSeek has released the full version of its new model \"DeepSeek R1\", an AI model specialized in reasoning, two months after releasing a preview version of it.",
+  "Reasoning models are a different kind of AI model: they do not answer immediately, but \"think\" step by step before answering, which makes them better at complex problems like mathematics, programming, and logic.",
+  "The company says its new model can outperform OpenAI's \"o1\" model, the model famous for the same ability to think before answering.",
+  "The model is open source, meaning its code is available for download from public platforms, and any developer can use it, modify it, or run it on their own devices, instead of relying on a paid cloud service.",
+  "It can also be used as a ready-made API, so developers can integrate it into their apps without building any infrastructure of their own.",
+  "The release comes at a time when competition between Chinese and American companies over reasoning models is intensifying, after the ability to \"think\" before answering became the new measure of a model's strength.",
+  "The important difference here is that DeepSeek offers this capability for free and open source, while competitors usually offer it inside closed paid services, which could shift the balance of the market if the model's strength is truly proven.",
+  "Simply put: DeepSeek has released a complete, open-source reasoning model that thinks before it answers, says it outperforms \"o1\", and any developer can download it or use it through an API.",
+  "Would you trust an open-source model that outperforms the big companies' models? Or do paid, closed models remain safer for your work? And why?"
+ ]
+}

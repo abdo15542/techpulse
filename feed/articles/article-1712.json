@@ -1,0 +1,26 @@
+{
+ "id": 1712,
+ "slug": "article-1712",
+ "title": "🤖 Alibaba's 'Qwen' Overtakes Meta's 'Llama'... 3 Billion Downloads in Six Months",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 Alibaba's 'Qwen' Overtakes Meta's 'Llama'... 3 Billion Downloads in Six Months",
+  "Alibaba's Qwen family of models has overtaken Meta's Llama, becoming the most downloaded family of open models in the world.",
+  "Qwen recorded more than 3 billion downloads worldwide in six months up to about August 2026, according to a report on the state of open models, while Llama recorded about 227 million downloads in the same period, and Google's models about 418 million.",
+  "By late November, Qwen accounted for more than 54% of the attributed downloads on the Hugging Face platform, which means more than half of the open models developers download belong to this family.",
+  "Alibaba has open-sourced more than 460 Qwen models for chat, coding, mathematics and vision, and developers built on them more than 300,000 derivative models, including 151,448 models hosted on Hugging Face, or 2.6 times Meta's total derivatives and 4.7 times Llama's derivatives alone.",
+  "In the GGUF format for running models locally on personal devices, Qwen recorded 39.6 million monthly downloads, compared with 7.5 million for Llama and 20.8 million for Google's Gemma models.",
+  "But the figures need careful reading: downloads measure activity, not the number of users or quality, and the family's strongest model, Qwen4-Max, is still closed, despite its huge size of 2.4 trillion parameters and a context of nearly a million tokens.",
+  "Simply put: Chinese Qwen has become the most downloaded open model in the world by a wide margin over Llama, but downloads alone do not mean it is the best.",
+  "Does it matter to you that a model is open source? Or is performance alone what decides your choice? And why?"
+ ]
+}

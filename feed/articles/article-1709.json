@@ -1,0 +1,28 @@
+{
+ "id": 1709,
+ "slug": "article-1709",
+ "title": "💻 A Critical Flaw in the Vite Dev Server Allows Remote Code Execution... and the Fix Is in Five Versions",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "💻 A Critical Flaw in the Vite Dev Server Allows Remote Code Execution... and the Fix Is in Five Versions",
+  "The official vulnerability database has published a new record for a critical flaw in the popular development tool Vite, carrying the code CVE-2026-140097 and a score of 9.1 out of 10.",
+  "The flaw affects the development server only, when it is exposed to the network, that is, when the developer runs the server with an option that makes it available to other devices, as happens in Docker or cloud tunnels.",
+  "The fault is in two internal virtual modules the server uses while displaying code modules, as the server embeds identifiers coming from the request without cleaning them in trusted JavaScript code it generates itself.",
+  "This way, a remote attacker, without any login data, can inject an import that adds an external file to the list of allowed files, then reach code execution on the developer's device and read their local files.",
+  "The flaw covers all Vite versions from 4.0.0 to 6.4.5, from 7.0.0 to 7.3.7, from 8.0.0 to 8.1.6, from 8.2.0 to 8.2.4, and from 8.3.0 to 8.3.6, in addition to the Vite Plus tool up to 1.5.0.",
+  "The fix is in versions 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7, and in Vite Plus 1.5.1, and the company published the security advisory on 10 November, while the official flaw record was published on 30 November.",
+  "The scale of spread shows how serious this is: 268,461,666 downloads of the Vite package were recorded in a single week from 23 to 29 November.",
+  "No actual exploitation has been observed so far, and the final files the build command produces and the developer publishes are not affected, so the danger is limited to the dev server exposed to the network.",
+  "Simply put: a critical flaw in the Vite dev server allows remote code execution when the server is exposed to the network, and the fix is updating to the patched version for your branch and closing unintended access.",
+  "Do you expose your dev server to the network without noticing? Or do you update your tools as soon as a fix comes out? And why?"
+ ]
+}

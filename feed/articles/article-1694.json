@@ -1,0 +1,28 @@
+{
+ "id": 1694,
+ "slug": "article-1694",
+ "title": "🏥 One Phone Call Opened the Doors of \"Boston Scientific\"... Data of 177,000 People Stolen Without Any Malware",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🏥 One Phone Call Opened the Doors of \"Boston Scientific\"... Data of 177,000 People Stolen Without Any Malware",
+  "Boston Scientific, the American manufacturer of medical devices, has revealed that attackers stole personal and medical data of about 177,789 people, after entering its cloud business applications with a single phone call.",
+  "The attack, known as \"vishing\" or voice phishing, is simple in concept: the attacker calls an employee pretending to be a customer or a member of the IT department, and tricks them into handing over their login credentials.",
+  "With these login credentials, the attackers entered some of the company's cloud business applications and downloaded the data between May 7 and 12, 2026, before the company discovered the unauthorized access on May 12.",
+  "Among the stolen data: names, addresses, Social Security numbers, government ID numbers, and dates of birth, along with medical information and health insurance information, with the scope of stolen data varying from one person to another.",
+  "The company notified regulators in Texas and California in November, and the number of those affected in Texas alone was 12,269 people, while notification letters began reaching those affected in late November, about six months after the incident was discovered.",
+  "The company confirmed that the attack did not touch patient care systems or the medical devices themselves, or its remote monitoring system, and that its operations, manufacturing, and orders did not stop.",
+  "It also stressed that this incident is completely separate from another cyberattack it suffered in August of the same year, which disrupted its operations around the world but did not touch customer or patient data.",
+  "The company added that it has strengthened monitoring and detection, tightened access controls, and intensified cybersecurity training for its employees, and said it knows of no fraud or misuse of the stolen data so far.",
+  "Simply put: a phone call in which the attacker pretended to be a tech support employee was enough to steal the data of 177,000 people from a major medical device company, without any technical flaw or malware.",
+  "Would you trust that you could spot a vishing call if it came pretending to be your company's support department? And what would make you suspicious of it? And why?"
+ ]
+}

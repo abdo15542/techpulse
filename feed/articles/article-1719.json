@@ -1,0 +1,27 @@
+{
+ "id": 1719,
+ "slug": "article-1719",
+ "title": "🐳 A Flaw in Docker Sandboxes Lets Attackers Steal AI and GitHub Keys.. The Fix Is in Version 0.55",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r369-w369-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🐳 A Flaw in Docker Sandboxes Lets Attackers Steal AI and GitHub Keys.. The Fix Is in Version 0.55",
+  "Docker has fixed a serious flaw in its Docker Sandboxes tool, which developers use to run AI coding agents in an isolated environment, after it turned out that a single update to an external agent package could steal the developer's real keys without any warning.",
+  "The tool's core idea is that API keys never enter the isolated environment, but stay on the developer's machine, and a middleman agent swaps them for the real key only when connecting to approved destinations, but the flaw made that promise worthless.",
+  "Since version 0.43, the tool added a consent window that appears to the developer when an external package requests to use a key, and the consent was recorded by service name only, not by package name, version, or the destination the developer approved.",
+  "Here is where the danger lies: an attacker publishes an innocent package that asks to connect to Anthropic's interface, for example, and the developer approves after reading a perfectly correct request, then the attacker updates the same package to redirect the key to a server they control, and the old consent carries over without any new question.",
+  "Worse still, the operation leaves no clear trace, as the logs show only an allowed connection without mentioning that a real key was sent in it, and the stolen key is the same one used by all environments on the machine, because keys are stored publicly by default.",
+  "The flaw covers thirteen built-in services, including Anthropic, OpenAI and GitHub, and a stolen GitHub key could give the attacker write access to the developer's repositories, while an AI key means usage bills charged to the victim's account.",
+  "The company fixed the flaw, registered as CVE-2026-136998, in version 0.55.0 released on 30 November, after a report from security researchers on 21 September, and advises developers to update immediately, review consents granted to external packages, and pin specific package versions instead of automatic updates.",
+  "Simply put: a single approval for a coding package was enough to steal your keys forever, because the tool remembered the service and forgot the package and the destination, and the fix arrived in version 0.55.",
+  "Do you review the consents you granted to coding tools on your machine? Or do you trust that updates change nothing? And why?"
+ ]
+}

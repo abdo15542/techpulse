@@ -1,0 +1,26 @@
+{
+ "id": 1705,
+ "slug": "article-1705",
+ "title": "📄 A Fake Font in an OpenOffice Document Crashes the Program When Exporting a PDF... and Update 4.1.17 Is the Fix",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📄 A Fake Font in an OpenOffice Document Crashes the Program When Exporting a PDF... and Update 4.1.17 Is the Fix",
+  "An official security listing has revealed a flaw in the free Apache OpenOffice program, allowing an ordinary document to crash the program when the user exports it to a PDF file.",
+  "The flaw carries the code CVE-2026-90638 and is described as 'important', and lies in unchecked memory access inside the PDF export code in versions up to 4.1.16.",
+  "The trick is a fake CFF font embedded inside the document: when the program exports the file, it reads the fake font and writes outside the allocated memory bounds, causing the program to crash or its memory to be corrupted.",
+  "The attack chain is simple and deceptive: it is enough for the victim to open a document that looks ordinary and then export it to a PDF, without needing any other suspicious click.",
+  "The fix is in version 4.1.17, and the flaw was discovered by researchers Kai Martin and Noam Hamnich, and it is one of a batch of flaws fixed in the same version.",
+  "The lesson here is that the danger of documents does not come from macros or links alone, but may hide in an innocent element such as a font, turning a simple export into a doorway to breaking the program.",
+  "Simply put: an ordinary OpenOffice document may carry a fake font that crashes the program when exported to a PDF, and the fix is a single update to version 4.1.17.",
+  "Do you update your free programs as soon as a security fix comes out? Or do you postpone the update until something breaks? And why?"
+ ]
+}

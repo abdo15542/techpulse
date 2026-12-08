@@ -1,0 +1,27 @@
+{
+ "id": 1704,
+ "slug": "article-1704",
+ "title": "🛡️ Bazaarvoice Breach Leaks dm Customers' Data... and the Company Itself Has Said Nothing",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Bazaarvoice Breach Leaks dm Customers' Data... and the Company Itself Has Said Nothing",
+  "German retail chain dm revealed that its online store customers' data leaked in a breach that hit Bazaarvoice, an external service it uses to manage product reviews.",
+  "Attackers breached Bazaarvoice's systems between 15 and 22 October, while dm learned of the incident on the night of 28 November and informed its customers over the weekend.",
+  "The leaked data includes names, email addresses, order numbers and order values, and in Germany the leak was limited to the first name only, while in Austria and Czechia it also included the first and last names.",
+  "The chain confirmed that passwords and payment data were not stolen, and that its own systems were never attacked at all, as the breach hit the external service provider alone.",
+  "Bazaarvoice, based in Austin, Texas, serves more than 13,000 brands and stores, including Walmart, Asda and L'Oreal, but it has not published any announcement about the incident so far, which means the number of its affected customers is still unknown.",
+  "New Zealand store Noel Leeming also announced independently that its customers were affected too, revealing that their leaked data includes names, email, order numbers, amounts paid and partial IP addresses.",
+  "dm runs 4240 stores in 14 European countries, including 2180 in Germany, employs more than a hundred thousand people, and its sales reached 21 billion euros in 2025 and 2026, and it is considering filing a criminal complaint against those responsible.",
+  "Simply put: a breach of one reviews company leaked customers' data from stores in several countries, without the stores themselves being attacked, and the breached company itself is still silent.",
+  "Do you know how many outside companies hold your data when you buy from a single store? And does that worry you? And why?"
+ ]
+}

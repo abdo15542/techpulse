@@ -1,0 +1,26 @@
+{
+ "id": 1717,
+ "slug": "article-1717",
+ "title": "💻 Goodbye Cursor.. SpaceX Renames It Grok Build After Rebuilding It From Scratch",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Coding"
+ ],
+ "body": [
+  "💻 Goodbye Cursor.. SpaceX Renames It Grok Build After Rebuilding It From Scratch",
+  "SpaceX has announced the renaming of the famous coding editor Cursor to Grok Build, after rebuilding its core components from scratch, making it between three and ten times faster while using less memory.",
+  "Cursor had moved into SpaceX ownership last August, in a huge acquisition deal, then merged with the company's own coding tools under one name, Grok Build, joining the Grok product family that includes the general assistant, the programming interface and the code repository.",
+  "The desktop app is now Grok Build Desktop, while the terminal app has become its companion, running on the Cursor agent engine, and supports models from other providers such as Anthropic and Google, as well as open-source models, so it is not limited to a single model.",
+  "The agents window, the main interface for coding with agents, was rewritten entirely, becoming three times faster in response, and navigation between long conversations now opens instantly after taking seconds, and the rebuild itself was done using Grok Build in just a few weeks.",
+  "New features include support for messaging between agents themselves, the ability to remotely control a session started on the computer from the phone app, importing Claude Code settings with a single command, and resuming previous Claude Code and Codex sessions without losing work.",
+  "The core user experience stays the same: the development environment, agent sessions and external models work unchanged, and even the logo itself has not changed, while users will start using the @Build tag instead of @Cursor in Slack, GitHub, Linear and Jira from 7 December.",
+  "Simply put: the most famous AI coding editor changed its name to Grok Build after being rebuilt from scratch, faster and lighter, with support for multiple models.",
+  "Does a coding tool's name matter to you, or only its performance? And will you stay with Grok Build after the change? And why?"
+ ]
+}

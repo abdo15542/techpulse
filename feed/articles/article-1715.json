@@ -1,0 +1,26 @@
+{
+ "id": 1715,
+ "slug": "article-1715",
+ "title": "🤖 Nvidia's Nemotron 4.. A Family of Open Models Five Times Faster for AI Agents",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 Nvidia's Nemotron 4.. A Family of Open Models Five Times Faster for AI Agents",
+  "Nvidia has announced a new family of open models called Nemotron 4, led by a Super version built for enterprise AI agents, with processing speeds up to five times faster on coding and knowledge tasks.",
+  "The models are open, meaning companies can run them on their own infrastructure and train them on their own data without sending it outside, and the first model in the family will be available in early 2027, followed by two other larger and lighter versions.",
+  "Alongside the family, the company announced a small decision model of 8 billion parameters, arriving in mid-December, that makes quick decisions inside agents, such as classifying a document, choosing the right model, or escalating a hard task to a bigger model or a human.",
+  "The announcement also included other specialized models: the Groot 2 model, which teaches robots precise manual skills by watching videos of humans, even assembling three different toys with over 97% success in tests; the Alpamayo 2 Edge model for self-driving in industrial vehicles and delivery robots; and the Codon FM 5B model for discovering new medicines and treatments.",
+  "The company also launched a new framework called Model Risk Bench that helps companies measure and address model risks, in areas such as cybersecurity, data protection, bias, and interaction between humans and AI.",
+  "The company says partners such as CrowdStrike, Microsoft and Salesforce recorded accuracy improvements of up to 60% and inference three times faster after training Nemotron models on their data.",
+  "Simply put: Nemotron 4 is a new family of open models for enterprise agents, five times faster, along with models for robots, self-driving and medicine.",
+  "Would you prefer companies run open AI models on their own machines? Or are ready-made closed models easier? And why?"
+ ]
+}

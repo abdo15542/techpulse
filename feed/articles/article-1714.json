@@ -1,0 +1,26 @@
+{
+ "id": 1714,
+ "slug": "article-1714",
+ "title": "🛰️ Nvidia and SpaceX Build an AI Data Center in Space.. Kuiper Galaxy Launches in 2027",
+ "date": "2026-12-01",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ Nvidia and SpaceX Build an AI Data Center in Space.. Kuiper Galaxy Launches in 2027",
+  "Nvidia has announced a new space computing platform, built around the Kuiper Galaxy system it designed with SpaceX, set to be the first AI data center operating in Earth orbit.",
+  "The system packs 72 Rubin GPUs and 36 Vera CPUs, linked together with NVLink technology to work as a single computer, in a size equal to a third of the same system on Earth, while withstanding radiation and space conditions.",
+  "The idea is that satellites imaging Earth today send huge amounts of raw data down to Earth, but with orbital computing it can be processed and analyzed in space itself, sending only results and alerts, which saves time and bandwidth.",
+  "The systems will run on SpaceX satellites powered entirely by solar energy in low Earth orbit, with liquid cooling and deployable radiators to shed heat in the vacuum of space, and the first systems are expected to reach orbit in 2027.",
+  "The system runs on the same software used on Earth, from the CUDA platform and AI tools, so developers can build space applications with the tools they already know, while the new GeoNeMo tools help analyze satellite data, such as predicting wildfires, monitoring the climate and responding to disasters.",
+  "But the company itself notes that many of these products are still under development, and the announcement sketches a shared architecture more than a ready launch, with no price, no firm launch date and no power consumption details yet.",
+  "Simply put: Nvidia and SpaceX want to move part of AI computing into space, so what satellites capture is analyzed right there, and the first systems are expected in 2027.",
+  "Can you imagine data centers flying above us one day? And what is the first use you would like to see for computing in space? And why?"
+ ]
+}
