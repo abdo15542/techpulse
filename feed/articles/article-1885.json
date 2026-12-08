@@ -1,0 +1,27 @@
+{
+ "id": 1885,
+ "slug": "article-1885",
+ "title": "💬 “‘Threads’ Finally Reveals How the Algorithm Decides Who Sees Your Post.. and Replies Count as Posts”",
+ "date": "2026-12-08",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Threads"
+ ],
+ "body": [
+  "💬 “‘Threads’ Finally Reveals How the Algorithm Decides Who Sees Your Post.. and Replies Count as Posts”",
+  "Threads has revealed for the first time how its post-distribution system works, explaining that a post's reach to strangers does not depend on the number of your followers, but on predicting each reader's reaction individually.",
+  "The platform said “there is no single ranked list of posts that everyone sees” — instead, each feed is tailored to its reader, and a post may appear to your followers or may not, because following is no longer the guarantee it once was.",
+  "The system tries to predict how each person will react to a post: will they like it? Will they reply to it? Will they save it, share it, or follow its author? How long will they spend on it? Or will they scroll past without stopping? Then it decides whether to show or hide it based on that.",
+  "The prediction relies on several signals: who the reader follows, the topics they have shown interest in, similar posts they recently engaged with, and what is happening in their topic communities — which Threads now focuses on as a main discovery engine.",
+  "The app added that replies count as standalone posts and are suggested to strangers by the same mechanism, and that a post is first shown to a small group — and if they engage with it well, its reach is expanded to a larger audience.",
+  "Users can control what they see through the “Not interested” button in a post's menu, or the “Tell the algorithm” feature to specify what they want to see more or less of, or “Hidden words” to block terms they do not want.",
+  "The platform advised creators to share their own point of view, reply deeply to conversations, define the topic precisely and use topic tags, because a post that resonates with a small interested audience may spread wider than a generic post with no clear audience.",
+  "Simply put: Threads explained that its algorithm predicts each reader's reaction before showing them your post, and that good replies may reach strangers more than posts themselves, while users have tools to control their feed.",
+  "Will understanding the algorithm become an essential skill for creators? Or does good content reach people on its own, without calculations?"
+ ]
+}
