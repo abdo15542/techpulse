@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password | TechPulse</title>
+<meta name="description" content="🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password The developers of the RabbitMQ message broker have disclosed a critical flaw that lets anyone who can reach the manageme…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1674.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password | TechPulse">
+<meta property="og:description" content="🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password The developers of the RabbitMQ message broker have disclosed a critical flaw that lets anyone who can reach the manageme…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1674.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r363-w363-03.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/computing.html">Computing & Programming</a> / <span>🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the M…</span></nav>
+  <article>
+    <a class="badge" href="../categories/computing.html">Computing & Programming</a>
+    <h1>🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password</h1>
+    <p class="article-meta"><time datetime="2026-12-01">1 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r363-w363-03.jpg" alt="🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password" width="1200" height="675"></figure>
+    <div class="article-body"><p>The developers of the RabbitMQ message broker have disclosed a critical flaw that lets anyone who can reach the management port create privileged access tokens without any credentials, in systems that use OAuth 2 login in the management plugin.</p><p>The flaw carries the number GHSA-cfvg-5q96-8mhm and a score of 9.1 out of 10, and no CVE number has been assigned to it yet, no attacks targeting it have been observed so far, while fixes were released in versions 4.4.1 and 4.3.8 on November 16, and it was disclosed publicly late last week.</p><p>The problem lies in a proxy inside the management plugin that forwards token requests from the login page to the identity provider: in the affected versions, the proxy answers callers who never authenticated at all, adds the client secret stored at the broker to requests that lack it, and passes the requested scope unchanged, so an unknown caller can make the broker act as their own OAuth 2 client and request a signed token with any permissions the provider grants.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>Researcher Shanzhong, who reported the flaw, proved the attack on the official Docker image of version 4.4.0: he created a token with no credentials and confirmed that it carried admin permissions, then created a permanent admin account and logged in through the AMQP protocol using the same token, and a token accepted there reaches queues and messages in all virtual hosts, not just the management interface.</p><p>The fix, merged on October 22, restricts the proxy to the two grant types that management login uses, authorization code and refresh token, while there is no community fix for the 4.2 branch, as version 4.2.13 is available only through commercial support, and community support for the branch ended on July 31.</p><p>Those who cannot upgrade immediately have two temporary options from the security advisory: remove the management client secret setting, or put authentication in front of the management port, although removing the secret may break some login and token refresh operations with certain identity providers.</p><p>Most importantly, upgrading does not undo what happened before it, as an admin account created through the flaw is not removed by the update, and the advisory does not explain how operators can tell whether tokens were actually created against their broker.</p><p>Simply put: a small gateway designed to fix login in a single browser became a key that creates a full admin account, and updating alone does not clean up what was planted before.</p><p>Do you put extra authentication in front of your servers&#x27; admin panels? Or do you settle for the port being &#x27;unknown&#x27;? And why?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Computing</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%90%B0%20A%209.1%20Out%20of%2010%20Flaw%20in%20RabbitMQ%3A%20Anyone%20Who%20Reaches%20the%20Management%20Port%20Can%20Create%20an%20Admin%20Token%20With%20No%20Password%20https%3A//abdo15542.github.io/techpulse/articles/article-1674.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%90%B0%20A%209.1%20Out%20of%2010%20Flaw%20in%20RabbitMQ%3A%20Anyone%20Who%20Reaches%20the%20Management%20Port%20Can%20Create%20an%20Admin%20Token%20With%20No%20Password%20https%3A//abdo15542.github.io/techpulse/articles/article-1674.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1674.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1674.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1673.html">← Previous: 📺 GreedyRat Turns Cheap TVs Into a Gold Mine: Over 100,000 Devices Sel</a><a class="next" href="article-1675.html">Next: 💎 A Critical Flaw in the RubyGems Registry: Any Publisher Could Have R →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password", "inLanguage": "en", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1674.html", "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-03.jpg", "articleSection": "Computing & Programming"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
