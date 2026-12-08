@@ -1,0 +1,26 @@
+{
+ "id": 1761,
+ "slug": "article-1761",
+ "title": "💻 Copilot Fusion Max Tops the Coding Agent Index — at a Third of Its Rivals' Cost",
+ "date": "2026-12-08",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Coding"
+ ],
+ "body": [
+  "💻 Copilot Fusion Max Tops the Coding Agent Index — at a Third of Its Rivals' Cost",
+  "GitHub's Copilot Fusion Max topped the independent Artificial Analysis index for coding agents, beating 17 rival agents.",
+  "The system scored 60 points on the index, at an estimated cost of just $4.13 per task — about a third of Claude Code with the Opus 5.5 model, which cost $12.61.",
+  "In the Terminal-Bench 4.1 test for long command-line tasks, the system solved 71.2% of tasks, leading its nearest competitor by 5.4 points, and at 88% lower cost than the Vibe 5.2 model.",
+  "The idea is not a single model stronger than the rest, but a smart router that assigns each step of a task to the most suitable model: a light model for routine steps, a stronger model for decisive steps, with review and critique between models when needed.",
+  "Users choose one of three effort levels: Standard for everyday edits, High for most feature work and bug fixes, and Max for long multi-step tasks such as large refactors.",
+  "The system also maintained a 95% cache hit rate, one of the highest among the leaders, despite switching between models, which keeps costs low.",
+  "Simply put: GitHub leads the coding agent race not with a stronger model, but with smart routing that sends each step to the right model, achieving the best result at the lowest cost.",
+  "Would you prefer a coding agent that picks the model for you? Or do you want to stay the one deciding which model works on each step?"
+ ]
+}

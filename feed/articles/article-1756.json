@@ -1,0 +1,26 @@
+{
+ "id": 1756,
+ "slug": "article-1756",
+ "title": "🔍 Google Discover Declares War on Low-Quality AI-Generated Content",
+ "date": "2026-12-08",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🔍 Google Discover Declares War on Low-Quality AI-Generated Content",
+  "Google announced at its Search Central Live conference in Zurich that it has begun aligning Discover closely with search ranking signals, aiming to fight what is known as low-quality AI-generated content.",
+  "The idea is simple but important: Discover is the feed you see when you open the Google app on your phone, and it used to run on different signals from Search, which let automatically generated articles with no real value reach millions of readers.",
+  "Last year, Google said Discover worked with only \"minimal alignment\" with search ranking, but now the situation has flipped, and the alignment is complete, so an article in the feed is judged by the same standards that judge it in search results.",
+  "The conference also added a new eligibility gateway: it is no longer enough for content to be non-violating — it must meet quality requirements just to appear in the feed, which narrows the road for automated content farms.",
+  "The stated goal is to protect readers from articles that look useful in the headline and empty when read — articles that spread as text generation became easier, filling feeds with repeated copies of the same topic.",
+  "For serious publishers, the news is good: alignment with Search means original, useful content will reach its readers without being crowded out by low-quality automated content — but it also means Search's strict standards now govern the whole feed.",
+  "Simply put: Google unified Discover's standards with Search's standards to fight low-quality AI-generated content, with a new eligibility gateway that keeps weak content from appearing at all.",
+  "Have you noticed useless articles in your phone's feed? And do you trust Google to tell low-quality AI content apart from useful AI content?"
+ ]
+}

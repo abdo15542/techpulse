@@ -1,0 +1,26 @@
+{
+ "id": 1762,
+ "slug": "article-1762",
+ "title": "🧪 Randomized Trial of 400 Researchers: Claude Code Opens More Projects — but Papers Don't Increase",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧪 Randomized Trial of 400 Researchers: Claude Code Opens More Projects — but Papers Don't Increase",
+  "Anthropic published the results of the first randomized controlled trial measuring the impact of coding agents on researchers' work, after six months of follow-up.",
+  "The trial began in March 2026 with 1,208 quantitative social science researchers from American and Canadian universities; 400 of them were randomly given two free months of Claude Code, while 560 others formed a control group.",
+  "After six months, the researchers who received the tool started 14% more exploratory research projects than the control group, but they did not submit or publish more papers, and the quality of their papers was exactly the same according to automated evaluation.",
+  "Coding agent use among researchers overall rose from 20% in March to 40% in October, and 31% of the treatment group paid for a Claude Max subscription after the free period ended, compared with only 14% in the control group.",
+  "The treatment group used AI more for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%).",
+  "The researchers suggest the real bottleneck is not coding, but data availability and the writing itself — tasks that did not change much with the tool.",
+  "Simply put: a coding agent gave 400 researchers a 14% boost in starting projects, but it did not increase the number of published papers or their quality after six months, because writing and data are the real limits.",
+  "Do you expect the real impact of coding agents to show after a year or more? Or does speeding up code alone not make better research?"
+ ]
+}

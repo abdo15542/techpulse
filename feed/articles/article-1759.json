@@ -1,0 +1,26 @@
+{
+ "id": 1759,
+ "slug": "article-1759",
+ "title": "🛡️ Critical 9.8-Severity Flaw in Apache Submarine — and No Fix Is Ever Coming",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Critical 9.8-Severity Flaw in Apache Submarine — and No Fix Is Ever Coming",
+  "The Apache Foundation disclosed a critical vulnerability in Submarine, its machine learning platform, scoring 9.8 out of 10 — one of the highest severity ratings possible.",
+  "The flaw, registered as CVE-2026-129817, is an authentication bypass that lets an attacker circumvent permission rules in the platform's API, allowing unauthorized operations.",
+  "The problem affects every version of the platform without exception, and it was discovered by security researcher Joko Krstic, who reported it through the bug bounty program.",
+  "The worst news is that the project has been fully retired since July 2024, after being moved to the Apache archive, which means no fix for this vulnerability will ever be released.",
+  "Submarine was a complete platform that helped data scientists develop, train, and deploy machine learning models on Kubernetes and Hadoop, supporting frameworks like TensorFlow and PyTorch.",
+  "Apache advises anyone still running the platform to restrict access to trusted users only, review API logs for any suspicious activity, and consider moving to a supported alternative such as Kubeflow, MLflow, or Ray.",
+  "Simply put: a critical 9.8-severity flaw in a retired machine learning platform allows permission bypass, and it will never get a fix because the project stopped in 2024 — the only solution is to restrict access or move to an alternative.",
+  "Are you still running retired software in your environment? And when was the last time you reviewed the list of programs that no longer receive updates?"
+ ]
+}

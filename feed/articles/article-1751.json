@@ -1,0 +1,26 @@
+{
+ "id": 1751,
+ "slug": "article-1751",
+ "title": "🤖 Gemini Robotics 2.5: A Robot Arm That Learns Hard Tasks with Success Jumping to 100%",
+ "date": "2026-12-08",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Gemini Robotics 2.5: A Robot Arm That Learns Hard Tasks with Success Jumping to 100%",
+  "Google DeepMind has launched the new generation of its robotics model, Gemini Robotics 2.5 — a model that sees, understands, and executes movements, designed to work in real, messy environments instead of closed labs.",
+  "The model was tested on more than 200 tasks, and success rates jumped by between 30% and 100% compared with the previous generation, while task completion improved by between 20% and 30% — a big leap in a field that usually improves slowly.",
+  "The model supports the humanoid robot Apollo 2 from Apptronik and the tabletop system Franka Duo, which means it is not a single lab experiment, but a platform that works on different robot bodies.",
+  "In a practical test inside a Mercedes factory, Apollo 2 reached 96% accuracy in sorting tasks — a figure close to the level of a human worker in a repetitive task that requires telling parts apart and placing each one in its place.",
+  "The company also open-sourced a new robot-safety benchmark called Asimov Jailbreak, which tests models' ability to resist malicious instructions that try to push a robot into dangerous behavior.",
+  "The big idea is that the robot is no longer a machine executing pre-programmed movements, but a system that understands instructions in natural language, sees its surroundings, plans its movements, and corrects itself when it makes a mistake.",
+  "Simply put: a new robotics model from DeepMind doubles robots' success on hard tasks, a humanoid robot sorted factory parts with 96% accuracy, and there is a new open-source safety benchmark.",
+  "Do you expect to see robots like these in factories and warehouses near you within a few years? And which tasks should stay with humans no matter how good robots get?"
+ ]
+}

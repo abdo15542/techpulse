@@ -1,0 +1,26 @@
+{
+ "id": 1765,
+ "slug": "article-1765",
+ "title": "🎙️ Cohere Launches Transcribe 2: Open-Source Speech Transcription That Beats Commercial Models",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ Cohere Launches Transcribe 2: Open-Source Speech Transcription That Beats Commercial Models",
+  "Cohere launched two new speech-to-text models, Transcribe 2 and Transcribe 2 Nano, both open-weight under the Apache 2.0 license.",
+  "The two models convert audio recordings into written text in 14 languages, including Arabic, with automatic language detection, precise word-level timestamps, and a choice between verbatim and cleaned-up text.",
+  "Transcribe 2 has 2 billion parameters and achieved the lowest error rate among open models on Hugging Face's speech transcription leaderboard, at 4.39% in English — about 3.45 percentage points fewer errors than OpenAI's Whisper Large v3.",
+  "Nano, meanwhile, is no more than 450 million parameters — a quarter of the size of the original model — yet it beats it on average, and in English it outperforms commercial APIs such as ElevenLabs Scribe v3 with an error rate of 5.22%.",
+  "In Arabic, one of the hardest languages to transcribe because of its many dialects, the two models scored 19.96% and 22.29% on the unified Arabic transcription leaderboard, surpassing the previous specialized Arabic model — so there is no longer a need for a separate Arabic model.",
+  "The two models run on-device or in your own cloud, making them suitable for laptops, phones, and edge devices, as well as for large cost-sensitive workloads.",
+  "Simply put: Cohere launches two open models for speech-to-text in 14 languages including Arabic; the larger one beats every open model, and the smaller one, at a quarter of its size, beats paid commercial APIs.",
+  "Would you trust speech transcription that runs on your own device without the internet? And how often has automated transcription misunderstood your dialect?"
+ ]
+}

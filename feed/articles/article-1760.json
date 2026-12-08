@@ -1,0 +1,26 @@
+{
+ "id": 1760,
+ "slug": "article-1760",
+ "title": "💾 China's Moore Threads Delivers 20,000 AI Cards to a Single Cluster — the Largest in Its History",
+ "date": "2026-12-08",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "China"
+ ],
+ "body": [
+  "💾 China's Moore Threads Delivers 20,000 AI Cards to a Single Cluster — the Largest in Its History",
+  "Chinese GPU maker Moore Threads announced it has completed the delivery of 20,000 MTT S5000 cards to a single computing cluster, the largest delivery of its kind in the company's history.",
+  "The company confirmed in an official disclosure that the entire cluster has been racked and powered on, and will be used mainly to train large AI models, while also supporting inference workloads.",
+  "The company did not reveal the customer's identity, the cluster's location, or the contract value, as the customer bought the cards through manufacturers and distributors rather than directly from the company.",
+  "The card runs on the fourth-generation MUSA architecture and delivers up to 1,000 trillion operations per second, with 80 GB of memory and 1.6 TB/s of bandwidth, supporting popular frameworks such as PyTorch and vLLM.",
+  "The company had previously deployed 10,000-card clusters in Beijing, Hangzhou, and Wuxi, and JD Cloud plans to build a 100,000-card cluster on its platform.",
+  "The company's stock jumped about 9.3% on the morning of the announcement and closed up 4.6%, a sign of investor confidence in China's ability to build AI infrastructure with domestic hardware.",
+  "Simply put: a Chinese company delivered 20,000 AI cards to a single cluster, the largest in its history, in another step toward independence from export-restricted Nvidia chips.",
+  "Is quantity alone enough to compete? Or is real training efficiency the true test that has not yet shown itself?"
+ ]
+}
