@@ -1,0 +1,25 @@
+{
+ "id": 1666,
+ "slug": "article-1666",
+ "title": "🔑 Google Admits It: Suspending a Developer's Account Was a Mistake, and Gemini Had Nothing to Do With It",
+ "date": "2026-12-01",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🔑 Google Admits It: Suspending a Developer's Account Was a Mistake, and Gemini Had Nothing to Do With It",
+  "Google has responded to reports of developers losing access to their accounts while using third-party coding tools with paid Gemini subscriptions, saying that one of the most famous suspension cases was a mistake by its automated security screening systems, and had nothing to do with using AI.",
+  "The story began on Saturday, November 28, when developer Noah posted a screenshot of his disabled account while trying to use the Antigravity coding tool, and the post spread widely as other developers began wondering whether using Gemini with external tools like OpenCode and T3 Code put all their accounts at risk.",
+  "Google explained in a post on Sunday that its automated systems detect unusual activity that may indicate hacking or abuse, that they sometimes make mistakes against a legitimate user, and that the account was restored within a day, and the developer thanked those who stepped in to bring it back.",
+  "The company also confirmed that violating Gemini or Antigravity rules usually leads to a warning first, then a restriction of only the service that was violated, while the rest of the account, including email and files, stays available, and that a temporary suspension never deletes data at all.",
+  "In return, Google promised to review its systems to prevent legitimate accounts from being closed by mistake, and to expand SMS verification to cover more cases, starting November 30, so more users can recover their accounts themselves.",
+  "Simply put: an automated system made a mistake and shut down a developer's entire account, and everyone thought the cause was an AI tool, so Google's apology came to say the error was in the protection systems themselves, not in Gemini.",
+  "Do you trust automated systems that can close your email and files with a single mistake? Or is a fast response enough to reassure you?"
+ ]
+}

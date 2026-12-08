@@ -1,0 +1,27 @@
+{
+ "id": 1682,
+ "slug": "article-1682",
+ "title": "🔐 \"React2Keys\" Steals 50,000 Passwords From 19,000 Servers... and the React Flaw Is Still Claiming Victims",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 \"React2Keys\" Steals 50,000 Passwords From 19,000 Servers... and the React Flaw Is Still Claiming Victims",
+  "The CloudSEK security research team has uncovered a new data-theft campaign called \"React2Keys\", which exploited the critical \"React2Shell\" flaw to steal more than 50,000 passwords and credentials from more than 19,000 servers around the world.",
+  "The campaign targeted internet-facing applications running unpatched React server components, including Next.js apps. The flaw, known as CVE-2025-55182, lets an attacker run code on the server without logging in at all.",
+  "What was stolen was not just ordinary passwords, but cloud access keys, database passwords, AI service tokens, and credentials for payment systems, domain registrars, and cryptocurrency platforms. The report linked the compromised infrastructure to more than 400 organizations.",
+  "In the attacker's infrastructure, researchers found a loot log of 1.9 million lines, folders holding each victim's results separately, and tooling containing more than 900,000 files, showing how the operator collected secrets, tested whether they still worked, and sorted them by value.",
+  "The attacker did not stop at static secrets, but also chased temporary cloud credentials in AWS, Azure, and Google Cloud, broke into Postgres, Redis, and MongoDB databases, and tested stolen AI keys at OpenAI, Anthropic, and Google to see which ones still worked.",
+  "More alarming still, the attacker planted a public SSH key in the compromised accounts, keeping access alive even after the application was patched. Researchers traced a stolen cloud token in the attacker's scripts to a victim, proof that one breach was funding the infrastructure hunting for the next breach.",
+  "The practical takeaway is that patching alone is not enough: anyone who suspects their server was exposed should revoke and replace every secret the application could read, review cloud logs and AI bills, and look for unknown SSH keys in authorized login files.",
+  "Simply put: a single flaw in a famous library opened thousands of servers, and the loot was not just passwords but cloud, AI, and payment keys — patching closes the door but does not recover what left through it.",
+  "Do you review your keys and credentials after every disclosed flaw? Or do you just patch and assume the danger is over? And why?"
+ ]
+}

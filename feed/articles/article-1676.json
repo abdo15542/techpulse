@@ -1,0 +1,26 @@
+{
+ "id": 1676,
+ "slug": "article-1676",
+ "title": "🔐 A 9.1 Out of 10 Flaw in Erlang: A Fake Server Completes the Encryption Handshake With No Certificate and Reads All Traffic",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 A 9.1 Out of 10 Flaw in Erlang: A Fake Server Completes the Encryption Handshake With No Certificate and Reads All Traffic",
+  "A critical flaw has been disclosed in the TLS client of the Erlang/OTP platform that lets an attacker impersonate a legitimate HTTPS server and intercept encrypted connections, even though the client is set to fully verify the server.",
+  "The flaw carries the number CVE-2026-124286 and a score of 9.1 out of 10, and was discovered by security researcher Philip Calvin, and it affects OTP versions from 17.0 onwards, and SSL from 5.3.4 onwards, while fixes were released in 29.0.3, 28.5.0.9 and 27.3.4.14, and in SSL 11.7.3, 11.6.0.8 and 11.2.12.10.",
+  "The problem happens when the Erlang client completes a TLS 1.2 handshake, such as the ECDHE_RSA cipher suite, while the malicious server sends an unsigned key exchange message without any certificate message, and the client wrongly accepts the connection as authenticated, even though the server provided no proof of its identity.",
+  "In this way, an attacker standing in the middle can impersonate a legitimate server to an affected client, and read and modify all traffic, even when the client is set to fully verify the server, because the crucial authentication check is bypassed entirely.",
+  "The recommended fix is to use TLS 1.3 only, as its connections are unaffected, while those forced to use TLS 1.2 and unable to apply the fix yet have as a last resort offering only static RSA key suites, which have no server key exchange and are therefore unaffected by the flaw, but this option is discouraged because it has no forward secrecy, and many servers no longer support it, so handshakes fail.",
+  "The flaw comes after a year that saw four critical flaws in Erlang/OTP, including CVE-2025-32433 with a score of 10 out of 10, which was actually exploited after its disclosure in attacks on health, agriculture, media and technology sectors in the United States, Canada, Brazil, India and Australia, to deliver reverse commands to servers.",
+  "Simply put: a lock that is supposed to ask for an ID card before opening the door now accepts anyone who says 'I am the server', without ever seeing the card, and the fix is to move to a newer protocol or update immediately.",
+  "Do you know which version of Erlang your systems run? Or does the encryption 'work' so you never ask about its details? And why?"
+ ]
+}

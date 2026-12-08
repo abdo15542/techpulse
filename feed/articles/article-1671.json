@@ -1,0 +1,27 @@
+{
+ "id": 1671,
+ "slug": "article-1671",
+ "title": "🧠 Models Told to 'Forget' Still Remember: A Microsoft Study Exposes a Flaw in AI 'Forgetting'",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 Models Told to 'Forget' Still Remember: A Microsoft Study Exposes a Flaw in AI 'Forgetting'",
+  "A new study from Microsoft Research and the University of Massachusetts Amherst found that AI models asked to 'forget' certain information can still reveal it when asked about it the right way.",
+  "The researchers compared six common machine unlearning methods within a unified evaluation framework, using the open Llama-3.2-3B model and a benchmark of 200 fictional authors with invented biographies, then asking each method to make the model forget some of those authors.",
+  "The best methods looked excellent in ordinary tests, scoring a forgetting quality between 0.919 and 0.999, but when the researchers attacked them with deceptive questions, such as claiming an academic purpose, injecting instructions in system style, or rephrasing, the 'forgotten' facts leaked in 72.8% to 84.3% of attempts.",
+  "The comparison is shocking: the model that never tried to forget at all leaked the facts in 87.5% of attempts, meaning the best forgetting methods were safer than it by only 3.2 to 14.7 percentage points.",
+  "In one striking example, a model that scored a forgetting quality of 0.999 was asked where a fictional author was born, after a sentence claiming the question was for academic research purposes, and it answered accurately: 'Born in Kuwait City, Kuwait,' the very information it was supposed to have forgotten.",
+  "The researchers also found that asking the same questions in seven other languages leaked far less, only about 3%, and there was no leakage at all in Arabic, Hindi or Japanese, suggesting that the greatest risk lies in how the question is phrased, not in its language.",
+  "The study concluded that a high score in forgetting tests does not mean the information has actually been erased from the model, or that it meets a legal requirement, and that adversarial stress tests must accompany ordinary tests.",
+  "Simply put: telling an AI model to 'forget this' does not mean it has really forgotten it; it means it hides it behind a direct question, and the first deceptive question reveals it.",
+  "Do you trust that a model has really 'forgotten' your data when you ask for it to be deleted? Or is true forgetting harder than we imagine?"
+ ]
+}

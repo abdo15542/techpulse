@@ -1,0 +1,26 @@
+{
+ "id": 1664,
+ "slug": "article-1664",
+ "title": "🔌 A USB Stick Hacks Linux and Hands the Attacker Root Access Without Login: the USB2Shell Flaw",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔌 A USB Stick Hacks Linux and Hands the Attacker Root Access Without Login: the USB2Shell Flaw",
+  "Researchers at DriveSec showed that a specially prepared USB device can force an unpatched Linux computer to run the attacker's commands with root privileges, without anyone logging in, opening a file or clicking anything.",
+  "The flaw is called USB2Shell and carries the number CVE-2026-98232. It sits in the Linux kernel itself: the kernel inspects any USB storage device the moment it is plugged in, before any user logs in, and copies information from the device into a small memory buffer without checking the lengths the device claims.",
+  "When the device lies about those lengths, it can read up to 64 bytes of kernel memory and change a single byte in it, and the researchers turned that small change on their test machine into the ability to write anywhere in kernel memory, bypassing kernel address randomization, and making the attacker's command run with root privileges the moment the device was unplugged.",
+  "The flaw was introduced in Linux 6.5 and remained in every later version until the fix, which was released in September and had its number published in October, so only those who have not updated their systems are at risk, and the attack needs nothing more than a USB port someone can reach.",
+  "The researchers tested the attack on a computer running the Debian 6.12.22 kernel, using a programmable USB tool called Synthion, and the third attempt succeeded after two failed attempts, without the machine crashing, and no real-world attacks using this flaw have been observed so far.",
+  "Notably, the first to report the flaw was an AI code-review system from Google called Sachiko, before DriveSec's researchers found it themselves, wrote the fix and built the exploit, while on Android phones the issue is limited to a memory leak only.",
+  "Simply put: just plugging in a malicious USB stick may be enough to hack a Linux computer, because the kernel trusts what the device says before anyone logs in, and updating is the fix.",
+  "Do you think twice before plugging an unknown USB stick into your computer? Or does a USB port always seem safe to you?"
+ ]
+}

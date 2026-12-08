@@ -1,0 +1,27 @@
+{
+ "id": 1673,
+ "slug": "article-1673",
+ "title": "📺 GreedyRat Turns Cheap TVs Into a Gold Mine: Over 100,000 Devices Sell Their Owners' Internet Without Them Knowing",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📺 GreedyRat Turns Cheap TVs Into a Gold Mine: Over 100,000 Devices Sell Their Owners' Internet Without Them Knowing",
+  "The XLab security research team has uncovered a malicious network called GreedyRat that has been hijacking cheap Android TVs for years and selling their owners' internet without them knowing, through bandwidth-sharing programs that look legitimate.",
+  "Each infected device silently runs 6 to 8 programs from platforms such as Pawn.app, Honeygain and Repocket, which pay for passing traffic through the home internet connection, so the operator earns about 500,000 RMB a month from selling bandwidth, promoting ads, reselling proxies and renting cloud phones.",
+  "Research estimates the network at more than 100,000 active nodes a day, while statistics from a single account showed more than 450,000 active nodes around the world on September 28, 97.9% of them on residential addresses, and more than 660,000 device addresses were collected from the network, with Brazil leading requests at 19.4%, while the United States contributes the most bandwidth and money even though its requests are only 4.2%.",
+  "The investigation began on July 14, when the team's systems spotted a sample called Demon 12138, and the oldest samples date back to August 2023, while a control domain has been operating since November 2022, meaning the activity has continued for at least four years, and on November 9 the team and its partners seized a key control domain and cut off control temporarily, though the attackers can regain control through the firmware update channel at any time.",
+  "The malware does not stop at selling bandwidth, as its control channel supports 24 commands including launching denial-of-service attacks, installing and removing apps, and opening the Android debugging interface, and the operator also rents the hacked devices as cloud phones controlled remotely by the customer, with the device's address, number and location spoofed, in the first documented cloud phone farm built from real hacked devices.",
+  "More alarming, some devices are infected before they are even switched on for the first time, as researchers found a store selling Android devices with the malware preinstalled, with a slogan saying that someone else's device costs you money while theirs earns you money, and a user in 2025 found that an update to an A95X F3 Air device downloaded the same sample automatically.",
+  "The infected devices include models such as the T95 Max, T95N, MXQ Pro, A95X F3, HK1 RBox and HI320 projectors, and the researchers advise owners to check their device's address: if it starts with one of the prefixes C4:2A:FE, CC:F3:05, 00:1A:79 or 68:1D:EF, they should investigate, and unexplained freezing is also a warning sign.",
+  "Simply put: a cheap TV in your room may be working day and night for someone else, selling your internet and renting out your device, and you notice nothing because everything looks normal.",
+  "Do you check cheap devices before connecting them to your home internet? Or is the low price enough to reassure you? And why?"
+ ]
+}

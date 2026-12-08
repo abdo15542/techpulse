@@ -1,0 +1,26 @@
+{
+ "id": 1662,
+ "slug": "article-1662",
+ "title": "🎨 Tencent Launches Hunyuan3D 3.6, a Model That Turns a Single Image into a Production-Ready 3D Model",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 Tencent Launches Hunyuan3D 3.6, a Model That Turns a Single Image into a Production-Ready 3D Model",
+  "Tencent has announced the launch of its new model Hunyuan3D 3.6, an AI model that generates 3D models from text or a single image, built specifically for professional production teams in gaming and film.",
+  "The new model stands out for cleaner surfaces, finer geometric details and realistic texture maps, improving the generation of high-detail models and physical materials, and reproducing characters, creatures, clothing and complex pieces more faithfully to the reference image.",
+  "The model works as a native 3D generator: it learns the distribution of geometry, textures and materials directly from real 3D models, instead of building shapes from code and geometric primitives, and uses a variational compressor and a diffusion transformer to generate geometry and textures that match the reference.",
+  "The model is now available through an API on the Token Hub cloud platform, and has been integrated into the Miura creative studio, the Lab platform for generating game assets, and the Work Rally platform for film production, with five free generations a day through the creation engine and 100 trial credits for new users.",
+  "In a blind evaluation involving hundreds of professional 3D artists and modelers, the new model clearly outperformed competing models in geometry and texture quality and ease of use, according to the company.",
+  "Since the first model was released in November 2024, downloads of the Hunyuan3D family have passed 6.53 million, making it one of the most downloaded 3D model families in the world, while the weights of version 3.6 itself remain behind the API and are not open source.",
+  "Simply put: Tencent wants 3D model generation to move from a pretty demo to a real production tool, so the model now builds from a single image a model with clear textures and parts that works for games and films.",
+  "Will AI-generated 3D models replace manual modeling? Or will the artist's hand remain the foundation of quality?"
+ ]
+}

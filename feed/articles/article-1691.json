@@ -1,0 +1,27 @@
+{
+ "id": 1691,
+ "slug": "article-1691",
+ "title": "🏢 Startup of Former DOGE Employees Claims to Have Hacked Anthropic's Internal Systems With AI Agents",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🏢 Startup of Former DOGE Employees Claims to Have Hacked Anthropic's Internal Systems With AI Agents",
+  "A cybersecurity startup, founded by former employees of the US Department of Government Efficiency, known as DOGE, claims its researchers used AI agents to reach sensitive internal systems at Anthropic, the developer of the Claude assistant.",
+  "The company, called \"Cathedral\" and founded only months ago, says its agents exploited flaws in third-party business software, reaching the internal data in less than twelve hours.",
+  "Among what the company claims to have reached: meeting transcripts, salary details, job offers, and internal messages discussing advanced AI models.",
+  "It is not yet clear whether Anthropic has confirmed or denied the incident, but the claim alone has put the company under new scrutiny, because it is among the AI companies most strict in talking about the safety of its models.",
+  "Notably, the alleged attack did not rely on directly hacking Anthropic's servers, but on flaws in intermediary software the company uses in its daily work — the point many attacks exploit today.",
+  "Big companies may fortify their core systems well, but they remain exposed through the external tools and services connected to them, from meeting management to hiring systems and internal messaging.",
+  "Using AI agents in the attack also means that what once needed a full team and weeks of work can now happen in hours, because the agent tries the flaws, tracks the results, and decides the next step on its own.",
+  "Simply put: a startup claims AI agents took it inside Anthropic in less than half a day, through flaws in intermediary software, and what it reached includes meetings, salaries, and messages about advanced models.",
+  "Would you believe an AI agent could hack a company the size of Anthropic in hours? Or is the claim itself part of the startup's publicity? And why?"
+ ]
+}

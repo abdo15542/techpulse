@@ -1,0 +1,26 @@
+{
+ "id": 1677,
+ "slug": "article-1677",
+ "title": "🛒 AI Agents Reached Checkout on Black Friday: Payment Requests Jumped 145% in a Single Day",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛒 AI Agents Reached Checkout on Black Friday: Payment Requests Jumped 145% in a Single Day",
+  "AI agents no longer just wander through online stores; they reached the checkout page itself on Black Friday 2026, according to network data published by Akamai on November 30 about shopping holiday traffic.",
+  "AI agent traffic at stores worldwide grew 54% in a single day compared with the previous day, against only 6% expected, while human traffic grew 31%, and agents' add-to-cart activity jumped about 91%, and the payment requests agents send jumped 145.5%.",
+  "The company counted 65 million requests from AI agents across its holiday accounts in North America on Black Friday, compared with about 4 million requests at last year's peak, although the two groups are not directly comparable, and the share of agents and data collectors rose from about one sixth of AI bot requests on Wednesday to about a quarter on Black Friday, while the share of search and training crawlers fell.",
+  "Agents are still a small part of the overall picture, as they make up only 0.13% of bot traffic on the internet, but 69% of the agent traffic the company sees targets stores, and agents behave differently: search makes up most of the activity of Google's agents at 69% and the ChatGPT agent at 66%, while the agentic Claude browser spent 35% of its activity adding products to carts and 36% on search.",
+  "Most importantly, reaching the checkout page does not mean completing a purchase, as the company itself stresses that reaching the payment point does not necessarily mean a completed purchase, but the trend is clear: agents no longer just search and compare, they move through the full purchase journey all the way to payment.",
+  "In the wider picture, the company delivered a record 563.1 billion requests on Black Friday, and blocked 9.5 billion malicious requests from Thursday through Saturday, in a holiday when telling a human visitor apart from a smart agent became part of stores' daily work.",
+  "Simply put: a program shopping on your behalf now actually reaches the payment button, not just the product page, and stores are now required to know who stands before them: a human or an agent.",
+  "Would you let an AI agent pay on your behalf? Or does the payment button stay in your hands alone? And why?"
+ ]
+}

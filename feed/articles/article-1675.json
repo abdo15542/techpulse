@@ -1,0 +1,27 @@
+{
+ "id": 1675,
+ "slug": "article-1675",
+ "title": "💎 A Critical Flaw in the RubyGems Registry: Any Publisher Could Have Run Code on the Whole Registry",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "💎 A Critical Flaw in the RubyGems Registry: Any Publisher Could Have Run Code on the Whole Registry",
+  "The RubyGems registry, the central repository for Ruby language packages, has fixed a critical flaw that let any account holding a publishing-capable API key insert an attacker-controlled regular expression inside the data of a package it uploads, then run code on the registry itself.",
+  "The flaw carries the number GHSA-7h7w-m82c-x2xg and a score of 9.0 out of 10, with no CVE number, and the maintainers linked the flaw in a local test to a memory corruption bug in Ruby's regular expression engine, reaching remote code execution, while package users do not need to do anything.",
+  "A review of production data and 29,100 packages published between October 5 and November 4 found 'no direct evidence of exploitation', but gaps remain: the logs were not kept long enough, and upload payloads were not recorded, so earlier attempts cannot be ruled out.",
+  "The flaw lies in how the registry reads package data in YAML format: the checker that inspects that data ignored the !ruby/regexp tag, so a field carrying the tag passed the schema checks as plain text, then Ruby's Psych library turned it into a real regular expression, compiling the attacker's pattern, all before the registry checked whether the account even owned the package name, so the attacker did not need a package of their own, only a publishing-capable key.",
+  "The test was run on Ruby 4.0.9, a version affected by seven flaws in the regular expression engine and text case conversion that the Ruby project fixed on November 18, while even on a build that cannot execute code, compiling the attacker's pattern could crash the upload worker or exhaust its memory.",
+  "As for the fix, schema validation now rejects package specification fields carrying the regular expression tag with a 422 error, and package data is read with a restricted loader that rejects YAML aliases and allows only the few classes a valid specification uses, and patterns in OIDC access policies were capped at 255 characters before compilation, and the validation change entered the public code repository on November 4, three weeks before disclosure.",
+  "Anyone self-hosting the registry software must update to a version containing the fix, while Ruby applications must address the seven separate runtime flaws, with fixes in versions 4.0.10, 3.4.13 and 3.3.14, and the registry hosts about 199,000 packages with more than 278 billion downloads.",
+  "Simply put: a small field in package data passed as innocent text, then turned inside the registry into working code, and the lesson is that checking data before trusting it is not a luxury.",
+  "Do you trust third-party packages without reviewing them? Or is the famous registry's name enough? And why?"
+ ]
+}

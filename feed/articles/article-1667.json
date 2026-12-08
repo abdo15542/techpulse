@@ -1,0 +1,25 @@
+{
+ "id": 1667,
+ "slug": "article-1667",
+ "title": "🤖 DeepSeek and Tsinghua University Are Building AI Models That Improve Themselves",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 DeepSeek and Tsinghua University Are Building AI Models That Improve Themselves",
+  "DeepSeek has teamed up with researchers from Tsinghua University in Beijing to develop a way to make AI models follow human preferences better, by rewarding them for more accurate and clearer answers.",
+  "The idea relies on generative reward models called GRM, which learn to evaluate other models' answers and reward the best ones, so the models improve gradually with each round, instead of depending on human evaluation every time.",
+  "DeepSeek will publish the GRM models as open source, letting researchers and developers everywhere try them and build on them, in a step that strengthens the Chinese company's position in the open-models race.",
+  "This step comes at a time when AI companies are racing for ways to make models more reliable and closer to what users actually want, not just answers that look right from a distance.",
+  "Reward-based self-evaluation is an important trend in AI development, because it reduces reliance on costly human review, and opens the door to models that keep learning from their mistakes.",
+  "Simply put: instead of humans correcting every answer, DeepSeek is building a model that evaluates other models and rewards the best, so AI improves itself step by step.",
+  "Do you trust an AI that evaluates itself? Or does human evaluation remain essential no matter how far models advance?"
+ ]
+}

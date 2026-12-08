@@ -1,0 +1,27 @@
+{
+ "id": 1678,
+ "slug": "article-1678",
+ "title": "📱 GrapheneOS Delays Pixel 11 Support: A Security Feature Is Finally Back, but the Official Release Is Still Waiting",
+ "date": "2026-12-01",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "📱 GrapheneOS Delays Pixel 11 Support: A Security Feature Is Finally Back, but the Official Release Is Still Waiting",
+  "The GrapheneOS operating system project has not yet released its official version for the Pixel 11 phones, even after an Android update in November restored a core security feature the project required, in a delay that has lasted longer than many expected.",
+  "Google launched the phones with post-quantum verified boot protection, through the Titan M3 chip and the Tensor G6 processor, and Android 17 integrates the ML-DSA signature standard, resistant to quantum computers, into Verified Boot, so the phone checks when it starts that the software it loads is trusted and unmodified.",
+  "But the new signatures were not the reason for the delay; another feature was: hardware memory tagging, a defense that helps the processor detect memory use errors, such as reading a block after it has been freed, making it harder to turn memory errors into attacks, and the Graphene project required it on every device it supports.",
+  "The project said its version for the Pixel 11 was almost complete about a week after the phones launched, then work stopped when it turned out that memory tagging was unusable, even though the hardware supports it, because support was disabled in the firmware, then the Android 17 QPR2 update added support, and the project confirmed that it works in its experimental version.",
+  "The next step is for Google to publish the update's code through the Android Open Source Project, then the project completes adapting the update for its current devices before expanding support to the new phones, and the team expects to complete support by the end of December 2026 if nothing disrupts it, with no fixed announced date as of November 30.",
+  "The phone also adds support for a custom post-quantum verified boot key, meaning an alternative system can use its own signing key while verified boot stays on, so the remaining question is when the official release arrives, not whether the new signatures prevent running the alternative system.",
+  "One decision is still unresolved for the project: firmware signing combines ECDSA P-384 and SLH-DSA-128s, while operating system signing relies on ML-DSA-65, and the project must choose between RSA, ECDSA and ML-DSA for verified boot, and it cannot change its choice after releasing the version.",
+  "Simply put: a phone launched without a security feature an alternative system needed, so the feature finally came back, but the wait moved to publishing the code, not to fixing the hardware.",
+  "Do you wait for an alternative system before buying a phone? Or is the manufacturer's system enough for you? And why?"
+ ]
+}

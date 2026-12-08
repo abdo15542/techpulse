@@ -1,0 +1,27 @@
+{
+ "id": 1679,
+ "slug": "article-1679",
+ "title": "☁️ \"Choreo Cloud\"... One Platform to Govern AI Agents and Everything They Touch",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "☁️ \"Choreo Cloud\"... One Platform to Govern AI Agents and Everything They Touch",
+  "Choreo Labs, formerly known as WSO2, has launched its new platform, Choreo Cloud, giving companies a single place to govern AI agents and the digital systems they rely on, all from one control panel.",
+  "The platform lets teams control AI traffic and the MCP protocol, give each agent its own identity and access rules, and govern the APIs, integrations, and identities agents use — a safe way to put AI agents into production without replacing what already works. It is available now on AWS and in its marketplace, with control panels in the US and Europe.",
+  "The platform solves a real bottleneck: building an AI agent now takes days, but governing what it can access is what holds most companies back. Only 13% of organizations believe they have proper governance for AI agents, according to Gartner, while only 37% of managers in Europe, the Middle East, and Africa said their governance is designed to scale with agentic AI, according to an IBM study from October 2026.",
+  "When an agent can reach core systems to issue a refund or update a customer record, risk teams need to know who the agent works for, what it can touch, and what it has done. Assembling tools from several vendors leaves gaps, while committing to a single vendor means starting from scratch when swapping components or entering new markets or regulated environments.",
+  "The platform lets a team start small — for example, seeing which models its applications call and what each team, agent, or customer spends on language models — then add agent lifecycle management, approvals, and evaluations on the same platform, while keeping its existing API gateways and identity providers.",
+  "It also turns the APIs and integrations a company has built over years into tools agents can use through the MCP protocol, with more than 600 connectors linking agents to legacy systems, plus a new agent builder that moves from no-code to code as needed. Every agent gets an identity, access rules, and an audit log, with continuous tracking and evaluations and a kill switch for hosted agents, so teams can step in the moment something goes wrong.",
+  "The platform works as a managed service or in a hybrid model where data stays in the customer's environment, and it can run fully self-hosted with its open-source components, so a change in regulation never requires a rebuild. It is built on technology that handles more than 60 trillion transactions and 2.5 billion identities for companies and governments around the world, serving more than 950 customers in over 90 countries, including more than 200 financial institutions and 200 government bodies.",
+  "Simply put: agents now work fast, but whoever watches them was slow — this platform wants to give every agent an ID card, clear rules, and a record that cannot be erased.",
+  "Would you trust an AI agent with access to your core systems? Or should governance and monitoring come before any agent? And why?"
+ ]
+}

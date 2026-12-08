@@ -1,0 +1,26 @@
+{
+ "id": 1665,
+ "slug": "article-1665",
+ "title": "⚡ A Hack Hits Japan's Largest Electricity Producer: JERA Confirms 428 of Its Data Items Leaked",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "⚡ A Hack Hits Japan's Largest Electricity Producer: JERA Confirms 428 of Its Data Items Leaked",
+  "JERA, Japan's largest electricity producer, has announced a breach of its systems after detecting unauthorized access to one of the systems it uses, with 428 of its data items leaking outside the company.",
+  "The company discovered the breach on the evening of Friday, November 28, at around 11 p.m. Japan time, issued a first notice on November 29, then a follow-up notice on November 30, and is still investigating the contents of the leaked data and the scope of the incident.",
+  "The company said the leaked data may include email addresses and information about business partners, but it has not confirmed any leak of credit card data or personal financial transactions, nor any leak of information affecting the stability of electricity supply or the operation of its power plants.",
+  "JERA confirmed that the incident did not affect the operation of its power plants or its electricity supply, and no group has claimed responsibility for the attack, and the company has not yet revealed which system was breached or how it was accessed.",
+  "JERA is a joint venture between Tokyo Electric Power Company and Chubu Electric Power Company, and it manages every stage of the energy business from fuel to electricity generation, producing about 30% of Japan's electricity, which makes any breach hitting it a sensitive event.",
+  "The incident comes days after South Korean electricity company KEPCO announced a breach affecting 1.5 million people, in a wave of hacks hitting energy companies in Asia and raising questions about the protection of critical infrastructure.",
+  "Simply put: Japan's largest electricity company discovered that an attacker had stolen hundreds of records from one of its systems, but the electricity itself was unaffected, and the investigation is still looking for the flaw and the attacker.",
+  "Do you feel safe knowing that electricity systems are being hacked? Or is the supply continuing what matters in the end?"
+ ]
+}

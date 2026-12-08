@@ -1,0 +1,27 @@
+{
+ "id": 1674,
+ "slug": "article-1674",
+ "title": "🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🐰 A 9.1 Out of 10 Flaw in RabbitMQ: Anyone Who Reaches the Management Port Can Create an Admin Token With No Password",
+  "The developers of the RabbitMQ message broker have disclosed a critical flaw that lets anyone who can reach the management port create privileged access tokens without any credentials, in systems that use OAuth 2 login in the management plugin.",
+  "The flaw carries the number GHSA-cfvg-5q96-8mhm and a score of 9.1 out of 10, and no CVE number has been assigned to it yet, no attacks targeting it have been observed so far, while fixes were released in versions 4.4.1 and 4.3.8 on November 16, and it was disclosed publicly late last week.",
+  "The problem lies in a proxy inside the management plugin that forwards token requests from the login page to the identity provider: in the affected versions, the proxy answers callers who never authenticated at all, adds the client secret stored at the broker to requests that lack it, and passes the requested scope unchanged, so an unknown caller can make the broker act as their own OAuth 2 client and request a signed token with any permissions the provider grants.",
+  "Researcher Shanzhong, who reported the flaw, proved the attack on the official Docker image of version 4.4.0: he created a token with no credentials and confirmed that it carried admin permissions, then created a permanent admin account and logged in through the AMQP protocol using the same token, and a token accepted there reaches queues and messages in all virtual hosts, not just the management interface.",
+  "The fix, merged on October 22, restricts the proxy to the two grant types that management login uses, authorization code and refresh token, while there is no community fix for the 4.2 branch, as version 4.2.13 is available only through commercial support, and community support for the branch ended on July 31.",
+  "Those who cannot upgrade immediately have two temporary options from the security advisory: remove the management client secret setting, or put authentication in front of the management port, although removing the secret may break some login and token refresh operations with certain identity providers.",
+  "Most importantly, upgrading does not undo what happened before it, as an admin account created through the flaw is not removed by the update, and the advisory does not explain how operators can tell whether tokens were actually created against their broker.",
+  "Simply put: a small gateway designed to fix login in a single browser became a key that creates a full admin account, and updating alone does not clean up what was planted before.",
+  "Do you put extra authentication in front of your servers' admin panels? Or do you settle for the port being 'unknown'? And why?"
+ ]
+}

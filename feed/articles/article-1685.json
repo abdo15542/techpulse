@@ -1,0 +1,26 @@
+{
+ "id": 1685,
+ "slug": "article-1685",
+ "title": "☁️ \"Kiro Crews\" and \"Project C2\" From Amazon... A Team of Agents Sharing One Memory, and Mathematical Proof That Hunts Bugs",
+ "date": "2026-12-01",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Coding"
+ ],
+ "body": [
+  "☁️ \"Kiro Crews\" and \"Project C2\" From Amazon... A Team of Agents Sharing One Memory, and Mathematical Proof That Hunts Bugs",
+  "Amazon Web Services revealed two new announcements for developers in the opening keynote of its annual re:Invent conference in Las Vegas: shared coding agent teams called \"Kiro Crews\", and a bug-hunting tool called \"Project C2\".",
+  "\"Kiro\" is Amazon's AI coding tool, and a \"Crew\" in it is a group of agents that keeps its work context between sessions. Until now it belonged to a single developer, but now a whole team can work from one Crew carrying the same memory, skills, and schedules.",
+  "The idea is that a fix made by one team member becomes a skill available to everyone, and the team can assign permanent tasks to the Crew, such as reviewing code or updating dependencies, with any member able to step in when the agent gets something wrong.",
+  "\"Project C2\", short for \"Project Code Confidence\", combines AI agents with automated reasoning — a branch of computer science that uses mathematical logic to prove or disprove how a program behaves. It reads the code and documentation to understand what the program is supposed to do, then builds proofs and generates tests that confirm a suspected bug, assesses its severity, and suggests a fix.",
+  "The developer starts by pointing to their code and describing the kinds of bugs they want to find in a sentence or two. Amazon tried the system on 22 famous open-source projects and found more than 800 bugs, including concurrency and thread-safety issues that are hard to catch with traditional testing — among them a flaw in a key-value store used in payment systems that could have charged a customer twice.",
+  "Access to the tool is limited at first to a small number of customers, with plans to expand it gradually. The company also intends to run it on its own services, including Aurora, DynamoDB, and Elastic Block Store.",
+  "Simply put: AI coding has moved from a lone developer to a team sharing memory and skills, and from code written fast to code checked with mathematical proofs before it reaches users.",
+  "Would you trust a coding agent to review your whole team's code? Or does human review remain a must before any release? And why?"
+ ]
+}

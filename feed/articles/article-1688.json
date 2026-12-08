@@ -1,0 +1,25 @@
+{
+ "id": 1688,
+ "slug": "article-1688",
+ "title": "💻 Claude Turns Your Ideas Into Real Desktop Apps... Describe What You Want and Install It on Your Computer",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💻 Claude Turns Your Ideas Into Real Desktop Apps... Describe What You Want and Install It on Your Computer",
+  "Anthropic has announced that users of its Claude assistant can now turn what it builds for them inside the conversation into standalone desktop apps, installed on the computer and used like any other program.",
+  "The way it works is that you describe the tool you want in an ordinary sentence, Claude builds it in front of you, you can try it inside the conversation itself, then install it on Mac or Windows without writing a single line of code.",
+  "The resulting apps are not pages inside the browser, but standalone programs that open in their own windows, with their own icons and notifications, and reach the menu bar on Mac or the system tray on Windows.",
+  "The idea is aimed at small everyday tools: a tool that organizes your files, calculates something you repeat, or shows information you need every day, without waiting for a developer to build it for you.",
+  "The announcement comes at a time when AI companies are racing to turn chatbots into tools that do real work, not just windows for questions and answers.",
+  "Simply put: Claude no longer just writes code for you — it builds you a complete program and installs it on your computer: describe what you want in a sentence, try it, then use it like any other app.",
+  "Would you build a tool of your own with the help of AI? Or are ready-made programs enough for you? And why?"
+ ]
+}

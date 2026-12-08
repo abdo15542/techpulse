@@ -1,0 +1,26 @@
+{
+ "id": 1663,
+ "slug": "article-1663",
+ "title": "🕵️ New Spyware Targets Families of Detainees in Azerbaijan: Protopteros Steals Files and Records Audio",
+ "date": "2026-12-01",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🕵️ New Spyware Targets Families of Detainees in Azerbaijan: Protopteros Steals Files and Records Audio",
+  "A joint investigation by Access Now, Citizen Lab at the University of Toronto, and the DIE project has uncovered a spyware campaign targeting civil society in Azerbaijan, using a previously undocumented new Windows malware called Protopteros.",
+  "The campaign targets staff at the Khar Research Center, a nonprofit working from exile that advocates for democracy and transparency, as well as wives of political prisoners, including journalist Samira Gasimli, wife of opposition figure Azar Gasimli, who was sentenced to 12 years in prison last March.",
+  "The malware arrives through phishing messages on email, Facebook Messenger and WhatsApp, disguised as appeals to the European Commission about detainees or project proposals, and it even used a fake email account impersonating a European donor organization.",
+  "Once installed, the malware steals files, records keystrokes and clipboard contents, and takes screenshots, and in its latest version it also records audio from apps, then wipes its traces by deleting its temporary files roughly every two and a half hours.",
+  "Researchers say the malware is fully custom-made and evaded most antivirus software, and that the first known sample dates back to 2024 and the first activity to 2023, while the latest attacks were observed between November 2025 and March 2026, and they believe the group behind it is part of the Azerbaijani government or acting on its instructions.",
+  "The campaign comes amid a growing crackdown on civil society in Azerbaijan since the retaking of the Nagorno-Karabakh region in 2023, and a sharp rise in the number of political prisoners, with documented precedents of similar targeting going back more than a decade.",
+  "Simply put: a message that looks like a humanitarian appeal about a political prisoner may carry spyware that records everything you type and say, and this time the targets are the prisoners' own families.",
+  "Is ordinary protection software enough against spyware tailored for a single victim? Or is caution with links the first line of defense?"
+ ]
+}
