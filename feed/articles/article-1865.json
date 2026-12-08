@@ -1,0 +1,27 @@
+{
+ "id": 1865,
+ "slug": "article-1865",
+ "title": "🛡️ “A 21-Year-Old Flaw in the Linux Kernel Opens the Firewall.. and a Banned Service Becomes Exposed”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Linux"
+ ],
+ "body": [
+  "🛡️ “A 21-Year-Old Flaw in the Linux Kernel Opens the Firewall.. and a Banned Service Becomes Exposed”",
+  "A serious flaw has been disclosed in the Linux kernel, numbered CVE-2026-139281 and rated 9.1 out of 10, allowing a remote attacker to bypass firewall rules and reach services that were supposed to stay blocked.",
+  "The flaw is in the “netfilter” connection-tracking module, specifically in the code that reassembles IPv6 packet fragments, where the position of an important byte is stored in a variable that only holds numbers up to 255 — so if the chain of extra headers exceeds that limit, the number wraps around and returns to zero.",
+  "The result is that the system records the packet as heading to one port, while it actually arrives at a completely different port: in the example given by the fix authors, the packet is recorded as if it were heading to port 53, the domain-name service port, while its payload is delivered to the blocked port 9999.",
+  "The flaw has been present since kernel 2.6.15 in January 2006 — a full 21 years — and was discovered by researchers at the French cybersecurity agency ANSSI, with the fix published in stable versions 5.10.275, 6.1.193, 6.6.163, 6.12.119, 7.3.6 and others.",
+  "So far no public proof of concept for the attack has been published, and no real-world attacks have been observed, but the danger is that the flaw needs no login at all, and the attack is deterministic — it does not depend on luck.",
+  "Patching status varies by distribution: Red Hat has issued a fix for its eighth release, while fixes for the ninth and tenth releases are still pending, and Debian and Ubuntu remain vulnerable to the flaw as of the time of writing.",
+  "Anyone who cannot update immediately can, as a temporary workaround, disable IPv6 on systems that do not need it, or drop IPv6 packet fragments at the network edge.",
+  "Simply put: a mistake in one small number inside the Linux kernel stayed there for 21 years, letting an attacker fool the firewall and reach a blocked service, and the update is available now.",
+  "Have you updated your Linux systems? And do you trust a firewall that may see one thing and let through another?"
+ ]
+}

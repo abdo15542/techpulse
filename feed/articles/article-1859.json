@@ -1,0 +1,26 @@
+{
+ "id": 1859,
+ "slug": "article-1859",
+ "title": "💻 “Google Launches A2UI 1.0: AI Agents Answer With Interactive Screens Instead of Text”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "💻 “Google Launches A2UI 1.0: AI Agents Answer With Interactive Screens Instead of Text”",
+  "Google's A2UI protocol has reached its first stable release, 1.0, an open protocol letting AI agents answer with interactive screens, such as forms, charts and pickers, instead of long walls of text.",
+  "The idea is simple: the agent never sends code at all, but sends a JSON description of the components it wants to show, from a list defined by the app owner, then the app itself draws those components in its own style, so everything looks like a natural part of the app.",
+  "The highlight of release 1.0 is two-way communication: after calls went one way from the agent to the screen, the agent and the screen can now call each other's functions, so a trip picker, for example, can check seat availability live without returning to the conversation.",
+  "Ready open-source display tools are available for React, Angular, Lit, Flutter and SwiftUI, while Android support is still in beta, and agent development kits are available in Python, TypeScript and Dart.",
+  "The security guarantees include that the agent can only call pre-registered functions, that sensitive actions such as opening links require a real tap from the user, and that sensitive data stays on the server and does not reach the model.",
+  "Big companies have already started adopting the protocol: Atlassian is putting it into work items inside Jira, while ByteDance shipped a display tool for its Lynx platform.",
+  "Simply put: Google wants your AI agent to answer you with a ready interactive screen instead of a text paragraph, without sending code or touching your sensitive data.",
+  "Would you prefer your smart assistant to answer you with an interactive screen? Or is simple text enough for you?"
+ ]
+}

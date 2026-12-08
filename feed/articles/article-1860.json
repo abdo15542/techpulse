@@ -1,0 +1,26 @@
+{
+ "id": 1860,
+ "slug": "article-1860",
+ "title": "🤖 “Spirit 1.8: A Robot Learns From 500 Hours What Used to Need 5,000 Hours — and It's Open Source for Everyone”",
+ "date": "2026-12-08",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SpiritAI"
+ ],
+ "body": [
+  "🤖 “Spirit 1.8: A Robot Learns From 500 Hours What Used to Need 5,000 Hours — and It's Open Source for Everyone”",
+  "The startup Spirit AI launched its new model “Spirit 1.8”, a new open-source foundation model for robots, focusing on a practical question: how much can a robot learn from each training hour, not how many training hours were collected for it.",
+  "In comparative tests, the new model achieved a lower prediction error with 500 hours of pre-training data than its predecessor “Spirit 1.5” achieved with 5,000 hours — a tenth of the data — thanks to higher quality in collecting data, diversifying it and monitoring its quality automatically.",
+  "The model was tested on the company's robot “Moose 1” inside real homes, where it succeeded in multi-step tasks: separating stuck paper cups, operating the coffee machine and removing the full cup, and opening the fridge door and moving what blocks access to a bottle, then closing the door with one hand while holding the bottle in the other.",
+  "All of that with a single model trained on six categories of home tasks with only 100 examples per task, without separate training for each task.",
+  "In a generalisation test on situations it had never seen before, the model achieved a 40.4% success rate with no prior training, across 66 unfamiliar scenarios, 194 instructions and 970 actual attempts.",
+  "The model is available to everyone: the code is under an open licence, and the weights are available for download in two versions, one for the “Moose 1” robot and another for the famous Franka arm, while the training data itself was not published.",
+  "Simply put: a new robot learns from ten times less data, makes your coffee and brings your drink from the fridge, and all of it is open source for anyone who wants to try it.",
+  "Do you trust a robot moving around your home alone? Or are home robots still far away?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1861,
+ "slug": "article-1861",
+ "title": "🛠️ “GitHub Outage Stops Workflows and Pages for 40 Minutes — Then Everything Returns to Normal”",
+ "date": "2026-12-08",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "GitHub"
+ ],
+ "body": [
+  "🛠️ “GitHub Outage Stops Workflows and Pages for 40 Minutes — Then Everything Returns to Normal”",
+  "GitHub was hit on the evening of Monday 7 December by a sudden outage that affected the Actions and Pages services, so automated workflows stalled and the performance of pages hosted on the platform degraded.",
+  "The outage began at 19:29 GMT, when the company announced it was investigating reports of degraded availability of the Actions service, then added minutes later that Pages was also suffering degraded performance.",
+  "After only 13 minutes, at 19:42, the company announced it had applied mitigation measures and begun to notice recovery, but users faced delays while clearing the backlog.",
+  "Services returned to normal operation at 19:58, and the company officially declared the incident resolved at 20:09, 40 minutes after it began, promising to publish a detailed analysis of the cause of the outage as soon as it becomes available.",
+  "This means thousands of developers around the world faced failure or delay in running their automated tasks, and sites hosted on Pages slowed during those minutes.",
+  "The funny thing is that the site you are reading this news on itself runs on GitHub Pages, so if you were reading during the outage you would have found the pages slow or stopped.",
+  "Simply put: GitHub was down for 40 minutes on Monday evening, so developers' automated tasks stopped and its pages slowed, then everything returned without the company announcing the cause of the outage yet.",
+  "Have you ever been affected by an outage on a platform you rely on? And what do you do when your tools suddenly stop?"
+ ]
+}

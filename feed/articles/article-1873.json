@@ -1,0 +1,26 @@
+{
+ "id": 1873,
+ "slug": "article-1873",
+ "title": "💻 “The ‘Thunderbird’ Chip.. a Supercomputer in a Single Chip With More Than 1,500 Cores”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Thunderbird"
+ ],
+ "body": [
+  "💻 “The ‘Thunderbird’ Chip.. a Supercomputer in a Single Chip With More Than 1,500 Cores”",
+  "Enspire Semi announced a new chip named “Thunderbird”, which it describes as a “supercomputer on a single chip”: it carries 1,536 processing cores using the open RISC-V architecture, with native support for precise FP64 decimal calculations, and power reaching 6 trillion operations per second.",
+  "The chip was announced on the morning of 8 December at the SC26 supercomputing conference, attended by about 24,000 participants, in the company's first appearance at this conference — and its list of potential customers doubled in a single week during it, according to CEO James Hickman.",
+  "The prototype achieved an efficiency of 80 billion operations per second per watt, with an average latency of just 23 clock cycles — important figures, because energy efficiency and response speed determine the cost of running data centres.",
+  "The chip's design was completed last month, and it is now in manufacturing at TSMC, while ready PCIe cards will reach customers in early 2027.",
+  "The main product combines 4 chips on a single card, with memory of up to 384 GB — 6,144 cores on one card — while a comparable system with about 6,000 cores usually needs a full rack of x86 or Arm servers.",
+  "The chip targets AI agent orchestration, high-performance computing and graph analytics, and runs on an open architecture with Linux, Zephyr, OpenMP and MPI, with no lock-in to a single vendor.",
+  "Simply put: a single chip with more than 1,500 open-architecture cores, one card of which promises what used to need a full server rack, reaching customers early next year.",
+  "Will open-architecture chips succeed in competing with the giants? Or is the market closed to them?"
+ ]
+}

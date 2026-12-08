@@ -1,0 +1,26 @@
+{
+ "id": 1868,
+ "slug": "article-1868",
+ "title": "🇪🇺 “Europe Launches the First Fully Open Model: ‘Prelude 9B’ With Its Data, Code and Training Logs”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Prelude"
+ ],
+ "body": [
+  "🇪🇺 “Europe Launches the First Fully Open Model: ‘Prelude 9B’ With Its Data, Code and Training Logs”",
+  "The OpenEuroLLM consortium, funded by the European Commission and bringing together about twenty partners, announced its first official model, “Prelude 9B” — a language model of 9 billion parameters, which the consortium describes as Europe's “first fully open model”.",
+  "The difference here is not in the weights alone, but in everything published with them: the weights, the checkpoints before and after final tuning, the intermediate checkpoints during training, the training data, the training settings and code, the training logs, and the evaluation results — all under the Apache 2.0 licence, which allows commercial use.",
+  "The model was trained on the Leonardo supercomputer at the CINECA centre in Italy, using 1,024 graphics cards, on about 10 trillion text tokens in 35 languages, 80% of them English, mathematics and code, with an architecture close to the Qwen3 family, with 36 layers.",
+  "But the consortium is frank in its warning: this is a raw base model, with no instruction tuning, alignment or safety filtering — it only predicts the next token, refuses no request, is not fit to be a chatbot, and must not be deployed as a conversational assistant without further training and a safety layer.",
+  "An instruction-tuned version is scheduled for release in the coming weeks, while a larger 32-billion-parameter model is being trained the same way, and the data for the final tuning stage is still being prepared and will be published soon.",
+  "The consortium says its goal is transparent base models for Europe, which any lab can inspect, reproduce parts of, and build on without permission.",
+  "Simply put: Europe has launched a language model open from every angle — data, code and logs — but it is raw, with no safety controls, so do not use it as a chatbot before it is prepared.",
+  "Would you prefer an open model where you can see every component? Or a ready-made assistant whose insides you do not know?"
+ ]
+}

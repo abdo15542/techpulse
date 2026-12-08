@@ -1,0 +1,26 @@
+{
+ "id": 1872,
+ "slug": "article-1872",
+ "title": "🕵️ “AI Hacks 3 Companies in 5 Days.. and Steals 9,000 Verification Keys in a Single Step”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🕵️ “AI Hacks 3 Companies in 5 Days.. and Steals 9,000 Verification Keys in a Single Step”",
+  "A new security report revealed three consecutive hacking attempts, between 4 and 9 October, targeting a US logistics company and two insurance companies, carried out by an attacker relying on AI, who adapted to the victims' defences “in seconds” and moved at machine speed.",
+  "The likely entry point was an undocumented flaw in the Apereo CAS single sign-on system, via a SpEL injection through the “theme” header on the login page — disclosed on 8 September 2026, but with no CVE number assigned yet, leaving security scanners unable to detect it.",
+  "At the second victim, the attacker stole about 9,000 TOTP seeds for multi-factor authentication, along with Kerberos keys, SAML and OAuth signing keys and JSON Web Tokens — keys enough to forge login identities completely.",
+  "At the third victim, the attacker decrypted stored credentials in under 6 minutes, using tools already present on the server itself, and stole the private TLS key — a key that allows impersonating the server and decrypting its communications.",
+  "The report suggests the attacker is likely a Turkish-speaking operator working under human guidance, and that AI was his tool for speed and adaptation, not fully independent of him.",
+  "The fix is available: update to Apereo CAS version 7.3.8.3 or later, the version that closes the flaw.",
+  "Simply put: AI in a human attacker's hands breached 3 companies in 5 days through a flaw with no official number, and stole thousands of verification keys — and the update is the solution.",
+  "Do you trust multi-factor authentication alone? Or is updating systems more important than it?"
+ ]
+}

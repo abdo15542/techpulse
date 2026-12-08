@@ -1,0 +1,26 @@
+{
+ "id": 1871,
+ "slug": "article-1871",
+ "title": "🛡️ “SAP Patches 5 Critical Flaws Rated 10 out of 10.. Including Two That Allow Entry Without an Account”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SAP"
+ ],
+ "body": [
+  "🛡️ “SAP Patches 5 Critical Flaws Rated 10 out of 10.. Including Two That Allow Entry Without an Account”",
+  "SAP released its December security patch bundle, including 32 new security notes, 8 of them rated “critical”, and five vulnerabilities with severity scores between 9.0 and 10.0 — the highest possible scores.",
+  "The two most dangerous flaws scored a full 10 out of 10: the first in the Commerce Cloud e-commerce service, where a configuration error leaves a component exposed to the internet without any authentication, and the second in the API gateway of the BTP Kyma Runtime platform up to version 3.12.1, where an authorization bypass occurs when routing rules overlap — fixed in version 3.12.2.",
+  "The third flaw, rated 9.6, is in the Cloud SDK for JavaScript, where a specially crafted OpenAPI specification can inject malicious code during client generation.",
+  "The fourth flaw is rated 9.1 in the HANA database, where memory corruption occurs through the SQL port, and the fifth is rated 9.0 in the Web Dispatcher service that distributes requests across the company's servers.",
+  "The good news is that the company has not reported any actual breach linked to these flaws so far, but the maximum scores mean that exploiting them, if it happens, could be easy and fully damaging — so system administrators are advised to apply the patches immediately.",
+  "It is worth noting that another older SAP flaw, previously exploited in practice, is completely different from these flaws, so it should not be confused with the new December bundle.",
+  "Simply put: SAP closed five extremely dangerous flaws in a single day, including two that need no password at all, and the update is available now.",
+  "Do you apply security updates as soon as they arrive? Or do you wait until you are sure they are stable?"
+ ]
+}

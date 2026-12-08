@@ -1,0 +1,25 @@
+{
+ "id": 1876,
+ "slug": "article-1876",
+ "title": "📦 “One Container = a Complete AI Data Centre: 32 Graphics Processors and Ready in 12 Weeks”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCenter"
+ ],
+ "body": [
+  "📦 “One Container = a Complete AI Data Centre: 32 Graphics Processors and Ready in 12 Weeks”",
+  "Taiwan's ALT Group launched a complete AI data centre inside a single 20-foot shipping container, named CDC-20, so it arrives ready at any site instead of building an entire building.",
+  "The container holds up to 32 Nvidia B300 graphics processing units, and also supports the H200, B200 and RTX Pro 6000, along with AMD Instinct MI350X, MI300X and MI250X processors.",
+  "Each rack inside the container reaches 30 kilowatts — about 2.7 times the industry average of 11 kilowatts — while the container's capacity is 60 kilowatts, its total consumption 87 kilowatts, and its cooling up to 100.3 kilowatts.",
+  "The container is fully air-cooled with no need for a water connection, and power, cooling, fire suppression and monitoring are built in and tested before shipping, so it arrives ready to run.",
+  "Delivery takes just 12 weeks from the factory, without waiting in the power-grid connection queue — a real problem, since connection requests in Texas alone reached 474 gigawatts, against a record peak demand of 91.3 gigawatts.",
+  "Simply put: a single shipping container holds a complete AI data centre with 32 graphics processors, arriving ready within 12 weeks without waiting for the power grid.",
+  "Will ready-made container data centres become the norm? Or will the giant buildings stay?"
+ ]
+}

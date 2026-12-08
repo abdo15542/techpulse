@@ -1,0 +1,26 @@
+{
+ "id": 1875,
+ "slug": "article-1875",
+ "title": "💰 “A $1.2 Billion Deal: ‘Volter’ the First Big Buyer of AI Racks From HPE and AMD”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AMD"
+ ],
+ "body": [
+  "💰 “A $1.2 Billion Deal: ‘Volter’ the First Big Buyer of AI Racks From HPE and AMD”",
+  "HPE announced a $1.2 billion order from the cloud computing company Volter for Helios AI systems based on AMD processors, during the HPE Discover event in Barcelona.",
+  "Volter will be the first major customer for the new platform, deploying the systems in its data centres, including centres in Europe, to train and run AI models.",
+  "Each Helios rack combines 72 AMD Instinct graphics processing units with 6 HPE Juniper network switches, in a single integrated design for training and inference together.",
+  "AMD CEO Lisa Su said HPE is the first manufacturing partner to deliver Helios racks to customers, signalling that the platform has moved from announcement to actual delivery.",
+  "In the same announcement, the company doubled its thirteenth-generation ProLiant server portfolio, with performance of up to 6 times per watt compared with the tenth generation, and savings of more than 80% of annual energy costs, and also announced a new Private Cloud AI configuration on Nvidia's Blackwell Ultra B300 processors.",
+  "No details were disclosed about the number of racks ordered, the delivery schedule or the payment structure, but the value of the order alone makes Volter the first announced major buyer of the platform.",
+  "Simply put: Volter is buying $1.2 billion worth of new AI racks from HPE and AMD, becoming the first major customer of the Helios platform.",
+  "Will AMD break Nvidia's monopoly on AI processors? Or is the road still long?"
+ ]
+}

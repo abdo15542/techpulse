@@ -1,0 +1,27 @@
+{
+ "id": 1857,
+ "slug": "article-1857",
+ "title": "🏠 “Home Assistant 2026.12 Draws Your Blinds and Hears You Better — and an AI Assistant Organises Your Home”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HomeAssistant"
+ ],
+ "body": [
+  "🏠 “Home Assistant 2026.12 Draws Your Blinds and Hears You Better — and an AI Assistant Organises Your Home”",
+  "The smart-home platform Home Assistant released its last release of 2026, version 2026.12, followed on 7 December by a minor update fixing 56 issues without any change that breaks current setups.",
+  "The highlight is a new window for blinds and doors: instead of a confusing inverted slider, the window draws the shape of the blind or garage door as it actually is, and you control it by dragging on the drawing itself, with the ability to save favourite positions like “half open” with a single tap.",
+  "The voice assistant also gets a new generation, still experimental: after the device wakes on the wake word, it sends an audio clip to a larger model running on your own device, to make sure you really said the word, so the television no longer turns on your room lights just for a similar word.",
+  "The new generation lets you say the command right after the wake word without waiting for the beep sound, hears quiet voices and children better, and voice timers now appear inside the platform itself.",
+  "The AI assistant now helps organise the home: it names new sensors and distributes them to rooms, explains why an automation did not work, and organises the energy dashboard.",
+  "The energy dashboard has improved too: home batteries are now measured actually instead of being estimated, and meters that are connected but not yet added to the dashboard are detected.",
+  "The cloud service has also changed its name to “Home Assistant Link” without any change in the service itself, and the release added 15 new integrations, with a unified camera player and buttons that distinguish between a single press, a double press and a long press the same way across all brands.",
+  "Simply put: Home Assistant's last update of 2026 makes controlling blinds a drawing you drag with your finger, stops the television from waking your lights by mistake, and helps you organise your home with AI.",
+  "Do you use a smart-home platform in your home? Or do you still prefer ordinary buttons and switches?"
+ ]
+}

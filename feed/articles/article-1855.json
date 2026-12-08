@@ -1,0 +1,26 @@
+{
+ "id": 1855,
+ "slug": "article-1855",
+ "title": "🛡️ “Pipedream Breach Steals API Keys — and the Service Has Been Down for 4 Days”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Pipedream"
+ ],
+ "body": [
+  "🛡️ “Pipedream Breach Steals API Keys — and the Service Has Been Down for 4 Days”",
+  "Pipedream, a platform connecting AI agents and automation tools to more than 3,000 apps, suffered a breach that stole users' API keys, leading to the service being shut down completely since the evening of 4 December.",
+  "The story began on 2 December, when an attacker exploited a vulnerability to access the development environment, then used another vulnerability in the invitation system the next day to join restricted workspaces and steal static keys.",
+  "The attacker used the stolen keys to make calls to other systems on behalf of some users, before the company discovered the incident and stopped the service as a precaution.",
+  "Perplexity, a client of the platform, was the one that discovered the misuse first and notified Pipedream, then disabled hundreds of connectors in its product, and said a small number of its clients' Slack keys were affected by the breach.",
+  "Pipedream said the attack “is consistent with a broader pattern of attacks that use the latest multi-agent frameworks”, without revealing how the attacker got in or how many were affected.",
+  "The company expects the “Connect” service to return by the evening of Tuesday 8 December, with the workflow service returning within 24 hours after that, while experts advise anyone who entered a static key via the platform to rotate it immediately with the service that issued it.",
+  "Simply put: a platform connecting AI agents to thousands of apps suffered a breach that stole users' keys, so it shut down its service completely, and a return is expected within hours.",
+  "Do you use tools that connect your apps to AI agents? And do you know where your keys are stored?"
+ ]
+}

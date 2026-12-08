@@ -1,0 +1,26 @@
+{
+ "id": 1878,
+ "slug": "article-1878",
+ "title": "🎮 “‘Valve’ Ends Random Co-op Play in ‘Portal 2’ After 15 Years.. Warning of a Flaw That Could Allow Malware to Run”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Valve"
+ ],
+ "body": [
+  "🎮 “‘Valve’ Ends Random Co-op Play in ‘Portal 2’ After 15 Years.. Warning of a Flaw That Could Allow Malware to Run”",
+  "Valve released an update for Portal 2 on Steam that removed the “Find Partner Online” feature, which matched players randomly for the co-op campaign — the first time since the game was released in April 2011.",
+  "The company did not explain the reason: the update notes are just two lines, “security fixes and improvements” and the removal of the feature, without confirming any link to a flaw.",
+  "But one day before the update, the owner of the “Portal Mapping & Modding” group on Discord warned that the feature was “targeted by an exploit”, and that clicking it could lead to malware being downloaded and run immediately.",
+  "The fears are linked to recent source-code leaks: the full Portal 2 code leaked in late November, and the Left 4 Dead 2 code leaked on 5 December, and a remote code execution flaw is suspected in the old Source 1 engine.",
+  "The suspected flaw could also affect other Source 1 games, such as Team Fortress 2, Garry's Mod, Left 4 Dead and Counter-Strike — but Valve has not stopped random matchmaking in any other game so far.",
+  "It is important to clarify that the flaw itself is not officially confirmed: the company has not confirmed its existence, there is no official announcement asking players to stop playing, and single-player and invite-with-friends play still work.",
+  "Simply put: Valve stopped random player matchmaking in Portal 2 after a community warning about a possible flaw, while the flaw itself remains unconfirmed officially.",
+  "Do you still play old games like Portal 2? Or have the new games taken their place?"
+ ]
+}
