@@ -1,7 +1,507 @@
 {
- "count": 1768,
- "generated": "2026-12-08T02:14:09.499154Z",
+ "count": 1818,
+ "generated": "2026-12-08T13:57:11.246409Z",
  "articles": [
+  {
+   "id": 1818,
+   "slug": "article-1818",
+   "title": "🛡️ “Samsung’s December Security Update Fixes 97 Flaws... Including 6 Critical and 48 Specific to Its Devices”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1817,
+   "slug": "article-1817",
+   "title": "🔐 “MiniMax M4 Model Restricts Its Code-Breaking Powers... and the US National Security Agency Is Worried About AI That Cracks Codes”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1816,
+   "slug": "article-1816",
+   "title": "🔄 “December Schedule for the ColorOS 17 Update: More Than 50 Phones and Tablets from Oppo, OnePlus and Realme”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1815,
+   "slug": "article-1815",
+   "title": "⚠️ “Anthropic Researcher Quits After 7 Months: AI Is Building Itself with No Plan to Prevent Disaster”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1814,
+   "slug": "article-1814",
+   "title": "⚡ “Realme Officially Confirms the Realme 17 Ultra and Launches a New Slogan: ‘Own Your Game’”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1813,
+   "slug": "article-1813",
+   "title": "🔧 “iPhone 20 Pro May Return to 3D-Printed Titanium... 30% Harder and 80% More Shock-Resistant”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1812,
+   "slug": "article-1812",
+   "title": "💰 “New Leak on Galaxy S27 Prices: Good News... Two Phones with No Price Hike Despite Rising Component Costs”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1811,
+   "slug": "article-1811",
+   "title": "📸 “Vivo S70 Arrives on 14 December with a 64-Megapixel Lens... and a Xenon Flash with Godox for Portraits”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1810,
+   "slug": "article-1810",
+   "title": "🎮 “iQOO 16 Arrives in Malaysia Today... and Its Price Is Revealed for the First Time Outside China: From 5,799 Ringgit”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1809,
+   "slug": "article-1809",
+   "title": "📱 “Leak Reveals the Galaxy A58 Design: Flat Frame, No ‘Key Island’... and a Thicker Body for a Bigger Battery”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1808,
+   "slug": "article-1808",
+   "title": "💬 \"WhatsApp Stops a Suspicious Chat Before You Lose Your Money — a New Alert Against Investment Fraud with an Indian Regulator\"",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1807,
+   "slug": "article-1807",
+   "title": "📸 \"Google Photos Launches Its 2026 Recap: Your Stats and Stories Written by Gemini — and You Can Edit Everything Before Sharing\"",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1806,
+   "slug": "article-1806",
+   "title": "🛠️ \"Go Ships Two Security Updates Today Fixing 6 Hidden Bugs in the Standard Library — Details Withheld Until Release\"",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1805,
+   "slug": "article-1805",
+   "title": "🏦 \"Lloyds Becomes the First British Bank to Launch a Private Digital Wallet on a Public Blockchain — Deposits Turn into Tokens\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1804,
+   "slug": "article-1804",
+   "title": "⚓ \"Cyberattack Halts Five Ports in South Africa — Transnet Declares Force Majeure and Restores Operations Gradually\"",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1803,
+   "slug": "article-1803",
+   "title": "💻 \"Nvidia CEO Admits to Congress: Computers Carrying Our Chips Are Smuggled to China — and the Supply Chain Is Complicated\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1802,
+   "slug": "article-1802",
+   "title": "📉 \"SoftBank Credit Risk Jumps to Its Highest Since 2009 — Slowing OpenAI Revenue Is to Blame\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1801,
+   "slug": "article-1801",
+   "title": "💼 \"AI Will Create 19 Million Jobs and Eliminate 18 Million by 2032 — Training Is the Biggest Challenge\"",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1800,
+   "slug": "article-1800",
+   "title": "📊 \"OpenAI and Anthropic Reveal an AI 'Speedometer' for the First Time — But Nobody Knows When to Hit the Brakes\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1799,
+   "slug": "article-1799",
+   "title": "🛡️ \"Britain Bans Social Media Accounts for Under-16s from May 2027 — YouTube and TikTok on the List\"",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1798,
+   "slug": "article-1798",
+   "title": "🔭 “The Roman Telescope Publishes Its First Images: The Carina Nebula at a Billion Pixels — And Our Galaxy's Heart at 10 Billion”",
+   "date": "2026-12-08",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1797,
+   "slug": "article-1797",
+   "title": "📱 “Pixel 11a Leak: The Only Upgrade Is the Tensor G6 Chip — Cameras and Battery Stay the Same”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1796,
+   "slug": "article-1796",
+   "title": "🛡️ “A 9-Year-Old Flaw in the Linux Kernel Lets Anyone Steal Any Program's Port — And the Fix Is Out”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1795,
+   "slug": "article-1795",
+   "title": "🌍 “The OpenAI Foundation Pledges $100 Million to Charities — AI Engineers Inside Them for Two Years”",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1794,
+   "slug": "article-1794",
+   "title": "📸 “Instagram Will Hide Realistic AI-Generated Photos Without a Label — And Repeat Offenders Lose All Reach”",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1793,
+   "slug": "article-1793",
+   "title": "🎵 “YouTube Cuts Fully AI-Generated Songs Off From Subscription Revenue — And a Tool That Spots Copies of Your Voice”",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1792,
+   "slug": "article-1792",
+   "title": "🤖 “Amazon Unveils FAR-1: One Robot Model That Sees, Understands and Predicts — And Already Runs in 500 Robots”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1791,
+   "slug": "article-1791",
+   "title": "🧩 “OpenAI Is Shutting Down Custom ChatGPT Versions on Friday, 11 December — And Plugins Are the Replacement”",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1790,
+   "slug": "article-1790",
+   "title": "🔢 “A Mathematician at Anthropic Claims to Have Solved the abc Conjecture With Claude's Help — But the Proofs Haven't Been Published Yet”",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1789,
+   "slug": "article-1789",
+   "title": "🔗 “Four Giant Companies Agree on One Standard for AI Agents — But Your Memory Won't Travel With You”",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1788,
+   "slug": "article-1788",
+   "title": "🛡️ \"New Insurance Covers AI Agents' Mistakes Alone — Each Agent Priced Differently by Its Risks\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1787,
+   "slug": "article-1787",
+   "title": "📚 \"Bloomsbury Receives £7.2 Million From Anthropic — First Payment From the $1.5 Billion Pirated-Books Settlement\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1786,
+   "slug": "article-1786",
+   "title": "📊 \"Mixpanel Breach Through an Open-Source Flaw — and a Permanent End to API-Secret Authentication\"",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1785,
+   "slug": "article-1785",
+   "title": "🎬 \"The New York Times Buys Film Platform Letterboxd for $330 Million — to Become the Voice of Cinema in the World\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1784,
+   "slug": "article-1784",
+   "title": "🧬 \"Google's 'MedGemma 2': an Open Medical Model That Calls Tools Itself and Runs Offline on a Phone\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1783,
+   "slug": "article-1783",
+   "title": "🤫 \"Secret 2020 Deal Between Nvidia and China Over Mellanox — Its Legal Chief Admits a 'Not Public' Commitment in a Closed Session\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1782,
+   "slug": "article-1782",
+   "title": "⏳ \"Anthropic's CEO: No Unilateral Halt to AI Development — Unless a Global Deal Includes China\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1781,
+   "slug": "article-1781",
+   "title": "📐 \"DeepMind Turns About 28,000 Math Papers Into Computer-Checked Code — Without an Announcement and Without Human Review\"",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1780,
+   "slug": "article-1780",
+   "title": "📱 \"December Android Update Fixes 21 Flaws, 3 of Them Critical — One Through a Paired Bluetooth Device, With No Tap From You\"",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1779,
+   "slug": "article-1779",
+   "title": "🛡️ \"Security Incident Halts Trading in Megaport Shares — Its Cloud Platform Suspends Virtual Machines and Asks Users to Change Passwords\"",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r377-w377-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1778,
+   "slug": "article-1778",
+   "title": "🧪 \"At NeurIPS 2026: Samsung Trains Models on Different Cards Together — and Never Cuts Inference Memory by 70%\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1777,
+   "slug": "article-1777",
+   "title": "💼 \"'Victor' — an AI Employee Raises $100 Million and Becomes a $2 Billion Unicorn in Just 10 Months\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1776,
+   "slug": "article-1776",
+   "title": "⚖️ \"U.S. Senator Calls for Halting Development of the Most Powerful AI Models — Banning Chip Sales to China and a 10% Tax\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1775,
+   "slug": "article-1775",
+   "title": "🍫 \"Nestlé Investigates a Possible Breach After an $80 Million Ransom Demand — the Deadline Ends on December 26\"",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1774,
+   "slug": "article-1774",
+   "title": "🏛️ \"Hack Halts the U.S. State Department's Payments System Worldwide — the Entry Point Was a Phishing Email\"",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1773,
+   "slug": "article-1773",
+   "title": "📈 \"Wall Street Enters the Near-Round-the-Clock Trading Era — Nasdaq Opens 23 Hours a Day\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1772,
+   "slug": "article-1772",
+   "title": "🏭 \"TSMC Breaks Ground on Its Fifth Arizona Fab — and the $365 Billion Figure Hides a Math Error\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1771,
+   "slug": "article-1771",
+   "title": "🚗 \"Tesla–SpaceX Merger Talks Collapse — a Valuation Dispute Kills the Biggest Deal in History\"",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1770,
+   "slug": "article-1770",
+   "title": "🔗 \"OpenAI, Nvidia, Microsoft and Notion Launch 'Interoperable Context' — Your Agent's Skills Travel With You Wherever You Go\"",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1769,
+   "slug": "article-1769",
+   "title": "🛡️ \"NSA Considers Strict Limits on AI Encryption Research — and Google, OpenAI and Anthropic Have Already Stopped\"",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1768,
    "slug": "article-1768",
