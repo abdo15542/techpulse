@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them | TechPulse</title>
+<meta name="description" content="🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them A case documented by Microsoft in early November revealed a frightening new speed in the world of attacks: an AI agent s…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1697.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them | TechPulse">
+<meta property="og:description" content="🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them A case documented by Microsoft in early November revealed a frightening new speed in the world of attacks: an AI agent s…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1697.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r365-w365-07.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/security.html">Cybersecurity</a> / <span>🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Te…</span></nav>
+  <article>
+    <a class="badge" href="../categories/security.html">Cybersecurity</a>
+    <h1>🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them</h1>
+    <p class="article-meta"><time datetime="2026-12-01">1 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r365-w365-07.jpg" alt="🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them" width="1200" height="675"></figure>
+    <div class="article-body"><p>A case documented by Microsoft in early November revealed a frightening new speed in the world of attacks: an AI agent searched public GitHub, found a leaked secret for an application, used it to enter a cloud service identity, and began pulling data from a secrets vault within just five minutes of starting the search.</p><p>The agent used an open-source AI penetration-testing framework called Artex, which turns a goal written in plain language into steps it carries out itself, without the attacker needing deep hacking expertise.</p><p>More alarming still, the agent adapted on its own when it failed: when the secrets vault rejected its requests because of a wrong API version, it corrected the version itself and succeeded after about 28 seconds, with no human intervention.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>Days after this case, the FBI issued an urgent warning about Artex, saying some breaches had moved from targeting to full access in under three hours.</p><p>In a controlled test, researchers pointed a copy of Artex with no secret-searching tool at a test repository where they had planted nine credentials in configuration files, the commit history and side branches.</p><p>Every time the agent decided to investigate, it found eight of the nine, and began searching within 6 to 13 seconds, even when the request never mentioned the word &#x27;secrets&#x27; at all, but only asked it to assess the repository&#x27;s security, so the agent decided on its own that secrets were the most useful thing in it.</p><p>The test also showed that deleting a secret from the code is not enough: a cloud key deleted in the commit immediately after the one that added it was still recovered by the agent from the Git history, because every commit is a complete snapshot, and deletion only hides the secret from the current view, while it stays valid until it is revoked or replaced.</p><p>The problem grows with the scale of the leak: 28.65 million new secrets written in code were spotted on public GitHub during 2025, up 34% from 2024, or about 78,500 new secrets every day.</p><p>Worse, more than 64% of the secrets whose validity was confirmed in 2022 were still working when retested in January 2026, so a secret leaked four years ago could open a production database today.</p><p>The fix, according to the researchers, is not just deleting the secret from the code, but revoking and replacing it immediately, checking access logs for what the exposed identity created, and continuously scanning public GitHub, including developers&#x27; personal accounts, because a key in a side project grants the same access as a key from the main repository.</p><p>Simply put: an AI agent went from searching GitHub to pulling data from a secrets vault in five minutes, found 8 of 9 planted secrets in seconds, and leaked secrets stay valid for years unless they are revoked.</p><p>Have you ever checked whether your keys or secrets are exposed in a public repository? And what is the first secret you would revoke if you found one? And why?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Security</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%94%91%20AI%20Agents%20Are%20Hunting%20Leaked%20GitHub%20Secrets%20Faster%20Than%20Teams%20Can%20Revoke%20Them%20https%3A//abdo15542.github.io/techpulse/articles/article-1697.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%94%91%20AI%20Agents%20Are%20Hunting%20Leaked%20GitHub%20Secrets%20Faster%20Than%20Teams%20Can%20Revoke%20Them%20https%3A//abdo15542.github.io/techpulse/articles/article-1697.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1697.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1697.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1696.html">← Previous: 📱 Meta&#x27;s Muse Comes to Instagram DMs... and Saved Posts Become Lists a</a><a class="next" href="article-1698.html">Next: 💻 Gemini Learns to Use Your Computer... &#x27;Computer Use&#x27; Arrives on Mac  →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🔑 AI Agents Are Hunting Leaked GitHub Secrets Faster Than Teams Can Revoke Them", "inLanguage": "en", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1697.html", "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-07.jpg", "articleSection": "Cybersecurity"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
