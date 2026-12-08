@@ -1,0 +1,25 @@
+{
+ "id": 1789,
+ "slug": "article-1789",
+ "title": "🔗 “Four Giant Companies Agree on One Standard for AI Agents — But Your Memory Won't Travel With You”",
+ "date": "2026-12-08",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "OpenAI"
+ ],
+ "body": [
+  "🔗 “Four Giant Companies Agree on One Standard for AI Agents — But Your Memory Won't Travel With You”",
+  "OpenAI, NVIDIA, Microsoft and Notion announced on Monday, 7 December the formation of a new working group called the “Interoperable Operating Context”, aiming to set shared standards that let AI agents share context with each other, so users no longer have to retrain every new tool from scratch.",
+  "Context here is everything that makes an agent useful in your work: knowledge bases, skills, plugins, instructions, and documents produced by another agent. Today, if you ask one agent to review code for vulnerabilities, then want another agent to improve performance, the second will not understand what the first knows, and you have to explain everything again or move the files manually.",
+  "The four companies commit to adopting and expanding existing standards, such as the MCP protocol, the agents.md format, “agent skills” and “agent plugins”, and to developing new standards together where none exist yet. They also invited every other AI company to join the group.",
+  "But the message carries a clear limit: what will move between agents is knowledge, skills and documents, while your chat history, the agent's memory of you and its customizations will stay inside each tool, because users “may expect them to remain private”. Notably, Anthropic is absent from the alliance, even though it owns the MCP protocol itself.",
+  "The group has not yet announced any new specification, timeline or governing body; joining currently happens by email, and so far all that has been issued is a joint statement and a commitment to work together.",
+  "Simply put: four major companies want your skills and files to move between AI agents without retraining, but your memory and chat history will stay inside each tool, and no specifications are ready yet.",
+  "Would you prefer your tools to move freely between agents? Or is keeping your memory inside each tool safer for you?"
+ ]
+}

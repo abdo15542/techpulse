@@ -1,0 +1,25 @@
+{
+ "id": 1792,
+ "slug": "article-1792",
+ "title": "🤖 “Amazon Unveils FAR-1: One Robot Model That Sees, Understands and Predicts — And Already Runs in 500 Robots”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Amazon"
+ ],
+ "body": [
+  "🤖 “Amazon Unveils FAR-1: One Robot Model That Sees, Understands and Predicts — And Already Runs in 500 Robots”",
+  "Amazon's AI and robotics research group published on 4 December a technical report on a new model called FAR-1, a 62-billion-parameter foundation model for robots that combines general perception, open-ended reasoning and fast response in a single network, to serve as the base on which all of the company's robot skills are built.",
+  "The model handles text, images, depth maps, segmentation masks and robot actions together, so it understands what it sees through one camera or several, and it can also generate images and video of possible future scenes — in other words, it works as a model of the world around it, not just as an eye.",
+  "Most importantly, FAR-1 is not a lab experiment: the company says it already runs in about 500 production robots today, and plans to multiply its deployment tenfold next year. It is also fast: it goes from a new image to an answer in under 200 milliseconds.",
+  "In the company's tests, the model scored 55.1 points on the ERQA embodied-reasoning benchmark, compared with 48 for the best competing model, rising to 69.9 with deep-thinking mode. It was trained on about 10 trillion tokens on clusters of NVIDIA B200 cards.",
+  "But no weights, API or license are available to the outside yet; the company says it hopes to make its models available later, while today it uses them only inside its own warehouses.",
+  "Simply put: Amazon unveiled a huge 62-billion-parameter robot model that already runs in 500 robots, promising to multiply that number tenfold, but it remains closed to the company for now.",
+  "Would you trust a robot that sees the world through a single model? And what is the first task you would wish a robot like this to take over?"
+ ]
+}

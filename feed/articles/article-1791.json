@@ -1,0 +1,24 @@
+{
+ "id": 1791,
+ "slug": "article-1791",
+ "title": "🧩 “OpenAI Is Shutting Down Custom ChatGPT Versions on Friday, 11 December — And Plugins Are the Replacement”",
+ "date": "2026-12-08",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ChatGPT"
+ ],
+ "body": [
+  "🧩 “OpenAI Is Shutting Down Custom ChatGPT Versions on Friday, 11 December — And Plugins Are the Replacement”",
+  "Custom GPTs will stop working on Friday, 11 December 2026 across all plans, from free to enterprise, and their pages will become inaccessible, after the company announced the decision last September. The replacement is the new “plugins” system, which bundles instructions as a skill, reference files and connected apps into one package.",
+  "To migrate your version, open the “My GPTs” section and choose “Migrate to plugin” for each version you created. Instructions, knowledge files and connected apps carry over, but important things do not: custom actions that connect to external services such as customer-relationship management or bookings, the model you chose, conversation starters, and unpublished edits. The new plugin also starts out private, so you must share it again with everyone who used your version.",
+  "Anyone using versions created by others cannot migrate them at all; they must wait for the creator to publish a replacement plugin or build their own project. The only exception to the deadline is FedRAMP workspaces and some enterprise workspaces with approved deferrals, which continue until 28 February 2027.",
+  "On the same day, 11 December, ChatGPT's Advanced and Standard voice modes will be retired and replaced by Live Voice. And twelve days later, on 23 December, the company will retire the GPT-5.6 Sol model in chat, with GPT-6 models taking its place.",
+  "Simply put: custom ChatGPT versions stop on Friday, 11 December across all plans, and the replacement is new plugins, but custom actions and old links will not carry over with them.",
+  "Did you build a custom version you rely on for your work? And what will you do before Friday?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 1790,
+ "slug": "article-1790",
+ "title": "🔢 “A Mathematician at Anthropic Claims to Have Solved the abc Conjecture With Claude's Help — But the Proofs Haven't Been Published Yet”",
+ "date": "2026-12-08",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Claude"
+ ],
+ "body": [
+  "🔢 “A Mathematician at Anthropic Claims to Have Solved the abc Conjecture With Claude's Help — But the Proofs Haven't Been Published Yet”",
+  "Levent Alpoge, a mathematician at Anthropic, announced on Monday, 7 December that he and an unnamed colleague had reached results, “using Claude heavily”, that include a strong form of the abc conjecture, along with effective versions of Roth's and Mordell's theorems, the Vojta conjecture, the Zilber–Pink conjecture, and new proofs of the extended Riemann, Artin and Dedekind hypotheses.",
+  "Alpoge said the key was finding “the right definition”, after which everything fell into place, describing the feeling as “I can finally meet the integers for the first time”. The abc conjecture, posed in 1985, is one of the most famous problems in number theory, linking the prime factors of numbers in a simple equation like a + b = c, with dozens of other results following from it.",
+  "But caution is warranted here: what has been published so far is not a proof, only the statements of the theorems — 41 files in the Lean proof language ending in “sorry”, meaning the proof is still incomplete. No independent mathematician has examined the claim yet, and Alpoge promised the full proofs “will be published soon”.",
+  "This claim comes days after his announcement on 20 November that he had solved the Riemann hypothesis with Claude's help, a proof that the Lean and Mathlib communities verified automatically, even though many still debate what the word “proof” means when it is too long for a human to read.",
+  "Simply put: a huge claim of solving the abc conjecture and other problems with AI help, but so far only the theorem statements have been published, with no proofs, and verification depends on their release.",
+  "Would you believe a mathematical claim before anyone has checked it? And what convinces you more: the full proof or computer verification?"
+ ]
+}

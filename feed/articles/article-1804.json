@@ -1,0 +1,25 @@
+{
+ "id": 1804,
+ "slug": "article-1804",
+ "title": "⚓ \"Cyberattack Halts Five Ports in South Africa — Transnet Declares Force Majeure and Restores Operations Gradually\"",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚓ \"Cyberattack Halts Five Ports in South Africa — Transnet Declares Force Majeure and Restores Operations Gradually\"",
+  "Transnet Port Terminals, the operator of South Africa's state-owned container ports, discovered malware in its NAVIS port operating system on Friday afternoon, December 4, immediately isolated the servers, and declared force majeure, in an incident that paralysed five container ports handling about 60% of the country's shipments.",
+  "The shutdown covered the Durban Container Terminal (Pier 1), the Durban multipurpose terminal, and the ports of Cape Town, Ngqura, and Port Elizabeth, while Durban Gateway Terminal was unaffected because it runs on its own independent system — an irony that drew attention after earlier complaints about its congestion.",
+  "The company began restoring systems in phases on Monday, December 7, two terminals at a time, starting with Pier 1 in Durban, which returned to full operation in the morning, giving priority to refrigerated containers carrying food and medicine, while saying the threat had been contained and there was no initial evidence of a data leak.",
+  "The transport minister described the ports as 'the lifeline of the economy', and security experts praised the speed of the response and the architectural segmentation that saved Durban Gateway Terminal from the outage, stressing the need for manual fallback plans when digital systems go down.",
+  "The incident recalls the July 2021 ransomware attack that forced the same ports into manual processing and pushed truck waiting times in Durban beyond 14 hours; the investigation is still under way to determine the type of malware and who is behind it, with no ransom demand announced so far.",
+  "Simply put: malware in the ports' operating system shut down five South African ports for days, restoration is proceeding gradually, while one port escaped because it runs on an independent system.",
+  "What happens when an entire port stops because of malware? And are backups alone enough to protect vital infrastructure?"
+ ]
+}

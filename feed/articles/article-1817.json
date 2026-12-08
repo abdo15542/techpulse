@@ -1,0 +1,26 @@
+{
+ "id": 1817,
+ "slug": "article-1817",
+ "title": "🔐 “MiniMax M4 Model Restricts Its Code-Breaking Powers... and the US National Security Agency Is Worried About AI That Cracks Codes”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MiniMax"
+ ],
+ "body": [
+  "🔐 “MiniMax M4 Model Restricts Its Code-Breaking Powers... and the US National Security Agency Is Worried About AI That Cracks Codes”",
+  "Chinese company MiniMax revealed that the consumer version of its new M4 model will be restricted in advanced code-breaking capabilities, for fear of misuse.",
+  "The model’s technical report says the M4 managed to break several standard encryption algorithms defined by the US National Institute of Standards and Technology — algorithms used to secure communications and data.",
+  "The full capabilities will remain available only to “qualified researchers and institutions”, while the open version for the public will have limited code-breaking and hacking capabilities, after the company delayed releasing the model as open source.",
+  "The company’s head of AI safety, ethical hacker Li Guan Cheng, said the model’s code-analysis capabilities are still behind OpenAI, but the company aims for global leadership and is working on safety measures.",
+  "The US National Security Agency voiced concern about AI’s ability to break codes and asked several companies to pause their research temporarily, so Anthropic paused its research in October and Google in November.",
+  "MiniMax shares rose 31.1% over two trading days after the M4 launch, the model is available through an API, and the open version is expected within weeks.",
+  "Simply put: the MiniMax M4 model can break standard encryption algorithms, so the company restricted the public version, the National Security Agency is worried, and other companies paused similar research.",
+  "Should AI models capable of breaking encryption be restricted? Or is scientific openness more important than fear?"
+ ]
+}

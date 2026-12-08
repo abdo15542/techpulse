@@ -1,0 +1,25 @@
+{
+ "id": 1796,
+ "slug": "article-1796",
+ "title": "🛡️ “A 9-Year-Old Flaw in the Linux Kernel Lets Anyone Steal Any Program's Port — And the Fix Is Out”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ “A 9-Year-Old Flaw in the Linux Kernel Lets Anyone Steal Any Program's Port — And the Fix Is Out”",
+  "Security researcher Juan Agustín Nicolini disclosed on 7 December a serious flaw in the Linux kernel (CVE-2026-143532, rated 7.8 out of 10) that lets any ordinary user, with no special privileges, steal a network port owned by another program and listen to the connections arriving at it.",
+  "The flaw has been present since kernel 4.11, that is, since April 2017 — a full nine years. It is caused by a shortcut in the fast-path bind cache: when a program binds a port with the SO_REUSEPORT option, the kernel skips the full conflict check if the new socket looks like a cached one, but the comparison looked only at internet addresses, ignoring crucial things such as the bound device and IPv6-only mode.",
+  "To carry out the attack, the attacker first binds an IPv6-only socket on the same port, which is accepted and stored in the cache, then binds a dual socket that bypasses the check, silently receiving new client connections. The victim program keeps running without any error, while its clients start talking to the attacker.",
+  "The researcher published a public proof of concept for the attack, and no real-world attacks have been observed so far, but the public proof makes patching urgent on shared servers, where users and applications share the same host and the same network space.",
+  "The fix was released in stable versions 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8, plus 7.4-rc4. There is no general workaround without side effects other than updating the kernel and rebooting.",
+  "Simply put: a nine-year-old Linux flaw lets an ordinary user steal the port of any program listening on the network, and the fix is now available in the stable releases.",
+  "Have you updated your servers' kernel? And do you trust shared servers after a flaw like this?"
+ ]
+}

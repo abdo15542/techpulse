@@ -1,0 +1,26 @@
+{
+ "id": 1818,
+ "slug": "article-1818",
+ "title": "🛡️ “Samsung’s December Security Update Fixes 97 Flaws... Including 6 Critical and 48 Specific to Its Devices”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Samsung"
+ ],
+ "body": [
+  "🛡️ “Samsung’s December Security Update Fixes 97 Flaws... Including 6 Critical and 48 Specific to Its Devices”",
+  "Samsung published details of its December 2026 security update for Galaxy devices, fixing 97 flaws — less than half of November’s 206.",
+  "The update combines Google’s fixes for Android with Samsung’s own: from Google, 49 fixes, including 6 critical, 42 high-severity and one medium.",
+  "Samsung’s own fixes number 48, and the company disclosed details of only 25 of them, including 10 high-severity, among them flaws that could allow someone with physical access to the phone to access out-of-bounds memory or execute code.",
+  "The company also fixed two flaws that could allow a local attacker to execute code or launch activities with system privileges, and a flaw that could allow an accessibility service to be activated without permission.",
+  "The update also includes two fixes for the Galaxy XR headset, one preventing a local attacker from connecting or disconnecting the controller, and another removing old code in the calling app.",
+  "The update has not reached any model yet, and it will roll out in stages by model and region — you can check for it in Settings, then Software Update.",
+  "Simply put: Samsung’s December security bulletin fixes 97 flaws, including 48 specific to Galaxy devices and the XR headset, and the rollout has not started yet.",
+  "Do you install security updates as soon as they arrive? Or do you wait a few days before updating?"
+ ]
+}

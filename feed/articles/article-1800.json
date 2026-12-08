@@ -1,0 +1,25 @@
+{
+ "id": 1800,
+ "slug": "article-1800",
+ "title": "📊 \"OpenAI and Anthropic Reveal an AI 'Speedometer' for the First Time — But Nobody Knows When to Hit the Brakes\"",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "OpenAI"
+ ],
+ "body": [
+  "📊 \"OpenAI and Anthropic Reveal an AI 'Speedometer' for the First Time — But Nobody Knows When to Hit the Brakes\"",
+  "OpenAI and Anthropic have revealed for the first time data resembling a 'speedometer' that measures how fast AI models are advancing, in a public debate over when development should be slowed before the technology gets out of control.",
+  "Anthropic published on Friday, December 4, unprecedented figures about its models' progress, and OpenAI revealed similar metrics, in a rare move — these numbers are usually kept secret as commercially sensitive — while Google has not disclosed any metrics so far.",
+  "But the problem is that the speedometer itself is still shaky: each company measures its models in its own way, making the numbers impossible to compare; Anthropic considers OpenAI's indicator easy to game, and the two companies disagree on the unit of measurement and on the threshold that should trigger a halt.",
+  "The two companies had already eased off the accelerator in recent months after security incidents: OpenAI paused part of its model training in August and September, and Anthropic delayed its next training run until January, yet both continued launching new models amid competition with Google and Meta.",
+  "OpenAI's chief scientist says what worries him most is entering an AI 'arms race', while Anthropic's CEO makes any global pause conditional on China's participation — a prospect he describes as very unlikely — and instead calls for regulation and restrictions on chip sales.",
+  "Simply put: the two biggest AI companies are revealing for the first time how fast their models are advancing, but their metrics differ and cannot be compared, and there is still no agreement on when development should slow down.",
+  "Is it enough for companies to measure their own speed? Or do we need an independent body with the power to stop training?"
+ ]
+}
