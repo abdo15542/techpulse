@@ -1,0 +1,27 @@
+{
+ "id": 1723,
+ "slug": "article-1723",
+ "title": "💻 Amazon Sells Trainium AI Chips Outside Its Cloud.. and Challenges Nvidia's Dominance",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r370-w370-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💻 Amazon Sells Trainium AI Chips Outside Its Cloud.. and Challenges Nvidia's Dominance",
+  "Amazon is preparing to turn its own AI chips into a huge commercial business, as its CEO announced that the company will start selling Trainium chips to other companies, after they were exclusive to its cloud data centers.",
+  "The step means Amazon is no longer content with renting computing power through its cloud, but will sell the chips themselves as ready-made systems reaching customers' data centers, in a direct challenge to Nvidia's dominance of the AI chip market.",
+  "The company's founder said this new business could become the company's fourth pillar, alongside Prime membership, the online store and cloud computing services, in a sign of the scale of the bet on chips.",
+  "The company confirms that its new generation, Trainium 4, expected in the coming months, has become strong enough to compete with chips from Nvidia, AMD and Google, after improving the chip drivers that were an obstacle for customers, and acquiring most of the technology and team of a startup specializing in chip compatibility tools for $7.5 billion.",
+  "The numbers explain the scale of the ambition: the CEO estimated that the chip unit would have earned around $50 billion a year if it had sold its chips instead of renting them, and that it is growing by more than 100% a year, which could raise the figure to $100 billion once chip shipments to customer data centers begin in late 2027.",
+  "Price is Amazon's strongest weapon: a Trainium 3 chip costs around $20,000 to $25,000, less than half the price of Nvidia's GB200 processor at around $53,000, although the real gap shrinks to around 14% after accounting for operating costs and real-world performance.",
+  "But the road is not easy: Amazon today relies on a small number of large customers, including Anthropic and OpenAI, and needs to prove that its chips work efficiently in varied real environments, in addition to securing enough supply from TSMC, which manufactures chips for most of the industry.",
+  "Simply put: Amazon is taking Trainium chips out of its cloud into the open market, betting on price and performance to break Nvidia's monopoly, and the real competition begins with the first shipments in late 2027.",
+  "Would you trust a cheaper alternative to Nvidia chips if performance is close? Or does Nvidia's dominance and software remain the decisive factor? And why?"
+ ]
+}

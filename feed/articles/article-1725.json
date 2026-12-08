@@ -1,0 +1,28 @@
+{
+ "id": 1725,
+ "slug": "article-1725",
+ "title": "🏭 HPE and Nvidia Cut AI Agent Costs by Up to 14 Times.. and a New Rack With 256 Processors",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏭 HPE and Nvidia Cut AI Agent Costs by Up to 14 Times.. and a New Rack With 256 Processors",
+  "HPE and Nvidia have announced a new expansion of their AI Factory platform, with one goal: that companies run AI agents in production without losing control of their data or their running costs.",
+  "Agents are smart programs that carry out tasks themselves instead of just answering: they plan, call tools, review their work and try again, and for that reason they consume huge amounts of tokens, the small units by which the system measures what the model reads and writes, so the bill rises quickly.",
+  "The highlight of the announcement is a new piece of hardware: the Vera CPU rack, holding 256 processors and supporting 22,500 isolated environments, in which agents each work separately without interfering with one another, and the companies say it is up to 80% faster on agent tasks.",
+  "The focus on CPUs is striking in a market obsessed with GPUs, but the companies explain that the agent spends most of its time on coordination, tool calls and logic, work that runs on general-purpose processors, not on graphics processors.",
+  "The commercial bet is cost: the company claims its private cloud platform saves up to 14 times in token costs compared to the public cloud, cuts inference costs by 92%, and pays for itself in less than four months when compared with spending on the public cloud.",
+  "The package also includes hybrid routing for models that works like a smart dispatcher: it sends each task to the model suited to it, so hard tasks go to the powerful expensive model, and simple tasks to a cheaper model, instead of running the strongest model for everything.",
+  "For security, the companies added a reference architecture built on the open-source OpenShell project, letting companies impose strict rules on what the agent can access and what it can do, because an agent working alone needs clear controls.",
+  "The upgrade is also designed to work in hybrid and sovereign environments, meaning an organization can choose to run its agents inside its own premises or within its country's borders, a basic requirement for regulated sectors and government bodies.",
+  "Simply put: HPE and Nvidia are offering companies AI agents up to 14 times cheaper and safer, working inside the company's own walls instead of the public cloud, and the bill is the new battleground.",
+  "Would companies prefer running AI agents inside their premises despite the upfront cost? Or does the public cloud remain the easier choice? And why?"
+ ]
+}

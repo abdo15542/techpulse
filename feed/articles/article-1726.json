@@ -1,0 +1,27 @@
+{
+ "id": 1726,
+ "slug": "article-1726",
+ "title": "⚡ Nvidia Enters the World of Energy: A Platform That Balances Data Center Consumption With the Grid.. and Software That Simulates Nuclear Fusion",
+ "date": "2026-12-01",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Energy"
+ ],
+ "body": [
+  "⚡ Nvidia Enters the World of Energy: A Platform That Balances Data Center Consumption With the Grid.. and Software That Simulates Nuclear Fusion",
+  "Nvidia is no longer just a chip company, but a player in the world of energy: it has unveiled a new platform linking power management in AI data centers with electrical grid systems, and new software helping researchers simulate the extreme conditions needed for nuclear fusion research.",
+  "The new platform, called DSX, solves a problem every grid operator knows: AI data centers consume huge amounts of electricity, and when demand peaks they strain the grid, and the platform lets operators respond to grid signals by slowing tasks that can wait or pausing them temporarily.",
+  "Major energy companies are collaborating on the project, including Constellation Energy, Engie and Silicon Valley Power, along with infrastructure and software partners such as GE Vernova, Hitachi Energy and Eaton.",
+  "The early numbers are encouraging: GE Vernova completed a simulated test showing that its systems and the DSX platform exchange signals to adjust electricity consumption according to grid conditions, while InScale cut its GPU consumption by 25% after a grid signal in an initial test.",
+  "The second software, QPlasma, is a new library within the CUDA-X family that helps researchers simulate the extreme conditions inside nuclear fusion reactors, a nearly unlimited clean energy source scientists have dreamed of for decades.",
+  "Fusion companies Pacific Fusion and Inertia Enterprises are taking part in its development, along with major national labs such as Lawrence Livermore, Princeton and Savannah River, and the research includes experiments at the National Ignition Facility run by the Livermore lab and the fusion fuel cycle.",
+  "The company is also supporting Commonwealth Fusion Systems in building a digital twin of the SPARC fusion machine, as part of the Genesis initiative of the US Department of Energy, within a commitment worth $1 billion over five years to support American science.",
+  "Simply put: Nvidia is connecting AI data centers to the power grid so they do not overwhelm it, and giving nuclear fusion scientists a new simulation tool, because the energy of the future starts with computing.",
+  "Will the idea of slowing data centers at peak demand succeed in solving the electricity crisis? Or is the real solution building new power plants? And why?"
+ ]
+}

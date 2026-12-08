@@ -1,0 +1,26 @@
+{
+ "id": 1729,
+ "slug": "article-1729",
+ "title": "🎨 Baidu Open-Sources a Model That Turns Any Image Into an Editable Vector Drawing.. for Free",
+ "date": "2026-12-01",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 Baidu Open-Sources a Model That Turns Any Image Into an Editable Vector Drawing.. for Free",
+  "Baidu has launched a new model called Unlimited SVG and fully open-sourced it under the MIT license, to turn any photograph into an editable vector drawing, instead of the image remaining a rigid grid of pixels.",
+  "The difference between an image and a vector drawing is simple and important: an ordinary image is a set of colored dots that distort when enlarged, while a vector drawing is code describing shapes, colors and positions, so it stays sharp however much you enlarge it, and every element in it can be edited separately.",
+  "The new model works on photos, screenshots, architectural plans, engineering drawings and parts diagrams, redrawing them layer over layer, separating the foreground from the background, understanding shapes hidden behind overlapping shapes, then building a complete scene with precise lines, colors and coordinates.",
+  "The technology behind it is smart in its economy: the model compresses a 2048 by 2048 pixel image into only 1024 visual tokens, then generates the vector drawing code, which may exceed 10,000 tokens in real time, relying on a mixture-of-experts design that activates only a small part of the model for each token.",
+  "The numbers show how light the model is: its total size is around 3 billion parameters, but it activates only around half a billion parameters per token, so it runs on a single graphics card instead of a server farm, and it can be run locally on Linux with a card supporting the BF16 format.",
+  "The release is available now on GitHub, Hugging Face and ModelScope, with the running code and weights, in a step competing with paid models that used to perform this task for expensive subscriptions.",
+  "Simply put: Baidu is giving everyone, for free, a tool that turns any image into a sharp editable drawing, running locally on a single computer, and opening the door for designers, engineers and content creators.",
+  "Would you use a free open-source tool to turn your images into vector drawings? Or do you trust paid tools more? And why?"
+ ]
+}
