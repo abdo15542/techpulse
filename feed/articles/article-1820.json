@@ -1,0 +1,26 @@
+{
+ "id": 1820,
+ "slug": "article-1820",
+ "title": "🛡️ “Critical Flaw in Exchange Being Exploited Now... One Email Is Enough to Steal Your Entire Mailbox”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ “Critical Flaw in Exchange Being Exploited Now... One Email Is Enough to Steal Your Entire Mailbox”",
+  "Microsoft has disclosed a critical flaw in the Exchange mail server that is actively being exploited in real attacks, tracked as CVE-2026-145693 and rated 9.3 out of 10.",
+  "The flaw is in the Outlook on the web interface, and it lets an attacker with no account and no login send a specially crafted email; if an employee opens it in the browser, malicious code runs inside their session, and the attacker can read their messages and send mail in their name.",
+  "The flaw affects all update levels of Exchange Server Subscription Edition installed inside companies, while the cloud service Exchange Online within Microsoft 365 is not affected.",
+  "Versions 2016 and 2019, meanwhile, are out of support, and Microsoft considers them permanently at risk, as no final fix will ever reach them.",
+  "There is no permanent fix yet, only emergency mitigations revived from a similar flaw that appeared last May, and Microsoft is working on a permanent security update for the Subscription Edition with no set date.",
+  "The US cybersecurity agency added the flaw to its list of exploited vulnerabilities, with a patch deadline ending on 10 December, and experts advised companies to apply the mitigation immediately and review mail logs for any unexpected access.",
+  "Simply put: a dangerous flaw in corporate Exchange mail is being exploited right now with a single message, there is no permanent fix yet, and the old versions will never be fixed.",
+  "Does your company still rely on a mail server inside its own offices? And when was the last time you checked its updates?"
+ ]
+}

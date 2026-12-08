@@ -1,0 +1,27 @@
+{
+ "id": 1828,
+ "slug": "article-1828",
+ "title": "🌍 “Breach of a UN Health Platform Exposes Data of 660,000 Refugees in 11 Countries”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "UNHCR"
+ ],
+ "body": [
+  "🌍 “Breach of a UN Health Platform Exposes Data of 660,000 Refugees in 11 Countries”",
+  "The UN Refugee Agency has disclosed a breach of its health platform that may affect the data of about 660,000 people in 11 countries, including about 140,000 whose records contain sensitive health information.",
+  "The incident took place in the iRHIS system, the electronic platform that collects and monitors refugees' health and nutrition data, where an outside attacker exploited a vulnerability to reach personal and health data.",
+  "The exposed data includes names, email addresses, work details and other personal details, as well as information about health conditions and the care some people received.",
+  "The affected countries are: Bangladesh, Burkina Faso, Burundi, Cameroon, the Democratic Republic of Congo, Ethiopia, Kenya, the Republic of Congo, Rwanda, South Sudan and Tanzania.",
+  "The agency explained that it stopped the platform and fixed the vulnerability, and that it has found no evidence so far of the data being published or misused, without saying when the breach happened or who is behind it.",
+  "The agency did not publish a number for the vulnerability or technical details about it, and asked anyone who believes their data was affected to check its local help site for updates.",
+  "The incident comes after a similar attack last May on an app belonging to the World Food Programme, a reminder that humanitarian organisations rely on digital platforms carrying extremely sensitive data.",
+  "Simply put: a breach of a United Nations health platform may expose the data of 660,000 refugees, including 140,000 with health information, and who did it and what will happen to the data are still unknown.",
+  "Are current protection measures enough to protect the data of the most vulnerable groups? And what should organisations do after an incident like this?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 1827,
+ "slug": "article-1827",
+ "title": "🛡️ “Breach Steals HashiCorp Signing Keys... and Users Are Told to Pause Automatic Updates”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HashiCorp"
+ ],
+ "body": [
+  "🛡️ “Breach Steals HashiCorp Signing Keys... and Users Are Told to Pause Automatic Updates”",
+  "HashiCorp, the company behind the well-known developer tools Terraform and Vault, suffered an attack targeting its build and signing systems, and urged users to pause automatic updates temporarily.",
+  "The attack took place on Saturday, 5 December and lasted about six hours, when the attackers used two of the company's automation accounts to push code to 12 repositories on GitHub, including the Vault and Packer repositories and Terraform plugins for Amazon, Google and Microsoft.",
+  "The pushed branches carried code that reads repository secrets and sends them to external servers or writes them into job logs, and secrets reached the attacker's servers from at least four repositories.",
+  "Among the stolen data was information close to the heart of the release process: data from the Signor signing service, production and trial release keys, and a Terraform plugin sync token, according to researchers' analysis.",
+  "The company confirmed in its security advisory that it found no evidence of any published release of its products being compromised, but it restricted new releases while it rotates the stolen credentials.",
+  "It asked users to pin plugin versions in lock files, to get software only from official channels, and to review logs for indicators published in the advisory.",
+  "It is not yet known how the attackers took control of the two automation accounts, and the attacker changed tactics six times in 80 minutes as GitHub's defences began stopping its suspicious jobs.",
+  "Simply put: an attack on HashiCorp's build systems stole release signing keys, and the company is asking users to pause automatic updates until it confirms the keys have been rotated.",
+  "Do you pin your tools' versions or update them automatically? And do you review your logs after incidents like this?"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1832,
+ "slug": "article-1832",
+ "title": "🧠 “Microsoft AI Agents Discover 225 New Flaws in Windows... 73.7% of Them Serious”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Microsoft"
+ ],
+ "body": [
+  "🧠 “Microsoft AI Agents Discover 225 New Flaws in Windows... 73.7% of Them Serious”",
+  "A team of AI agents built by Microsoft in cooperation with Arizona State University and the University of California, San Diego succeeded in discovering 225 previously unknown flaws in Windows, all of which received official CVE numbers.",
+  "The system is called Hynas, and it works inside Windows' build and test pipeline, distributing tasks among specialised agents: some map the code and the history of its flaws, others search for known error patterns, then another agent checks the results and a proof agent writes sample code confirming the flaw exists.",
+  "The system discovered a total of 266 flaws in Windows, the Linux kernel and a number of open-source projects, including 196 classified as critical or high severity — about 73.7% of the total.",
+  "Among the most dangerous found were two flaws in Windows: the first, CVE-2026-33827 in the tcpip.sys file, allows remote code execution without login, and the second, CVE-2026-33824 in the ikeext.dll file, allows code execution with full system privileges. All discovered flaws have been fixed, and the danger remains for devices that have not installed the patches yet.",
+  "The system runs on commercial models GPT-5.4 and Claude 4.6, with an average cost of about $4,718 per run, and the research paper about the system was published on 2 December.",
+  "Simply put: AI working as a team of security researchers inside Microsoft discovered hundreds of flaws before attackers could exploit them, but devices that have not been updated are still at risk.",
+  "Do you install Windows updates as soon as they come out, or do you postpone them? And do you trust AI to outdo humans in discovering flaws?"
+ ]
+}

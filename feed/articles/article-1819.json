@@ -1,0 +1,26 @@
+{
+ "id": 1819,
+ "slug": "article-1819",
+ "title": "🧠 “Qualcomm Unveils a Standalone AI Chip for Phones... and 100-Billion-Parameter Models in Your Pocket by 2028”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Qualcomm"
+ ],
+ "body": [
+  "🧠 “Qualcomm Unveils a Standalone AI Chip for Phones... and 100-Billion-Parameter Models in Your Pocket by 2028”",
+  "Qualcomm CEO Cristiano Amon announced that the company will launch its first dedicated AI companion chip for smartphones and tablets, at the Mobile World Congress in Barcelona in 2027.",
+  "The new chip will not replace the phone's main processor; instead, it will work alongside it and take over heavy AI tasks, leaving the main chip free for everything else.",
+  "The chip is based on a new architecture that places processing units right next to memory, so data moves faster and uses less power, allowing huge AI models to run inside the phone itself without the cloud.",
+  "Qualcomm says the biggest AI companies want phones able to run models of up to 100 billion parameters by 2028 — about three times what today's best Snapdragon chip can run on-device.",
+  "Running models locally helps phone makers because it cuts response time, keeps personal data on the phone, and lowers the cost of bringing AI features to millions of users.",
+  "The company did not reveal the chip's name, price, power consumption, or which devices will carry it, though Samsung is likely to be among the first partners, given its long use of Snapdragon chips in Galaxy phones, with no official confirmation.",
+  "Simply put: Qualcomm is preparing a standalone AI chip arriving in 2027, so your phone can run huge 100-billion-parameter models inside it, with no internet and without draining the battery.",
+  "Would you rather have AI run inside your phone or through the cloud? And does it matter to you that your data stays on your device?"
+ ]
+}
