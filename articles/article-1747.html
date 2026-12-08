@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000 | TechPulse</title>
+<meta name="description" content="🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000 Google has fixed a flaw in its Formbox service for hosting online forms, which had allowed security researcher Simon Qui…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1747.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000 | TechPulse">
+<meta property="og:description" content="🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000 Google has fixed a flaw in its Formbox service for hosting online forms, which had allowed security researcher Simon Qui…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1747.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r373-w373-09.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/security.html">Cybersecurity</a> / <span>🔍 A Researcher Hacks Google Models Without Logging In and Ru…</span></nav>
+  <article>
+    <a class="badge" href="../categories/security.html">Cybersecurity</a>
+    <h1>🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000</h1>
+    <p class="article-meta"><time datetime="2026-12-08">8 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r373-w373-09.jpg" alt="🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000" width="1200" height="675"></figure>
+    <div class="article-body"><p>Google has fixed a flaw in its Formbox service for hosting online forms, which had allowed security researcher Simon Quick to execute Python code on a Google server without logging in.</p><p>Quick discovered the service while reviewing security settings in a YouTube blog, which pointed to a hosted form address on services.google.com. The service was also available via www.google.com.</p><p>The problem appeared when the service rejected an answer and displayed it again: instead of inserting the answer as plain text into a static page, the server interpreted it as instructions for Django, the program that builds the page.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>This type of flaw is known as server-side template injection, and escaping special HTML characters did not prevent it, because the server had already treated the answer as instructions before producing the page.</p><p>From there, the researcher reached far beyond the form itself: he read application files, found production credentials embedded in the source code, and viewed settings for other forms outside the usual access checks.</p><p>He also obtained a service-account token that allows writing to the Datastore database that stores form definitions, and since the service executed parts of the stored form definition as Python code, access to the database turned into full code execution.</p><p>Quick counted 58 permissions granted to the service account, covering cloud storage, databases, and deployment tools — that is the number of permissions, not the number of systems he hacked, since he stopped before testing Google&#x27;s internal systems.</p><p>He reported the flaw on August 31, Google accepted it on September 28, awarded him a $75,000 bounty, and fixed the issue on November 26. Quick published the details of the discovery on December 7.</p><p>This was a controlled test by a security researcher, not a confirmed attack by criminals, but it shows how a single error page can open a wide door.</p><p>Simply put: a simple online form was turning visitors&#x27; answers into commands the server executed, giving the researcher access to credentials and broad permissions — and Google fixed the issue and awarded him a $75,000 bounty.</p><p>Are the error pages in your services reviewed with the same care as the successful pages? And should form definitions stay as data only, never as executable code?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Cybersecurity</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%94%8D%20A%20Researcher%20Hacks%20Google%20Models%20Without%20Logging%20In%20and%20Runs%20Python%20Code%20on%20Its%20Servers%20%E2%80%94%20and%20the%20Reward%20Is%20%2475%2C000%20https%3A//abdo15542.github.io/techpulse/articles/article-1747.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%94%8D%20A%20Researcher%20Hacks%20Google%20Models%20Without%20Logging%20In%20and%20Runs%20Python%20Code%20on%20Its%20Servers%20%E2%80%94%20and%20the%20Reward%20Is%20%2475%2C000%20https%3A//abdo15542.github.io/techpulse/articles/article-1747.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1747.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1747.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1746.html">← Previous: 📺 A Hisense TV Sends a Fingerprint of What You Watch Every 2.7 Seconds</a><a class="next" href="article-1748.html">Next: 💻 Claude Code Writes Bug Reports About Itself Using Your Paid Tokens — →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🔍 A Researcher Hacks Google Models Without Logging In and Runs Python Code on Its Servers — and the Reward Is $75,000", "inLanguage": "en", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1747.html", "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-09.jpg", "articleSection": "Cybersecurity"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
