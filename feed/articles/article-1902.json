@@ -1,0 +1,25 @@
+{
+ "id": 1902,
+ "slug": "article-1902",
+ "title": "🔑 “Two 9.3-Severity Flaws in PingIDM Exploited in Real Attacks… and the Federal Deadline Expired Yesterday”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔑 “Two 9.3-Severity Flaws in PingIDM Exploited in Real Attacks… and the Federal Deadline Expired Yesterday”",
+  "The US Cybersecurity and Infrastructure Security Agency warned of two critical vulnerabilities in the PingIDM identity management platform from Ping Identity, which are being actively exploited in attacks, and added them to the Known Exploited Vulnerabilities list on 4 December.",
+  "The flaws carry the IDs CVE-2026-80325 and CVE-2026-80326, each with a severity of 9.3 out of 10, and the first allows a low-privilege registered user to execute arbitrary scripts on the platform's server via policy object validation — that is, full control of the application.",
+  "The second, meanwhile, allows bypassing field-level access controls by copying managed objects, in a privilege escalation that opens doors the attacker does not already own.",
+  "The agency gave federal agencies until 7 December to patch and carry out forensic checks, and the fix is upgrading to versions 8.1.2, 8.0.3 or 7.5.4 along with applying a settings update in the security advisory, noting that versions 7.0 through 8.1.1 are affected.",
+  "The flaws were discovered by researcher Bruno Mendes, and no details have yet been published about the attacking party or the victims, nor any public proof of exploitation, but the exploitation itself is confirmed by the agency.",
+  "Simply put: two flaws in the PingIDM identity management platform allow full control and privilege escalation, and they are being actively exploited, while the federal patching deadline expired yesterday.",
+  "If the identity management platform itself is breached, who protects the identities? And has your organisation updated its systems before the deadline ran out?"
+ ]
+}

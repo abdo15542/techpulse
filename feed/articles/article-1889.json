@@ -1,0 +1,26 @@
+{
+ "id": 1889,
+ "slug": "article-1889",
+ "title": "⚙️ “FreeCAD 26.3 Arrives Free: Edit Multiple Documents Together… and a New Release Schedule of 3 Times a Year”",
+ "date": "2026-12-08",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "FreeCAD"
+ ],
+ "body": [
+  "⚙️ “FreeCAD 26.3 Arrives Free: Edit Multiple Documents Together… and a New Release Schedule of 3 Times a Year”",
+  "The open-source engineering design project FreeCAD released version 26.3 on December 3, the first release under a new schedule offering three stable versions a year with calendar-based numbers — 26.3 follows version 1.1 directly, with no number skipped, and version 27.1 will follow it.",
+  "The highlight of the release is the ability to edit multiple documents at the same time, each with its own tasks and its own undo and redo history, switching between documents without finishing the task first — something that was previously impossible.",
+  "Recalculation has also become atomic and runs in the background, so large models stay responsive while you work, and the expression editor now autocompletes with fuzzy matching, in improvements that touch the core of the program.",
+  "The release adds a new “Block Properties” panel for calculating the volume, mass, density, surface area, center of gravity, and moment of inertia of parts and assemblies, with results that take the material into account — a tool every designer of 3D-printed or manufactured parts needs.",
+  "Other improvements include new pattern tools and a parametric defeaturing tool in part design, improvements to drawing and a new text tool, snapshots and a new solid group joint in assembly, automated 3+2 machining on inclined planes and a new rotary surface operation, and a new “Cover” command in BIM modeling for applying finishes such as flooring to existing geometry.",
+  "The program is available free for Windows, Mac, and Linux, with the team warning that some default settings and behaviors have changed, and advising users to read the release notes and start with fresh settings before diving in.",
+  "Simply put: the free FreeCAD 26.3 brings multi-document editing, background recalculation, and a new block properties panel, with a new release schedule: three versions every year.",
+  "Is a free open-source program enough to compete with paid design software? Or do engineers pay for support rather than for tools?"
+ ]
+}

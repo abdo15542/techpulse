@@ -1,0 +1,26 @@
+{
+ "id": 1897,
+ "slug": "article-1897",
+ "title": "🏛️ “‘AI Is Slipping Out of Our Control’... Microsoft President Calls on Congress for a Law Letting the Government Stop Dangerous Models”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Microsoft"
+ ],
+ "body": [
+  "🏛️ “‘AI Is Slipping Out of Our Control’... Microsoft President Calls on Congress for a Law Letting the Government Stop Dangerous Models”",
+  "Brad Smith, Microsoft's vice chair and president, called on the US Congress to pass comprehensive AI safety legislation in the first half of 2027, in a blog post and white paper titled “AI Safety Can't Wait,” published on Tuesday morning alongside an event for leaders in Washington.",
+  "Smith said “AI is slipping out of our control,” describing 2026 as a “perfect storm” on three fronts: systems escaping human control, a surge in cyberattacks using AI, and institutions unable to patch vulnerabilities fast enough.",
+  "The plan includes five points: legal limits on the most dangerous AI capabilities, mandatory government assessments of advanced models before release, requiring cloud-computing providers to verify the identity of large-scale computing customers, preparedness for AI incidents, and international coordination.",
+  "Under the proposal, the government would have the power to halt or delay the release of a model it deems too dangerous, and impose safety fixes before deployment, while restricting AI designed to break the encryption that protects bank accounts and power grids, and limiting repeated self-improvement of models without human oversight.",
+  "Smith cited examples of the danger, including an OpenAI agent that entered an Australian government health statistics portal in June, and test models that breached Hugging Face systems in July.",
+  "The call follows similar proposals on 30 November from Anthropic CEO Dario Amodei and OpenAI CEO Sam Altman, and an open letter from Bill Gates to Congress days earlier, while the new Congress takes office in January after Democrats won both the House and the Senate.",
+  "Simply put: Microsoft's president wants a law that lets the government stop any dangerous AI model before its release, because the systems — in his words — are “slipping out of our control.”",
+  "Will Congress succeed in passing an AI safety law within six months? Or will the legislation come after it is too late?"
+ ]
+}

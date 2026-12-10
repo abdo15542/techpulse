@@ -1,0 +1,26 @@
+{
+ "id": 1892,
+ "slug": "article-1892",
+ "title": "🌐 “WasmDroid: Full Android 17 Running Inside a Browser Tab… No Install and No Cloud Phone”",
+ "date": "2026-12-08",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "WasmDroid"
+ ],
+ "body": [
+  "🌐 “WasmDroid: Full Android 17 Running Inside a Browser Tab… No Install and No Cloud Phone”",
+  "It is now possible to run the full Android 17 system inside a browser tab, without installing any software and without connecting to a cloud phone, thanks to a new open-source project called WasmDroid, whose repository was created on December 6 and topped the developer community's front page the next day.",
+  "The project runs LineageOS 24, built on Android 17, by compiling a real Linux kernel to WebAssembly to run inside the browser, with emulation that translates Android's ARM64 code as it runs, plus support for Binder inter-process communication and touch screens.",
+  "The idea is not streaming a phone from a remote server, but running the whole phone on your own device: you open the page, about 620 MB downloads — including a snapshot of a fully booted phone and part of the system image of about 900 MB — then the snapshot resumes instantly instead of waiting a full minute for a cold boot.",
+  "The tab needs about 3 GB of memory with four virtual CPU cores, and works on Chrome and Edge on desktop and Chrome on Android, while it does not yet support iPhone and iPad, and requires the JSPI feature that lets WebAssembly execution pause and resume.",
+  "On December 8 the project added internet access from inside Android, through a tunnel carrying TCP connections over web ports only, without UDP, capped at one megabyte per second per visitor, and users can install their own ARM64 APK files and run them inside the browser phone.",
+  "The project is distributed under the MIT license, and promises that the same link will become a way to distribute a complete operating system — to try or test an app during development or preserve old software — without installing an emulator or renting a cloud phone.",
+  "Simply put: the WasmDroid project runs Android 17 inside a browser tab on your own device, with a Linux kernel compiled to WebAssembly, and lets you install apps with limited internet access.",
+  "Will the browser become the new operating system? Or is downloading 620 MB to run a phone in a tab still too high a price?"
+ ]
+}

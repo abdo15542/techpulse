@@ -1,0 +1,26 @@
+{
+ "id": 1907,
+ "slug": "article-1907",
+ "title": "💧 “How Much Water and Electricity Does One ChatGPT Answer Use? OpenAI Publishes the First Real Measurement”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "OpenAI"
+ ],
+ "body": [
+  "💧 “How Much Water and Electricity Does One ChatGPT Answer Use? OpenAI Publishes the First Real Measurement”",
+  "OpenAI has published the first study of its kind estimating the water, electricity and emissions needed to answer a single question in ChatGPT and Codex, based on real requests and the data-centre records that processed them during last July, with an 18-page technical report documenting the methodology in full.",
+  "A single answer uses a median of 0.33 watt-hours of electricity — about what a television uses in 15 seconds — while the average is 2.9 watt-hours and the 90th percentile is 2.7 watt-hours. The gap between median and average is caused by a small number of long, costly tasks, such as a Codex request to choose a drug candidate from lab data.",
+  "As for water consumed inside the data centre, the median is 0.002 millilitres — a drop the size of a sesame seed — and the average is 0.97 millilitres, while water used to generate the electricity has a median of 0.91 millilitres and an average of 11 millilitres, a little more than two teaspoons, and that is for US sites only.",
+  "For emissions, the median is 0.15 grams of CO2 equivalent — what a petrol car emits over two feet — and the average is 1.5 grams, about 20 feet. The company says it is the first study in the industry to report both water inside data centres and water for electricity generation together.",
+  "The study found that average electricity per query fell 27% and average water inside the data centre fell 49% between March and July, even though the average query now uses more tokens, and that a billion queries with the same mix use less than 3% of the electricity of televisions in US homes on an average day.",
+  "But the study has its limits: it covers just over a quarter of inference capacity and a single month only, and it does not include training, developer-interface traffic, data-centre construction or chip manufacturing.",
+  "Simply put: a single ChatGPT answer uses electricity equal to running a television for 15 seconds and a sesame-seed-sized drop of water, but long tasks raise the average sharply, and the numbers do not include training or building data centres.",
+  "Are these figures enough to reassure those worried about AI’s environmental impact? Or is the full picture still much bigger?"
+ ]
+}

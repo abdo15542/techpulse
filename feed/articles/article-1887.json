@@ -1,0 +1,26 @@
+{
+ "id": 1887,
+ "slug": "article-1887",
+ "title": "🛡️ “Ivanti Patches 6 Critical Flaws in a Single Day… the Worst Scores 10 out of 10 and Allows Full Control Without Any Account”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Ivanti"
+ ],
+ "body": [
+  "🛡️ “Ivanti Patches 6 Critical Flaws in a Single Day… the Worst Scores 10 out of 10 and Allows Full Control Without Any Account”",
+  "Ivanti disclosed on December 8 six security flaws in its IT service management product ITSM and its virtual traffic manager vTM — two of them critical and the other four high severity.",
+  "The most dangerous flaw, CVE-2026-126124, scored the highest possible severity rating, 10 out of 10, because it stems from unsafe handling of untrusted data and lets a remote attacker run commands on an ITSM server without any account and without the user clicking anything.",
+  "The same announcement includes three SQL injection flaws — CVE-2026-126125, 126126, and 126127 — each rated up to 8.8, allowing a logged-in attacker to run arbitrary commands on the database.",
+  "In the vTM product, flaw CVE-2026-141275, rated 9.8, lets an attacker without an account bypass authentication and take full control of the admin console, while a second flaw rated 7.2 lets an administrator run commands on the operating system.",
+  "The company said its cloud services were updated automatically to version 2026.3.1.3 since November 8, so cloud customers need to do nothing, while those running servers on their own premises must install the November 2026 security patch and update vTM to version 22.9R7.",
+  "The company confirmed it knows of no actual exploitation of these flaws as of the announcement, but advised restricting access to admin consoles to trusted networks only — noting that restriction alone is no substitute for updating.",
+  "Simply put: Ivanti fixed 6 flaws in a single day, the worst rated 10 out of 10 and allowing command execution without an account, cloud customers are protected automatically, and on-premises servers are still waiting for the update.",
+  "Do you trust that your company's IT team updated its systems today? Or is the most dangerous flaw the one nobody knows exists?"
+ ]
+}

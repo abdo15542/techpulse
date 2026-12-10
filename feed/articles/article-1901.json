@@ -1,0 +1,25 @@
+{
+ "id": 1901,
+ "slug": "article-1901",
+ "title": "🏥 “Red Wire Gang Leaks 3.4 Million Records from University of Rochester Medical Research… and the University Is Investigating”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏥 “Red Wire Gang Leaks 3.4 Million Records from University of Rochester Medical Research… and the University Is Investigating”",
+  "The Red Wire group, a recently emerged ransomware and extortion gang, announced the leak of 3,421,361 records from 521 research projects at the University of Rochester Medical Center, in one of the largest leaks of medical research data.",
+  "The data includes records linked to treatment programmes and medicines, and survey and research data, and among the victims are a woman from Tonawanda and a child with autism who took part in a PRISM study, and the attackers emailed the victims directly and directed them to the publication site — the same approach they used in the LifeStance breach.",
+  "The university confirmed the matter is under investigation, and said in its statement that it had spotted suspicious activity on a server running a research programme belonging to a collaborating university, the REDCap system, so it shut down the server on 23 November and notified law enforcement.",
+  "A federal lawsuit was filed on Sunday and three other state lawsuits accuse the university of negligence in protecting the records, while the university says clinical and academic operations and patient care were not affected.",
+  "Red Wire is also linked to breaches of the University of Chicago Medicine, Liberty Mutual, Mount Sinai and LifeStance, and the University of Rochester leaks are the largest in number so far, if its claims are true.",
+  "Simply put: the Red Wire gang says it leaked 3.4 million medical research records from the University of Rochester, and the university is investigating after shutting down the affected server, with lawsuits accusing it of negligence.",
+  "Who protects medical research data when it sits on a collaborating university's server? And is shutting down the server enough after the leak has happened?"
+ ]
+}

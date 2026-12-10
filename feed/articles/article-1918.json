@@ -1,0 +1,26 @@
+{
+ "id": 1918,
+ "slug": "article-1918",
+ "title": "☁️ HashiCorp Halts Its 'Terraform' Cloud Service After Unauthorized Access.. and No Return Date in Sight",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HashiCorp"
+ ],
+ "body": [
+  "☁️ HashiCorp Halts Its 'Terraform' Cloud Service After Unauthorized Access.. and No Return Date in Sight",
+  "HashiCorp announced on December 9 that it had detected unauthorized access inside the environment of its cloud service \"HCP Terraform\", and shut the service down completely to contain the incident, without announcing a date for its return.",
+  "The service, formerly known as \"Terraform Cloud\" and relied on by many development teams to manage their infrastructure, was still fully down as of the morning of December 10, in a disruption affecting thousands of projects that manage their servers and networks through the platform.",
+  "The company did not disclose when the unauthorized access began, whether customer data was affected, or how many were impacted, saying only that it would notify customers if impact is confirmed, and that the investigation is still open.",
+  "The incident is linked in a single security bulletin to an earlier incident on December 5, when attackers breached two of the company's automation accounts on GitHub and pushed malicious code to 12 repositories, including the repositories of Vault and Packer and Terraform providers for Amazon, Google and Azure — but the company has not confirmed that the two incidents are connected.",
+  "The company confirmed there is no evidence so far of a compromise of the \"Signor 1\" signing key or of any published release of its products, that self-hosted products are unaffected, and advised users to pin provider versions and pause automatic updates temporarily.",
+  "The incident comes days after the company announced the first incident, in a series that is putting pressure on developers' trust in cloud infrastructure tools, and a reminder that stopping a single central service can freeze the work of entire teams.",
+  "Simply put: HashiCorp shut down its cloud service for managing infrastructure after unauthorized access, with no return date and no clarity yet on the scale of the impact, and only self-hosted products are unaffected.",
+  "Do you still trust cloud services after one shuts down completely? Or is the solution to always keep a backup plan?"
+ ]
+}

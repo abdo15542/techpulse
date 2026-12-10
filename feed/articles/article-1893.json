@@ -1,0 +1,26 @@
+{
+ "id": 1893,
+ "slug": "article-1893",
+ "title": "🇬🇷 “Cyberattack Hits Greek Government Systems… and the myAADE Tax Portal Goes Down for 3 Hours”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Greece"
+ ],
+ "body": [
+  "🇬🇷 “Cyberattack Hits Greek Government Systems… and the myAADE Tax Portal Goes Down for 3 Hours”",
+  "Greece shut down its electronic tax portal myAADE for about three hours on the afternoon of Saturday, December 5, after a cyberattack targeted the government's core digital systems, in an incident still under investigation.",
+  "The General Secretariat for Information Systems and Digital Governance, the body that hosts the systems of ministries and public agencies, had announced a day earlier that it had detected a cyberattack incident in the systems under its responsibility, without naming the targeted systems.",
+  "The body justified the portal's outage as “infrastructure upgrade” work, but the outage came at the heart of the response to the attack, leaving citizens unable during that time to pay property tax and income tax installments or submit rent refund documents.",
+  "Greek media reports revealed that the attackers may have entered government systems days before the attack was discovered, and that investigators are examining a possible link to North Korea — a lead one official described as “weak” and falling short of evidence.",
+  "The Secretary General for Information Systems said on Sunday that the attack was still ongoing, and urged citizens to change their tax account passwords regularly and update their devices, while authorities confirmed there is so far no evidence of sensitive personal data being leaked.",
+  "The incident comes days after another cyberattack on the websites of the foreign affairs and justice ministries, attributed to a Chinese group, at a time when governments around the world are tightening measures after a series of high-profile attacks and warnings about AI threatening encryption protocols.",
+  "Simply put: a cyberattack on Greek government systems shut down the tax portal for three hours, the attackers got in days before they were discovered, and the investigation continues with no evidence so far of a data leak.",
+  "When a whole country's tax portal comes under attack, is an “infrastructure upgrade” enough of an explanation? And what if your tax data was among what was stolen?"
+ ]
+}

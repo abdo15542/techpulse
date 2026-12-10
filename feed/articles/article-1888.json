@@ -1,0 +1,26 @@
+{
+ "id": 1888,
+ "slug": "article-1888",
+ "title": "🧱 “Little Snitch 7 Arrives on Mac: an AI Assistant That Explains Why Every App Connects to the Internet”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Little Snitch"
+ ],
+ "body": [
+  "🧱 “Little Snitch 7 Arrives on Mac: an AI Assistant That Explains Why Every App Connects to the Internet”",
+  "Austrian developer Objective Development announced on December 7 the seventh version of the famous Mac firewall and network monitor, Little Snitch 7 — the first major update since version 6 in May 2024.",
+  "The highlight of the new release is the “Research Assistant,” an optional AI assistant that appears at a connection alert and explains what the unknown program trying to connect is, why it wants to reach a particular server, and what might break if you block the connection.",
+  "The assistant works only when you ask it to, and it shows you exactly what it will send before anything leaves your device — technical details only: the process name and its signature identifiers, the target server, and the port number, with nothing that identifies you or your device.",
+  "The Control Center was also rebuilt from scratch to replace the old status menu, becoming an interactive hub that gives a broader view of network activity and a list of recently denied connections that can be temporarily allowed — for example, to reconnect a stalled video call.",
+  "The release adds a live connection log showing every connection moment by moment, for your whole device or for a single app, along with improvements to DNS encryption, including a backup server that kicks in automatically and the jurisdiction country shown for each provider, so you can choose which country's laws your data falls under.",
+  "The new version uses Apple's Liquid Glass design, requires macOS 15.4 or later, and runs on both Apple silicon and Intel processors. A new license costs $59 as a one-time payment with no subscription, upgrades from versions 5 and 6 start at $39, and it is free for anyone who bought a license on or after April 1, 2026.",
+  "Simply put: Little Snitch 7 adds an optional AI assistant that explains unknown Mac connections, along with a new Control Center and a live connection log, for $59 as a one-time payment with no subscription.",
+  "Do you really know where your device's apps are connecting? Or is a firewall that tells you about every connection what you have needed all along?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 1904,
+ "slug": "article-1904",
+ "title": "🔒 “NEMS IIS Flaw Exploited Within Hours of Disclosure: 35,000 Hacking Attempts and CISA Adds It to the Exploited List”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔒 “NEMS IIS Flaw Exploited Within Hours of Disclosure: 35,000 Hacking Attempts and CISA Adds It to the Exploited List”",
+  "A critical flaw in Microsoft servers turned into a widespread attack within hours of being disclosed, in one of the fastest exploitation waves of 2026, after security firms recorded thousands of hacking attempts the day after the flaw was revealed.",
+  "The flaw, named NEMS IIS and tracked as CVE-2026-142748, lets an unauthenticated attacker run code on a Windows server running IIS with a single carefully crafted request, with no user interaction, and a severity score of 9.8 out of 10 — among the highest possible.",
+  "Microsoft had patched the flaw in its security updates on 8 December, but the first exploitation attempts appeared at 23:22 GMT the same day, then the wave expanded on the morning of 9 December after a public exploit code spread, with one security firm recording 34,794 attack attempts from 124 families of malicious payloads.",
+  "The attacks did not stop at probing the flaw: they included attempts to plant backdoors disguised as web pages, steal encryption keys for ASP.NET applications that let an attacker return even after patching, and install remote-control tools and cryptocurrency-mining software, with researchers confirming more than 400 servers breached across 200 organisations.",
+  "The US Cybersecurity and Infrastructure Security Agency (CISA) added the flaw on 9 December to its list of actively exploited vulnerabilities, along with five other flaws in WhatsApp, the Linux kernel, Cisco and F5, and set 12 December as the deadline for federal agencies to fix it.",
+  "The flaw affects .NET Framework 3.5 and 4.6.2 through 4.8.1 on Windows Server 2016 through 2025 and Windows 10 and 11, while it does not affect .NET Core or .NET 5 and newer. It was discovered by researcher Adam Kuesz with the help of AI coding models.",
+  "Simply put: a critical flaw in Windows servers was disclosed on 8 December and exploited in practice the next day with thousands of attempts, and patching alone is not enough — exposed servers must be checked and encryption keys rotated.",
+  "Is fast patching alone enough against flaws exploited within hours? Or does real protection start before the attack happens?"
+ ]
+}

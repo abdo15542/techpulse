@@ -1,0 +1,26 @@
+{
+ "id": 1917,
+ "slug": "article-1917",
+ "title": "🔭 A PhD Student Asks AI to Find Planet Nine.. and It Discovers a Dwarf Planet Hidden for 16 Years!",
+ "date": "2026-12-10",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🔭 A PhD Student Asks AI to Find Planet Nine.. and It Discovers a Dwarf Planet Hidden for 16 Years!",
+  "A PhD student in astrophysics asked an AI model to search for the hypothetical \"Planet Nine\", and the model found something else entirely: a dwarf planet candidate that had been hiding in telescope images for 16 years without anyone noticing.",
+  "The student is Nolan Koblischke from the University of Toronto, who directed the \"Claude Fable 5.2\" model to search images from NASA's TESS telescope, and the model found the candidate object in under 5 hours.",
+  "The object is called \"TESS TNO-2\", and its diameter is estimated at between 700 and 900 kilometers — about a third of Pluto's diameter — while its farthest point from the Sun is about twice Pluto's distance, making it one of the distant objects at the edge of the solar system.",
+  "The object first appeared in TESS images from December 2019, then in images from 2022 and 2023, and in the Pan-STARRS observatory archive from 2010 to 2014 — meaning telescopes had photographed it repeatedly over 16 years without anyone noticing.",
+  "Independent confirmation came from a photo taken by the Japanese Subaru telescope in Hawaii on December 3, 2019, where the object appeared exactly where the model had predicted, and a team from the Massachusetts Institute of Technology led by Ti Han found the same object independently in a broader search of TESS images, and combining the data made the orbit estimate about 4 times more precise.",
+  "Koblischke's account was published on Anthropic's website on December 8, 2026, in a story showing how AI is transforming astronomy research: instead of examining millions of images by hand, the model now examines them in hours and points to what is worth following up.",
+  "Simply put: a student asked an AI model to find Planet Nine, and in under 5 hours it found a candidate dwarf planet that telescopes had photographed for 16 years without anyone noticing.",
+  "Will AI become researchers' colleague in discovering the universe's secrets? Or does real discovery still need the human eye?"
+ ]
+}

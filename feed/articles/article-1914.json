@@ -1,0 +1,26 @@
+{
+ "id": 1914,
+ "slug": "article-1914",
+ "title": "🔒 Fortinet Flaw Exploited in Real Attacks: Authentication Bypass Without a Password and 3,000 Exposed Devices",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Fortinet"
+ ],
+ "body": [
+  "🔒 Fortinet Flaw Exploited in Real Attacks: Authentication Bypass Without a Password and 3,000 Exposed Devices",
+  "Fortinet confirmed real attacks exploiting a critical flaw in its network-management platforms FortiManager and FortiAnalyzer, in a new warning that puts thousands of organizations worldwide at direct risk.",
+  "The flaw, CVE-2026-147577, rated 9.6 out of 10, is an authentication bypass that lets a remote attacker run commands on the device without logging in, through the management interface itself — no password and no stolen account needed.",
+  "The company issued its security bulletin on December 9, confirming that the attacks are targeting FortiManager in practice, while FortiAnalyzer carries the same flaw without confirmed exploitation so far.",
+  "The flaw affects versions 8.0.1, 8.0.2 and 7.6.8, but not versions 7.4 and 7.2, and the only fix is upgrading to 8.0.3 or 7.6.9 — there is no workaround that fully closes it.",
+  "The company identified 4 internet addresses linked to the attacks and a suspicious file named \"authkeys.bak\" inside a temporary folder, indicators that help security teams detect a breach if it happened, while an internet-device search engine counted 3,065 affected devices publicly visible online as of December 8.",
+  "This flaw comes days after another critical flaw in Microsoft servers that was exploited within hours, a wave that reminds us network-management systems have become a favorite target for attackers, because breaking into them opens the doors to entire networks.",
+  "Simply put: a 9.6-rated flaw in a tool that manages company networks allows access without a password, attacks on it have already started, and the fix is to upgrade immediately to the safe version.",
+  "Does your organization upgrade network-management systems as soon as a fix is released? Or are security updates still waiting their turn?"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1905,
+ "slug": "article-1905",
+ "title": "🤖 “Google Launches Gemini Business Agent Worldwide: Works Inside Workspace and Runs Rivals’ Models”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 “Google Launches Gemini Business Agent Worldwide: Works Inside Workspace and Runs Rivals’ Models”",
+  "Google has expanded its Gemini business agent to every country in the world, moving the AI assistant from a limited preview to a daily work tool built into Workspace, with new capabilities that make it closer to a digital colleague than a chatbot.",
+  "The agent was first launched on 8 October at the “Gemini at Work” event, but it now works directly inside Gmail, Docs and other Workspace tools, including the new AI Inbox in Gmail, where a multi-step task becomes a one-click delegation.",
+  "The agent can query databases such as Databricks and Snowflake in plain language, understands work context, and sees only the records it is authorised to access. Google has also added specialised colleague agents called “minis” that carry out repetitive tasks without writing any software.",
+  "The biggest surprise is that Google opened its agent to rivals’ models: administrators can now activate Anthropic’s Claude Opus 5.5 and Claude Sonnet 5.5 inside the agent, alongside the Gemini 4 family, while OpenAI models enter preview next week.",
+  "Thomas Kurian, CEO of Google Cloud, said small businesses, agencies and small teams can sign up in minutes, connect their tools and delegate multi-step work from day one, while Sundar Pichai, CEO of Google and Alphabet, promised a personal agent for consumers “soon”.",
+  "Simply put: Google is launching its Gemini business agent for everyone, built into Workspace and able to run rivals’ models, in a bet that the all-in-one agent will become the next interface for work.",
+  "Can a single agent that brings together rivals’ models win businesses’ trust? Or will having many models complicate the decision instead of simplifying it?"
+ ]
+}

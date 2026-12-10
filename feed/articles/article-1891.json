@@ -1,0 +1,26 @@
+{
+ "id": 1891,
+ "slug": "article-1891",
+ "title": "⚡ “Energy Giant NRG Discloses Theft of Customer Data… and LockBit Threatens to Publish Direct Energy Data”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "NRG"
+ ],
+ "body": [
+  "⚡ “Energy Giant NRG Discloses Theft of Customer Data… and LockBit Threatens to Publish Direct Energy Data”",
+  "US energy company NRG told the Securities and Exchange Commission that an unauthorized party obtained company data, including personal information of current and prospective customers, in a formal filing submitted on December 4.",
+  "According to the filing, the stolen data so far includes names, addresses, and dates of birth, while the company says there is no evidence of stolen financial or highly sensitive personal information, and that the incident did not affect power generation plants or its ability to serve its customers.",
+  "The company supplies about 8 million customers with electricity, natural gas, and smart home services across North America, through brands including Reliant, Direct Energy, Green Mountain Energy, and Vivint, and it has not disclosed how many people were affected, when the unauthorized access began, or how it happened.",
+  "In a parallel development, the ransomware group LockBit listed its subsidiary Direct Energy on its leak site on November 30, threatening to publish stolen data on December 15 — but the listing includes no samples or details proving a breach, and the company's filing mentions neither any ransomware nor Direct Energy at all.",
+  "The company said it activated its incident response protocols, brought in outside cybersecurity experts, and notified law enforcement and regulators, and that it does not expect a material impact on its business or financial results.",
+  "The disclosure comes months after another Texas energy company, CenterPoint Energy, disclosed in October a breach affecting data of more than a million people, in a wave targeting the US energy sector.",
+  "Simply put: NRG admitted the theft of customers' names, addresses, and dates of birth, without giving a number, while LockBit threatens to publish its subsidiary's data without evidence, and the link between the two incidents is unconfirmed.",
+  "When your data is stolen from a power company, is it enough for it to say that “financial information was untouched”? And what can a thief do with your name, address, and date of birth?"
+ ]
+}

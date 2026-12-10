@@ -1,0 +1,26 @@
+{
+ "id": 1894,
+ "slug": "article-1894",
+ "title": "🔐 “NSA Asks Google, OpenAI, and Anthropic to Halt Encryption-Breaking Research… and Considers Rules the Strictest Since the 1990s”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "NSA"
+ ],
+ "body": [
+  "🔐 “NSA Asks Google, OpenAI, and Anthropic to Halt Encryption-Breaking Research… and Considers Rules the Strictest Since the 1990s”",
+  "New reports reveal that the US National Security Agency asked major AI companies to halt AI research into breaking encryption, and is considering imposing sweeping restrictions on the field, amid growing concern that AI could find flaws in the encryption algorithms the digital economy relies on.",
+  "According to two sources familiar with the matter, Google, OpenAI, and Anthropic have already halted encryption research at the agency's request: Google effectively stopped its research in November, Anthropic has been in a freeze since October, and OpenAI has also halted similar work.",
+  "The agency is considering rules that would require government security clearances for people working on sensitive encryption research inside AI companies, restrict commercial users' ability to search for flaws in encryption algorithms, and require the agency to see any major discovery in this field before it is published.",
+  "The move comes after a joint announcement on December 2 from the Office of the National Cyber Director, the NSA, and the Cybersecurity and Infrastructure Security Agency, saying US AI companies had disclosed discoveries affecting the security of some encryption protocols in use, and on December 5 OpenAI and Anthropic jointly announced they are restricting their customers' ability to find flaws in common encryption.",
+  "The OpenAI CEO said the government is right to decide on code-breaking research, calling it a “huge national security issue,” while independent experts warned the restrictions will fail, because foreign AI companies will keep researching freely — and mathematics cannot be monopolized.",
+  "If the proposed rules are applied, they would be the strictest US restrictions on encryption since the 1990s, when the government tried to impose controls on the use and export of advanced encryption software and ultimately failed.",
+  "Simply put: the NSA asked Google, OpenAI, and Anthropic to halt encryption-breaking research, and is considering requiring security clearances and seeing any discovery first, in the strictest encryption rules since the 1990s.",
+  "Does halting research protect our encryption? Or does the one who stops researching fall behind, while whoever continues elsewhere finds the flaw first?"
+ ]
+}

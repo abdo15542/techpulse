@@ -1,0 +1,25 @@
+{
+ "id": 1886,
+ "slug": "article-1886",
+ "title": "🛵 “DoorDash Breach Bigger Than Anyone Thought: 274 Million Emails Leaked… and the Attackers Used AI Tools”",
+ "date": "2026-12-08",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DoorDash"
+ ],
+ "body": [
+  "🛵 “DoorDash Breach Bigger Than Anyone Thought: 274 Million Emails Leaked… and the Attackers Used AI Tools”",
+  "The DoorDash food-delivery breach turns out to be far bigger than first announced: on December 7, a breach-reporting service added about 273.9 million unique email addresses to its database, said to have been stolen in the incident, along with names, phone numbers, and delivery addresses.",
+  "The company had disclosed on December 3 that attackers used automated AI tools to exploit a vulnerability and access user information, after probing its systems between October 22 and November 25. The company confirmed it has closed off the unauthorized access and patched the affected systems.",
+  "The most alarming part of the leaked data is that it includes delivery locations — home and work addresses — making it ideal material for convincing phishing messages impersonating the company. Passwords, bank card numbers, and full accounts, the company says, were not stolen.",
+  "A group calling itself “The Cabal” claimed responsibility for the attack and published a sample of 6.9 million records, saying it had stolen more than 300 million records. The company has not confirmed how many people were affected, but the leak dwarfs its usual customer base of about 56 million customers.",
+  "This is the second major breach to hit the company, after a 2019 incident in which about 5 million records of customers, employees, and partners were stolen. Experts advise anyone who has used the platform even once to check their email in breach-detection services, change their password, and turn on two-step verification.",
+  "Simply put: the DoorDash breach exposed about 274 million email addresses along with names, phone numbers, and delivery addresses, after an attack that used AI tools, and the company says passwords and cards were untouched.",
+  "Is changing your password enough after a leak of this size? Or is your leaked home address more dangerous than the password itself?"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1920,
+ "slug": "article-1920",
+ "title": "🎬 YouTube Finally Supports Spatial Video from iPhone: Upload Your 3D Videos Without Conversion",
+ "date": "2026-12-10",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "YouTube"
+ ],
+ "body": [
+  "🎬 YouTube Finally Supports Spatial Video from iPhone: Upload Your 3D Videos Without Conversion",
+  "YouTube updated its support page and confirmed support for the \"MV-HEVC\" format for 3D and spatial videos, explicitly mentioning \"spatial videos recorded on iPhone or Apple Vision Pro\", in a change spotted on December 9 without an official announcement from Google.",
+  "YouTube previously required the \"side-by-side or over-under\" format for 3D video, but now an iPhone file uploads as it is in \".mov\" or \".mp4\" format without any conversion, saving content creators many steps.",
+  "The 3D video here is not 360-degree video, but stereoscopic video inside a rectangular frame, like 3D cinema, where each eye sees a slightly different image so the scene looks deep.",
+  "On regular screens the video appears in a two-dimensional version, while supported extended-reality glasses show it in three dimensions — but Google did not specify which glasses are supported, and some users reported display problems on Vision Pro.",
+  "The support comes years after spatial capture launched on iPhone 15 Pro and later and Vision Pro, where spatial videos remained confined to Apple devices, while YouTube now opens a wider door for them to spread.",
+  "Simply put: YouTube now accepts spatial video from iPhone directly without conversion, showing it in 2D on regular screens and in 3D on extended-reality glasses.",
+  "Will spatial video finally spread with YouTube's support? Or will it remain an experience for headset owners only?"
+ ]
+}

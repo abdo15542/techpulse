@@ -1,0 +1,26 @@
+{
+ "id": 1896,
+ "slug": "article-1896",
+ "title": "🍌 “Google Returns to the Image-Generation Race with Nano Banana 3: Editable Layers, Transparent Backgrounds and 8K Resolution”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🍌 “Google Returns to the Image-Generation Race with Nano Banana 3: Editable Layers, Transparent Backgrounds and 8K Resolution”",
+  "Google announced its strongest image-generation model yet, Nano Banana 3, after months in which it had fallen behind its rivals in this race, in a move that brings it back to the front with editing tools that were not available before.",
+  "The standout feature of the new model is that it splits the image into editable layers — background, artwork, photo and text — so you can change one layer without touching the rest of the image, and it automatically fills in what was hidden behind elements you removed.",
+  "It also allows precise editing of specific elements inside the image, and creating images with transparent backgrounds and cut-out elements for catalogues and ads, with upscaling to 4K and 8K, and greater consistency in people's faces and product shapes across successive edits.",
+  "Text rendering inside images and its translation have improved, lighting and materials have become more realistic, and the model follows instructions more precisely, with the ability to control colours by their codes, restyle text in a specific font, and save files in layered SVG format with live, editable text.",
+  "The launch comes after OpenAI presented its ChatGPT Images 2.0 model last April, and Microsoft presented its MAI-Image-2.7 model in late October, which ranked second in the Artificial Analysis ranking, while Google's last model was Nano Banana 2 last February.",
+  "The model is generally available in Gemini for Business via the API, the agent and Google Pixel for selected subscribers, and in Docs, Slides and Drive for Workspace Business and Enterprise subscribers, and in Google ads, while consumers will find it in the Gemini app, Google Search and Gemini Notebook.",
+  "Simply put: Nano Banana 3 turns the image into editable layers, with transparent backgrounds and resolution up to 8K, as Google returns to the competition after months of lagging behind.",
+  "Are editable layers enough to bring Google back to the top of image generation? Or is the race now decided by who gets there first, not who offers more tools?"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1922,
+ "slug": "article-1922",
+ "title": "🛡️ Palo Alto Warns: Attempts to Exploit a Firewall Flaw Could Bring Networks Down",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "PaloAlto"
+ ],
+ "body": [
+  "🛡️ Palo Alto Warns: Attempts to Exploit a Firewall Flaw Could Bring Networks Down",
+  "Palo Alto has warned of attempts to exploit a flaw in the \"PAN-OS\" system for firewalls, which could force the firewall to restart and enter maintenance mode, in a disruption that stops network protection at the worst possible moment.",
+  "The flaw, CVE-2026-0342, rated 8.3 in severity, is a defect in verifying digital signatures in the \"SAML\" protocol, and the company gave it its highest response priority, saying in its bulletin dated December 9 that the attempts targeted devices that were unpatched and without mitigations.",
+  "The flaw affects \"PA-Series\" and \"VM-Series\" firewalls and \"Panorama\" devices when a \"SAML\" authentication profile is enabled, which includes the \"GlobalProtect\" service, gateways and the admin interface, while the company did not announce the number of successful attempts.",
+  "The same bulletin includes a second flaw, CVE-2026-0343, that allows an authenticated administrator to execute code with root privileges — the highest privilege in the system — making fixing it a priority as well.",
+  "Fixes are available in \"PAN-OS\" versions 12.2.4-h5, 11.2.16-h4 and 10.2.18-h16 and others, while some fixes are expected on December 16, in a schedule that puts security teams in a race against attackers.",
+  "Simply put: a flaw in Palo Alto firewalls could bring the firewall itself down into maintenance mode, attempts have begun on unpatched devices, and the fix is available — so update immediately.",
+  "Is your firewall updated today? Or could a single flaw bring down your entire network's protection?"
+ ]
+}

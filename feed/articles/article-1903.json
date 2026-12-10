@@ -1,0 +1,26 @@
+{
+ "id": 1903,
+ "slug": "article-1903",
+ "title": "🔢 “Anthropic Proves the Poincaré Conjecture by a Different Route… and an MIT Mathematician Verifies Both Proofs Computationally”",
+ "date": "2026-12-08",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Poincaré"
+ ],
+ "body": [
+  "🔢 “Anthropic Proves the Poincaré Conjecture by a Different Route… and an MIT Mathematician Verifies Both Proofs Computationally”",
+  "Days after OpenAI announced that an in-house AI model had disproved the smooth four-dimensional Poincaré conjecture in six research papers published on 4 December, came a follow-up that lends the claims stronger support: an independent proof from Anthropic and a comprehensive computational verification from MIT.",
+  "On 7 December, mathematicians published a proof of the same result reached by Anthropic mathematician Levent Albayrak using an unpublished version of the Claude model, by a route completely different from OpenAI's.",
+  "On 8 December, MIT mathematician Andrew Sutherland announced that he had finished examining both proofs extensively using computational methods, bolstering the companies' claims that the conjecture is indeed false.",
+  "Sutherland used Lean, a programming language that allows expressing mathematical proofs with full precision for a computer to check step by step, and the OpenAI proof ran to more than 410,000 lines, while the Claude proof ran to more than 720,000 lines.",
+  "But the verification is still far from complete: OpenAI's papers use more than one route to disprove the conjecture, and independent computational checks have confirmed only one of them, while the other route is still waiting, and human mathematicians still need to make sure that the definitions in the machine-written proofs really represent the original problem, besides waiting for full peer review.",
+  "The Clay Mathematics Institute issued a statement on 4 December saying its rules were written before machine-written proofs became this powerful, but it will not change its core principle: that a proof must be understood and accepted by the mathematics community.",
+  "Simply put: Anthropic proved the same result by a different route, and an MIT mathematician verified both proofs computationally, but the result is still a claim, not a settled theorem, pending full human review.",
+  "If a computer verifies a proof that humans have not yet understood, does that count as proof? Or is mathematics only complete when humans understand it?"
+ ]
+}
