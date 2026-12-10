@@ -1,0 +1,27 @@
+{
+ "id": 2081,
+ "slug": "article-2081",
+ "title": "⚡ \"Claude Code Goes Ahead-of-Time: Starts in 0.16 Seconds and Uses Less Memory!\"",
+ "date": "2026-12-10",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "⚡ \"Claude Code Goes Ahead-of-Time: Starts in 0.16 Seconds and Uses Less Memory!\"",
+  "Anthropic released version 2.1.339 of Claude Code as an optional preview build, built with ahead-of-time compiled code via Bun's precompiler, a feature that has not yet reached any stable release of Bun.",
+  "In Anthropic's internal tests, the new build used 47% less memory on Mac and started 50% faster on Linux.",
+  "In an independent test, the welcome screen appeared in 0.16 seconds compared with 0.34 seconds in the previous version, idle memory fell from 167 to 104 megabytes, and the file size shrank from 428 to 295 megabytes.",
+  "Jared Sumner, the creator of Bun and an Anthropic employee, published public figures: 40% less memory, 40% less CPU, 20% faster startup, and a 22% smaller file.",
+  "The precompiler converts checked TypeScript and JavaScript into native instructions for ARM64 and x64 processors at build time, skipping the warm-up phase that used to consume time on every run.",
+  "Claude Code was not rewritten in Rust; it stayed in TypeScript as it was, and the toolchain did the hard work.",
+  "The compiler is still experimental in Bun's documentation, with no announced dates for general availability, and the early preview is available via @anthropic-ai/claude-code@next.",
+  "Simply put: the coding assistant now starts in a fraction of a second and uses less memory, without a single line being rewritten in its original language. Does it matter to you that a coding assistant starts this fast, or does speed change nothing in your work?",
+  "Does it matter to you that a coding assistant starts in a fraction of a second? Or does speed change nothing in your work?"
+ ]
+}

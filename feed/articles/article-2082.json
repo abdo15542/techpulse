@@ -1,0 +1,27 @@
+{
+ "id": 2082,
+ "slug": "article-2082",
+ "title": "🤖 \"Horizon Teaches Robots from Human Videos: 107,000 Hours to Understand the World!\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 \"Horizon Teaches Robots from Human Videos: 107,000 Hours to Understand the World!\"",
+  "Horizon Robotics unveiled on December 9 its HWM-0 model, the first foundation world model for robots, combining understanding, prediction, and movement in a single network.",
+  "The idea is that a robot doesn't learn from its own experience alone, but from watching humans: the model trained on about 107,000 hours of physical interaction data, most of it video of people performing everyday tasks.",
+  "Of those hours, about 98,000 are first-person human video, compared with only 7,000 hours of recordings from real robots of 15 different types, and 2,200 hours of simulation, plus about 120 million questions and answers linking language instructions to what the cameras see.",
+  "The model combines three capabilities that are usually spread across separate models: understanding the task and identifying the goal, predicting how the scene will change, and then generating the robot's movement.",
+  "In the demo, the robot found a shirt collar and held it steady with one arm, then slipped a hanger into it with the other arm and hung it up — a task that requires coordinating two arms and handling fabric that deforms.",
+  "The company says the model achieved an average progress of 75.75% across eight real tasks on actual robots, and beat every competitor in eight simulation benchmarks, including 40.89% on RoboDojo compared with 38.58% for the best rival.",
+  "These figures come from the company's own evaluations and have not yet been verified by an independent party, the full technical report is still being prepared, and early inference models have been published on Hugging Face.",
+  "Simply put: instead of training a robot for thousands of hours on expensive real arms, it is enough for it to watch humans at work and learn from them. Will human video become the fuel for the robots to come, or is watching alone not enough to master manual work?",
+  "Will human video become the fuel for the robots to come? Or is watching alone not enough to master manual work?"
+ ]
+}

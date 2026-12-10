@@ -1,0 +1,26 @@
+{
+ "id": 2053,
+ "slug": "article-2053",
+ "title": "🔐 Proton Launches 'Lumo Code' — an Open-Source Coding Agent That Protects Your Privacy!",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "🔐 Proton Launches 'Lumo Code' — an Open-Source Coding Agent That Protects Your Privacy!",
+  "Proton has launched the open-source coding agent 'Lumo Code,' along with a new 'Lumo API,' in a step that combines AI-powered coding with strict privacy.",
+  "The agent runs in the terminal on macOS, Windows, and Linux: it reads code, edits files, runs commands and tests, and shows every change for review before it is approved.",
+  "The default model is 'Lumo 2.0 Max,' with support for Anthropic and OpenAI models and local models via Ollama and LM Studio.",
+  "Privacy is at the heart of the product: requests are encrypted on the device, servers are in Switzerland and the European Union, with no logs and no training on user requests, and zero-access encryption sessions.",
+  "The API is compatible with OpenAI's API, and the new plans start at $9.99 for the base plan, $19.99 for the Plus plan, and $39.99 per month for the Ultra plan, which includes $50 in monthly API credit.",
+  "API pricing: the 'Lumo Lite' model costs $0.25 for input and $1 for output per million tokens, and 'Lumo Max' costs $1.50 and $5.",
+  "Simply put: a coding agent writes code with you and runs commands on your behalf, but most of these tools send your code to distant servers; Lumo Code, on the other hand, encrypts your requests on your device first, so no one sees your code or trains on it.",
+  "Do you care about the privacy of the code you write as much as how fast it gets done?"
+ ]
+}

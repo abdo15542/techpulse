@@ -1,0 +1,27 @@
+{
+ "id": 2085,
+ "slug": "article-2085",
+ "title": "🤖 \"A Robot Learns to Assemble Electronics from a Single Demo: Reflection Unveils RM-1\"",
+ "date": "2026-12-10",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 \"A Robot Learns to Assemble Electronics from a Single Demo: Reflection Unveils RM-1\"",
+  "Seattle-based Reflection Robotics came out of stealth on December 9 with its first model, RM-1, designed to work on the millions of robot arms already in factories.",
+  "The model learns precise tasks such as sorting and fastening after a single brief demonstration: the operator guides the arm through the task just once.",
+  "The company was founded in 2025 by Arslan Mousavian and Clemens Eppner, formerly of Nvidia, and Christopher Shi, of Meta, and raised $12 million in a seed round in July led by Cota Capital and Fusion Fund.",
+  "Precision depends on a special wrist camera that delivers sub-millimeter accuracy: fastening an M2.5 screw, and flipping a switch to lock a processor in place.",
+  "In filmed demonstrations, arms placed Arduino boards into metal enclosures and fastened them with screws.",
+  "The model works on arms whose tools it never saw in training, runs on the edge without the internet, and is being trialed with several large manufacturers.",
+  "Installing traditional automation takes 6–12 months and costs millions of dollars; speeding that up is the economic value the company is betting on.",
+  "Simply put: instead of programming a robot for months for every new task, it is enough to show it the task once and it learns it. Can a robot learn a new task by watching it once, or do factories need more than that?",
+  "Can a robot learn a new task by watching it once? Or do factories need more than that?"
+ ]
+}

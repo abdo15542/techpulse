@@ -1,0 +1,28 @@
+{
+ "id": 2068,
+ "slug": "article-2068",
+ "title": "🩺 Open-Source \"RADAR\" Model Raises Rare-Disease Diagnosis Accuracy from 28% to 49% in a Randomized Trial!",
+ "date": "2026-12-10",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🩺 Open-Source \"RADAR\" Model Raises Rare-Disease Diagnosis Accuracy from 28% to 49% in a Randomized Trial!",
+  "A study published on December 9 describes the \"RADAR\" model, an open-source reasoning language model with 32 billion parameters for diagnosing rare diseases, built on an open DeepSeek model, with its weights and training data on Hugging Face and its code on GitHub.",
+  "The model was trained on 49,170 published case reports and 104,666 synthetic cases, using reasoning distillation and direct preference optimization, to learn medical thinking step by step.",
+  "In a randomized trial in which 76 doctors from 28 hospitals took part, each doctor diagnosing 5 real cases, doctors assisted by the model reached the correct diagnosis in 49.4% of cases, compared with 28.0% using internet search alone — an increase of 21.4 percentage points.",
+  "In a retrospective analysis of 113 patients, the model placed the final diagnosis among its top 5 possibilities before any doctor suspected it in 61.1% of cases, and on average 1.9 months earlier.",
+  "On the RareArena benchmark, its top-5 accuracy reached 42.53%, ahead of GPT-OSS-120B at 38.40% and the giant 671-billion-parameter DeepSeek-R1 at 35.52%.",
+  "But the study warns of a worrying sign: when the model was wrong, 65.9% of its wrong answers came with high or very high confidence, compared with 27.1% in the search-only group, which calls for safeguards against overconfidence and automation bias.",
+  "Among the study's limitations are that about 2,000 rare diseases are missing from the training data, that the model is text-only, that the cases came from a single hospital in Beijing, and that they were paper cases, not living patients; the trial was registered under the number ChiCTR2500115619.",
+  "The work matters because rare diseases together affect about 400 million people, and patients wait 6.2 years on average before a confirmed diagnosis; the team was led by Tsinghua University and Peking Union Medical College Hospital in Beijing.",
+  "Simply put: an open-source model helped doctors diagnose rare diseases far better than searching alone, and reached the diagnosis months earlier; but its high confidence when wrong means the doctor must remain the final decision-maker.",
+  "Would you trust an AI that helps your doctor diagnose a rare disease? Or is overconfidence when wrong a bigger danger than the benefit?"
+ ]
+}

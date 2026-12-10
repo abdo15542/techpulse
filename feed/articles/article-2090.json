@@ -1,0 +1,27 @@
+{
+ "id": 2090,
+ "slug": "article-2090",
+ "title": "🔧 \"Microsoft Fixes 1,326 Flaws in One Go — and a Mail Flaw Still Has No Fix!\"",
+ "date": "2026-12-10",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Microsoft"
+ ],
+ "body": [
+  "🔧 \"Microsoft Fixes 1,326 Flaws in One Go — and a Mail Flaw Still Has No Fix!\"",
+  "Microsoft released updates on December 8 closing at least 1,326 flaws in Windows and related software, including 105 critical ones, in the second-largest Patch Tuesday in its history.",
+  "The company attributes this rise to advances in AI-driven flaw discovery; with the recent months' rate of about 1,269 flaws per month, 2027 could see between 12,000 and 15,000 patched flaws.",
+  "But the huge update didn't cover everything: a flaw in Outlook Web Access, numbered CVE-2026-145693, still has no patch and is being actively exploited — an attacker only needs to send an email carrying a malicious script, and it reads the victim's mail or sends mail in their name as soon as the message is opened on the web.",
+  "The company re-enabled the temporary mitigation it used for a similar flaw in July, with no date for a permanent fix, and with known side effects: calendar printing from the web stops working, embedded images don't appear, and published calendars show errors.",
+  "Worse, Exchange Server 2016 and 2019 will never get a fix, and the company's advice is to consider them permanently at risk.",
+  "Also among the critical flaws is one in Azure API Management, numbered CVE-2026-139934 with a score of 9.8, which is actively exploited; attackers stole API credentials through it, and affected users must rotate them.",
+  "In a later update on December 9, experts warned of mass exploitation of the ASP.NET flaw that allows remote code execution without logging in — the subject of the first article in this round.",
+  "Simply put: the biggest security update of the year fixes more than a thousand flaws, but a single unpatched mail flaw is enough to steal your entire mailbox. Do you update your devices as soon as patches come out, or do you put them off for days?",
+  "Do you update your devices as soon as security patches come out? Or do you put them off for days?"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 2055,
+ "slug": "article-2055",
+ "title": "🛡️ \"Cyber Insurance Giant Disconnects Its Systems from the Internet Worldwide!\"",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ \"Cyber Insurance Giant Disconnects Its Systems from the Internet Worldwide!\"",
+  "Munich Re, one of the world's largest reinsurers, announced it has disconnected all of its internet-connected systems worldwide after cyberattacks targeted several companies in the group, including insurer Ergo and asset manager MEAG.",
+  "The group said in a statement dated December 7 that it discovered the attacks during the previous week and contained them, and has begun gradually restoring services by priority — warning that full recovery of all systems could take a long time.",
+  "In a new development today, December 10, chief financial officer Andrew Buchanan told analysts on a call that a large number of applications are back up, but he refused to set a date for full recovery, said it was too early to estimate the financial losses, and confirmed the outage will not affect insurance contract renewals on January 1.",
+  "No group had claimed responsibility for the attack as of December 9, and the company has not revealed how the attackers got in or what they reached, nor confirmed whether any data was stolen, and there is no confirmation of any ransom or ransom demand.",
+  "German authorities are investigating the incident: Bavaria's specialized cybercrime prosecutors and the state criminal police have opened an investigation, while online sales at Ergo remain restricted and customers have been asked to report claims by phone or email.",
+  "The group employs around 44,000 people and reported insurance revenue of 60.4 billion euros in 2025 — and it is one of the biggest names in insuring against cyberattack risks itself, meaning the company that insures others against hackers has become a target itself.",
+  "Simply put: when a company that insures against cyberattacks gets attacked, it does not wait to find out how big the breach is — it disconnects everything from the internet at once so the attackers cannot spread further; then it restores services one by one after checking them, which is why recovery takes so long.",
+  "Would you trust a company to insure you against cyberattacks after it has been attacked itself?"
+ ]
+}

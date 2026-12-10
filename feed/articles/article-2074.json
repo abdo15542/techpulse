@@ -1,0 +1,26 @@
+{
+ "id": 2074,
+ "slug": "article-2074",
+ "title": "🎨 \"Midjourney V9\" Is Finally Here: Prompts 4 Times Longer and 4K Upscaling... but Each Image Just Got More Expensive!",
+ "date": "2026-12-10",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🎨 \"Midjourney V9\" Is Finally Here: Prompts 4 Times Longer and 4K Upscaling... but Each Image Just Got More Expensive!",
+  "Midjourney made the V9 model the default for all users on December 9, on the website and in Discord, replacing V8.2, which had been the default since July 24, along with a redesigned website.",
+  "Prompts are now up to 4 times longer, there is a \"thinking\" mode via --thinking, a single 4K upscaler (up to 4096 pixels) instead of the two previous 2K upscalers, a live preview that appears as you type, and paragraph-length text writing and simple charts.",
+  "The surprise is that an HD image (2048 pixels) costs about 2 minutes of fast GPU minutes, compared with 1.3 in V8.2 — an increase of 54%; the Basic plan ($10) drops from about 153 to 100 HD images per month, and a 4K upscale costs 2.5 minutes.",
+  "Editing on V9 images still runs on the V8.2 editing model and returns a V8.2 image; the edited image loses V9 features, such as longer text and finer detail.",
+  "There are no published benchmarks and no API; you can switch back to V8.2 at any time.",
+  "V9 arrives one day after Google launched \"Nano Banana 3\" on December 8, and 6 days after \"Flux 3.1\" from Black Forest Labs on December 3, but the competitors offer an API while Midjourney remains a subscription service on its website and Discord only.",
+  "Simply put: a stronger model with longer prompts and sharper images, but every high-resolution image consumes more of your credit than before; would you pay more for quality, or stay on the old version for drafts?",
+  "Would you try V9 despite the higher cost? Or is V8.2 enough for you?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 2067,
+ "slug": "article-2067",
+ "title": "🧩 \"Qwen-SVG\" from Alibaba: Image, Video, Text, and Audio in a Single Code File Your Browser Can Read!",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧩 \"Qwen-SVG\" from Alibaba: Image, Video, Text, and Audio in a Single Code File Your Browser Can Read!",
+  "The Qwen team at Alibaba announced on December 10 the \"Qwen-SVG\" project, a first attempt to unify the generation of images, video, text, and audio in a single code file in SVG format, which any ordinary browser can read.",
+  "The idea is that a single file carries a complete scene in four forms of code: an image through paths and gradients, video through transform animations and style frames, text through letters or drawn lines, and audio through mathematical parameters and noise that JavaScript decodes inside the browser.",
+  "In the demo, the character Doraemon lifts a cup of tea: the drawing, the motion, the subtitles, and the sound are all in one file, which the browser displays with no extra software.",
+  "The most striking example of compression is that 107 lines of code rebuild 73,168 audio samples — about 4.6 seconds of Chinese speech — at a 16 kHz sampling rate, with 64-millisecond windows and a mathematical transform derived from MDCT.",
+  "Eight researchers wrote the project in a 23-page technical report titled \"Unified Generation of Vision, Language, and Audio via Pure Code Representation\", presenting 9 tasks with no benchmark results for comparison.",
+  "The repository was created on December 8, and had collected 1,102 stars and 17 commits by the time of publication, but nothing works yet: no model weights, no inference code, and no license file.",
+  "The researchers themselves admit that the limits of the SVG format mean it \"cannot yet capture the full complexity of the real world\", so the project is an early exploration, not a finished product.",
+  "Simply put: instead of a video being a huge file of pixels, it has become lines of code that the browser reads and turns into image, motion, and sound together; a clever idea, but still at the very start of the road.",
+  "Do you believe a small code file could one day replace video? Or is the real image too complex to be written in lines of code?"
+ ]
+}

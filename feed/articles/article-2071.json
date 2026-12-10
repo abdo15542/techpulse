@@ -1,0 +1,26 @@
+{
+ "id": 2071,
+ "slug": "article-2071",
+ "title": "🔐 Apple Gives Certificate Authorities 95 Days! Drop P-256 Keys or Websites Stop Working on iPhone and Mac",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 Apple Gives Certificate Authorities 95 Days! Drop P-256 Keys or Websites Stop Working on iPhone and Mac",
+  "Apple published version 2.1 of the Apple Root Program policy on GitHub on December 10, announcing an end to trust in ECDSA P-256 encryption keys for certificate authority certificates.",
+  "The first ban is immediate: no certificate authority may sign new sub-authority certificates with a P-256 key.",
+  "From January 15, 2027, using P-256 to sign website certificates (subscriber certificates) is banned.",
+  "On March 15, 2027, Apple will ban all certificate authority certificates in its program that carry a P-256 key, on iPhone and Mac — 95 days after the announcement.",
+  "As for website certificates themselves, they will not break automatically if the authorities above them use P-384 or RSA-4096, but Apple urges stopping their issuance immediately, hinting that website certificates could be next on the list.",
+  "The move comes after a warning from the US National Security Agency on December 2 about new mathematical breakthroughs threatening active encryption systems, and a joint pledge on the same day from 9 major companies — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle — to move quickly to post-quantum encryption.",
+  "Simply put: Apple is withdrawing trust from an old encryption standard that guarded the internet's keys, and giving certificate authorities 95 days to move to stronger standards; will websites check their certificates before the deadline, or wait until they stop working on iPhone?",
+  "Do you know what kind of certificate your website has? Or have you never thought about it before?"
+ ]
+}

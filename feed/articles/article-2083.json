@@ -1,0 +1,29 @@
+{
+ "id": 2083,
+ "slug": "article-2083",
+ "title": "🚗 \"WeRide Unveils Genesis 2.0: Self-Driving Cars That Learn from Virtual Worlds!\"",
+ "date": "2026-12-10",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SelfDriving"
+ ],
+ "body": [
+  "🚗 \"WeRide Unveils Genesis 2.0: Self-Driving Cars That Learn from Virtual Worlds!\"",
+  "Chinese company WeRide unveiled on December 9 Genesis 2.0, a new world model that moves self-driving simulation from reconstructing reality to generating new experiences.",
+  "The system serves Level 4 self-driving taxis and Level 2 and 3 advanced driver-assistance systems.",
+  "It rests on four capabilities: precise control over world variables, simulation of multiple parallel branching worlds, long-term closed-loop simulation, and adversarial stress testing.",
+  "Data for a police-car scenario, which would have taken weeks or months to collect in the real world, is now generated in a single day, by uploading an image of a vehicle or a text description.",
+  "When the car ahead brakes suddenly, the system simulates two decisions at once: stopping or changing lanes, and each parallel world runs for up to two minutes in a closed loop.",
+  "The company says experience-gathering efficiency is 1,000% higher, rare-case discovery is 1,000% better, and validation cycles are 90% shorter.",
+  "Adapting self-driving to a new city also drops from 8–10 months to 3–4 months.",
+  "The system builds 3D structures of roads, vehicles, and buildings, with sensor images from up to 11 cameras and 4 LiDAR units, so the scenarios can be used directly for training and testing.",
+  "WeRide operates in more than 60 cities in 13 countries, and the new system works with its cognitive model, Wit.",
+  "Simply put: instead of waiting years for a car to gather road experience, thousands of difficult situations are generated for it in a virtual world to learn from. Would you trust a car that learned to drive inside a simulation, or is the real road the only teacher?",
+  "Would you trust a car that learned to drive inside a simulation? Or is the real road the only teacher?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 2086,
+ "slug": "article-2086",
+ "title": "🧪 \"MIT's Iceberg 2.0 Identifies Unknown Molecules with Accuracy Up to 92%!\"",
+ "date": "2026-12-10",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧪 \"MIT's Iceberg 2.0 Identifies Unknown Molecules with Accuracy Up to 92%!\"",
+  "Researchers at the Massachusetts Institute of Technology and partners developed the Iceberg 2.0 model, which predicts how a molecule fragments in a tandem mass spectrometer, to reconstruct the structure of unknown molecules.",
+  "The model identified unknown molecules within its top 10 predictions with accuracy of up to 92%, beating current methods, including a leading commercial system.",
+  "Among its improvements: collision-energy data, greater attention to small fragments, and a new training method that distinguishes between similar structures; first-attempt accuracy rose by 15%.",
+  "Practical cases include biomarkers that may point to depression and tuberculous meningitis, an unknown substance that accumulates as a pesticide breaks down in water, distinguishing the products of multi-step reactions, and classifying compounds from the ashwagandha plant.",
+  "There is a sister architecture, Glacier, presented at the NeurIPS 2026 conference, with higher accuracy and 8 times the speed.",
+  "The study was published in the journal Nature Methods; the lead researcher is Rongjong Wang, and the first author is Connor Coley.",
+  "Uses include drug development, clinical research, and environmental monitoring.",
+  "Simply put: an unknown molecule is broken into fragments, and the model rebuilds its picture from the fragments, the way a broken vase is reassembled from its pieces. Will AI reveal the secrets of molecules that scientists cannot name?",
+  "Will AI reveal the secrets of molecules that scientists cannot name?"
+ ]
+}

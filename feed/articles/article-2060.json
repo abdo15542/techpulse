@@ -1,0 +1,27 @@
+{
+ "id": 2060,
+ "slug": "article-2060",
+ "title": "⚖️ \"California Proposes a Cap on the Computing Power AI Labs Can Use!\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "California"
+ ],
+ "body": [
+  "⚖️ \"California Proposes a Cap on the Computing Power AI Labs Can Use!\"",
+  "Senator Josh Becker introduced bill \"SB 27\", known as the \"Keep Human Control Over AI Act\", on December 7, on the first day of California's new legislative session, sponsored by Attorney General Rob Bonta.",
+  "The bill gives the state's Office of Emergency Services the power to set a cap on the computing power the largest AI companies spend on developing their models, and to require them to devote a minimum share of that power to safety work.",
+  "The office could also delay or restrict a new model's use inside the company itself for automating AI research, out of fear of \"recursive self-improvement\" — when AI helps build stronger versions of itself faster than humans can inspect them.",
+  "The bill also requires major developers to publish monthly reports showing how they divide their computing power between safety, development, and serving customers, with independent auditing of the numbers.",
+  "The bill targets the five fastest-advancing labs, which its sponsor did not name — but industry experts place Google, Meta, OpenAI, Anthropic, and xAI in this group.",
+  "The bill comes as part of a wider package: bill \"AB 1\", known as the \"ASURE Act\", puts state-appointed evaluators inside major developers and shortens the deadline for reporting critical incidents from 15 days to 24 hours, while another bill proposes a temporary halt to recursive self-improvement, and another would make developers criminally liable if they deliberately build a model capable of fully escaping human control.",
+  "Anthropic CEO Dario Amodei said on December 8 that it is still too early to take a position on the package, while welcoming some ideas such as embedded evaluators, whistleblower protections, and a waiting period before AI is used to improve itself.",
+  "Simply put: California, home to the largest AI companies, proposes that the state control the very speed of model development: a cap on computing power, monthly reports, and a waiting period before a new model is used to build its successor; if it passes, it will be the first time in history a government puts its foot on the brakes of AI.",
+  "Do you support the state setting the speed of AI development?"
+ ]
+}

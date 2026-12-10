@@ -1,0 +1,26 @@
+{
+ "id": 2054,
+ "slug": "article-2054",
+ "title": "📱 \"Xiaomi Prepares First Phone with a Standalone AI Chip from Qualcomm!\"",
+ "date": "2026-12-10",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Xiaomi"
+ ],
+ "body": [
+  "📱 \"Xiaomi Prepares First Phone with a Standalone AI Chip from Qualcomm!\"",
+  "Xiaomi is working on a new phone codenamed \"Leeds\" that could become the first phone in the world to use Qualcomm's standalone AI chip, \"Firewell\".",
+  "The new chip, codenamed \"CPN 3050\", is paired with the Snapdragon 8 Elite Extreme Gen 6, combining a powerful main processor with a dedicated coprocessor for AI tasks alone.",
+  "Firewell features memory built into the chip itself, giving it internal bandwidth that Qualcomm says is in the HBM class — which could make on-device AI tasks much faster.",
+  "Reports say a version aimed at global markets is also in development, suggesting Xiaomi is betting big on this direction, although neither company has officially confirmed the project yet.",
+  "Xiaomi unveiled its own chip, the Xring O100, in August, with memory speeds of up to 1.22 terabytes per second — but a new US rule that took effect on November 19 requires TSMC to obtain a license to manufacture advanced chips for Chinese designers, a restriction the American Qualcomm does not face.",
+  "The biggest challenge is heat: the coprocessor is designed to draw 8 watts continuously, and in a Qualcomm simulation of a reference phone, the device hit its surface temperature limit in just 86 seconds.",
+  "Simply put: instead of one phone chip doing everything, the phone adds a second chip dedicated only to AI, with fast memory right next to it; so the smart assistant inside your phone works faster without waiting on the cloud — but the question is how the phone cools two powerful chips in your pocket.",
+  "Would you prefer a phone with a standalone AI chip even if it runs hotter?"
+ ]
+}

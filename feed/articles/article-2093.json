@@ -1,0 +1,28 @@
+{
+ "id": 2093,
+ "slug": "article-2093",
+ "title": "🎵 \"Google's Magenta Realtime 3: AI That Plays Along with You Live — On Your Device, Offline!\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MusicAI"
+ ],
+ "body": [
+  "🎵 \"Google's Magenta Realtime 3: AI That Plays Along with You Live — On Your Device, Offline!\"",
+  "Google's Magenta team released the Magenta Realtime 3 model on December 8, an open-weights music model that listens to your live playing and plays along with you in the same moment.",
+  "The model is fully bidirectional audio-to-audio: plug in your instrument, hum a melody, or route your digital audio software's output to it, and it listens and plays a complementary part that follows your harmony and rhythm as you play.",
+  "The model works with 40-millisecond audio frames and predicts 320 milliseconds ahead — eight frames — so its playing arrives in sync with yours, without needing a reference beat to keep time.",
+  "You can steer it in three ways: a text or audio prompt that sets the style, a role token that chooses what it plays, such as a bass line or drums, plus the live audio itself as a control signal.",
+  "The model runs locally on a Mac with Apple Silicon, with no internet connection at all, but real-time streaming of the base model needs a Pro or Max chip; offline inference also works on Nvidia cards via a Python library.",
+  "The model has 2.3 billion parameters, the code is under the Apache 2.0 license and the weights under the Creative Commons Attribution 4.0 license, so they can be used commercially with attribution, and they are available on Hugging Face as google/magenta-realtime-3 and on GitHub.",
+  "The model was developed with violinist and composer Charles Yang, a Grammy winner: the early models tended toward simple imitation, so the team pushed the model toward a musical dialogue that balances following and leading.",
+  "The model cannot write a full song — it is built for live accompaniment only — fine-tuning is not yet available, and the free Hello A2A app for Mac is available now.",
+  "Simply put: a machine player that hears you and plays with you moment by moment on your own computer, without a cloud, as long as your device is powerful enough. Would you play alongside an AI that accompanies you moment by moment, or does music need a human soul the model doesn't have?",
+  "Would you play alongside an AI that accompanies you moment by moment? Or does music need a human soul the model doesn't have?"
+ ]
+}

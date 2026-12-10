@@ -1,0 +1,28 @@
+{
+ "id": 2080,
+ "slug": "article-2080",
+ "title": "🎙️ \"Google Launches Two New Speech-to-Text Models: 8 Hours Nonstop and 93 Languages!\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SpeechToText"
+ ],
+ "body": [
+  "🎙️ \"Google Launches Two New Speech-to-Text Models: 8 Hours Nonstop and 93 Languages!\"",
+  "Google announced on December 10 two new speech-to-text models, more accurate than their predecessors.",
+  "The first model, Transcribe Live 1, is for live, real-time transcription: voice agents and call centers. It processes streaming audio with background noise, fast conversations, and compressed phone audio, and captures account codes accurately without interrupting speakers.",
+  "The second model, Transcribe 1, is for recorded audio: it processes a continuous recording of up to 8 hours in a single request, for meetings, podcasts, and earnings calls, and runs about 30% faster than its predecessor.",
+  "Transcribe 1 supports up to 93 languages, while the live model supports 88, and both detect the spoken language automatically, with no manual selection.",
+  "Both models accept up to 1,000 custom terms per request, such as drug names, financial and legal terms, and account numbers.",
+  "Transcribe 1 adds a timestamp to every word, for making synchronized captions, and separates up to 8 speakers in recordings shorter than 15 minutes.",
+  "On accuracy, Transcribe 1 scored a word error rate of 2.2% in the Artificial Analysis evaluation, compared with 2.6% for its predecessor; the live model scored 2.6% on streaming transcription.",
+  "Both models are available from December 10 via the Gemini API, Google AI Studio, and Gemini for Business, while Pipecat, Agora, LiveKit, and Stream are integrating the live model into their services.",
+  "Simply put: a recording lasting hours turns into accurate text in whatever language it is, with a record of who said what and when. Do you use automatic transcription for your recordings and meetings, or do you prefer writing it yourself?",
+  "Do you use automatic transcription for your recordings and meetings? Or do you prefer writing it yourself?"
+ ]
+}

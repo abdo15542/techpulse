@@ -1,0 +1,27 @@
+{
+ "id": 2089,
+ "slug": "article-2089",
+ "title": "🛡️ \"Nemesis IIS Flaw Hits 2,261 Servers Within a Day of the Patch — and Patching Alone Isn't Enough!\"",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ \"Nemesis IIS Flaw Hits 2,261 Servers Within a Day of the Patch — and Patching Alone Isn't Enough!\"",
+  "A code-injection flaw in ASP.NET on the .NET framework, numbered CVE-2026-142748 with a severity score of 9.8 out of 10, allows remote code execution without logging in, with a single web request.",
+  "Microsoft patched the flaw on December 8 as part of Patch Tuesday, six days after OpenAI and a security researcher reported it.",
+  "But mass exploitation began just hours after the patch was released, and the U.S. cybersecurity agency added the flaw to its list of actively exploited vulnerabilities on December 9.",
+  "By December 10, Hunters had observed at least 2,261 affected hosts across 2,064 organizations, while Coalition recorded 6,251 requests carrying the injection payload between 7 a.m. and 3 p.m. GMT on December 9 alone.",
+  "Attackers run commands on servers, steal credentials and ASP.NET machine keys, deploy web shells and cryptocurrency mining software, while Bitdefender observed attempts to deploy ransomware.",
+  "Worse still, stealing machine keys gives an attacker persistent access to a server even after patching; patching alone doesn't stop their return, and the keys must be rotated if a breach happened or is suspected.",
+  "There is a related flaw called IIS2Blade, numbered CVE-2026-145705 with a score of 7.5, in http.sys, the software that handles web traffic. It could expose system memory or bring down the service; it was also patched on December 8, there is no evidence it has been exploited yet, but researchers warn it could be chained with the first flaw to reach code execution.",
+  "Simply put: a patched server can stay compromised if its keys were stolen — the patch closes the door, but the stolen key opens it again. Do you trust that the servers of the sites you use rotate their keys after every breach, or is patching alone enough in your view?",
+  "Do you trust that the servers of the sites you use rotate their keys after every breach? Or is patching alone enough in your view?"
+ ]
+}

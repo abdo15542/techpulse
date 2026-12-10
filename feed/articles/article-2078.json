@@ -1,0 +1,25 @@
+{
+ "id": 2078,
+ "slug": "article-2078",
+ "title": "🌕 A Robot Flies Inside the Moon's Caves! \"LUX\" Dives More Than a Kilometer Below the Surface on a Thread of Light",
+ "date": "2026-12-10",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🌕 A Robot Flies Inside the Moon's Caves! \"LUX\" Dives More Than a Kilometer Below the Surface on a Thread of Light",
+  "The LUX mission concept (the Lunar Underground Explorer) was published on December 7 and covered in reports on December 10: a jet-propelled flying robot tethered to the lunar surface by optical fibers.",
+  "The robot flies autonomously inside lava caves such as the Mare Tranquillitatis pit for more than a kilometer, where wheeled rovers cannot descend and hoppers cannot steer themselves in a winding tunnel.",
+  "Autonomous SLAM navigation with six degrees of freedom uses lidar and radar; the fibers carry data and power together (a laser converted to electricity through photovoltaic cells).",
+  "The technology is derived from under-ice exploration vehicles in Antarctica; NASA's VALKYRIE project demonstrated transmitting 20 kilowatts of laser power through a kilometer of fiber.",
+  "But cold-gas propulsion alone allows only about 4 minutes of flight — an unresolved issue; the concept is proposed as a small SIMPLEx mission with an estimated 3-year development schedule, and is not a funded mission.",
+  "Simply put: a robot flies without wings in the Moon's vacuum, tethered by a thread of light that carries it data and power, to reveal what lies beneath the lunar surface for the first time; will \"LUX\" ever fly, or will the Moon's caves remain a secret?",
+  "Do you believe that beneath the Moon's surface there are caves that could one day become shelters for astronauts?"
+ ]
+}

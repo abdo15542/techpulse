@@ -1,0 +1,27 @@
+{
+ "id": 2065,
+ "slug": "article-2065",
+ "title": "🛡️ Unpatched Critical Flaws in the \"Orjson\" Library... 8 Million Daily Downloads at Risk!",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Unpatched Critical Flaws in the \"Orjson\" Library... 8 Million Daily Downloads at Risk!",
+  "Security researchers revealed on December 10 serious unpatched flaws in the \"orjson\" library, a popular library for processing JSON data in Python, which allow malicious code to run when handling untrusted data, and let an attacker change what the application reads from the data.",
+  "The flaws were found independently by the teams at Trail of Bits and OpenAI, and each proved that code execution was practically possible; the GPT-5.6, GPT-6, and GPT-6 Cyber models were also used as tools to audit the code and find the flaws.",
+  "The scale of the danger is large: about 3,000 software packages depend on the library directly, and 17,000 indirectly, and the library is downloaded about 8 million times a day, and more than 238 million times in the past month.",
+  "There is still no patched release of the original library; the researchers first contacted its maintainer on August 6, 2026, and OpenAI and CERT also tried, but the maintainer replied only once and released two new versions without fixing the flaws.",
+  "The flaws affect the latest release, 3.13.0, and the entire 3.12 and 3.11 series, back to at least 3.10.6 from July 2024, and they may affect even older versions, so downgrading to an older release is not recommended.",
+  "One of the most dangerous flaws is a bug in the cache that allows data to be forged: the researchers proved they could turn the value \"admin: false\" into \"admin: true\" in an example of a JSON token for identity verification, which could give an attacker admin privileges without a password.",
+  "The disclosing party recommends switching to Python's standard JSON library or to Pydantic Core, and has released a temporary fork called \"MeteorJSON\" with the same interface as the original library, which it will maintain until May 31, 2027.",
+  "Simply put: a small library used by millions of developers every day contains flaws that let an attacker run their own code or forge their own privileges, and there is still no official fix; if your project depends on it, the safe alternative is the standard library or the temporary fork.",
+  "Do you check your project's libraries before trusting them? Or is speed more important than security?"
+ ]
+}

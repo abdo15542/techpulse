@@ -1,0 +1,26 @@
+{
+ "id": 2062,
+ "slug": "article-2062",
+ "title": "🔐 \"Anthropic Gives Every AI Agent Its Own Identity: Goodbye to Shared Keys!\"",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Anthropic"
+ ],
+ "body": [
+  "🔐 \"Anthropic Gives Every AI Agent Its Own Identity: Goodbye to Shared Keys!\"",
+  "Anthropic announced on December 8 support for a new standard called the \"workload delegation grant\", which gives every AI agent its own identity when it accesses company tools, instead of sharing one key with everyone.",
+  "The standard works on top of the well-known OAuth protocol: instead of the agent carrying a long-lived static key, the platform signs a short-lived grant naming the agent and the organization, which the agent exchanges for a limited-permissions access token at the delegation server.",
+  "The grant expires within 45 seconds or less in \"Claude Managed Agents\", and no refresh tokens are issued with it, so a new grant is signed with every access request.",
+  "The standard solves three old problems: systems cannot tell agents apart when they share the same key, an agent may get broader permissions than it needs, and stopping one agent may require replacing a key used by everyone.",
+  "The standard is supported by Datadog and PostHog for their tools, and Defacto as an identity provider, while Okta is building its support, and CVS Health uses it to connect its agents to its internal servers.",
+  "The standard is available in public beta inside \"Claude Code\" and in private beta inside \"Claude Managed Agents\", and engineers from Anthropic, OpenAI, Okta, Ping Identity, and Defacto helped draft it — but it is still an early draft at the Internet standards body, not yet an approved standard.",
+  "Simply put: imagine a whole team of agents entering a company building with one shared card: you do not know who entered or what they did; the new standard gives every agent a card in its own name that expires within seconds, so you know who did what, and one agent can be stopped without stopping everyone.",
+  "Would you trust an AI agent acting in your name? Or do you prefer everything to stay under your permission?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 2064,
+ "slug": "article-2064",
+ "title": "🧬 \"AlphaFold Kinome\": AI Maps the Cell's Signaling Network and Gets Closer to the \"Virtual Cell\"!",
+ "date": "2026-12-10",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧬 \"AlphaFold Kinome\": AI Maps the Cell's Signaling Network and Gets Closer to the \"Virtual Cell\"!",
+  "DeepMind announced on December 10 a new model called \"AlphaFold Kinome\", built on AlphaFold 3, whose job is to predict the enzymes that switch every protein in the cell on or off, a step that brings scientists closer to building what is called the \"virtual cell\".",
+  "These enzymes, known as kinases, work by attaching a small chemical tag called phosphate to proteins, switching them on or off; the problem is that scientists still do not know which enzyme is responsible for more than 95% of the known phosphate sites.",
+  "The new model offers more than 150 million predictions across six organisms — humans, mice, fruit flies, the roundworm C. elegans, and two yeasts — freely available in the AlphaFold database for non-commercial research.",
+  "In a test on human sites the model had never seen before, it compared all 372 active human kinases, which are responsible for more than 90% of the phosphate tags in the cell, and the correct enzyme usually landed among the top 12 candidates, compared with the top 33 in traditional lab tests — shrinking the candidate list by about two-thirds.",
+  "In the highest-confidence category, the correct enzyme ranked fifth on average, and the top four confidence categories cover about 80% of the recorded human sites.",
+  "Remarkably, the model was trained only on human and mouse data, yet in fission yeast, which split from mammals more than a billion years ago, it placed the correct enzyme fourth on average out of 109 active kinases, with no yeast training examples at all.",
+  "The researchers verified the predictions in living cells in collaboration with Paul Nurse's lab at the Francis Crick Institute: when they switched off the Ark1 enzyme, the newly predicted targets lost their phosphate tags within minutes.",
+  "Simply put: inside every cell there is a complex signaling network that switches proteins on and off, and scientists did not know most of its keys; the new model predicts those keys with high accuracy, even in organisms it was never trained on, which could speed up our understanding of diseases and the discovery of drugs.",
+  "Is AI getting close to cracking the code of the whole cell? Or is the living cell more complex than any model?"
+ ]
+}

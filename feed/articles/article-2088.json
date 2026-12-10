@@ -1,0 +1,25 @@
+{
+ "id": 2088,
+ "slug": "article-2088",
+ "title": "💬 \"Nanoclue V2: An AI Agent That Asks Your Permission Before Every Sensitive Step!\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "💬 \"Nanoclue V2: An AI Agent That Asks Your Permission Before Every Sensitive Step!\"",
+  "The Nanoclue tool launched its V2 release on December 10, built around two core ideas about how to control autonomous agents.",
+  "The first idea is human approval via interactive cards inside messaging apps: before any sensitive action, the agent shows a card that you approve or reject with a single tap.",
+  "The second idea is continuous communication between agents: several agents share context through a single task chain, without rebuilding the state on every call.",
+  "The design turns the balance between safety and capability from a fixed policy into adjustable levels, like a control dial the user can turn up or down.",
+  "Embedding approval inside the chat window people already use makes it cost a single tap, instead of switching to a backend system and reviewing logs.",
+  "Simply put: an agent that doesn't work in secret, but asks you before every sensitive step, and remembers what the agents before it agreed on. Would you let an AI agent work on its own, or do you want to approve every step?",
+  "Would you let an AI agent work on its own? Or do you want to approve every step?"
+ ]
+}

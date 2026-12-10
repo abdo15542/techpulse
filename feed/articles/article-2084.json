@@ -1,0 +1,27 @@
+{
+ "id": 2084,
+ "slug": "article-2084",
+ "title": "🎮 \"Gemini 4 Carbon Learns by Practice Like Humans: 80% of Players' Improvement!\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎮 \"Gemini 4 Carbon Learns by Practice Like Humans: 80% of Players' Improvement!\"",
+  "A new analysis from Epoch AI showed that Google's Gemini 4 Carbon model achieved about 80% of the improvement human players achieve through practice.",
+  "The test is the cooperative card game Earthborne Rangers, with 21 goals: after 8 unrecorded training rounds, Carbon completed 7.2 extra goals, compared with an average of 9 goals for 13 human players.",
+  "Carbon rose from 11.2 to 18.4 goals, the strongest result in this test so far.",
+  "The rivals lagged behind: Gemini 4 Neon +5.0, Claude Fable 5.2 +4.4, GPT-5.6 Soul +2.4, and Claude Fable 5 +1.3.",
+  "The secret is not greater intelligence but better note-taking: the newest models find tasks 62% more efficiently, update their notes 4 times more often, and consult them almost always after context compression, while the older models ignored them 15% of the time.",
+  "But caution is warranted: the model's weights are fixed during the test, and the measurement reflects accumulated information, not improved skill; humans improve partly because they learn the game's rules, while the models already complete 15–18 of 21 goals with no training at all.",
+  "Epoch AI plans new tests that separate these two effects.",
+  "Simply put: the model that remembers what it learned well improves with practice, even without changing inside. Will AI get better the more it works with you, or is practice alone not enough?",
+  "Will AI get better the more it works with you? Or is practice alone not enough?"
+ ]
+}

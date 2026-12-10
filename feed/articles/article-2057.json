@@ -1,0 +1,26 @@
+{
+ "id": 2057,
+ "slug": "article-2057",
+ "title": "🧠 \"Theta: The First AI Model That Trains on Neural Network Weights Themselves!\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 \"Theta: The First AI Model That Trains on Neural Network Weights Themselves!\"",
+  "Weights Space Labs, in collaboration with the University of St. Gallen, has launched a new model called \"Theta\" that trains not on text, images, or code — but on the weights of neural networks themselves.",
+  "The model has 3 billion parameters and was trained on 50,000 carefully selected open-weight models out of more than 3.2 million models on Hugging Face, in a snapshot dated November 11, 2026 — equivalent to about 170 billion weight tokens.",
+  "Theta works as an encoder and decoder: it reads the weights of any neural network and compresses them into a small latent space, then rebuilds them as working weights again — opening the door to compressing, training, and editing models in new ways.",
+  "The announced results say the nearest neighbor of any model in that latent space belongs to the same field in 94% of cases, and that rebuilding a ResNet-50 network after compressing it by half reached 67.4% accuracy in image classification, compared with 76.3% for the original network.",
+  "Experiments also showed that training a small network through the latent space needed 2.8 times fewer steps than traditional training to reach 66% accuracy on the test.",
+  "The model is available in three sizes — 200 million, 1 billion, and 3 billion parameters — on Hugging Face with open code, and was officially released on December 9, 2026.",
+  "Simply put: imagine a model that does not read books but reads the \"minds\" of other models: it learns how neural networks are built from their weights, so it can compress them or train them faster — but rebuilding accuracy is still lower than the original, so the idea is promising and not yet mature.",
+  "Do you believe AI will soon design other AI models?"
+ ]
+}
