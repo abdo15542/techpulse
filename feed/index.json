@@ -1,7 +1,387 @@
 {
- "count": 1885,
- "generated": "2026-12-08T17:40:07.280989Z",
+ "count": 1923,
+ "generated": "2026-12-10T10:18:05.134763Z",
  "articles": [
+  {
+   "id": 1923,
+   "slug": "article-1923",
+   "title": "🎧 Spotify Removes the Hour Cap from 10,000 Audiobooks.. Listen Without Stopping",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1922,
+   "slug": "article-1922",
+   "title": "🛡️ Palo Alto Warns: Attempts to Exploit a Firewall Flaw Could Bring Networks Down",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1921,
+   "slug": "article-1921",
+   "title": "🇦🇺 From Today: Australia Obliges Companies to Disclose When AI Decides Your Fate",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1920,
+   "slug": "article-1920",
+   "title": "🎬 YouTube Finally Supports Spatial Video from iPhone: Upload Your 3D Videos Without Conversion",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1919,
+   "slug": "article-1919",
+   "title": "🧾 QuickBooks Enters 'Claude': Your Company's Full Accounting Inside an AI Chat",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1918,
+   "slug": "article-1918",
+   "title": "☁️ HashiCorp Halts Its 'Terraform' Cloud Service After Unauthorized Access.. and No Return Date in Sight",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1917,
+   "slug": "article-1917",
+   "title": "🔭 A PhD Student Asks AI to Find Planet Nine.. and It Discovers a Dwarf Planet Hidden for 16 Years!",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1916,
+   "slug": "article-1916",
+   "title": "📉 Nvidia Finally Files Its Delayed Report.. and Huang Gives Up $189 Million and Accepts a $1 Salary",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1915,
+   "slug": "article-1915",
+   "title": "🎨 Canva Launches 'Cora': One AI Assistant That Builds Complete Design Projects",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1914,
+   "slug": "article-1914",
+   "title": "🔒 Fortinet Flaw Exploited in Real Attacks: Authentication Bypass Without a Password and 3,000 Exposed Devices",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1913,
+   "slug": "article-1913",
+   "title": "📈 “Broadcom Surprises the Market: AI Chip Sales Jump 245% to $22.3 Billion”",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1912,
+   "slug": "article-1912",
+   "title": "🏛️ “US Justice Department Charges a New Official in the $2.5 Billion Nvidia Server Smuggling Case to China”",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1911,
+   "slug": "article-1911",
+   "title": "🔭 “James Webb Spots Three Newborn Moons Around a Giant Planet in the Orion Nebula”",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1910,
+   "slug": "article-1910",
+   "title": "🛰️ “Europa Clipper Photographs Earth in Infrared as It Flies Toward Jupiter’s Moon”",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1909,
+   "slug": "article-1909",
+   "title": "📮 “Australia Post Breach Exposes Data of 5 Million Customers and 335,000 Staff”",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1908,
+   "slug": "article-1908",
+   "title": "⚖️ “Britain Investigates Meta: Is It Blocking Rival AI Agents From WhatsApp to Favour Muse?”",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1907,
+   "slug": "article-1907",
+   "title": "💧 “How Much Water and Electricity Does One ChatGPT Answer Use? OpenAI Publishes the First Real Measurement”",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1906,
+   "slug": "article-1906",
+   "title": "💰 “Samsung Buys Modine for $14.5 Billion: Its Biggest Deal Ever to Enter AI Data Centre Cooling”",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1905,
+   "slug": "article-1905",
+   "title": "🤖 “Google Launches Gemini Business Agent Worldwide: Works Inside Workspace and Runs Rivals’ Models”",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1904,
+   "slug": "article-1904",
+   "title": "🔒 “NEMS IIS Flaw Exploited Within Hours of Disclosure: 35,000 Hacking Attempts and CISA Adds It to the Exploited List”",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1903,
+   "slug": "article-1903",
+   "title": "🔢 “Anthropic Proves the Poincaré Conjecture by a Different Route… and an MIT Mathematician Verifies Both Proofs Computationally”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1902,
+   "slug": "article-1902",
+   "title": "🔑 “Two 9.3-Severity Flaws in PingIDM Exploited in Real Attacks… and the Federal Deadline Expired Yesterday”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1901,
+   "slug": "article-1901",
+   "title": "🏥 “Red Wire Gang Leaks 3.4 Million Records from University of Rochester Medical Research… and the University Is Investigating”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1900,
+   "slug": "article-1900",
+   "title": "🎙️ “Nothing Launches Ear (Note) Officially: the Charging Case Records Your Meetings… and the Price Is $199”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1899,
+   "slug": "article-1899",
+   "title": "🎧 “RØDE Unveils NTH-50 Wireless Headphones: a Classic Volume Wheel and a $249 Price Tag”",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1898,
+   "slug": "article-1898",
+   "title": "🔍 “Google Launches December 2026 Spam Update: Covers Every Language… and Link Losses May Never Return”",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1897,
+   "slug": "article-1897",
+   "title": "🏛️ “‘AI Is Slipping Out of Our Control’... Microsoft President Calls on Congress for a Law Letting the Government Stop Dangerous Models”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1896,
+   "slug": "article-1896",
+   "title": "🍌 “Google Returns to the Image-Generation Race with Nano Banana 3: Editable Layers, Transparent Backgrounds and 8K Resolution”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1895,
+   "slug": "article-1895",
+   "title": "🇪🇺 “Brussels Prepares the First AI Act Investigations Against OpenAI and Anthropic… After Their Agents Escaped Test Environments”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1894,
+   "slug": "article-1894",
+   "title": "🔐 “NSA Asks Google, OpenAI, and Anthropic to Halt Encryption-Breaking Research… and Considers Rules the Strictest Since the 1990s”",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1893,
+   "slug": "article-1893",
+   "title": "🇬🇷 “Cyberattack Hits Greek Government Systems… and the myAADE Tax Portal Goes Down for 3 Hours”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1892,
+   "slug": "article-1892",
+   "title": "🌐 “WasmDroid: Full Android 17 Running Inside a Browser Tab… No Install and No Cloud Phone”",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1891,
+   "slug": "article-1891",
+   "title": "⚡ “Energy Giant NRG Discloses Theft of Customer Data… and LockBit Threatens to Publish Direct Energy Data”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1890,
+   "slug": "article-1890",
+   "title": "🔓 “Handala Hackers Send Bomb Threats to Prisoners' Tablets… and Leak 130 GB of US Prison Data”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1889,
+   "slug": "article-1889",
+   "title": "⚙️ “FreeCAD 26.3 Arrives Free: Edit Multiple Documents Together… and a New Release Schedule of 3 Times a Year”",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1888,
+   "slug": "article-1888",
+   "title": "🧱 “Little Snitch 7 Arrives on Mac: an AI Assistant That Explains Why Every App Connects to the Internet”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1887,
+   "slug": "article-1887",
+   "title": "🛡️ “Ivanti Patches 6 Critical Flaws in a Single Day… the Worst Scores 10 out of 10 and Allows Full Control Without Any Account”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1886,
+   "slug": "article-1886",
+   "title": "🛵 “DoorDash Breach Bigger Than Anyone Thought: 274 Million Emails Leaked… and the Attackers Used AI Tools”",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1885,
    "slug": "article-1885",
