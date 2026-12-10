@@ -1,0 +1,28 @@
+{
+ "id": 1951,
+ "slug": "article-1951",
+ "title": "🏛️ \"AI Attacks Cripple Unemployment Systems in 17 US States — 7 States Shut Their Portals\"",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏛️ \"AI Attacks Cripple Unemployment Systems in 17 US States — 7 States Shut Their Portals\"",
+  "According to a government official in an affected state, AI attacks hit unemployment insurance systems in at least 17 US states over 6 days that began Friday, December 4, 2026, and at least 7 states shut their portals, the official said on Wednesday, December 9, 2026.",
+  "The US Department of Labor was informed of the attacks in a meeting with the states on Wednesday, December 9, 2026, and the department did not immediately respond to questions.",
+  "Reported symptoms included a rise in unemployment claims filed in the names of deceased people, and an unusual number of email and banking-information changes for claimants, classic signs of account takeovers aimed at diverting benefit payments.",
+  "A check on Wednesday evening, December 9, found unemployment sites down in at least 9 states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas, and Wisconsin, noting that it was not clear that all outages were linked to the attack.",
+  "Wisconsin spokesperson Britt Cudaback said the state \"temporarily suspended the unemployment insurance portal to protect claimant information,\" and claims processing continued while the IT team works to restore it.",
+  "Haywood Talcove, CEO of LexisNexis Risk Solutions Government, said the attacks could expand soon or may already have expanded, and that government agencies should ban AI agents now, and he is particularly worried about government revenue departments being targeted next.",
+  "The official source is not authorized to speak publicly, and no state or federal agency has published technical attribution, and the description of \"AI\" rests on that official's description alone.",
+  "These outages come after AI-linked attacks on the Canadian government, the UK pensions administration, and an unclassified CIA system, and a CISA alert on November 30, 2026, warning that attackers use autonomous or agentic AI frameworks to automate hacking from reconnaissance to data theft.",
+  "Simply put: according to a government official, AI attacks hit unemployment systems in 17 US states, and 7 states shut their portals, but it is not clear that all outages were linked to the attack, and no official technical attribution has been published.",
+  "Have government systems become an easy target for AI agents? Or does banning alone not protect citizens' data?"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": 1982,
+ "slug": "article-1982",
+ "title": "🛡️ “Supply-Chain Attack Poisons ExtendThemes Plugin Notices and Plants Hidden Admin Accounts in WordPress”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ “Supply-Chain Attack Poisons ExtendThemes Plugin Notices and Plants Hidden Admin Accounts in WordPress”",
+  "Attackers poisoned the remote notification feeds of eight WordPress plugins from ExtendThemes, most notably the Kopio page builder, installed on more than 80,000 sites, in a supply-chain attack that did not need to hack the targeted sites themselves.",
+  "Researcher Théophile Bellintani reported the attack to the Wordfence response team on December 6, and the company and the WordPress plugins team were notified the same day; the eight affected plugins were closed and a security update was pushed for Kopio.",
+  "The attackers did not modify the plugins’ code on the WordPress site; instead, they poisoned the notification feeds the plugins use to display ads in the WordPress dashboard: when an admin opens the dashboard, the malicious, unescaped notification content executes JavaScript code in their browser.",
+  "The malicious notification first appeared on December 5 at 20:25 UTC, the company stopped the notification system, and the last cached copies of the notification expired on December 7 at 14:18 UTC.",
+  "When the code runs in an admin’s session, it creates a fake admin account with a random name and password, uploads a fake plugin called “WP Object Cache Extension,” creates a hidden admin account with a name resembling service names such as Handler, Support, Maintenance, or Backup, hides it with an encrypted must-use plugin under seemingly legitimate names, then sends all the login credentials to the attacker’s server.",
+  "On the reporter’s site, four fake admin accounts were created within about 30 seconds of the admin opening the dashboard.",
+  "The attack relied on no flaw in the sites’ own servers: all requests come from the admin’s legitimate browser and address, making the activity hard to distinguish from normal administration in server logs.",
+  "Even after the malicious notification expired, previously hacked sites still need checking: updating Kopio or waiting for the notification to expire does not remove the accounts or files planted by the attack.",
+  "As of December 9, six plugins remained closed, while two returned in versions with the remote notification system removed.",
+  "Simply put: a poisoned advertising notice in popular WordPress plugins turned a site admin’s browser into a hacking tool, planting hidden admin accounts that no update removes.",
+  "Did you review your site’s plugins after this attack? Or is a single notice enough to steal your whole site?"
+ ]
+}

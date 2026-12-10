@@ -1,0 +1,27 @@
+{
+ "id": 1925,
+ "slug": "article-1925",
+ "title": "🧠 “Meta Launches a Unified Model That Reads Brain Recordings from Five Different Devices”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 “Meta Launches a Unified Model That Reads Brain Recordings from Five Different Devices”",
+  "Meta, through its Brain & AI team at Meta FAIR, launched the Universal Brain Model on December 9 and 10, 2026 — a single foundation model that reads five types of brain recordings together.",
+  "The model reads EEG, MEG, and iEEG recordings from implanted electrodes, plus fMRI and fNIRS imaging, through a device-specific input layer and a single shared encoder, instead of needing a separate model for each device.",
+  "It was trained on 113,100 hours of recordings from about 38,100 participants across 526 studies — mostly implanted recordings at 61,100 hours and EEG at 42,300 hours, then fMRI at 6,500 hours, MEG at 1,600 hours, and fNIRS at 1,500 hours.",
+  "On the NeuralBench benchmark, which includes 74 tasks, 99 datasets, and 60 competing models, it ranked first in every recording type and in the top three in 73% of task-and-device groups.",
+  "The model decoded written sentences from MEG signals at 71% character-level accuracy, compared with 63% for the previous model Brain2Qwerty v1, beating it for all 23 participants; in detecting epileptic seizures from clinical EEG recordings it caught 75% of seizures per patient, compared with 60% for the winner of the 2025 challenge, at one false alarm per hour, and sleep-stage classification reached 79% versus 69%.",
+  "Four versions of the model are now available, from 1.6 million parameters to 85 million, with the large 308-million-parameter version “coming soon”; the code is under the MIT license and the weights under the non-commercial CC BY-NC 4.0 license.",
+  "The most important limitation, however, is that the model’s performance is weak at diagnosing conditions such as autism and dementia from fMRI imaging, coming close to random — so it is not suitable for diagnosing patients.",
+  "Simply put: Meta launched a single model that reads brain recordings from five devices, beating every competitor at decoding words and detecting epileptic seizures — but it is not fit for diagnosing patients.",
+  "Is AI getting close to reading our thoughts? Or will reading the brain remain a research tool only?"
+ ]
+}

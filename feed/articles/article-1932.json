@@ -1,0 +1,27 @@
+{
+ "id": 1932,
+ "slug": "article-1932",
+ "title": "🧩 “Claude Launches Explore: Your Colleagues’ Ready-Made Tools, Reusable in One Click”",
+ "date": "2026-12-10",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧩 “Claude Launches Explore: Your Colleagues’ Ready-Made Tools, Reusable in One Click”",
+  "Anthropic launched the “Explore” page in Claude on December 9, 2026 — a beta on the web and desktop, not in the mobile apps.",
+  "The page shows “artifacts” that colleagues made and shared inside the company — dashboards, calculators, and small tools — for others to use or copy their own version through “Make Your Own” instead of building them from scratch.",
+  "The “Your Org” section is available to Team and Enterprise plans, while the “Everyone” section is a small public gallery curated by Anthropic itself that can be browsed without logging in.",
+  "The page is enabled by default for the Team plan, disabled by default for the Enterprise plan until the owner enables it, and unavailable to HIPAA-compliant organizations.",
+  "The public page is not available in the European Union or the United Kingdom, and as a measure of the scale of the phenomenon, teams at Klaviyo made more than 7,000 artifacts this year, including dashboards tracking Black Friday sales.",
+  "The page only shows what the user can already open, does not change access permissions, anyone can remove their own work, and admins can pin important work at the top.",
+  "Ultra-plan subscribers can reserve a username and make their public profile visible, and the name cannot be changed later.",
+  "Simply put: Claude launched a page showing your colleagues’ ready-made tools to use or copy in one click, instead of building them from scratch — but the public page is not available in Europe or the UK.",
+  "Would you borrow a colleague’s ready-made tool? Or is building your own tool yourself more reliable?"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": 1968,
+ "slug": "article-1968",
+ "title": "💻 “Nvidia Responds to Ransomware Leak: The Data Came From an Outside Supplier, Not Our Customers”",
+ "date": "2026-12-10",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Companies"
+ ],
+ "body": [
+  "💻 “Nvidia Responds to Ransomware Leak: The Data Came From an Outside Supplier, Not Our Customers”",
+  "Nvidia said on December 10, 2026, that most of the data leaked by hackers a day earlier came from an outside supplier’s environment, not from its own systems.",
+  "A company spokesperson said most of the information shown by the actor was “technical information from an outside supplier’s environment,” adding: “We have no indication that the actor has Nvidia customer or employee data.”",
+  "The company refused to reveal the identity of the supplier involved.",
+  "That was a response to a claim by the ransomware operation The Gentlemen a day earlier that it had published “all of Nvidia’s data,” which it said its partners stole in November, including secret engineering documents and tens of thousands of emails.",
+  "The gang criticized the company for not informing investors or regulators, saying in a post dated November 17 that it had watched the quarterly earnings report and “not a single word was mentioned about the incident.”",
+  "Two weeks after The Gentlemen’s claim, another ransomware operation, Inc Ransomware, claimed to have stolen about 650 gigabytes of secret information from the company.",
+  "Nvidia has not confirmed a breach of its own systems, nor confirmed that it is investigating Inc’s claims.",
+  "All claims about the volume of stolen data remain unconfirmed by the company and should be treated as the gangs’ claims only.",
+  "Simply put: Nvidia says the leaked data came from an outside supplier, not its own systems, and that it has no evidence of a leak of its customers’ or employees’ data, while two ransomware gangs insist they hold its secret data.",
+  "Whom do you believe when the company’s story contradicts the hackers’ story? And is a company denial enough without proof?"
+ ]
+}

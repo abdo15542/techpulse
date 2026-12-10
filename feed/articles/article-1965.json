@@ -1,0 +1,29 @@
+{
+ "id": 1965,
+ "slug": "article-1965",
+ "title": "🤖 “Black Forest Labs Acquires mimic robotics in Europe’s Largest Robotics Deal”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 “Black Forest Labs Acquires mimic robotics in Europe’s Largest Robotics Deal”",
+  "Black Forest Labs announced on December 10, 2026, that it has acquired Zurich-based mimic robotics in a nine-figure deal described as the largest acquisition of a robotics startup in Europe.",
+  "The deal combines Black Forest Labs’ advanced world models with mimic’s expertise in robot learning, its precise robotic hands, and its experience deploying in real factories.",
+  "The new team will work as an independent division called “Black Forest Labs Robotics,” focused on general-purpose foundation models for robots and adaptable robots for industrial use.",
+  "The company launched this year the model FLUX.3, a multimodal model trained on images, video, audio, and motion prediction in a single architecture, plus FLUX.3 Action, an open-weight model for robot control with 7 billion parameters.",
+  "In July, the two companies together introduced FLUX-Mimic, a world-motion model for general robotic skill, whose robots were tested and deployed in Audi factories.",
+  "FLUX.3 ranks first on the Physics-IQ benchmark for measuring how well models understand physical principles, while FLUX-Mimic-X ranks first among real-time models on the RoboHub benchmark for robot control.",
+  "In a joint project with the BMW Group, the companies trained models on hundreds of hours of recordings inside factories, achieving success rates above 99% on varied industrial tasks.",
+  "All of mimic’s more than 60 employees will join the company, including researchers from ETH Zurich, MIT, and Stanford, and engineers formerly at Google DeepMind and Tesla’s Optimus program, bringing total headcount to more than 175 and making Zurich its third headquarters after Freiburg and San Francisco.",
+  "Black Forest Labs is valued at $3.25 billion in its latest funding round and has raised more than $450 million from investors including Nvidia and Salesforce Ventures.",
+  "Simply put: the company that built image and video models has acquired a robotics company to build a single model that understands the world and moves robots inside it — and factories have tested it with success above 99%.",
+  "Will the robot that learns from a short video become the factory worker of the future? Or is the road still long?"
+ ]
+}

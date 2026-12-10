@@ -1,0 +1,30 @@
+{
+ "id": 1976,
+ "slug": "article-1976",
+ "title": "🏭 “Turntag Malware: The Tenth Known Industrial-Control Malware Hits Hundreds of Controllers — No Flaw, No Password Needed”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🏭 “Turntag Malware: The Tenth Known Industrial-Control Malware Hits Hundreds of Controllers — No Flaw, No Password Needed”",
+  "Industrial security company Dragos has revealed a new malware for industrial control systems called Turntag, used by attackers to target hundreds of programmable logic controllers from Rockwell.",
+  "Turntag is the tenth known malware targeting industrial control systems since Stuxnet — malware that can interact with industrial systems and cause harm in operational technology environments.",
+  "A group known as Strofit ran a two-wave campaign targeting industrial control systems in late July, hitting more than 2,000 internet-exposed controllers in more than 24 countries, with the United States the hardest hit.",
+  "In the first wave, the attackers targeted about 1,800 MicroLogix controllers, in attacks on water facilities announced on July 26 and 27 that hit more than 100 US water facilities — the first large-scale cyberattack on the country’s water sector.",
+  "The second wave, between July 28 and 31, used Turntag against more than 300 CompactLogix controllers in water and wastewater plants, oil and gas facilities, and factories, carrying out at least 21 operations in 4 days, with about 97% of targeted devices showing at least one write that changed a stored value.",
+  "The second wave’s goal was not to lock operators out of the devices, but to change the values the controllers depend on: it lengthened alarm timers, forced overrides of shutdown and safety settings, ran equipment, and silenced or diverted alarm alerts — aiming to strip away safety systems and push operations to their limits.",
+  "Most dangerously, Turntag exploits no flaw and needs no password: it is a small set of Python scripts built on a public library for communicating with Rockwell devices, issuing the same read and write commands a legitimate engineering program uses — and controllers accept them without restriction from any device that can reach them.",
+  "Because the attack exploited no flaw, patching alone will not stop it; the main recommendation is to take controllers off the internet and restrict which devices are allowed to write to them.",
+  "The malware was discovered in November, after a hacking persona called The American Reckoning published material it said was linked to the July attacks, and the leaked information proved authentic and led to identifying the scripts.",
+  "The company estimates with low confidence that the attackers used AI to prepare the malicious configuration files, and possibly to develop the malware itself.",
+  "Simply put: a new malware changed safety settings in hundreds of industrial controllers without exploiting any flaw, so patching alone does not protect — protection starts with disconnecting these devices from the internet.",
+  "Do factories and utilities realize their devices are exposed on the internet? Or will the next attack be the one that teaches them?"
+ ]
+}

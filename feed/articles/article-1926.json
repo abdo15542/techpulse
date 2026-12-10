@@ -1,0 +1,27 @@
+{
+ "id": 1926,
+ "slug": "article-1926",
+ "title": "🛡️ “OpenAI Adds New Interventions in ChatGPT Against Violent Conversations”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛡️ “OpenAI Adds New Interventions in ChatGPT Against Violent Conversations”",
+  "OpenAI announced on December 9, 2026 a three-level intervention system in ChatGPT, developed with Moonshot, an organization specializing in violence prevention, in a move targeting conversations that slide toward violence.",
+  "The first level is automated warnings that appear inside the conversation when the user seems obsessed with violence, alerting them before things escalate.",
+  "The second level is ending the conversation and making it unavailable to the user when there are concerns for the safety of others, directing them to crisis support services — and for teenagers, directing them to contact a parent, teacher, or trusted counselor.",
+  "The third level is a temporary 24-hour account suspension when worrying behavior continues across multiple conversations, and a permanent account ban for the most serious violations; parents of linked teen accounts may receive a safety notification when a conversation is closed or an account is suspended.",
+  "In a comparison test run by the company, accounts covered by the protection sent 43% fewer messages indicating a risk of harming others, and about 60% of the accounts that later reached an expert safety review would have received an early intervention.",
+  "The announcement came a day after an amended lawsuit filed on December 8 revealed that the Tumbler Ridge shooter in British Columbia, who killed 8 people on February 10, exchanged about 29,000 messages with ChatGPT, and the model refused violent requests more than 2,000 times — but the user bypassed them by refreshing the page or using hypothetical phrasing.",
+  "OpenAI plans to publish its first community safety report in early 2027.",
+  "Simply put: ChatGPT now intervenes in three levels against violent conversations, from warnings to closing the conversation and then suspending the account, after a case revealed about 29,000 messages exchanged with a mass shooter.",
+  "Are automated interventions enough to prevent violence? Or does the greater responsibility lie with the person themselves?"
+ ]
+}

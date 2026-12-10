@@ -1,0 +1,29 @@
+{
+ "id": 1958,
+ "slug": "article-1958",
+ "title": "🤖 «Google Opens the Gemini Business Agent to the World — and It Also Runs on Claude and OpenAI Models»",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 «Google Opens the Gemini Business Agent to the World — and It Also Runs on Claude and OpenAI Models»",
+  "Google announced in a blog post by CEO Sundar Pichai on December 9, 2026, at 14:30 UTC, that the Gemini Business agent is expanding globally from December 9, after launching for selected customers in October, entering Google Workspace including Gemini Inbox in Gmail.",
+  "With a single click in Gmail, the agent launches multi-step work: drafting replies, pulling data into spreadsheets, and scheduling meetings.",
+  "It connects directly to Jira, Microsoft 365, Salesforce, ServiceNow and Slack systems, and to company data via BigQuery without moving files.",
+  "Google added the new 'Minis' feature in preview: specialized colleague agents for recurring tasks, such as employee onboarding and weekly reports, without programming, and team agents get their own account and email in Workspace.",
+  "In model choice, administrators can, alongside the Gemini 4 family, enable Claude Opus 5.5 and Claude Sonnet 5.5 from Anthropic today, and OpenAI models in preview next week.",
+  "Google says it will become the only cloud provider to bring the three leading closed models together in a single enterprise platform.",
+  "More than 20 new open-standard integrations were added, including Salesforce Data 360, Slack and Tableau.",
+  "According to the announced figures, about 90% of Fortune 100 companies use Gemini, and more than 100 million knowledge-worker seats have been sold across the AI services.",
+  "Among the early users, according to Google, are Deloitte, Logitech and AirAsia Next.",
+  "Simply put: Google opened the Gemini Business agent to the world inside Gmail and Workspace, and it also works with Claude and OpenAI models, connecting directly to company systems.",
+  "Will the AI agent become a real work colleague? Or will the human employee remain the one who makes the final decision?"
+ ]
+}

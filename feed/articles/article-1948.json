@@ -1,0 +1,26 @@
+{
+ "id": 1948,
+ "slug": "article-1948",
+ "title": "📊 \"Kaggle Commits $5 Million to Build New AI Benchmarks\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📊 \"Kaggle Commits $5 Million to Build New AI Benchmarks\"",
+  "Google, Kaggle, and Google DeepMind launched the Kaggle Benchmarks Fund, worth $5 million, announced on December 8, 2026.",
+  "The goal is to fund the creation of new AI evaluations and benchmarks that measure what systems actually get wrong in real work, because advanced models have saturated many existing tests.",
+  "Grant recipients get cash funding to hire talent and collect data, Google-scale compute to run evaluations, field engineering support from Google DeepMind, and help building, expanding, and maintaining public leaderboards.",
+  "The fund is open to researchers, nonprofits, practitioners, and companies, and applications are accepted on a rolling basis during 2026 and 2027, with no single deadline, and individual grant amounts were not published.",
+  "The context is that Kaggle moved under Google DeepMind in February 2026, and it re-ran 65 industry benchmarks on its own infrastructure and found many public evaluations broken, such as models grading themselves and leaked test data.",
+  "One related example is MandateBench, built by Link Alpha with Google DeepMind and Kaggle, which evaluates a model's ability to carry out a full investment analyst task, from the fund mandate to the investment memo.",
+  "Simply put: Kaggle committed $5 million to fund new AI benchmarks that measure systems' mistakes in real work, because the old tests are no longer enough.",
+  "Will the new benchmarks really expose AI's weaknesses? Or will models always stay ahead of their tests?"
+ ]
+}

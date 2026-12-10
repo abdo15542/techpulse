@@ -1,0 +1,32 @@
+{
+ "id": 1971,
+ "slug": "article-1971",
+ "title": "🗺️ “Niantic’s Vega Model: A 3D Map of the Real World That Builds a Whole City in a Weekend”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🗺️ “Niantic’s Vega Model: A 3D Map of the Real World That Builds a Whole City in a Weekend”",
+  "Niantic Spatial, spun out of Niantic — the maker of Pokémon Go — unveiled on December 8, 2026, a new AI model called Vega that turns photos and sensor data into an accurate 3D map of the real world, far faster than before.",
+  "A user can feed in photos, drone footage, or sensor and database information, and the model builds what the company calls a “neural map”: a representation of the world that includes where things are and how a place changes over time.",
+  "The company’s chief product officer said: “This is not a hallucination of what could be, but the truth of the physical world as it is,” noting that the model does not invent possible scenes the way video-generation models do, but documents what actually exists.",
+  "With this model, the company rebuilt the entire city of San Francisco from aerial and street photos in a single weekend.",
+  "In the past, mapping a factory took months of LiDAR scanning and stitching data into a 3D model, but with Vega, filming a walk-through with an ordinary 360-degree camera is enough to get a reconstruction in minutes, allowing sites to be re-scanned regularly to see what has changed.",
+  "Vega knows where things are and what they are at the same time, so you can search scanned locations with plain text: type “fire extinguisher” or “pressure valve” to find it, even if no one classified the scan by hand.",
+  "The company says Vega rebuilds a scene from one minute of 360-degree video about 25 times faster than its previous system, and after building the neural map it can locate where a photo was taken inside it with an average accuracy of 17 centimeters, even if the weather or angle differs or years have passed since it was taken.",
+  "Its main uses are in industrial infrastructure: refineries, construction sites, and data centers, where the map over time reveals trends such as a hole widening in a building’s roof, or the effect of construction traffic on local roads.",
+  "The company is also targeting robotics firms, which can map a site cheaply, train their robots in a simulation built on that map, then guide them inside it without relying on GPS, while feeding the map with the robots’ sensor data to keep it updated.",
+  "In a trial with robotics company Flexion, a navigation model trained on Niantic data succeeded 98% of the time, versus 94% for the same model trained on synthetic data, and the company has also been running a trial with Coco Robotics for delivery robots since May.",
+  "The model is now available to early-access customers through an API, with a wider rollout starting in January, and among its first users are the government of Singapore and the city of Rancho Cordova in California, which mapped 4 square kilometers of its downtown by drone to simulate traffic.",
+  "Vega’s roots go back to Pokémon Go, which let players donate scans of their surroundings for research, and ideas from that period carried over into the new model.",
+  "Simply put: Vega builds an accurate 3D map of any place from ordinary photos and 360-degree video in minutes, and knows where things are and what they are, so robots and factories work on a real, updated map — not a guess.",
+  "Will the live map of the world become AI’s new eye? Or is 17-centimeter accuracy still not enough for robots?"
+ ]
+}

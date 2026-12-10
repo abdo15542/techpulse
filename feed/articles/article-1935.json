@@ -1,0 +1,27 @@
+{
+ "id": 1935,
+ "slug": "article-1935",
+ "title": "⚖️ “New Accusation Targets Anthropic’s CEO Personally: ‘He Approved Downloading the Pirated LibGen Library’”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Anthropic"
+ ],
+ "body": [
+  "⚖️ “New Accusation Targets Anthropic’s CEO Personally: ‘He Approved Downloading the Pirated LibGen Library’”",
+  "Music publishers Universal Music Publishing, Concord and ABKCO filed a third amended complaint on Friday 4 December in the Northern District of California, re-asserting a direct copyright infringement claim against Anthropic CEO Dario Amodei personally.",
+  "The complaint says Amodei and co-founder Benjamin Mann confirmed in answers dated 2 November that they discussed obtaining the LibGen library via torrent, and that Amodei “agreed” to it.",
+  "The allegation is that Amodei and Mann downloaded LibGen content while working at OpenAI in 2019–2020, and that the GPT-3 paper published in 2020 named the datasets “Books1” and “Books2”, while their internal names were “LibGen1” and “LibGen2” — the complaint quotes Amodei as saying: “Is it suspicious that we call them Books1 and Books2 and don’t say what they are, when in fact they are LibGen?”",
+  "The complaint runs 113 pages, compared with 47 pages for the previous complaint in May, and covers 714 works in the torrent claims with statutory damages of up to $150,000 per work — more than $107 million — while the full case covers 20,517 works with potential damages exceeding $3 billion.",
+  "Judge Amy K. Lee had dismissed the direct claim against Amodei at a 4 November hearing, while allowing the complaint to be amended; Anthropic, Amodei and Mann must respond by 11 January 2027, with a hearing on motions to dismiss on 31 March 2027.",
+  "The complaint adds examples of Claude outputs reproducing song lyrics, such as Elton John’s “Bennie and the Jets” in October 2023 and Sam Cooke’s “Cupid”, and says at least 93 cases appeared in Anthropic’s records after the first lawsuit was filed.",
+  "All of the above are allegations in a complaint; the court has not yet ruled on them.",
+  "Simply put: music publishers have accused Anthropic’s CEO personally in a new complaint of approving the download of the pirated LibGen library, with potential damages exceeding $3 billion — but the court has not yet ruled on these allegations.",
+  "Should AI company leaders bear personal responsibility for training data? Or does an accusation alone not mean guilt?"
+ ]
+}

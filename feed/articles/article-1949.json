@@ -1,0 +1,27 @@
+{
+ "id": 1949,
+ "slug": "article-1949",
+ "title": "🔒 \"Linux Kernel Flaw CVE-2026-52910 Actively Exploited — US Orders a Fix Before December 12\"",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 \"Linux Kernel Flaw CVE-2026-52910 Actively Exploited — US Orders a Fix Before December 12\"",
+  "The US Cybersecurity and Infrastructure Security Agency (CISA) added flaw CVE-2026-52910 to its list of actively exploited vulnerabilities on December 9, 2026, based on evidence of active exploitation, and federal agencies must fix it by December 12, 2026.",
+  "The flaw is a race condition in the Linux kernel's BPF reuseport mechanism: a classic BPF program is freed when detached while readers may still access it, causing use-after-free, memory corruption, and out-of-bounds reads.",
+  "An attacker with local access could exploit it to escalate privileges and possibly execute commands with root privileges.",
+  "It scores 7.8, rated high, under CVSS 3.1 from kernel.org, while Red Hat rates it 6.4, medium, because access to BPF is restricted to root in its enterprise distributions.",
+  "The flaw affects the Linux kernel from version 4.5 onward, and it was fixed in stable releases 5.10.259, 5.15.210, 6.1.176, 6.6.143, 6.12.94, 6.18.36, and 7.0.13, with the fix released on June 19, 2026, and also in Linux 7.1 and later.",
+  "One piece of exploitation evidence is that CrowdStrike reported on December 7, 2026, that a campaign using a language model against a single sign-on server, Apereo CAS, at a US logistics company tried a modified version of a public proof-of-concept exploit for this flaw, with no confirmed root compromise, and the exploit code is public.",
+  "There is no workaround — the fix is a patched kernel with a reboot, and Red Hat delayed the fix in RHEL 8, 9, and 10, and whether ransomware campaigns use it is unknown according to CISA, which did not name who exploited it or where.",
+  "Simply put: a serious Linux kernel flaw is being actively exploited, and the US has ordered it fixed before December 12, and the only fix is a kernel update with a reboot.",
+  "Have you updated your Linux system? Or could an old flaw open the door to root?"
+ ]
+}

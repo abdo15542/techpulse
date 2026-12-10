@@ -1,0 +1,30 @@
+{
+ "id": 1960,
+ "slug": "article-1960",
+ "title": "🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In»",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In»",
+  "NGINX released version 1.30.9 on December 9, 2026 to fix 6 security vulnerabilities, with the same fixes available in the mainline version 1.31.11.",
+  "The most serious is CVE-2026-141133, which could allow a remote attacker to read uninitialized worker memory without logging in, when a root or alias setting builds a file path from a variable that may contain a null character, and the server exposes the document root variable to clients. It was reported by Mem in Zero PS of Unit 42 at Palo Alto Networks, and F5 rates it medium severity.",
+  "CVE-2026-137663 is a use-after-free bug when discarding a request body while creating a subrequest, affecting versions 0.8.21 through 1.31.10.",
+  "CVE-2026-141135 is a separate use-after-free bug in the HTTP/3 protocol when using OCSP stapling or SSL OCSP, affecting versions 1.25.0 through 1.31.10.",
+  "CVE-2026-141128 crashes a worker while processing a TLS 1.3 connection in keep-alive state, affecting versions 1.13.0 through 1.31.10.",
+  "CVE-2026-141132 is a buffer overflow when underscores are allowed in header names and redirecting to FastCGI, SCGI or uWSGI, affecting versions 1.23.0 through 1.31.10.",
+  "CVE-2026-141138 is a buffer overflow in the MP4 processing module, affecting versions 1.21.4 through 1.31.10.",
+  "These vulnerabilities are different from the 'NGINX 2 Root' vulnerabilities of November, and servers patched then still need the December update.",
+  "For NGINX Plus customers, the fixes are 37.3.2.1 and 37.0.10.1 for the memory leak vulnerability, with no fix in the R33 through R36 branches.",
+  "No actual exploitation of these vulnerabilities has been reported so far, and the recommendation is to upgrade to 1.30.9 or 1.31.11.",
+  "Simply put: NGINX fixed 6 vulnerabilities in version 1.30.9, the most serious of which could expose server memory without logging in, and no actual exploitation has been observed yet.",
+  "Will you update your servers right away? Or will waiting for the update leave the door open to attackers?"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": 1950,
+ "slug": "article-1950",
+ "title": "⚔️ \"Fortra Finally Admits: the Cobalt Strike Outage Was an AI-Assisted Cyberattack\"",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚔️ \"Fortra Finally Admits: the Cobalt Strike Outage Was an AI-Assisted Cyberattack\"",
+  "On December 9, 2026, a Fortra spokesperson confirmed that the incident was \"a cyberattack that Fortra has determined had an AI-assisted component,\" the first time the company has called it an attack — before that it had described it only as an \"AI-driven cybersecurity event.\"",
+  "Fortra shut down the Cobalt Strike download server on November 30, 2026, and revoked all existing Cobalt Strike license keys, and it is distributing new keys to all customers, with completion expected by the end of the week.",
+  "The server is back online, and the company released Cobalt Strike 4.13.1 to replace 4.13, and the new build rejects all 4.13 licenses and accepts only the new keys, with additional security controls.",
+  "The company confirms there is no evidence of customer information leaking, and the download packages were not affected, and sessions running on 4.13 continue until the customer's license expires, and the company urges customers to move to 4.13.1 as soon as they receive the new key.",
+  "The company also shut down other services: Cloud Email Protection on November 29, email security and brand protection on December 4, and the investigation continues.",
+  "The company did not explain how the attacker first got in, how AI was actually involved, or whether the source code or signing keys leaked.",
+  "Adrian Kali of SafeBreach said the revocation \"barely\" affects criminals who abuse Cobalt Strike, because old pirated and leaked copies keep working, so it adds friction for stolen or resold licenses but is \"not a removal.\"",
+  "This confirmation comes amid US government warnings about AI-powered attack frameworks such as ARTEX and CyberStrikeAI, following a CISA alert on November 30, 2026.",
+  "Simply put: Fortra finally admitted that the Cobalt Strike outage was an AI-assisted cyberattack, revoked all old keys, and released a new version, but experts say the revocation will not stop criminals.",
+  "Has AI become the attackers' new weapon? Or will defense always stay one step behind the attack?"
+ ]
+}

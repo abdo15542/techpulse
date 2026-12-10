@@ -1,0 +1,26 @@
+{
+ "id": 1945,
+ "slug": "article-1945",
+ "title": "🚗 \"OpenAI and Mazda: AI Redesigns Cars and Cuts Air Resistance\"",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🚗 \"OpenAI and Mazda: AI Redesigns Cars and Cuts Air Resistance\"",
+  "On December 9, 2026, OpenAI published a case study on its field engineers working with Mazda's aerodynamics and crash-safety teams, in a research partnership announced in November. The model used is Astra, running inside Codex and Mazda's tools, such as Siemens NX, HyperMesh, OpenFOAM, and STAR-CCM+.",
+  "In the crash box part behind the bumper, after dozens of iterations, Astra's design absorbed in simulation nearly twice the energy of the original design, at a lower weight and with the same peak force.",
+  "As for the front panel, in about 24 hours Astra found a shape with a 12.8% lower local pressure deficit than the production panel, but Mazda's full-car simulation showed overall drag increased, because air was redirected around the sides and ruined the rear airflow.",
+  "In optimizing the whole car, 4 teams of 4 AI agents worked on a 2017 Mazda CX-5 and shared results on a common board, and the combined design estimated 9.3% lower drag.",
+  "In an alternative model, using the open DrivAerML dataset of 500 simulated car shapes, Astra's drag-prediction error fell from 5.7% to 0.95% after training on 400 cars, beating NVIDIA's DoMINO model, then it explored more than 1,200 design experiments in 4 hours and found a design with an expected 8% drag reduction.",
+  "All results are simulation estimates, not production cars, and OpenAI did not say whether any design will actually be built.",
+  "Simply put: OpenAI's AI redesigned parts of Mazda cars and cut air resistance in simulation by up to about 9%, but these are simulation results only, and no design has been confirmed for production.",
+  "Will AI design the cars of the future? Or is simulation alone not enough to build a real car?"
+ ]
+}

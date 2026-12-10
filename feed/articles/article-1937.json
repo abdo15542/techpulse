@@ -1,0 +1,27 @@
+{
+ "id": 1937,
+ "slug": "article-1937",
+ "title": "🔒 “Cisco Confirms Exploitation of a Flaw in Its Email Gateway: One Message Grants an Attacker Root Privileges — and the Fix Needs No Reboot”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔒 “Cisco Confirms Exploitation of a Flaw in Its Email Gateway: One Message Grants an Attacker Root Privileges — and the Fix Needs No Reboot”",
+  "Cisco disclosed on 9 December 2026 a critical flaw in its Secure Email Gateway that is being actively exploited in real attacks, discovered by the company in an internal security review.",
+  "The flaw carries the identifier CVE-2026-131530 — a command injection in the anti-spam engine of AsyncOS — rated 6.5 under CVSS, but Cisco classifies the advisory as “critical” because it is a chain of medium flaws ending in root privileges.",
+  "All it takes is for an unauthenticated attacker to send an email with crafted SMTP headers, and the code is executed with root privileges on the operating system.",
+  "The flaw affects all physical and virtual email gateways regardless of their configuration, and does not affect Secure Email and Web Manager or Secure Web Appliance; cloud gateway customers need to take no action because Cisco applied the fix itself.",
+  "The fix is updating the anti-spam engine to version 3.13.3-118 or later, with no system upgrade and no reboot, and there is no workaround.",
+  "The U.S. Cybersecurity and Infrastructure Security Agency added the flaw to its list of actively exploited vulnerabilities on 9 December, and the deadline for federal agencies is 12 December.",
+  "It is the third exploited flaw in this gateway during 2026, after CVE-2026-76461 on 14 September and CVE-2026-76519 on 14 October; a monitoring body tracks more than 270 internet-exposed gateways, and to check for compromise, system logs should be reviewed for “System Security” messages.",
+  "Simply put: a flaw in Cisco’s email gateway lets an unauthenticated attacker run code with root privileges from a single message; it is being actively exploited, and the fix is a small update with no reboot before 12 December.",
+  "Have you updated your organization’s email gateway today? Or could a single message open your entire system?"
+ ]
+}

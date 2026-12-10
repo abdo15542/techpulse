@@ -1,0 +1,29 @@
+{
+ "id": 1972,
+ "slug": "article-1972",
+ "title": "🔐 “IIS2Bleed Flaw in Windows Servers Leaks Security Keys — and Patching Alone Is Not Enough”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 “IIS2Bleed Flaw in Windows Servers Leaks Security Keys — and Patching Alone Is Not Enough”",
+  "Microsoft has disclosed a new flaw called IIS2Bleed, tracked as CVE-2026-145705, with a severity score of 7.5 out of 10, while the full exploit chain reaches 9.8 according to researchers.",
+  "The bug is an out-of-bounds read in the HTTP.sys driver inside the Windows kernel, when processing multi-domain requests over HTTP/2 or HTTP/3.",
+  "The flaw lets an attacker without an account read server memory, leaking the web.config file — including the ASP.NET machineKey and database passwords — then forging ViewState payloads and executing code without authentication.",
+  "Microsoft disclosed the flaw and fixed it in its December 8, 2026 security updates, and researchers said the full chain completes in about 39 requests — roughly one second.",
+  "Affected systems include Windows Server 2019, 2022, and 2025, Windows 10 versions 1809, 21H2, and 22H2, and Windows 11 versions 24H2, 25H2, 26H1, and 26H2, including Server Core.",
+  "Any service using HTTP.sys with HTTP/2 or HTTP/3 is exposed, not just IIS servers.",
+  "There is no confirmed active exploitation yet, no public exploit code, the flaw is not on the US agency’s list of exploited vulnerabilities, and Microsoft rated the likelihood of exploitation as “less likely.”",
+  "But patching alone is not enough: leaked keys remain valid until they are replaced, so the machineKey and passwords must be rotated after updating.",
+  "The only temporary mitigation is disabling HTTP/2 and HTTP/3 in HTTP.sys, which forces HTTP/1.1, disables the gRPC service, and requires a restart.",
+  "Simply put: a new Windows flaw leaks servers’ security keys in one second, and updating is essential but not enough on its own: change your keys and passwords after patching.",
+  "Have you updated your servers and rotated their keys? Or does patching alone give you a false sense of security?"
+ ]
+}

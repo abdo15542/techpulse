@@ -1,0 +1,29 @@
+{
+ "id": 1981,
+ "slug": "article-1981",
+ "title": "🔒 “Four Chained Flaws Let Attackers Escape gVisor’s Isolation and Reach the Host’s Root”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔒 “Four Chained Flaws Let Attackers Escape gVisor’s Isolation and Reach the Host’s Root”",
+  "Researchers at the Zent vulnerability discovery platform found four flaws in gVisor, the open-source container sandbox created by Google for running untrusted code, which let a malicious container image escape the sandbox and execute code with root privileges on the host machine.",
+  "The escape works in gVisor’s default settings, and the latest fix shipped last week.",
+  "Three of the four flaws lie in Systrap, the virtual component gVisor uses to intercept system calls, and the fourth is in DirectFS, the virtual feature that lets the sandbox work directly on host files.",
+  "One flaw leaves writable memory in place when a helper thread’s setup fails, another trusts an unverified result when defining a new helper process, a third lets two owners keep a handle to a single notification, and the fourth opens a writable handle to a host file before checking its type.",
+  "In the team’s test, the chained flaws gave the test image read and write access to the host’s root disk, without needing special flags or extra settings.",
+  "There are no public CVE numbers for these flaws as of today, which means security scanners may not detect affected systems.",
+  "The chain affects versions from release-20261019.0 to release-20261109.0, and the full fix is in version release-20261130.0, published last week, which includes a complete reinstall update: the runsc executable, the containerd interface, and the accompanying sidecar files.",
+  "The researchers also found a way around the first DirectFS fix and submitted a second report that is still under review.",
+  "The findings extend beyond self-managed servers, as major cloud services rely on the same technology: Google’s GKE Sandbox uses gVisor to isolate untrusted workloads, and the first generation of Cloud Run execution environments is built on it.",
+  "Simply put: four flaws in Google’s container sandbox let a malicious container escape to the host machine with root privileges, with no CVE numbers to warn about them — the only fix is a full update to the latest version.",
+  "Do you still trust container isolation alone? Or has multi-layer isolation become a necessity?"
+ ]
+}

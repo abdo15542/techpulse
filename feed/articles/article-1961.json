@@ -1,0 +1,29 @@
+{
+ "id": 1961,
+ "slug": "article-1961",
+ "title": "🖥️ «Apache Fixes 14 Vulnerabilities in the World's Most Popular Web Server... One Is Critical and Could Allow Remote Code Execution»",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖥️ «Apache Fixes 14 Vulnerabilities in the World's Most Popular Web Server... One Is Critical and Could Allow Remote Code Execution»",
+  "Apache released the HTTP Server 2.4.72 web server on December 9, 2026, fixing 14 vulnerabilities: one critical, 4 important, 4 medium and 5 low.",
+  "The critical CVE-2026-137827 affects versions 2.4.17 to 2.4.71 when using HTTP/2 with reverse DNS lookup of client names, and could cause memory corruption and crash child processes, with the possibility of remote code execution.",
+  "CVE-2026-130807 (important) in mod_ssl is a use-after-free during the closing of an HTTP/2 connection, which could crash a child process or allow code execution.",
+  "CVE-2026-121991 (versions 2.4.26 to 2.4.71) could make mod_ssl accept an unverified client certificate where verification is required for access to a folder.",
+  "CVE-2026-106165 (versions 2.4.23 to 2.4.71) allows bypassing certificate checks in HTTP/2 with TLS 1.2, or causing a denial of service.",
+  "CVE-2026-128881 (versions 2.4.0 to 2.4.71) in the mod_authn_socache authentication cache could crash processes or allow access to resources protected by Basic or Digest authentication.",
+  "The remaining vulnerabilities are CVE-2026-138782, CVE-2026-141404, CVE-2026-136280, CVE-2026-137884, CVE-2026-58577, CVE-2026-130902, CVE-2026-135118, CVE-2026-138785 and CVE-2026-140065, most of them HTTP/2 crashes, LDAP checks or certificate chain limits.",
+  "These vulnerabilities are different from CVE-2026-119618, which Apache fixed in November.",
+  "There is no evidence of any of the new vulnerabilities being exploited so far, and the recommendation is to upgrade to 2.4.72, with priority for internet-facing servers.",
+  "Simply put: Apache fixed 14 vulnerabilities in the world's most popular web server, one of them critical and possibly allowing remote code execution, and the recommendation is to upgrade to 2.4.72 immediately.",
+  "Have you updated your web server? Or could a critical vulnerability open the door to attackers?"
+ ]
+}
