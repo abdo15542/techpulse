@@ -1,0 +1,24 @@
+{
+ "id": 2101,
+ "slug": "article-2101",
+ "title": "🦠 Melofi Malware Returns After Three Years — With Loadable Modules and a Stealthier Kernel Rootkit!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🦠 Melofi Malware Returns After Three Years — With Loadable Modules and a Stealthier Kernel Rootkit!",
+  "The Melofi malware for Linux has resurfaced after more than three years since it was first discovered in the wild.",
+  "A version targeting Red Hat Enterprise Linux 7.9 systems was documented in late 2024, but the new versions are more advanced: they have split into modules that can be loaded and removed while running, handling shell functions, file processing, command execution, and resetting the remote command-and-control infrastructure.",
+  "The stealth comes from a kernel rootkit that makes the malware almost invisible inside the infected system.",
+  "The newly discovered pieces overlap with other malware families — Sparrow Door, Turn Door, Hemi Gate, and Libre Coin — all linked to Chinese hacking groups such as Famous Sparrow.",
+  "Simply put: an old malware has returned in a new form that is harder to detect and easier to update remotely, so do you think Linux systems are immune to malware, or does this return prove the opposite?",
+  "Do you think Linux systems are immune to malware? Or does the return of Melofi prove the opposite?"
+ ]
+}

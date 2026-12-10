@@ -1,0 +1,24 @@
+{
+ "id": 2102,
+ "slug": "article-2102",
+ "title": "🔧 A Deutz Engine Diagnostics Software Update Turns Into a Data Thief!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔧 A Deutz Engine Diagnostics Software Update Turns Into a Data Thief!",
+  "The legitimate update tool for the Serdia diagnostics software for Deutz engines became a weapon in a supply-chain attack, used to deliver a data-stealing tool named ZZ Stealer.",
+  "The tool consists of a VB script, a PowerShell script, and native Windows components, and it does not stop at stealing passwords — it also collects Deutz configuration files, license materials, and related browser data.",
+  "What is striking is that the data exfiltration destination programmed into it sits on a domain also used by legitimate Deutz software, making it harder to tell malicious traffic apart from normal traffic.",
+  "Deutz has acknowledged the incident, explaining that it occurred at one of its service providers, and researchers warned that the stolen passwords and sessions could enable attackers to break into company networks beyond the affected diagnostics stations.",
+  "Simply put: the update that is supposed to protect you has itself become the route for theft, so do you check the source of every update before installing it, or do you trust it because it came through the official channel?",
+  "Do you check the source of every update before installing it? Or do you trust it because it came through the official channel?"
+ ]
+}

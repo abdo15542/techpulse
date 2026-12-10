@@ -1,0 +1,27 @@
+{
+ "id": 2097,
+ "slug": "article-2097",
+ "title": "📓 Gemini 4 Arrives in Notebook: 93% Fewer Hallucinations and 33% Faster Answers!",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📓 Gemini 4 Arrives in Notebook: 93% Fewer Hallucinations and 33% Faster Answers!",
+  "Gemini Notebook, formerly known as NotebookLM, has moved to the Gemini 4 reasoning models for all Google AI subscribers, in updates announced on December 9.",
+  "In the internal Notebook Bench evaluation, Gemini 4's answers were preferred over Gemini 3's in about 9 out of every 10 times: 92% in study, 89% in work, and 88% in everyday tasks.",
+  "Total hallucinations dropped 93%, source citation frequency rose 21%, major factual errors dropped 100%, and the share of unhelpful answers dropped 33%, with notebooks of up to 600 sources.",
+  "Answers became 13% faster, and complex questions more than 33% faster, with improved context management across long conversations, and work completing in the background if the connection drops or the browser is closed.",
+  "The update added a new toggle to turn off web search completely, available to everyone, for those who want answers limited to their own sources only, and an \"Expert Intelligence\" feature that allows consulting 300 open textbooks.",
+  "In the coming weeks, the Gemini Designs API will reach the chat, to route quick questions to faster paths, and the initial answer will start up to 40% faster in internal tests.",
+  "All of these figures come from Google's internal tests, not an independent audit.",
+  "Simply put: the research and study tool now hallucinates 93% less and is a third faster on hard questions, but the numbers come from the company itself; so do you trust the answers of an AI assistant that reduces its errors by this much, or do you still check every answer yourself?",
+  "Do you trust the answers of an AI assistant that reduces its errors by 93%? Or do you still check every answer yourself?"
+ ]
+}

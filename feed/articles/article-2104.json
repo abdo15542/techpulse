@@ -1,0 +1,27 @@
+{
+ "id": 2104,
+ "slug": "article-2104",
+ "title": "⚖️ The New York Times Sues SpaceX's AI Unit: Grok Trained on Millions of Articles Without Permission!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚖️ The New York Times Sues SpaceX's AI Unit: Grok Trained on Millions of Articles Without Permission!",
+  "The New York Times filed a lawsuit against SpaceX's AI unit on the evening of Monday, December 7, accusing the maker of the Grok chatbot of training its AI on copyrighted works from the newspaper.",
+  "The lawsuit said that \"the existence of generative AI technology and independent journalism are not incompatible\" — rather, chatbots' ability to offer news-like services depends on copying original journalism made by humans.",
+  "This is not the newspaper's first lawsuit of its kind, as it has previously filed similar suits against OpenAI, Microsoft, and Perplexity.",
+  "The case revolves around the fact that training a large language model requires ingesting huge amounts of data, and the major AI labs have used datasets that include almost everything published on the internet, including copyrighted works.",
+  "In a related case, the newspaper sued Anthropic for training its AI on books pirated from illegal shadow libraries, and the judge ruled that the training itself was fair use, but ordered the company to pay a $1.5 billion settlement because of the piracy.",
+  "The lawsuit warned that \"if AI companies can copy this work for free, and deprive the original publishers of revenue they desperately need, news organizations will not be able to make the huge investment needed to produce new articles, and the models in turn will not find the new works they need, and in the end everyone will suffer.\"",
+  "SpaceX's AI unit has not yet commented on the lawsuit.",
+  "Simply put: a major newspaper says a chatbot learned from its articles without permission or payment, so do AI companies have the right to train on journalism for free, or should they pay for what they learn from?",
+  "Do AI companies have the right to train on journalism for free? Or should they pay for what they learn from?"
+ ]
+}

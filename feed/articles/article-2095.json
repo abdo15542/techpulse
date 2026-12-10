@@ -1,0 +1,27 @@
+{
+ "id": 2095,
+ "slug": "article-2095",
+ "title": "🔐 Anthropic Bars Claude From Breaking Encryption for Good — Even for Approved Security Researchers!",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 Anthropic Bars Claude From Breaking Encryption for Good — Even for Approved Security Researchers!",
+  "Anthropic updated Claude's usage policy on December 8 to ban developing new or improved ways to break widely used encryption, or to solve the mathematical problems that encryption relies on.",
+  "The protection is active in the Opus 5.5, Fable 5.2, and Mythos 5.2 models, and it applies to all users, including members of the Cyber Verification Program — the elite group of approved security researchers who were previously allowed broad permissions for security research purposes.",
+  "The protection covers research aimed at finding new ways to break current standard algorithms, or their post-quantum alternatives, or designing secure communication protocols.",
+  "The company warned that the change may mistakenly block some mathematics research that overlaps with encryption, such as number theory and computational complexity, and that it will keep working to reduce that.",
+  "The decision does not prevent teaching published encryption, or adding encryption to applications, or fixing vulnerabilities; what is banned is research into new ways to break encryption itself.",
+  "The decision came after a busy week: a warning from the US National Security Agency on December 2 urging companies to adopt post-quantum algorithms, then a statement from tech companies on December 3, then a joint statement from Anthropic and OpenAI on December 5 about encryption research that had raised concerns among federal agencies.",
+  "The New York Times revealed that the two companies had discovered a flaw in elliptic curve cryptography, a widely used form of public-key encryption: Anthropic discovered it in October, and OpenAI reproduced it in November.",
+  "Simply put: the most powerful AI models are now barred from researching flaws in the encryption that protects your email and your bank, even if the researcher is approved; so do you see this ban as necessary protection for everyone, or a restriction that holds security researchers back from their work?",
+  "Do you see barring Claude from encryption-breaking research as necessary protection? Or a restriction that holds security researchers back?"
+ ]
+}

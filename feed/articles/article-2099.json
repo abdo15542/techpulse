@@ -1,0 +1,26 @@
+{
+ "id": 2099,
+ "slug": "article-2099",
+ "title": "🛡️ Two New Linux Kernel Flaws Give an Ordinary User Root Privileges!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Two New Linux Kernel Flaws Give an Ordinary User Root Privileges!",
+  "A security researcher disclosed on December 9 two new flaws in the TCP/IP networking code inside the Linux kernel, numbered CVE-2026-143204 and CVE-2026-143466, each with a severity score of 7.8 out of 10.",
+  "What makes the two flaws dangerous is that an ordinary user on the device can gain full root privileges without needing user namespaces, which are usually used to restrict privileges.",
+  "The researcher named this work \"Use-After-Rebirth,\" because the network socket retains state from its previous role or previous family, so later activity reaches memory that has already been freed, and behind the two flaws are seven separate findings, each with its own exploit.",
+  "The researcher published a public exploit targeting Ubuntu 26.04 on kernel 7.0.0-30, which grants a root shell from an ordinary account, and it has not been reproduced outside his own tests.",
+  "The first flaw also gave an ordinary app root privileges on a Samsung Galaxy S26 Ultra running a beta version of One UI 9.5, but the researcher withheld the Android exploit until Galaxy devices are fixed, publishing only its fingerprint.",
+  "This networking code dates back to kernel 2.6.12, released in 2005, and fixes have reached the main Linux branches, and Debian has released its fixes (Debian 12: 6.1.194-1, and Debian 13: 6.12.121-1), while Ubuntu's list was still showing both flaws as unfixed at the time of writing, and the long-term support branches 5.10 and 5.15 were retired last week, and the second fix also removes the old IPV6_ADDRFORM option permanently.",
+  "Simply put: a flaw in twenty-year-old code lets any ordinary user become the full system administrator, so do you update your devices as soon as kernel fixes are released, or do you wait until the attackers get there first?",
+  "Do you update your devices as soon as kernel fixes are released? Or do you wait until the attackers get there first?"
+ ]
+}

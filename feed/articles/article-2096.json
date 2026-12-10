@@ -1,0 +1,29 @@
+{
+ "id": 2096,
+ "slug": "article-2096",
+ "title": "📡 Zynar Raises $190 Million: 5G and Wi-Fi Networks Become Eyes for Robots!",
+ "date": "2026-12-10",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Funding"
+ ],
+ "body": [
+  "📡 Zynar Raises $190 Million: 5G and Wi-Fi Networks Become Eyes for Robots!",
+  "Zynar announced on December 10 that it has raised $190 million in a Series A2 funding round, at a $3.5 billion post-money valuation, to build the infrastructure for physical AI.",
+  "The round was led by Steve Jurvetson, a board member of Zynar and SpaceX, and F Magic Ventures, with participation from new investors including Open Doors, General Innovation, Albana, and Wisdom Ventures.",
+  "The company says its signed contracts and memorandums of understanding have grown more than tenfold since the round's terms were agreed, including more than $5 billion signed in the last 90 days — noting that the figure combines contracts and memorandums of understanding together and is not realized revenue — and that it works with 20 of the world's largest telecom companies.",
+  "The company's patented software turns existing 5G and Wi-Fi networks into three-dimensional spatial sensors, with no need for new network hardware, apps on devices, or extra battery consumption, through time synchronization between networks with sub-nanosecond precision.",
+  "This technology gives robots, workers, and equipment a shared, real-time view of their environment, even beyond the field of view of each robot's own cameras, so fleets of machines can coordinate with one another.",
+  "The company tackles three obstacles in physical AI: training data, since robots have no equivalent of the internet that language models were trained on; coordination between robot swarms; and environmental memory, since a robot entering a new warehouse can access historical movement data with a single software call to learn the usual routes.",
+  "The company's product, the Zynar Positioning System, is already deployed at construction sites, healthcare facilities, and industrial sites, helping operators identify bottlenecks and improve resource use, and there is a new version built with Cursor that turns live location data into automated operational decisions.",
+  "The technology has been integrated into the Nokia AI-RAN platform running on NVIDIA accelerated computing, and was demonstrated at Nokia Radio World in the city of Oulu in Finland, and the company also works with Arm within the Arm Total Design for Physical AI ecosystem.",
+  "The company was founded in 2017 and is based in Belmont, California, and it will use the funding to expand its deployment with telecom companies, grow its engineering team, and speed up development of its platform.",
+  "Simply put: the Wi-Fi network in your building could become an eye that sees the location of every robot, worker, and piece of equipment moment by moment, without extra cameras; so do you trust a wireless network that knows your exact location, or does this all-seeing vision worry you?",
+  "Do you trust a wireless network that knows your location and the location of every machine precisely? Or does this all-seeing vision worry you?"
+ ]
+}

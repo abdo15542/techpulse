@@ -1,0 +1,25 @@
+{
+ "id": 2100,
+ "slug": "article-2100",
+ "title": "⚛️ \"Quantum Rift\": A 9.8 Flaw in NVIDIA's CUDA Quantum Executes Commands With No Click at All!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚛️ \"Quantum Rift\": A 9.8 Flaw in NVIDIA's CUDA Quantum Executes Commands With No Click at All!",
+  "A critical flaw named \"Quantum Rift,\" numbered CVE-2026-24224 with a severity score of 9.8 out of 10, was discovered in NVIDIA's CUDA Quantum platform for quantum computing.",
+  "The flaw is \"zero-click\": an unauthenticated network client can send code that reaches the host process through the LLVM execution path in the platform's REST server, without any interaction from the user.",
+  "The result is the execution of operating-system-level commands without memory corruption, bypassing ASLR protection, or any click from the victim.",
+  "The root cause is that the server applies the \"check-in-vqir-calls\" validation tool to code entering through the MLIR path, while the direct LLVM IR path reaches the wrapped kernel build without the same validation tool, turning the interpreter's search for process symbols into an executable dependency on an externally declared host function.",
+  "The flaw was discovered by researcher Mohamed Lamine Ahmed Guido, and its potential effects include code execution, privilege escalation, information disclosure, data tampering, and denial of service, and NVIDIA has since fixed the flaw.",
+  "Simply put: a server accepts code from anyone on the network and executes it as system commands without anyone pressing any button, so do you trust that quantum computing platforms are secured as they should be, or is their speed outpacing their security?",
+  "Do you trust that quantum computing platforms are secured as they should be? Or is their speed outpacing their security?"
+ ]
+}

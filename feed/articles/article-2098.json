@@ -1,0 +1,27 @@
+{
+ "id": 2098,
+ "slug": "article-2098",
+ "title": "🌐 Gemini in Chrome Now Applies Your Skills Automatically — Attach Your Files and Talk to It to Build Them for You!",
+ "date": "2026-12-10",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🌐 Gemini in Chrome Now Applies Your Skills Automatically — Attach Your Files and Talk to It to Build Them for You!",
+  "Google announced on December 10 three updates to Gemini in Chrome skills, rolling out to the desktop version of Chrome in all regions and languages supported by Gemini in Chrome.",
+  "The first is attaching reference files to a skill alongside the instructions, such as a team style guide, family food restrictions, or your personal writing style, so Gemini draws on those files without needing a long prompt every time.",
+  "The second is building a skill by chatting with Gemini directly: you explain what you want the skill to do, and it handles the rest, asking clarifying questions so everything works the way you want, and you can also customize ready-made skills from Chrome's library, or import and download skills in the open SKILL.md format for use across compatible tools.",
+  "The third is that Gemini in Chrome now automatically applies your saved skills when they fit the page you are viewing and the task you are trying to complete, without you asking it to.",
+  "To protect users, skills are scanned before being saved through VirusTotal to detect prompt injection, malware, phishing links, and malicious sites.",
+  "You can turn off automatic application for each skill individually, and run any skill manually by typing \"/\" or tapping the \"+\" button, and Gemini asks for your confirmation before sensitive actions such as sending an email or adding an event to the calendar.",
+  "Users have created millions of skills since the feature launched, from comparing products to summarizing research.",
+  "Simply put: your browser now knows your habits and applies them on its own without you asking, as long as you allow it to; so do you want an assistant that applies your skills automatically, or do you prefer asking it for every step yourself?",
+  "Do you want an assistant that applies your skills automatically in the browser? Or do you prefer asking it for every step yourself?"
+ ]
+}

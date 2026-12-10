@@ -1,0 +1,26 @@
+{
+ "id": 2094,
+ "slug": "article-2094",
+ "title": "🤖 \"Bridge\" Recipe Teaches Robots by Watching: A New Task With No Retraining!",
+ "date": "2026-12-10",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 \"Bridge\" Recipe Teaches Robots by Watching: A New Task With No Retraining!",
+  "Researchers from Seoul National University and Georgia Tech published a new training recipe on December 9 called \"Bridge,\" which teaches robots new tasks by watching demonstrations, without retraining the model for each task.",
+  "The problem is that vision-language-action policies — the models that turn what the camera sees and the instructions it hears into robot movement — are trained separately for each new task, which is computationally expensive and delays getting started until training is finished.",
+  "Bridge works differently: the robot is shown recorded demonstrations of the task as context, so it adapts to the new task while running, without updating any of the model's parameters.",
+  "The recipe has two components: the first, \"DemoBind,\" links the motion tokens in each demonstration to its observation and instruction tokens, through a dedicated cross-attention path, so the model understands the relationship between what it saw and what it did. The second, \"DER,\" reconstructs the demonstration's motion from the representations that precede it, encouraging those representations to carry task information and pass it on to the prediction of the new motion.",
+  "For example: a demonstration showing the approach direction and grasp point for a yellow cup, so the model understands the approach and grasping strategy, then successfully applies it to the new cup in front of it.",
+  "In experiments, Bridge outperformed previous methods across several policy architectures, in simulation and in tests on real robots, and it kept higher success rates even with smaller demonstration sets and demonstrations less similar to the requested task.",
+  "Simply put: instead of retraining the robot from scratch for every task, it is enough for it to watch how the task is done once or a few times to understand it and apply it; so will watching become the way robots are taught in the future, or will full training remain necessary for precise tasks?",
+  "Will watching demonstrations become the way robots are taught in the future? Or will full training remain necessary for precise tasks?"
+ ]
+}
