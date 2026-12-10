@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>⚛️ &quot;Quantum Rift&quot;: A 9.8 Flaw in NVIDIA&#x27;s CUDA Quantum Executes Commands With No Click at All! | TechPulse</title>
+<meta name="description" content="⚛️ &quot;Quantum Rift&quot;: A 9.8 Flaw in NVIDIA&#x27;s CUDA Quantum Executes Commands With No Click at All! A critical flaw named &quot;Quantum Rift,&quot; numbered CVE-2026-24224 with a severity score of 9.8 out of 10, was discovered in …">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-2100.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="⚛️ &quot;Quantum Rift&quot;: A 9.8 Flaw in NVIDIA&#x27;s CUDA Quantum Executes Commands With No Click at All! | TechPulse">
+<meta property="og:description" content="⚛️ &quot;Quantum Rift&quot;: A 9.8 Flaw in NVIDIA&#x27;s CUDA Quantum Executes Commands With No Click at All! A critical flaw named &quot;Quantum Rift,&quot; numbered CVE-2026-24224 with a severity score of 9.8 out of 10, was discovered in …">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-2100.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r410-w410-02.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/security.html">Cybersecurity</a> / <span>⚛️ &quot;Quantum Rift&quot;: A 9.8 Flaw in NVIDIA&#x27;s CUDA Quantum Execu…</span></nav>
+  <article>
+    <a class="badge" href="../categories/security.html">Cybersecurity</a>
+    <h1>⚛️ &quot;Quantum Rift&quot;: A 9.8 Flaw in NVIDIA&#x27;s CUDA Quantum Executes Commands With No Click at All!</h1>
+    <p class="article-meta"><time datetime="2026-12-11">11 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r410-w410-02.jpg" alt="⚛️ &quot;Quantum Rift&quot;: A 9.8 Flaw in NVIDIA&#x27;s CUDA Quantum Executes Commands With No Click at All!" width="1200" height="675"></figure>
+    <div class="article-body"><p>A critical flaw named &quot;Quantum Rift,&quot; numbered CVE-2026-24224 with a severity score of 9.8 out of 10, was discovered in NVIDIA&#x27;s CUDA Quantum platform for quantum computing.</p><p>The flaw is &quot;zero-click&quot;: an unauthenticated network client can send code that reaches the host process through the LLVM execution path in the platform&#x27;s REST server, without any interaction from the user.</p><p>The result is the execution of operating-system-level commands without memory corruption, bypassing ASLR protection, or any click from the victim.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>The root cause is that the server applies the &quot;check-in-vqir-calls&quot; validation tool to code entering through the MLIR path, while the direct LLVM IR path reaches the wrapped kernel build without the same validation tool, turning the interpreter&#x27;s search for process symbols into an executable dependency on an externally declared host function.</p><p>The flaw was discovered by researcher Mohamed Lamine Ahmed Guido, and its potential effects include code execution, privilege escalation, information disclosure, data tampering, and denial of service, and NVIDIA has since fixed the flaw.</p><p>Simply put: a server accepts code from anyone on the network and executes it as system commands without anyone pressing any button, so do you trust that quantum computing platforms are secured as they should be, or is their speed outpacing their security?</p><p>Do you trust that quantum computing platforms are secured as they should be? Or is their speed outpacing their security?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Cybersecurity</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%E2%9A%9B%EF%B8%8F%20%22Quantum%20Rift%22%3A%20A%209.8%20Flaw%20in%20NVIDIA%27s%20CUDA%20Quantum%20Executes%20Commands%20With%20No%20Click%20at%20All%21%20https%3A//abdo15542.github.io/techpulse/articles/article-2100.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%E2%9A%9B%EF%B8%8F%20%22Quantum%20Rift%22%3A%20A%209.8%20Flaw%20in%20NVIDIA%27s%20CUDA%20Quantum%20Executes%20Commands%20With%20No%20Click%20at%20All%21%20https%3A//abdo15542.github.io/techpulse/articles/article-2100.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-2100.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-2100.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-2099.html">← Previous: 🛡️ Two New Linux Kernel Flaws Give an Ordinary User Root Privileges!</a><a class="next" href="article-2101.html">Next: 🦠 Melofi Malware Returns After Three Years — With Loadable Modules and →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "⚛️ \"Quantum Rift\": A 9.8 Flaw in NVIDIA's CUDA Quantum Executes Commands With No Click at All!", "inLanguage": "en", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-2100.html", "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-02.jpg", "articleSection": "Cybersecurity"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
