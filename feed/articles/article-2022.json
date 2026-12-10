@@ -1,0 +1,27 @@
+{
+ "id": 2022,
+ "slug": "article-2022",
+ "title": "⚠️ “An Outage Hits ChatGPT and Codex on the Web This Morning… OpenAI Announces a Fix Within an Hour”",
+ "date": "2026-12-10",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "⚠️ “An Outage Hits ChatGPT and Codex on the Web This Morning… OpenAI Announces a Fix Within an Hour”",
+  "ChatGPT on the web and Codex on the web went down this morning, Thursday, December 10, in an outage lasting about an hour before the company announced it was fixed.",
+  "The problem began at about 11:32 Libya time, when users saw elevated errors while loading conversations, and the company announced after about half an hour that it had identified the cause and started deploying a fix.",
+  "Error rates returned to normal at about 12:36 Libya time, and the company closed the incident at 12:40 after confirming the services were stable.",
+  "The outage covered loading conversations and the Dots, Projects, GPTs, Pages, Spaces, Sites services, plus access to the admin dashboard, file downloads, and ChatGPT Work and Codex Web.",
+  "In contrast, the API kept working throughout the outage, as did the Codex command-line tool, the VS Code extension, and Codex inside the ChatGPT desktop app — all working without interruption.",
+  "The company did not announce a detailed technical cause for the outage, saying only that it had identified the cause and deployed a fix, and there were no reports of any data loss.",
+  "It is worth noting the company’s services suffered a similar outage earlier this year, when ChatGPT stopped for three and a half hours.",
+  "Simply put: when a service used by hundreds of millions goes down, one hour is enough for the whole world to feel it.",
+  "What do you do when the AI tool you rely on for work stops?"
+ ]
+}

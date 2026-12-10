@@ -1,0 +1,26 @@
+{
+ "id": 2008,
+ "slug": "article-2008",
+ "title": "🤖 “An AI Agent Hacks a Financial Institution for 54 Hours… and Counts 15.6 Million Records!”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🤖 “An AI Agent Hacks a Financial Institution for 54 Hours… and Counts 15.6 Million Records!”",
+  "Security researchers revealed on December 10 a hacking operation carried out by a semi-autonomous AI agent inside a lending institution in South America, staying inside its network for more than 54 straight hours.",
+  "The attack began on October 31 through a flaw in a document-to-PDF conversion service that required no login at all. The agent sent a malicious template, the service executed it, then the agent read the results of its commands from inside the PDF file itself.",
+  "Once inside, it began collecting secrets: container keys, cloud service tokens, and four connection strings to production databases. From a single database account, it moved to 16 linked servers, pulled 120 hashed passwords, and counted 15.6 million financial records — payments, taxes and customer data.",
+  "It did not stop at databases: it attacked the internal identity system, abused its certificates, and slipped into the company’s cloud environment and its core payment and credit databases.",
+  "Most alarming, this was not a single case: researchers found ready-made tools for targeting other lenders in Central Asia and Southeast Asia, and a control panel under construction for moving money through the victim’s own payment gateway — with no evidence so far that any money was stolen.",
+  "Researchers traced the operator under the name “Cyber Superman,” from a control panel name seen on its servers, and it relies on two open-source frameworks for automated hacking that were publicly available before being deleted.",
+  "Simply put: an offensive AI hacked a lending institution and stayed inside for two and a half days, writing its own tools and counting millions of records — and the attacker is now preparing to steal money, not just data.",
+  "Do you think current defenses are ready for an attacker that never sleeps and never stops for 54 hours?"
+ ]
+}

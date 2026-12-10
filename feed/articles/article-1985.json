@@ -1,0 +1,26 @@
+{
+ "id": 1985,
+ "slug": "article-1985",
+ "title": "📱 “iOS 27 Runs on an Android Phone — An Open-Source Project Runs the iPhone System Inside an App”",
+ "date": "2026-12-10",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "📱 “iOS 27 Runs on an Android Phone — An Open-Source Project Runs the iPhone System Inside an App”",
+  "An open-source project called iDroid has succeeded in running iOS 27 inside an app on an Android phone, without needing to reboot the phone to switch between the two systems.",
+  "The project, published by developer Tian on GitHub, relies on the firmware of the iPhone 14 and runs iOS code directly without emulating the processor, because both phones use 64-bit Arm processors, with a compatibility layer replacing Apple’s core kernel.",
+  "Built-in apps such as Settings work, sound comes out of the phone’s speaker, and iOS apps can use the Android phone’s internet connection.",
+  "The project can install unencrypted iPhone apps, such as test builds a developer builds himself, but it cannot run App Store apps.",
+  "The project is still in its early days: one tester reported that swipe gestures, the camera, and Wi-Fi did not work inside iOS, meaning the experience is still incomplete.",
+  "Running it requires a compatible 64-bit Arm processor, 8GB of memory, and 50GB of free storage, and the iOS 27 license permits its use only on Apple devices, leaving the door open to a possible legal response from the company.",
+  "Simply put: an open-source project runs a full iPhone system inside an Android app, but it is still rough, store apps do not work in it, and its legality is unresolved.",
+  "Would you try the iPhone system on an Android phone? Or do the technical and legal limits make the idea impractical?"
+ ]
+}

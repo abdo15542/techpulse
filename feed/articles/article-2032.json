@@ -1,0 +1,29 @@
+{
+ "id": 2032,
+ "slug": "article-2032",
+ "title": "⚖️ “Milan Court Orders NordVPN to Block Serie A Piracy Sites — Even If They Change Addresses”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "⚖️ “Milan Court Orders NordVPN to Block Serie A Piracy Sites — Even If They Change Addresses”",
+  "The Milan court has ordered NordVPN to block websites that stream Italian Serie A matches illegally, in the first Italian ruling requiring a VPN operator to make protected-content distribution platforms unreachable.",
+  "The ruling, issued on December 3, confirms the measure the Italian league obtained last February: VPN users were bypassing the blocks imposed by telecom companies and the government’s “Piracy Shield” system, because the block does not apply when the connection passes through an external server.",
+  "The obligation imposed on the company is defined by outcome, not by method: no one connecting from Italy through the service should be able to reach the specified sites that distribute matches illegally. The company chooses the technology to achieve that, but the result must be achieved.",
+  "The block is not limited to current addresses: it extends to new addresses the illegal platforms use to return after being shut down — the usual trick piracy sites use to dodge blocks — with a fine for each violation, plus an order to pay the legal costs.",
+  "Most importantly, the ruling does not require proving the company’s direct liability or identifying the users watching pirated matches; it is enough to prove that the illegal sites are reachable through the service.",
+  "The company’s no-logs policy was not accepted as a reason to escape the order: the ruling made clear that blocking does not require knowing who connects, only preventing the connection from reaching those sites.",
+  "Luigi De Siervo, CEO of the Italian league, welcomed the ruling and called it an important step to protect rights in the digital economy, saying VPNs serve legitimate purposes such as cybersecurity and privacy, but their spread “cannot become an opportunity to bypass the rules”, and service providers must take responsibility for fighting illegal distribution of protected content.",
+  "The company responded that the ruling is not a victory over piracy, and that piracy rates will keep rising until it is acknowledged that the root cause lies in the services offered, their prices and access conditions for Italians, and that imposing disproportionate obligations on technical infrastructure does not solve the problem.",
+  "The ruling does not question the legality of VPNs, which remain legal and useful tools, but it decides they cannot be used to undo rights-protection measures — and its effect as a precedent extends to the role of technical intermediaries in fighting piracy in general, not just in sports.",
+  "Simply put: the court said privacy does not mean escaping the law, and a VPN company must block piracy sites even if they change addresses, without knowing who connects.",
+  "Should VPN services be forced to block pirated content?"
+ ]
+}

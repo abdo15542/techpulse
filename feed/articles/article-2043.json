@@ -1,0 +1,27 @@
+{
+ "id": 2043,
+ "slug": "article-2043",
+ "title": "🛰️ A Robot That Knows Where It Is Without \"GPS\": It Matches What It Sees with Satellite Images",
+ "date": "2026-12-10",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MIT"
+ ],
+ "body": [
+  "🛰️ A Robot That Knows Where It Is Without \"GPS\": It Matches What It Sees with Satellite Images",
+  "Engineers at MIT have developed a new algorithm called \"Meridian\" that lets a robot determine its location by matching what its ground camera sees with an aerial image, without any GPS signal.",
+  "In the test, a bag-sized rover traveled around the institute's campus equipped with only an aerial image of the university and a camera, and correctly determined its coordinates while walking on the sidewalk and returning.",
+  "The method works in two steps: converting the aerial image into a \"lines and points\" map, where field boundaries and paths represent the lines and trees and benches represent the points, then converting the ground camera's images into the same map while tracking distance and turns, and searching for a match consistent with the motion.",
+  "The accuracy was astonishing: in every test environment — a garden, a wilderness camp and forests near Boston — the robot located itself within about two meters of its true position, and the average error of the optimized path was 2.4 meters over a distance of 19 kilometers.",
+  "The robot succeeded even when the aerial image was from a different season: the trees were green in the image, while their leaves had fallen during the test.",
+  "The system needs no prior training on the area, and works in unstructured natural terrain, while most previous methods work only in cities.",
+  "The applications are wide: remote or denied areas without a GPS signal, and on the Moon and Mars, where high-resolution satellite images of their surfaces exist; the study was published in the journal \"IEEE Robotics and Automation Letters\" for 2027, led by graduate student Mason Peterson, with researchers from the University of Pennsylvania and the US Army Research Laboratory.",
+  "Simply put: the robot no longer needs a satellite to tell it where it is — it compares what it sees with its own eyes to an image from the sky, and knows its location to within two meters.",
+  "Would you trust a robot to find its way alone in a desert with no signal?"
+ ]
+}

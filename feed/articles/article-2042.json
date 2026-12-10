@@ -1,0 +1,27 @@
+{
+ "id": 2042,
+ "slug": "article-2042",
+ "title": "🦠 A Computer Made of Living Bacteria Solves Problems Silicon Cannot",
+ "date": "2026-12-10",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Biocomputing"
+ ],
+ "body": [
+  "🦠 A Computer Made of Living Bacteria Solves Problems Silicon Cannot",
+  "A research team led by McGill University in Canada has built a living computer that uses live bacteria instead of silicon chips to solve complex mathematical problems, in an experiment that could open an entirely new door in computing.",
+  "The idea is simple at its core: the problem is translated into a map of choices, then rebuilt as a network of connected microscopic channels, and the bacteria swim and multiply to explore every possible route at once.",
+  "The researchers control the bacteria's growth by adjusting the temperature so the channels do not become overcrowded, and their movement is tracked by automated image analysis to identify the correct routes.",
+  "Lead researcher Dan Nicolaou said the electronic computer runs millions of operations per second with a single chip: \"But with bacteria dividing, we have a million chips working at the same time.\"",
+  "The problem tested is a classic mathematical problem from complexity theory, known as the \"subset sum\" problem — determining which numbers can be added together to reach a given total.",
+  "The living computer uses only a tiny fraction of the memory and resources a traditional computer needs, but it is not a replacement for electronic or quantum computers — rather a complementary tool for problems beyond their reach: cryptography, molecular biology, artificial intelligence and protein structure mapping.",
+  "It is the fruit of a 20-year collaboration between institutions in Canada, Europe, Britain and Australia, co-authored by father and son Dan Nicolaou Sr. and Jr., and the study was published in the journal \"Microsystems & Nanoengineering\" on August 11, 2026, funded by the US agency DARPA, Canadian and Australian research councils and the European Union.",
+  "Simply put: instead of one chip running millions of operations, we now have a million tiny living creatures exploring all the solutions together — and the computers of the future may truly be alive.",
+  "Can you imagine a day when your computer is made of living creatures?"
+ ]
+}

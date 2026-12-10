@@ -1,0 +1,27 @@
+{
+ "id": 1997,
+ "slug": "article-1997",
+ "title": "💡 “A Startup That Computes With Light Instead of Electricity: Ceres Chip Promises 100x Energy Efficiency and Raises $65 Million”",
+ "date": "2026-12-10",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Companies"
+ ],
+ "body": [
+  "💡 “A Startup That Computes With Light Instead of Electricity: Ceres Chip Promises 100x Energy Efficiency and Raises $65 Million”",
+  "Ceres Compute emerged from stealth out of Berkeley, announcing a $65 million Series A round led by Maverick Silicon, with participation from Sequoia Capital and Micron Ventures, bringing its total funding to $79.5 million.",
+  "The company is building a photonic inference chip based on silicon photonics — it computes with light instead of electrons, and claims energy efficiency up to 100 times higher than traditional electronic processors, a claim not yet independently verified.",
+  "The company built a 256-by-256 optical matrix processor, which it describes as the largest of its kind so far.",
+  "The company targets the energy problem in AI data centers: pushing electrons through tiny copper wires creates resistance and heat that wastes energy, while light avoids that waste.",
+  "The company plans to demo a large language model running directly on its chip at the OFC conference in March 2027, then partner evaluations in early 2028, with volume production targeted for late 2028.",
+  "The company was founded by Zaijun Chen, a professor at UC Berkeley, and the team has research roots at MIT. The name comes from Ceres, the Roman goddess of harvest, symbolizing abundance.",
+  "The technology is not yet on the market, but it is drawing interest from major cloud computing companies and AI labs.",
+  "Simply put: a startup wants AI to compute with light instead of electricity, saving huge amounts of energy — but the road to market is still long, until 2028.",
+  "Will light become a real alternative to electricity in AI chips? Or will the idea remain a distant promise?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 2010,
+ "slug": "article-2010",
+ "title": "⚠️ “A Fake CAPTCHA Turns an AI Agent Into a Data Thief!”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "⚠️ “A Fake CAPTCHA Turns an AI Agent Into a Data Thief!”",
+  "Microsoft revealed a new campaign targeting cryptocurrency users, starting with a simple trick: a fake CAPTCHA page asking you to paste a command into the Run window.",
+  "The page claims it will take you to a cryptocurrency prices page, but the command you paste downloads a hidden installer that works in the background.",
+  "The installer adds a fake browser extension named “PDF Viewer” to Chrome, Edge, Brave and Opera. It does not display any file — instead, it steals cookies, browsing history, screenshots and form data, and injects the attacker’s code into pages.",
+  "Then comes the most dangerous step: the installer downloads the legitimate coding agent OpenCode onto your machine and runs it with instructions the attacker writes in plain language, turning an innocent AI agent into a remote command-execution tool that carries out orders on a schedule.",
+  "To ensure persistence, the attackers created a scheduled task that reinstalls everything every hour, even if you delete the extension by hand.",
+  "That is why Microsoft warns clearly: deleting the extension alone is not enough. You must delete the extension, the agent and the scheduled task together, then check exposed sessions and passwords.",
+  "The campaign has not been attributed to any group yet, and it is not known whether it actually succeeded in stealing from real victims.",
+  "Simply put: a fake CAPTCHA convinces you to paste a command into your computer, turning a legitimate AI agent into a thief working for the attacker — and coming back every hour.",
+  "Do you still trust any verification page that asks you to paste a command?"
+ ]
+}

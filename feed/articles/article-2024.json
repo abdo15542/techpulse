@@ -1,0 +1,28 @@
+{
+ "id": 2024,
+ "slug": "article-2024",
+ "title": "📧 “Sunflower Brings AI to Email: A Calmer Inbox That Learns What Matters to You”",
+ "date": "2026-12-10",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📧 “Sunflower Brings AI to Email: A Calmer Inbox That Learns What Matters to You”",
+  "A startup called Sunflower opened its new AI email app to the public on Thursday, December 10, after more than two years of development, with one stated goal: to make checking email feel calm instead of a daily source of anxiety.",
+  "The app does not look like a traditional inbox. Instead of a pile of messages, it shows a main tab that learns over time what actually matters to the user, then shows only that and hides the rest from view.",
+  "Its standout feature is called “Magic Reply”: the AI understands the user’s style, the context of the conversation and the decision that needs to be made, then offers a multiple-choice question, and once the user picks, the built-in assistant “Sunny” writes the full reply, which the user can edit or send as is.",
+  "The same assistant can clean the inbox of clutter, turn messages into tasks, flag what needs attention today, remember details the user constantly needs such as their mailing address, and summarize long conversations so they can be revisited quickly.",
+  "The company says users’ messages and records are never stored on its servers, and most of the smart processing happens on the device itself, while Google’s Gemini model handles only the heavy tasks under an agreement that forbids training it on user data. The company’s servers have also passed penetration tests and a security audit.",
+  "The app currently works only with Gmail accounts. The company plans to support Apple and Microsoft mail later, plus a new feature to make reading newsletters enjoyable instead of tossing them in with spam.",
+  "The company raised $4.2 million in seed funding from several investment funds, including Slow Ventures, Offline Ventures and Thomson Reuters Ventures, plus individual investors including Coinbase COO Emily Choi and James Clear, author of “Atomic Habits”.",
+  "Its founder and CEO Bobby Goodlatte previously worked in product design at Facebook, where he worked on Facebook Photos, then became an angel investor in companies such as Coinbase and Linear. He co-founded the company with Michael Brooks Jr., head of design, and Lee Adkins, the CTO.",
+  "Simply put: instead of chasing the impossible dream of an empty inbox amid floods of promotional and AI-written mail, the app shows the user only what matters and leaves routine replies and organizing to the AI.",
+  "Would you trust an AI assistant to write your email replies for you?"
+ ]
+}

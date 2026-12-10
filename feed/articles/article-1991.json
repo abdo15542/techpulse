@@ -1,0 +1,26 @@
+{
+ "id": 1991,
+ "slug": "article-1991",
+ "title": "🛡️ “One Day After the Fix, Hackers Target Ivanti With a Maximum-Severity 10-out-of-10 Flaw”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ “One Day After the Fix, Hackers Target Ivanti With a Maximum-Severity 10-out-of-10 Flaw”",
+  "Threat intelligence company Previdean spotted an exploitation attempt against Ivanti ITSM, the IT service management system, just one day after the company issued a fix for a flaw with the maximum severity score of 10 out of 10.",
+  "The attempt came through the company’s global honeypot network, as a carefully crafted HTTP request carrying a .NET deserialization payload in JSON format, designed to run Windows commands via PowerShell and make an outbound request to the attacker’s server, to verify whether remote code execution was possible.",
+  "Ivanti had fixed the flaw CVE-2026-126124 — unsafe deserialization of untrusted data that allows remote code execution without login — plus three SQL injection flaws rated 8.8, numbered CVE-2026-126125, CVE-2026-126126, and CVE-2026-126127.",
+  "The fixed versions include ITSM 2026.3 through 2026.3.1.3, and versions 2025.3, 2025.4, 2026.1, and 2026.2 through the November 2026 security patch, and the discovery of the four flaws is credited to researcher Mohammed Al-Awadli.",
+  "It is not yet clear whether the attackers are targeting the new flaw or two older ones from September 2026 with the same pattern, rated 9.8, and the company has withheld payload details pending completion of the investigation.",
+  "Ivanti had said when issuing the fix that it knew of no exploitation — then the attempt the next day proved that attackers watch fixes and move fast.",
+  "Simply put: a flaw rated 10 out of 10 was fixed yesterday, and hackers tried to exploit it today; anyone who has not updated their system yet is an exposed target.",
+  "Did you update Ivanti ITSM as soon as the fix came out? Or is a single day enough for a breach to happen?"
+ ]
+}

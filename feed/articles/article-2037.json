@@ -1,0 +1,27 @@
+{
+ "id": 2037,
+ "slug": "article-2037",
+ "title": "🚨 \"FBI\" Breach Bigger Than Announced: Over 100,000 Affected and Security Clearance Files Stolen",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "FBI"
+ ],
+ "body": [
+  "🚨 \"FBI\" Breach Bigger Than Announced: Over 100,000 Affected and Security Clearance Files Stolen",
+  "A senior member of the US Congress revealed that the FBI breach last September affected more than 100,000 people, with the final number \"likely to be much higher\", in a development that makes the incident far bigger than first announced.",
+  "The revelation came in a letter dated December 10 from Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, who said the stolen material includes \"security clearance investigation materials\" for White House staff, federal judges and congressional employees.",
+  "The danger of these files is that they contain precise personal and financial details about people in sensitive positions, which foreign intelligence services could exploit to pressure or blackmail them.",
+  "The attack was carried out by the group \"ShinyHunters\", which claimed to have stolen between two and three terabytes from several internal systems, including the applicant screening system and the \"FBI MedLink\" system, which holds employees' medical records.",
+  "The breach hit the bureau's hiring portal, which was restarted afterward without fixing a known vulnerability, even though the developer had issued a patch, and federal security officials had ordered it applied within three days.",
+  "The letter calls on bureau director Kash Patel to appear before the committee before the end of the year to explain what happened, who was affected and what he is doing to prevent a repeat — and the letter also concerns a second breach in November that hit the National Crime Database, which holds more than 18 million records.",
+  "According to the committee, Patel ordered staff not to document the investigation in writing, and the bureau did not respond to requests for comment, while experts and former officials described the breach as a \"counterintelligence catastrophe\".",
+  "Simply put: the breach did not steal ordinary passwords, but security clearance files for people who guard the state's secrets — and restarting the breached portal without fixing its vulnerability made things worse.",
+  "Do you trust that your personal data is safe with government agencies after this breach?"
+ ]
+}

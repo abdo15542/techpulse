@@ -1,0 +1,26 @@
+{
+ "id": 1992,
+ "slug": "article-1992",
+ "title": "📲 “A WhatsApp Flaw Exposes Your Phone’s Address — CISA Adds It to the Exploited-Flaws List”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📲 “A WhatsApp Flaw Exposes Your Phone’s Address — CISA Adds It to the Exploited-Flaws List”",
+  "The US Cybersecurity and Infrastructure Security Agency has added a WhatsApp flaw for Android to its Known Exploited Vulnerabilities list, after it was proven that a malicious message could expose the victim phone’s IP address.",
+  "The flaw is tracked as CVE-2026-23871 with a severity score of 3.5 — a weakness in input validation in WhatsApp for Android and WhatsApp Business for Android, in versions before 2.26.17.4.",
+  "The flaw works through a carefully crafted “Click to chat on WhatsApp” message carrying media from an attacker-controlled link: when the message is displayed, the victim’s device reveals its internet address.",
+  "Meta said the flaw may have been misused with specific spam messages, without attributing the attack to any party.",
+  "The agency added the flaw to its list on December 9, with a federal remediation deadline of December 23, 2026, and the only fix is updating to version 2.26.17.4 or later, with no workaround.",
+  "The flaw was one of six the agency added the same day, including flaws in the Linux kernel, Cisco Secure Email, and F5 products.",
+  "Simply put: a single WhatsApp message could expose your phone’s address to an attacker, the flaw is actively exploited, and updating to the latest version is the only fix.",
+  "Did you update WhatsApp to the latest version? Or is one message enough to reveal your location?"
+ ]
+}

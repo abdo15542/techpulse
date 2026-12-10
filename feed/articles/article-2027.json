@@ -1,0 +1,28 @@
+{
+ "id": 2027,
+ "slug": "article-2027",
+ "title": "🤖 “AI Ultra Subscribers Can Now Use Gemini 4 Inside External Coding Tools — No API Key”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 “AI Ultra Subscribers Can Now Use Gemini 4 Inside External Coding Tools — No API Key”",
+  "Google has launched a pilot program that lets AI Ultra subscribers use Gemini 4 models directly inside several external coding tools, without needing a separate API key.",
+  "The covered tools include Amp, FX from Vercel, Hermes Agent, OMP, OpenClaw, OpenCode and Pi. The trial runs until January 9, 2027 — 30 days during which the company will gather developer feedback to decide whether to extend it and add new partners.",
+  "Subscribers get a separate monthly quota for use in these tools, which does not affect their limits in Google’s own Antigravity environment, the Gemini app, or AI Studio.",
+  "The quota covers the Gemini 4 Neon, Gemini 4 Carbon and Gemini 4 Hydrogen models, plus the Gemini 3.5 Flash Lite model — the company’s strongest models right now.",
+  "To connect, the user picks the “Google AI Ultra” plan in the tool’s model provider settings instead of an API key, then selects their account in a browser window, granting the connection inference-only permissions, without access to Gmail, Drive, Gemini conversations, cloud billing or API keys. It can be revoked at any time from the app’s settings or the Google account.",
+  "When the quota runs out, the user can connect an API key and keep working, using the monthly API credit included in the Ultra subscription.",
+  "Google stresses that Antigravity remains the main home for the Ultra plan in intensive daily coding, with the highest weekly limits and the deepest integration with Gemini 4, and that reusing an Antigravity login or unofficial extensions in an external app is still prohibited under the terms of service.",
+  "The move follows a series of changes to Gemini plans this autumn: free accounts lost access to the Flash and Pro models in October, Plus subscribers lost the Pro models in November, while the Gemini 4 Carbon model reached the API after its launch in late October.",
+  "Simply put: Google is opening its strongest models to the coding tools developers already love, and testing whether developers prefer working inside their own tools instead of moving to its own environment.",
+  "Would you rather use an AI model inside the coding tool you know, or inside the company’s own platform?"
+ ]
+}

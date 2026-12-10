@@ -1,0 +1,27 @@
+{
+ "id": 2036,
+ "slug": "article-2036",
+ "title": "🌐 \"Cloudflare\" Pulls Its \"1.1.1.1\" Service from Belgium on January 2 After Court Order",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cloudflare"
+ ],
+ "body": [
+  "🌐 \"Cloudflare\" Pulls Its \"1.1.1.1\" Service from Belgium on January 2 After Court Order",
+  "Cloudflare announced it will stop providing its \"1.1.1.1\" DNS resolver service in Belgium on January 2, 2027, answering users' queries there with an error message instead of the correct answer, in a precedent that could spread to other countries.",
+  "The reason is an order from the French-speaking Commercial Court in Brussels, requiring Cloudflare, Google and Cisco to block allegedly pirated sites through public DNS resolvers, with a fine of €100,000 for each day of violation, up to a maximum of €20 million per company.",
+  "The request came from sports broadcast rights holders DAZN and The Twelfth Player, and the case began in March 2025 with an order issued without Cloudflare even participating — it was notified weeks later in April — then the court rejected the companies' appeal on August 20, 2026.",
+  "Cloudflare has appealed the ruling, but says it does not expect to avoid at least a temporary shutdown, and Cisco had already pulled its OpenDNS service from Belgium, before returning in July 2025.",
+  "Those affected are not just individuals, but home users at every major internet provider, and networks of government bodies, hospitals, universities, railways, energy companies, banks and European institutions that rely on the service.",
+  "The biggest risk hits devices whose settings cannot easily be changed, such as routers, thermostats and sensors: they may stop working permanently if \"1.1.1.1\" is written in them as the sole server.",
+  "The company confirmed that its WARP and Zero Trust services will not be affected, that it has notified Belgium's cybersecurity authority to help spread the warning, and that any user can check whether they are affected through a dedicated check page.",
+  "Simply put: a legal battle over pirated sports broadcasts could switch off a free internet service relied on by millions of devices — and some of those devices will never work again.",
+  "Did you know that a single number written in your device's settings could stop it from working?"
+ ]
+}

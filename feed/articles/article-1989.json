@@ -1,0 +1,27 @@
+{
+ "id": 1989,
+ "slug": "article-1989",
+ "title": "⚡ “NASA Satellite Spots It From Space: Power Plant Feeding the Colossus 2 Center Emits Nitrogen Oxides at 19 Times the Permitted Rate”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚡ “NASA Satellite Spots It From Space: Power Plant Feeding the Colossus 2 Center Emits Nitrogen Oxides at 19 Times the Permitted Rate”",
+  "A new study by researchers at the Massachusetts Institute of Technology in cooperation with Carbon Mapper found that the power plant feeding the Colossus 2 AI center in Southaven, Mississippi, emits nitrogen oxides at a rate nearly 19 times what its permit allows.",
+  "The researchers used NASA’s TEMPO satellite to measure emissions from space, in the first space-based measurement of pollution from a giant data center, and the study was published on December 8 in the journal of the National Academy of Sciences.",
+  "Average emissions after February 2026 reached about 870 kilograms per hour, with a margin of error of 165 kilograms, versus about 47 kilograms per hour expected under the facility’s permit issued in March 2026 for 41 permanent turbines with the best available control technology.",
+  "Emissions were first observed in December 2025 at about 530 kilograms per hour, then rose until peaking at about 1,250 kilograms per hour in August 2026.",
+  "The plant ran up to 69 trailer-mounted gas turbines, 55 of them without emission control systems, to avoid waiting about a year to connect to the power grid, and most of these portable units fall outside the permit rules for permanent equipment.",
+  "The Colossus 2 center in Memphis, Tennessee, houses about 770,000 graphics processing units, with computing demand of nearly one gigawatt through July 2026.",
+  "The owning company pledged to remove the temporary turbines by July 2027, disabled 11 of them in August 2026, and has since connected to the Tennessee Valley Authority’s power grid, with the study noting that the comparison alone does not prove a regulatory violation.",
+  "Simply put: a satellite revealed that the power plant of a giant AI center pollutes at 19 times the allowed rate, because temporary turbines without filters powered hundreds of thousands of chips before the power grid arrived.",
+  "Is AI paying a bigger environmental price than we imagine? Or is this an exceptional case that will not repeat?"
+ ]
+}

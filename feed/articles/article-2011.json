@@ -1,0 +1,27 @@
+{
+ "id": 2011,
+ "slug": "article-2011",
+ "title": "☁️ “Latitude Breach Confirmed: 5 Servers Hacked and Crypto Stolen Worth About $1 Million!”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "☁️ “Latitude Breach Confirmed: 5 Servers Hacked and Crypto Stolen Worth About $1 Million!”",
+  "Australian company Megaport confirmed in a formal disclosure to the Australian stock exchange that the incident on its cloud platform Latitude.sh was not just an outage — it was a confirmed breach of real servers.",
+  "After examining about 13,000 servers out of more than 16,000 customer servers, the investigation found the attacker reached 20 servers, and 5 of them were actually breached.",
+  "The attacker also appears to have reached a backend database containing limited customer information, with no detail yet on what kind of information.",
+  "The announcement coincided with customer reports of cryptocurrency being withdrawn from their wallets, and a security researcher said his team’s losses approach $1 million, and that the attacker uses AI agents to search for private keys.",
+  "But the company has not confirmed any theft of money so far, a spokesperson declined to comment beyond the formal disclosure, and the company said it does not expect a material impact on its business.",
+  "The company halted trading in its shares last Tuesday after the incident, then resumed it on Wednesday, while asking customers to change passwords, review access keys and rotate credentials.",
+  "The platform hosts validators for the Ethereum and Solana networks, making any breach there a concern that goes beyond its direct customers.",
+  "Simply put: the Latitude incident went from a mysterious outage to a confirmed breach in 5 servers, with claims of crypto theft worth about $1 million that the company has not yet confirmed.",
+  "Do you trust your private keys on a cloud server after an incident like this?"
+ ]
+}

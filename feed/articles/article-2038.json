@@ -1,0 +1,29 @@
+{
+ "id": 2038,
+ "slug": "article-2038",
+ "title": "🔒 Operation \"Checkmate\" Takes Down \"Chaos\" Ransomware Gang: 4 Arrests and 670 Victims",
+ "date": "2026-12-10",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chaos"
+ ],
+ "body": [
+  "🔒 Operation \"Checkmate\" Takes Down \"Chaos\" Ransomware Gang: 4 Arrests and 670 Victims",
+  "Police in the German state of Lower Saxony and prosecutors in Oldenburg announced on December 8 the shutdown of the technical infrastructure of the \"Chaos\" ransomware gang, as part of an international operation called \"Checkmate\", in a fresh blow to one of the world's most dangerous digital extortion gangs.",
+  "Police seized the dark-web domains the gang used for leak and extortion pages, which now show a seizure notice when opened.",
+  "\"Chaos\" is not a new gang, but the new identity of the same gang that previously operated as \"BlackSuit\" and then \"Royal\": \"Chaos\" emerged in February and March 2025 after earlier blows against it.",
+  "The gang targeted more than 670 victims around the world, including 40 in Germany, with estimated damages of around $370 million and ransom demands exceeding $500 million.",
+  "Ukrainian cyber police carried out 70 searches in November and arrested 4 suspects aged 24 to 34, while at least 3 other suspects have been identified and remain at large as of December 10.",
+  "Agencies from several countries took part in the operation: German federal police, Europol, US Homeland Security, the FBI, and cyber units from Poland, France and Ukraine.",
+  "The gang follows the \"big game hunting\" approach — targeting big victims — with double extortion: stealing data first, then encrypting systems and threatening to publish the data if the ransom is not paid.",
+  "In July 2025, the \"BlackSuit\" infrastructure was taken down with the seizure of 4 servers, 9 domains and around $900,000, then the gang returned under a new name, and the first phase against \"Chaos\" began in April 2026.",
+  "The investigation is still ongoing, and the suspects' identities, roles and the charges against them have not yet been published.",
+  "Simply put: police have taken down the same gang for the second time in two years, but the gang has returned before under a new name — so the real question is: will it stay down this time?",
+  "Do you think arresting four people is enough to end a ransomware gang of this size?"
+ ]
+}

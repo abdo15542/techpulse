@@ -1,0 +1,28 @@
+{
+ "id": 2016,
+ "slug": "article-2016",
+ "title": "🇬🇧 “Britain Bans Ransom Payments for the Public Sector… and Forces Big Companies to Report Attacks”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🇬🇧 “Britain Bans Ransom Payments for the Public Sector… and Forces Big Companies to Report Attacks”",
+  "The British government launched a new national cyber action plan, describing it as coming at a “national decisive moment,” with more than 40 measures to raise the country’s cybersecurity level.",
+  "The plan was announced on December 9 by Security Minister Dan Jarvis, at an event in London coinciding with the Black Hat Europe conference, with intelligence agencies, law-enforcement bodies and more than 500 British companies involved in preparing it.",
+  "The plan’s most prominent measure bans ransom payments for government bodies and critical-infrastructure operators — such as hospitals, local councils, schools, power stations and transport hubs — aiming to dry up the money feeding extortion gangs.",
+  "The plan also obliges medium and large companies to report ransomware attacks and payments. The minister’s statement to Parliament on December 3 set the deadlines: an initial report within 72 hours of discovering the attack, a detailed report after 28 days, and a report within 24 hours after any ransom payment by those outside the ban.",
+  "The plan includes a new order called the “Cyber Risk Order” letting authorities impose restrictions on a suspect’s activity during an investigation, and a reform of the Computer Misuse Act of 1990, adding a legal defense that lets security researchers test institutions’ defenses without fear of prosecution.",
+  "The government allocated £194 million in the budget to strengthen cyber defenses for businesses and civil society, including £60 million for the so-called “Cyber Shield,” which uses AI to defend the country, plus an AI cybersecurity center of excellence in Manchester.",
+  "The government also pledged to invest £2.5 billion in the Ministry of Defence’s cyber capabilities over the next four years.",
+  "But none of these measures is yet a law in force: they will be included in the upcoming National Security Bill, and many details remain open — such as which infrastructure operators the ban covers and the penalty for breaking the reporting rules.",
+  "Simply put: Britain wants paying ransoms to be pointless, and to learn about every attack as soon as it happens, instead of discovering attacks from the news.",
+  "Do you support banning government institutions from paying ransoms whatever the cost?"
+ ]
+}

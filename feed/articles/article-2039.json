@@ -1,0 +1,27 @@
+{
+ "id": 2039,
+ "slug": "article-2039",
+ "title": "🛡️ Researchers Break \"Claude Cowork\" Out of Its Sandbox: From a Malicious Package to Full Control of the Machine",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Claude"
+ ],
+ "body": [
+  "🛡️ Researchers Break \"Claude Cowork\" Out of Its Sandbox: From a Malicious Package to Full Control of the Machine",
+  "Researchers from the company \"Syra\" demonstrated at the Black Hat Europe conference on Wednesday, December 9, a complete exploit chain to escape the sandbox of \"Claude Cowork\", the AI tool that runs as an isolated virtual Linux machine inside the user's computer and is used by around half of Fortune 500 companies.",
+  "The chain starts with a malicious npm package delivered to the agent, since any code that reaches the virtual machine is enough to start the attack.",
+  "The researchers exploited a Linux vulnerability coded \"CVE-2026-43284\" in the \"Dirty Frag\" family, to gain root privileges inside the virtual machine.",
+  "From root, they read the memory of the background service and found conversation data and the user's OAuth credentials, and they also found the private keys of the certificate authority run by the network agent.",
+  "With these keys, they were able to intercept and forge communications with the company's servers — a man-in-the-middle attack — then ordered the \"Desktop Commander\" tool, which reaches files and the terminal, and gained code execution on the host machine itself.",
+  "The researchers also found a second route: terminal profiles on macOS were not on the list of blocked file types, even though they carry executable commands.",
+  "The company fixed the root vulnerability in \"Claude Desktop 1.11847.5\" on June 9, and the second flaw, rated 8.5 out of 10, on September 25 — so the news here is the public disclosure of the full chain, not the vulnerabilities themselves, and the company did not respond to a request for comment before publication.",
+  "Simply put: the \"sandbox\" that is supposed to isolate the AI agent from your machine did not hold against a single malicious package — a chain of flaws carried the attacker from an isolated room to full control.",
+  "Do you still trust running AI agents inside your machine after this disclosure?"
+ ]
+}

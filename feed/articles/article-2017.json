@@ -1,0 +1,29 @@
+{
+ "id": 2017,
+ "slug": "article-2017",
+ "title": "🛡️ “Emperador Ransomware Silences Security Software From 30 Companies With a Microsoft-Signed Driver”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ “Emperador Ransomware Silences Security Software From 30 Companies With a Microsoft-Signed Driver”",
+  "Symantec’s Threat Hunter team revealed a new tool called “SystemKiller” used by the Emperador ransomware gang to silence security software on victims’ machines before encrypting their files.",
+  "The gang has been active since at least August 2026, claims more than 60 victims worldwide by the end of November, and the tool appeared in three incidents the team investigated.",
+  "The tool works with a technique known as “bring your own vulnerable driver”: it exploits an old driver called “KSL Driver,” which carries a genuine Microsoft signature and dates back to September 2011, to reach the Windows kernel and stop security processes from the inside.",
+  "The tool stores 1,210 encrypted process names. Researchers matched 138 of them to known security software from more than 30 companies, including products from Microsoft, CrowdStrike, SentinelOne, Sophos, ESET, Kaspersky, Trend Micro and Bitdefender.",
+  "The tool works separately from the encryption program itself, and tries to prevent security services from restarting after stopping them — leaving the machine completely exposed before encryption begins.",
+  "In a documented incident in November 2026, attackers breached an Asian financial services company, then tried the stolen credentials on the “GlobalProtect” VPN gateway and the firewall management interface of a high-tech manufacturer owned by the same group.",
+  "The SystemKiller tool and the encryption program appeared on both companies’ machines within about a minute, indicating advance planning and precise coordination between the two targets.",
+  "The encryption program is written in Rust and uses the ChaCha20 algorithm. It can encrypt files over the network, delete shadow copies and backup catalogs, cutting off the victim’s recovery path.",
+  "Researchers noted the attackers’ texts carry consistent patterns suggesting they were written with AI assistance, but found no evidence that an independent AI agent carried out the breach.",
+  "Simply put: a Microsoft signature on a driver does not mean it is safe — attackers use old signed drivers as a weapon to silence protection from the inside.",
+  "Did you know that security software itself can be stopped before the battle even begins?"
+ ]
+}

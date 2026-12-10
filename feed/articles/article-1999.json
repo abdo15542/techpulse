@@ -1,0 +1,27 @@
+{
+ "id": 1999,
+ "slug": "article-1999",
+ "title": "☁️ “A 9.8 Flaw in Azure Stole Energy Companies’ Keys… Microsoft Warns: Change Passwords Immediately”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "☁️ “A 9.8 Flaw in Azure Stole Energy Companies’ Keys… Microsoft Warns: Change Passwords Immediately”",
+  "A critical flaw rated 9.8 out of 10 has been disclosed in Microsoft’s Azure API Management service, carrying the code CVE-2026-139934, and it was actually exploited against institutions in Norway, including energy companies.",
+  "The flaw is a privilege-escalation issue in the service’s classic tiers, letting an attacker without any login perform administrative operations, including managing secrets and keys.",
+  "The flaw was used against Norwegian institutions, prompting the Norwegian security authority to warn several sectors, in an attack that targeted companies’ keys directly.",
+  "Microsoft fixed the service itself on November 19, published the code on December 3, and included it in the December updates.",
+  "CISA added the flaw to its exploited-vulnerabilities list on December 4, and the federal deadline for fixing it expired on December 7.",
+  "The biggest danger is that nothing needs to be installed here: secrets stolen before November 19 are still valid, and APIM secrets and linked Azure Key Vault secrets must be rotated immediately.",
+  "The flaw came as part of the December 2026 Patch Tuesday on December 8, which fixed 1,329 flaws, including two exploited ones.",
+  "Simply put: a dangerous flaw stole energy companies’ keys. Microsoft fixed it, but the stolen keys still work until they are changed.",
+  "Have you changed your cloud services’ keys after this warning? Or do you think your company is far from being targeted?"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": 1998,
+ "slug": "article-1998",
+ "title": "🐧 “A 26-Year-Old Flaw at the Heart of Linux Gives Attackers Root Access… The Update Is Available Now”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🐧 “A 26-Year-Old Flaw at the Heart of Linux Gives Attackers Root Access… The Update Is Available Now”",
+  "A security flaw has been disclosed in glibc, the core library of the Linux system. It is 26 years old, carries the code CVE-2026-136270, has a severity score of 7.8, and lets an attacker gain full root privileges.",
+  "The cause is an environment variable named “OUTPUT_CHARSET” that is not cleared in privileged programs since glibc 2.2 — that is, since the year 2000 — leaving the door open for a quarter of a century without anyone noticing.",
+  "Affected are all glibc versions from 2.2 through 2.44 — that is, almost every Linux distribution built on this library.",
+  "The attack is local only: it needs a local account and the ability to run privileged programs, letting the attacker inject special directives into translated messages that then execute with root privileges.",
+  "The flaw was reported by Özgün Koltukcu of Wakefield, and the fix is in the upcoming glibc 2.45, as well as in patched packages from Ubuntu and Debian released on December 8.",
+  "There is no known exploitation in the wild and no public exploit as of December 10, and the flaw is not on CISA’s list of exploited vulnerabilities.",
+  "After updating, the machine must be restarted, because running processes keep the old library in memory.",
+  "The same update also disclosed three other flaws that day: CVE-2026-145112 at 3.7, CVE-2026-146837 at 7.0, and CVE-2026-146838 at 7.4.",
+  "Simply put: a small bug from the year 2000 stayed hidden for 26 years at the heart of Linux. The fix has finally arrived, but it only works after a restart.",
+  "Will you update your system right away? Or wait until the usual maintenance window?"
+ ]
+}

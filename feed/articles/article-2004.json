@@ -1,0 +1,27 @@
+{
+ "id": 2004,
+ "slug": "article-2004",
+ "title": "💻 “A Startup From Palantir Alumni Raises $100 Million: AI That Understands Old Company Software Before Writing a Single Line”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💻 “A Startup From Palantir Alumni Raises $100 Million: AI That Understands Old Company Software Before Writing a Single Line”",
+  "Startup Conduct raised $100 million in a new funding round led by Iconiq, taking its valuation to $1.35 billion after the investment.",
+  "The valuation is a 4.5x jump from its previous $300 million, just under six months after its previous $60 million round.",
+  "The company was founded in London in 2024 by three former Palantir executives, after they repeatedly faced one problem: large companies cannot change their software quickly.",
+  "The company’s idea differs from AI code-writing tools: it does not start with programming. Instead, it connects to a company’s existing systems such as SAP, Oracle and Salesforce, and analyzes code, settings and documents to understand how the business actually works.",
+  "It then tells the technical team which systems must be updated when introducing a new pricing rule, a new production line, or merging operations after an acquisition — and what effect that change has on the rest of the business.",
+  "The founder says writing code accounts for only 10 to 20 percent of the time spent changing software, and the real obstacle is everything that happens before it.",
+  "Its customers include Rio Tinto, DHL, Daimler Truck and Continental, and the company says its teams identified within minutes a software problem in Rio Tinto’s maintenance scheduling that had lasted for years.",
+  "Simply put: the AI here does not write code first — it explains a company’s old software to it and pinpoints what needs to change.",
+  "Do you think understanding old software is harder than writing new software?"
+ ]
+}

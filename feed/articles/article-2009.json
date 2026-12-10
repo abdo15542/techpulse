@@ -1,0 +1,27 @@
+{
+ "id": 2009,
+ "slug": "article-2009",
+ "title": "🛒 “Bunnings Breach: Data of 70,000 Customers and Suppliers in Hackers’ Hands!”",
+ "date": "2026-12-10",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛒 “Bunnings Breach: Data of 70,000 Customers and Suppliers in Hackers’ Hands!”",
+  "Wesfarmers announced on December 10 that Australian Bunnings stores suffered a data breach affecting about 70,000 customer and supplier records.",
+  "The company spotted the attack on December 9, and found the attacker exploited a flaw in the accounts system linked to its websites in Australia and New Zealand, its retail and trade apps, and a limited number of supplier systems.",
+  "The data the attacker reached includes names and email addresses, and phone numbers in some cases. The figure refers to the number of records, not the confirmed number of people affected.",
+  "But the initial investigation is partly reassuring: payment card data, dates of birth, purchase records and passwords were untouched, according to what the company has announced so far.",
+  "The company rushed to fix the flaw as soon as it was discovered, began contacting affected customers and suppliers directly, and notified the relevant regulators in Australia and New Zealand.",
+  "Still, the real danger remains phishing: a real name and email address are enough to make a scam message look convincing, and the company warned its customers about any message asking for information or payments.",
+  "The incident comes amid a wave of breaches hitting major Australian companies this month, making caution necessary even without leaked financial data.",
+  "Simply put: hackers reached the names and emails of 70,000 customers at Australia’s biggest home-improvement stores, without cards or passwords — and the danger now is scam messages that look real.",
+  "Would you open a message claiming to be from a store you know without checking the sender first?"
+ ]
+}

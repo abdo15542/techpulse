@@ -1,0 +1,28 @@
+{
+ "id": 2001,
+ "slug": "article-2001",
+ "title": "🎬 “Synthesia Launches a Free Detector That Tells Whether a Video Was Made on Its Platform… But It Can’t Catch Every AI Video”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎬 “Synthesia Launches a Free Detector That Tells Whether a Video Was Made on Its Platform… But It Can’t Catch Every AI Video”",
+  "Synthesia has launched a free web tool and an open API for verifying video, with no account needed, in a move responding to new transparency laws in Europe and California.",
+  "The tool checks two signals: C2PA metadata, which is signed descriptive data, then the “TrustMark” — an invisible watermark inside the image pixels.",
+  "The tool accepts MP4, MOV and WebM files, deletes the uploaded file as soon as the check ends, and does not use it for training.",
+  "In internal tests, the watermark recovered the correct ID from all 135 modified copies and 15 originals, while the closest competitor recovered only 126 of 135.",
+  "Image quality held at 96.59 on the VMAF scale, compared with 95.45 for the closest competitor and 93.70 for the third, adding about 4 seconds per minute of video on a graphics card.",
+  "The limit is explicit: the tool detects only Synthesia videos. It cannot tell whether another video was made with a different AI tool, and “no marks found” does not mean the video is real.",
+  "Videos from before December 1, 2026 may carry C2PA data without the watermark, and videos from before August 2026 may lack both signals.",
+  "The mark is applied when the video is downloaded, not while it is generated, in response to Article 50 of the European AI Act and California’s transparency law.",
+  "Simply put: a free detector spots Synthesia videos with high accuracy, but it is not a general detector for all AI videos — the absence of a mark does not prove a video is real.",
+  "Would you trust a video no tool has flagged? Or has the absence of a mark itself become suspicious?"
+ ]
+}

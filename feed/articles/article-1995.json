@@ -1,0 +1,26 @@
+{
+ "id": 1995,
+ "slug": "article-1995",
+ "title": "🔥 “Meta Launches Muse Ember 1.1: Smarter Than Rivals and a Fifth of the Cost… Free Until December 15”",
+ "date": "2026-12-10",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔥 “Meta Launches Muse Ember 1.1: Smarter Than Rivals and a Fifth of the Cost… Free Until December 15”",
+  "Meta launched its Muse Ember 1.1 model on December 8, less than a month after the first version on November 9, in an update that raises intelligence and lowers price at the same time.",
+  "On the Artificial Analysis intelligence index, the new model scored 40.8 at $0.077 per task, compared with 36.5 at $0.411 for Claude Haiku 5.5 and 27.9 at $0.152 for GPT-6 Luna — less than a fifth of its direct rival’s cost.",
+  "The company cut prices per million tokens: input to $0.07 from $0.10, output to $0.35 from $0.50, and cached input to $0.002 from $0.004, while scrapping the long-context surcharge.",
+  "Generating tokens with the new version at a 256,000-token context now costs the same as the old version at only a 48,000-token context — a big leap in efficiency.",
+  "The model is available through the Muse Code tool and the Meta Models API under the ID “muse-ember-1.1”, and through Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel and Box — free until December 15.",
+  "The lead is not complete: Haiku 5.5 still wins the FrontierCode test with 34.9 against 29.7, while Ember 1.1 wins the Terminal-Bench and OSWorld tests.",
+  "Simply put: a small, cheap model has become smarter and cheaper than its rivals, and free for a few days — but it does not win every test.",
+  "Would you pick the cheaper model that handles most tasks? Or pay more for the edge in specific ones?"
+ ]
+}
