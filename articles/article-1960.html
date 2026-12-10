@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In» | TechPulse</title>
+<meta name="description" content="🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In» NGINX released version 1.30.9 on December 9, 2026 to fix 6 security vulnerabilities, with the same fixes available in th…">
+<link rel="canonical" href="https://abdo15542.github.io/techpulse/articles/article-1960.html">
+<meta property="og:site_name" content="TechPulse">
+<meta property="og:title" content="🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In» | TechPulse">
+<meta property="og:description" content="🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In» NGINX released version 1.30.9 on December 9, 2026 to fix 6 security vulnerabilities, with the same fixes available in th…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdo15542.github.io/techpulse/articles/article-1960.html">
+<meta property="og:image" content="https://abdo15542.github.io/wamdalibya/images/r395-w395-07.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0B2B33">
+<link rel="apple-touch-icon" href="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TechPulse">
+
+<script>if (/(WamdaApp|TechPulseApp)/.test(navigator.userAgent)) document.documentElement.classList.add('wamda-app');</script>
+<style>.wamda-app .adsbygoogle, .wamda-app ins.adsbygoogle, .wamda-app .ad-slot { display:none !important; }</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6317687886565811" crossorigin="anonymous"></script>
+<script>
+window.addEventListener('load', function () {
+  try {
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js');
+  } catch (e) {}
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <img src="https://abdo15542.github.io/techpulse/assets/techpulse-logo.png" alt="TechPulse logo" class="logo" width="48" height="48">
+      <span class="brand-text"><strong>TechPulse</strong><small>Tech, AI & news, as it happens</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../announcements.html">📢 Announcements</a></nav>
+  </div>
+  <div class="container cat-bar"><a href="../categories/ai.html">Artificial Intelligence</a><a href="../categories/security.html">Cybersecurity</a><a href="../categories/space.html">Space</a><a href="../categories/phones.html">Phones & Devices</a><a href="../categories/apps.html">Apps & Platforms</a><a href="../categories/companies.html">Companies & Business</a><a href="../categories/computing.html">Computing & Programming</a><a href="../categories/science.html">Science & Innovation</a><a href="../categories/tech-news.html">Tech News</a></div>
+</header>
+<main>
+<div class="container article-page">
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / <a href="../categories/security.html">Cybersecurity</a> / <span>🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server …</span></nav>
+  <article>
+    <a class="badge" href="../categories/security.html">Cybersecurity</a>
+    <h1>🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In»</h1>
+    <p class="article-meta"><time datetime="2026-12-10">10 December 2026</time> · Website · TechPulse</p>
+    <figure><img src="https://abdo15542.github.io/wamdalibya/images/r395-w395-07.jpg" alt="🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In»" width="1200" height="675"></figure>
+    <div class="article-body"><p>NGINX released version 1.30.9 on December 9, 2026 to fix 6 security vulnerabilities, with the same fixes available in the mainline version 1.31.11.</p><p>The most serious is CVE-2026-141133, which could allow a remote attacker to read uninitialized worker memory without logging in, when a root or alias setting builds a file path from a variable that may contain a null character, and the server exposes the document root variable to clients. It was reported by Mem in Zero PS of Unit 42 at Palo Alto Networks, and F5 rates it medium severity.</p><p>CVE-2026-137663 is a use-after-free bug when discarding a request body while creating a subrequest, affecting versions 0.8.21 through 1.31.10.</p><div class="ad-slot ad-rectangle" data-ad-slot="article-mid" data-ad-format="rectangle" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div><p>CVE-2026-141135 is a separate use-after-free bug in the HTTP/3 protocol when using OCSP stapling or SSL OCSP, affecting versions 1.25.0 through 1.31.10.</p><p>CVE-2026-141128 crashes a worker while processing a TLS 1.3 connection in keep-alive state, affecting versions 1.13.0 through 1.31.10.</p><p>CVE-2026-141132 is a buffer overflow when underscores are allowed in header names and redirecting to FastCGI, SCGI or uWSGI, affecting versions 1.23.0 through 1.31.10.</p><p>CVE-2026-141138 is a buffer overflow in the MP4 processing module, affecting versions 1.21.4 through 1.31.10.</p><p>These vulnerabilities are different from the &#x27;NGINX 2 Root&#x27; vulnerabilities of November, and servers patched then still need the December update.</p><p>For NGINX Plus customers, the fixes are 37.3.2.1 and 37.0.10.1 for the memory leak vulnerability, with no fix in the R33 through R36 branches.</p><p>No actual exploitation of these vulnerabilities has been reported so far, and the recommendation is to upgrade to 1.30.9 or 1.31.11.</p><p>Simply put: NGINX fixed 6 vulnerabilities in version 1.30.9, the most serious of which could expose server memory without logging in, and no actual exploitation has been observed yet.</p><p>Will you update your servers right away? Or will waiting for the update leave the door open to attackers?</p></div>
+    <div class="tags"><a class="chip" href="../index.html">#TechPulse</a><a class="chip" href="../index.html">#TechNews</a><a class="chip" href="../index.html">#Cybersecurity</a></div>
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://wa.me/?text=%F0%9F%8C%90%20%C2%ABNGINX%20Fixes%206%20Vulnerabilities...%20One%20Could%20Expose%20Server%20Memory%20Without%20Logging%20In%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1960.html" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?text=%F0%9F%8C%90%20%C2%ABNGINX%20Fixes%206%20Vulnerabilities...%20One%20Could%20Expose%20Server%20Memory%20Without%20Logging%20In%C2%BB%20https%3A//abdo15542.github.io/techpulse/articles/article-1960.html&url=https%3A//abdo15542.github.io/techpulse/articles/article-1960.html" target="_blank" rel="noopener" class="btn">X</a>
+      <button class="btn" id="copyLinkBtn" data-url="https://abdo15542.github.io/techpulse/articles/article-1960.html">Copy link</button>
+    </div>
+  </article>
+  <div class="ad-slot ad-horizontal" data-ad-slot="header-leaderboard" data-ad-format="horizontal" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
+  <nav class="prev-next"><a class="prev" href="article-1959.html">← Previous: 💰 «B Capital&#x27;s First UAE Investment Goes to an Agentic AI Company in A</a><a class="next" href="article-1961.html">Next: 🖥️ «Apache Fixes 14 Vulnerabilities in the World&#x27;s Most Popular Web Se →</a></nav>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "🌐 «NGINX Fixes 6 Vulnerabilities... One Could Expose Server Memory Without Logging In»", "inLanguage": "en", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "TechPulse", "url": "https://www.facebook.com/profile.php?id=61596701491859"}, "publisher": {"@type": "Organization", "name": "TechPulse", "logo": {"@type": "ImageObject", "url": "https://abdo15542.github.io/techpulse/assets/techpulse-logo.png"}}, "mainEntityOfPage": "https://abdo15542.github.io/techpulse/articles/article-1960.html", "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-07.jpg", "articleSection": "Cybersecurity"}</script></main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>TechPulse</h3>
+      <p>Tech, AI and news from around the world — verified, explained simply, updated around the clock.</p>
+      <p><a class="btn btn-cyan" href="https://www.facebook.com/profile.php?id=61596701491859" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul class="footer-links"><li><a href="../categories/ai.html">Artificial Intelligence</a></li><li><a href="../categories/security.html">Cybersecurity</a></li><li><a href="../categories/space.html">Space</a></li><li><a href="../categories/phones.html">Phones & Devices</a></li><li><a href="../categories/apps.html">Apps & Platforms</a></li><li><a href="../categories/companies.html">Companies & Business</a></li><li><a href="../categories/computing.html">Computing & Programming</a></li><li><a href="../categories/science.html">Science & Innovation</a></li><li><a href="../categories/tech-news.html">Tech News</a></li></ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+      <p>Email: <a href="mailto:mybook9191@gmail.com">mybook9191@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 TechPulse — All rights reserved.</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
