@@ -1,0 +1,26 @@
+{
+ "id": 2179,
+ "slug": "article-2179",
+ "title": "🤖 Kanana-2 Sees and Hears on Your Phone Without a Server: Small AI Outperforms the Giants!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🤖 Kanana-2 Sees and Hears on Your Phone Without a Server: Small AI Outperforms the Giants!",
+  "South Korean company Kakao has launched a new AI model called Kanana-2-O, with just 1.3 billion parameters, and released it as open source for developers on December 11, to run directly on phones and small devices.",
+  "The model is multimodal, meaning it understands images, audio, and text together at the same time: you show it a picture and ask it a question out loud, and it connects what it sees with what it hears before answering you, without sending anything to external servers.",
+  "The surprise is in the results: the model scored 74.1 points in Korean-language image understanding, beating a rival 8-billion-parameter model by 13.1 points, and scored 65.6 points in Korean audio understanding, also ahead of another 9-billion-parameter model.",
+  "In practice, this means size is not everything; a small model well designed for a single language can outperform models six times its size, and run on a limited device like an ordinary phone.",
+  "Running on the device itself has clear advantages: your photos and recordings never leave your phone, the service works even when the internet is weak, and operating costs for companies are lower because they do not need huge servers for every request.",
+  "The company said it built every component of the model itself, from the image and audio encoders to the speech generation unit, and tailored it specifically for Korean, which explains its edge in that language.",
+  "Simply put: a small AI lives in your phone and understands your language better than the giants, so is the future of AI in small specialized models? Or will huge models remain the strongest?",
+  "Is the future of AI in small specialized models? Or will huge models remain the strongest?"
+ ]
+}

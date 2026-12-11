@@ -1,0 +1,27 @@
+{
+ "id": 2176,
+ "slug": "article-2176",
+ "title": "🏫 Google's quantum computer leaves its lab for a university: a first-of-its-kind deal!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Quantum Computing"
+ ],
+ "body": [
+  "🏫 Google's quantum computer leaves its lab for a university: a first-of-its-kind deal!",
+  "Google has announced the first commercial agreement in its history to place a quantum computer inside a customer's own premises: it will build, operate and maintain a dedicated quantum system inside a new laboratory at the Massachusetts Institute of Technology in the US city of Cambridge.",
+  "The multi-year agreement gives the institute dedicated access to Google's superconducting quantum system, with installation beginning in 2027 and the system becoming available to researchers in 2028 with the opening of the new laboratory. The value of the deal was not disclosed.",
+  "Until today, large quantum computers were confined to company laboratories and their cloud centers, reached by researchers remotely. Now the machine itself moves to the university campus, so researchers can work side by side with Google's engineers and experiment directly on the real hardware.",
+  "The collaboration will focus on three areas: exploring quantum physics through simulation in service of life sciences, materials, chemistry and fusion energy; developing quantum error correction and algorithms; and training a new generation of specialists and building a research ecosystem in the region.",
+  "The system will carry Google's latest superconducting quantum processor at the time of installation, not the Willow processor announced in 2024 with 105 qubits, which achieved major progress in error correction. The system will support future hardware upgrades.",
+  "Last October, Google announced new progress in a technique that reduces errors by about 40 times, another step toward a practical, large-scale quantum computer — a race Microsoft and IBM have also been running for more than a decade.",
+  "The machine's move from the company's laboratory to a university means the technology has begun turning from an experimental model into a reliable scientific tool that is bought, installed and maintained — a new stage in the maturity of quantum computing.",
+  "Simply put: the quantum computer has left Google's laboratory for a university for the first time. Are we approaching a time when these machines become ordinary in universities, or is the road still long?",
+  "Are we approaching a time when these machines become ordinary in universities, or is the road still long?"
+ ]
+}

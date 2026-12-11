@@ -1,0 +1,27 @@
+{
+ "id": 2173,
+ "slug": "article-2173",
+ "title": "💻 Microsoft's MAI Code 2.1 matches the strongest.. at a tenth of the cost!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "💻 Microsoft's MAI Code 2.1 matches the strongest.. at a tenth of the cost!",
+  "Microsoft has unveiled its new coding model, MAI Code 2.1, which matched the performance of the flagship GPT-6.2 Astra model in a well-known coding-agent benchmark, but at a cost of roughly a tenth of its rival's.",
+  "The model scored 53 points on the coding agents index, up from 39 points for its predecessor MAI Code 2, launched last month, placing sixth overall — ahead of models from Google and Chinese companies, but still behind the strongest models from Google and Anthropic.",
+  "The index measures a coding agent's performance across three tests: real engineering tasks in software repositories, command-line tasks, and questions that require tracing code inside a project and understanding what it does, with each model working inside its own company's agent environment.",
+  "MAI Code 2.1 shone at understanding and explaining code, scoring 68%, matching Google's best model and beating its direct rival by a clear margin. But it fell back on command-line tasks with 54% against the rival's 64%, so the picture is not superiority in everything.",
+  "The most important number commercially is the cost: about $0.52 per task, based on promotional prices of $0.50 per million input tokens and $2.50 per million output tokens, with the caveat that the price is promotional and may not last.",
+  "Microsoft's coding models historically lagged behind those of OpenAI and Anthropic, so this release has closed the gap with striking speed within a single month of its predecessor.",
+  "The company has not announced a specific date for making the model available to developers, but said it is coming to them through its developer tools and cloud platform very soon.",
+  "Simply put: a coding model with the same power as the leader at a tenth of its price. Will writing software become cheaper for everyone, or do promotional prices hide the real bill?",
+  "Will writing software become cheaper for everyone, or do promotional prices hide the real bill?"
+ ]
+}

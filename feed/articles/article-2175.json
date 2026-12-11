@@ -1,0 +1,27 @@
+{
+ "id": 2175,
+ "slug": "article-2175",
+ "title": "📚 Gemini Notebook with a new brain: 93% fewer made-up errors!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📚 Gemini Notebook with a new brain: 93% fewer made-up errors!",
+  "Google has upgraded its research and study tool Gemini Notebook to the latest Gemini 4 models, in the biggest update yet for the tool formerly known as NotebookLM before its name changed last July.",
+  "The tool's idea is that you upload your files, books and links, then ask it about them and it answers from your own sources, so accuracy is the heart of the experience. Google says made-up answers fell by 93% in its internal tests, and that users preferred the new model's answers in about 9 out of 10 cases compared with its predecessor.",
+  "Citations to sources have also become more accurate and more prominent, and handling of mathematics and data has improved: the tool writes its own code and runs it to calculate totals and trends from your files, and the work completes in the background even if your connection drops or you close the browser.",
+  "Answers have become faster too: typical replies finish 13% faster, and complex questions more than 33% faster — a difference felt by anyone studying long files or analyzing large reports.",
+  "Google has added a switch that turns web search off entirely within the conversation, so answers come from your files alone with no outside source. Even with search on, the tool only searches if you explicitly ask it to.",
+  "The reference expertise feature has expanded to include 300 open books on subjects from algebra to world history, which can be paired with your notes and data to serve as a trusted background alongside your own sources.",
+  "The upgrade is available to subscribers of Google's AI plans, which start at around $5 a month, while the search-off switch is available to all users — with the caveat that the accuracy figures come from the company's own tests, not an independent party.",
+  "Simply put: your study tool has become less prone to making things up, faster, and more faithful to your sources. Would you trust it with your university research, or does human verification remain a duty however much it improves?",
+  "Would you trust it with your university research, or does human verification remain a duty however much it improves?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 2172,
+ "slug": "article-2172",
+ "title": "🎨 Midjourney 9 draws while you type: an image takes shape before you finish!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "🎨 Midjourney 9 draws while you type: an image takes shape before you finish!",
+  "Midjourney has launched the ninth generation of its image generation models and made it the default model for all users on its website and on Discord on the same day, without users choosing to switch themselves.",
+  "The most eye-catching feature is that the image starts taking shape while you are still writing the description. You see a rough version forming in the typing bar and can steer its direction before approving the full generation — a feature available on the website only, not on Discord.",
+  "The new model understands descriptions four times longer than its predecessor and follows them more accurately. It writes text inside images more clearly, from titles and logos to longer paragraphs and simple diagrams, with finer detail in small objects and textures.",
+  "The release adds a new upscaler that raises images to 4K resolution, or 4096 pixels, and a Thinking mode for hard requests that must be executed literally, where the model puts extra effort into understanding the description before drawing, in exchange for a more literal, less artistic look.",
+  "But the picture is not entirely rosy: the editing, panning and outpainting tools still run on the older model, there is no API for connecting the service to company systems, and the company has published no independent benchmark tests proving the size of the improvement.",
+  "Plan prices have not changed, but each high-resolution image now consumes two minutes of processing time instead of 1.3 minutes, meaning the same paid time buys roughly a third fewer images. Former subscribers without an active plan received 25 free images to try it out.",
+  "Those whose work depends on the old look can still return to the previous version whenever they wish, which is recommended for anyone producing images for a brand with a fixed style, until they have tested the new one at leisure.",
+  "Simply put: the image tool now draws with you moment by moment and writes text clearly. Is AI getting close to being a complete designer, or can the human touch not be replaced?",
+  "Is AI getting close to being a complete designer, or can the human touch not be replaced?"
+ ]
+}

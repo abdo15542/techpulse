@@ -1,0 +1,26 @@
+{
+ "id": 2191,
+ "slug": "article-2191",
+ "title": "🛡️ Spyware That Survives Updates and Restarts: A Politician's Phone Hacked Five Times!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Spyware That Survives Updates and Restarts: A Politician's Phone Hacked Five Times!",
+  "Digital security researchers revealed on Thursday, December 10, that the iPhone of Thailand's opposition leader was hacked repeatedly during 2026 with commercial spyware from the company Paragon, during his election campaign to become prime minister.",
+  "The researchers documented at least five hacks between February and June, all coinciding with sensitive political moments: before and after the elections, before parliament's first session, and before local elections.",
+  "Most dangerously, the spyware was set up to stay on the phone even after it was restarted and after iOS updates — steps that were thought to usually drive spyware out.",
+  "Later hacks even benefited from changes the spyware made in February to files inside the operating system itself, as if it had left a back door open for its return each time.",
+  "This spyware can hijack functions inside the system to upload call logs and messages from chat apps such as Signal and WhatsApp to its operator, without the phone's owner noticing anything.",
+  "The researchers believe the first entry came through one of Apple's services, and that the company later changed things in a way that blocks these routes, but they have not yet attributed the attack to a specific Paragon client, and the investigation is still ongoing.",
+  "Simply put: spyware lives on your phone and survives updates, so is the iPhone still a safe fortress? Or can no phone withstand commercial spyware?",
+  "Is the iPhone still a safe fortress? Or can no phone withstand commercial spyware?"
+ ]
+}

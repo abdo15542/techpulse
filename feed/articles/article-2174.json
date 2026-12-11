@@ -1,0 +1,28 @@
+{
+ "id": 2174,
+ "slug": "article-2174",
+ "title": "🎬 FLUX 3.1 Video: give it images, clips and audio.. and it makes a consistent video!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "🎬 FLUX 3.1 Video: give it images, clips and audio.. and it makes a consistent video!",
+  "Black Forest Labs has launched the FLUX 3.1 Video model for video generation. Its idea is that you build the scene from references you give it, not from a text description alone, so it keeps the look of the product and the place consistent from one shot to the next.",
+  "A single request accepts from one to eight references in any mix: images, video clips and audio files. You tell the model in your description what each reference is for — this image is the location, that one is the product, this clip is the movement — and it combines them into one scene.",
+  "Give it a single starting image and it animates it; give it nothing and it works from text alone; give it an existing clip and it edits it. All tasks pass through a single gateway for developers, and it is available now in quality and speed modes at resolutions up to 4K.",
+  "The video always comes out in MP4 format at 24 frames per second with synchronized audio, between 5 and 20 seconds long, in eight different aspect ratios. The company is aiming the model at e-commerce catalogs, advertisements and storyboards.",
+  "The practical benefit for advertising teams is clear: a product photo, a location photo and a movement clip go into a single request, instead of a chain of successive image and video tools, so the product itself stays identical across hundreds of clips.",
+  "The company charges by the second of output video: at high resolution, quality mode costs $0.12 per second from text or image and $0.13 from references, cheaper than its predecessor at this resolution, with a 50% launch discount until December 23.",
+  "But the model has abolished the cheap draft mode teams used for previews, so the cheapest preview after the offer ends will be more expensive than before — something that matters to anyone who tries many times before the final version.",
+  "The company says its model topped two leaderboards for reference-based video generation, and that it generates a five-second clip in about 28 seconds. These are the company's own figures, not yet verified by an independent party, and it advises building scenes one short shot at a time with one to three references.",
+  "Simply put: a complete advertising video from photos of your product and your location in a single request. Will this change small-scale advertising, or is visual consistency alone not enough to make a successful ad?",
+  "Will this change small-scale advertising, or is visual consistency alone not enough to make a successful ad?"
+ ]
+}

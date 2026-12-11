@@ -1,0 +1,26 @@
+{
+ "id": 2186,
+ "slug": "article-2186",
+ "title": "🛡️ A Movable Type Flaw Is Being Exploited Now: The Attacker Runs Commands Without Logging In!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A Movable Type Flaw Is Being Exploited Now: The Attacker Runs Commands Without Logging In!",
+  "Cybersecurity authorities have warned of a serious flaw in the Movable Type content management system, numbered CVE-2026-125615, that allows a remote attacker to run commands on a website's server without any account or password, and attacks exploiting it have already been observed.",
+  "The flaw is in the installation wizard file, the file used when setting up the site for the first time that many then forget on the server; a specially crafted request to this file is enough to run commands with the web server's own privileges.",
+  "The affected versions are wide: everything before 9.3.2 in the 9.3 series, before 9.0.12 in the 9.0 series, and before 8.8.8 in the 8.8 series, indeed every unpatched version since version 3.3, including those whose support has ended.",
+  "The developer released the fixes on December 1, and the cloud version was all updated automatically so its users need do nothing, while those who manage their own site must update immediately after taking a backup.",
+  "For those who cannot update now, the official temporary solution is simple: delete the installation wizard file from the server, since it is not needed after the site is running, while reviewing access logs for suspicious requests to this file indicating a prior breach.",
+  "On December 10, the warning extended to the PowerCMS system built on Movable Type itself, as it turned out the flaw affects it too, and its users must apply the countermeasures as quickly as possible.",
+  "Simply put: a forgotten installation file on your server could be an open door for hackers, so do you review your site's old files? Or wait until the attacker knocks?",
+  "Do you review your site's old files? Or wait until the attacker knocks?"
+ ]
+}

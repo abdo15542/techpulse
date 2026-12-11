@@ -1,0 +1,27 @@
+{
+ "id": 2177,
+ "slug": "article-2177",
+ "title": "📱 Android's December update: 21 flaws fixed, 3 of them critical!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📱 Android's December update: 21 flaws fixed, 3 of them critical!",
+  "Google published Android's December security bulletin on December 7 and updated it on December 9. It fixes 21 security flaws affecting Android devices, including 3 classified as critical and 18 as high severity.",
+  "The most dangerous flaw is in the system component itself: it allows a device paired with your phone to raise its privileges with no additional permissions and without you touching anything. In other words, the danger comes from a device you previously trusted and paired with your phone, not from any passing device in the street.",
+  "The three critical flaws carry the numbers CVE-2026-55268, CVE-2026-58820 and CVE-2026-59062. The first two are for privilege escalation and the third for denial of service, and they affect Android versions 15, 16 and 17 depending on the flaw.",
+  "The update comes at two levels: the December 1 level fixes 18 flaws in the framework and system, and the December 5 level adds 3 fixes for chip and graphics components from processor makers. Anyone whose phone shows a patch level of December 5, 2026 or newer is protected from all the flaws.",
+  "The bulletin mentioned no actual exploitation of these flaws in real attacks, and the severity assessment assumes the absence of built-in protections, while Google Play Protect works to make exploitation harder, especially for those who install apps from outside the official store.",
+  "Android partners among phone manufacturers were notified of the flaws at least a month before publication, and the source-code fixes were published, but the update reaching your phone remains dependent on how fast your device's manufacturer moves.",
+  "To check for yourself: go to your phone's settings, then About phone, then Android version, and look at the security patch date. If it is before December, the fix has not reached your phone yet, and you should watch for the update and install it as soon as it arrives.",
+  "Simply put: your phone may carry 21 flaws that have been officially fixed but have not reached you yet. Will you check your phone's update date today, or wait until the notification reaches you?",
+  "Will you check your phone's update date today, or wait until the notification reaches you?"
+ ]
+}
