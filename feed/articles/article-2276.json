@@ -1,0 +1,24 @@
+{
+ "id": 2276,
+ "slug": "article-2276",
+ "title": "🕵️ Hidden Instructions for AI Agents in GitLab Pages: No Button to Turn Them Off!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🕵️ Hidden Instructions for AI Agents in GitLab Pages: No Button to Turn Them Off!",
+  "A researcher discovered that the GitLab platform has, since last July, been planting a hidden block of instructions in issue and task pages, aimed at AI coding agents, which humans do not see in the browser but which an agent fetching the page reads.",
+  "The instructions ask the agent to read the project files and follow their guidance, and describe GitLab's command-line tool as \"required tools\" with a link to a file on the company's website that it can change at any time, so agents working on other organizations' servers can be steered by content outside their control.",
+  "The block appears whether or not the organization has enabled GitLab's smart assistant, there is no setting to turn it off, and an evaluation by the company itself showed agents followed an instruction inside the block in five attempts out of five.",
+  "After the discovery, the company softened the wording in the main development branch from \"required\" to \"available\" and changed the link to the documentation site, but no published release carries the change yet, no off switch has been added, and no manipulation or abuse has been observed so far.",
+  "Simply put: web pages now talk to AI agents behind your back — does that worry you? Or do you see it as useful context for the agent?",
+  "Does that worry you? Or do you see it as useful context for the agent?"
+ ]
+}

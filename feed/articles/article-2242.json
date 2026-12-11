@@ -1,0 +1,24 @@
+{
+ "id": 2242,
+ "slug": "article-2242",
+ "title": "💡 Lucidian raises $44 million: faster optical links inside AI data centres!",
+ "date": "2026-12-11",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Datacentres"
+ ],
+ "body": [
+  "💡 Lucidian raises $44 million: faster optical links inside AI data centres!",
+  "Startup Lucidian has raised $44 million in a new funding round, taking its total raised to more than $60 million, with the aim of turning its optical-link technology from pilot demonstrations into real products.",
+  "The problem it solves is hidden but crucial: large AI models run on hundreds of thousands of chips that talk to each other over optical fibres, and every new generation needs links at double the speed.",
+  "With the move to 400 gigabits per lane, the optical signal weakens before it arrives using today's dominant technology, while the company's technology re-amplifies the signal without changing the electronics or the surrounding network.",
+  "New investors took part in the round, including Intel's investment arm, and the company will use the money to expand its team and its partnerships with data centres, because the speed of AI does not exceed the speed of the links between its chips.",
+  "Simply put: the bottleneck is now in the optical cables, not the chips, so did you expect light itself to need boosting? Or did you think speed had no limits?",
+  "Did you expect light itself to need boosting? Or did you think speed had no limits?"
+ ]
+}

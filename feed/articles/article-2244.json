@@ -1,0 +1,24 @@
+{
+ "id": 2244,
+ "slug": "article-2244",
+ "title": "🖱️ Dexter-1: a small open model that moves your computer mouse while watching the screen!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🖱️ Dexter-1: a small open model that moves your computer mouse while watching the screen!",
+  "A small open-source AI model called Dexter-1 has been launched, just 0.8 billion parameters in size, with a single job: moving the computer mouse on behalf of a larger AI agent that plans and thinks.",
+  "You give it a short command such as \"click the submit button\", and it watches the screen as if it were a video, carrying out clicks, drags and scrolling directly by moving the cursor, without reading the page's code or its internal structure.",
+  "In difficult tests, paired with a large planning model, it achieved a 92.1% success rate at a cost of $0.80 per task and 120 seconds on average, beating a well-known rival on speed that needed 378 seconds.",
+  "The model is available free under an open licence and runs on a powerful graphics card; it can even be tried locally on modern Mac computers, although it is slower there.",
+  "Simply put: AI now has a brain that plans and a small hand that executes, so would you let it use your computer? Or do you fear its mistakes?",
+  "Would you let it use your computer? Or do you fear its mistakes?"
+ ]
+}

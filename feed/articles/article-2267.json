@@ -1,0 +1,24 @@
+{
+ "id": 2267,
+ "slug": "article-2267",
+ "title": "📱 Microsoft's Sico-GUI: AI That Controls Your Android Phone Without Internet!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📱 Microsoft's Sico-GUI: AI That Controls Your Android Phone Without Internet!",
+  "Microsoft has launched a family of free models called Sico-GUI in four sizes from 0.8 to 9 billion parameters, running locally and controlling Android apps on your behalf.",
+  "The way it works is simple: the model takes a screenshot of your phone, understands what is on it, then performs a single step such as tapping a button, scrolling, or typing text, as if you asked it to open an app or turn off Wi-Fi, all without sending your screenshots to any cloud server.",
+  "But the experience is still experimental: the largest model succeeded in only 61.5% of 116 test tasks, and the smallest in 29%, so it may tap what should not be tapped, and these are not apps ready to install but models needing technical setup.",
+  "The models are available to download for free under an open license, and there is a browser demo where you upload a screenshot and write your command and it shows you where the model would tap.",
+  "Simply put: your phone may carry out your commands by itself without internet, so would you give it the right to tap for you? Or keep your hand on the screen?",
+  "Would you give it the right to tap for you? Or keep your hand on the screen?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2231,
+ "slug": "article-2231",
+ "title": "🧮 An AI Agent Proves Mathematics: One Model Builds and Another Tries to Tear It Down!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧮 An AI Agent Proves Mathematics: One Model Builds and Another Tries to Tear It Down!",
+  "A new free tool called ProofFinder has launched, working with an open-source AI agent, and its job is to try to prove mathematical results with strict formal proof, not just a guess that sounds convincing.",
+  "The idea is clever: one model writes the proof, a second model tries to break it and search for counterexamples, then the surviving proofs are sent to an independent registry that rechecks them automatically step by step, so only what is truly correct gets through.",
+  "The developer says it pointed the tool for a full week at open, unsolved problems and came out with ten research papers, including a new result in the analysis of integers, and these are the developer's own claims so far.",
+  "The tool runs on Linux, Mac, and Windows and works with any AI model, and the most important lesson goes beyond mathematics: one model does the work, another tries to tear it down, and an independent checker settles the result.",
+  "Simply put: AI now reviews itself before you trust it, so is this what we need for all our important work? Or is a quick answer enough?",
+  "Is this what we need for all our important work? Or is a quick answer enough?"
+ ]
+}

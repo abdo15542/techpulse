@@ -1,0 +1,24 @@
+{
+ "id": 2275,
+ "slug": "article-2275",
+ "title": "📱 A Small AI Model Sees and Hears on Your Phone Without a Server: Kanana Launches Open!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📱 A Small AI Model Sees and Hears on Your Phone Without a Server: Kanana Launches Open!",
+  "South Korea's Kakao has launched its Kanana-2-O model, just 1.3 billion parameters in size, running on the phone itself and understanding text, images and audio together, and released it as open source for developers and startups.",
+  "Because all processing happens on the device, your photos and voice are not sent to an external server, and the model works even with a weak network. The company's example: photograph a school trip notice and ask aloud about the meeting time and place if it rains tomorrow, and it reads the notice and your question together and answers.",
+  "The company also released a compressed version that cuts memory use to roughly a third, and an assistant model that speeds up generating answers, so the model fits phones' limited resources.",
+  "In an internal evaluation of 52 tests, the company says its small model outperformed models six times its size on Korean image and audio tasks, and its license allows commercial use under specific conditions.",
+  "Simply put: an AI that sees, hears and stays inside your phone protects your privacy — do you prefer AI on the device? Or the power of cloud servers?",
+  "Do you prefer AI on the device? Or the power of cloud servers?"
+ ]
+}

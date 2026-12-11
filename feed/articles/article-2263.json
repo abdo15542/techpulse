@@ -1,0 +1,24 @@
+{
+ "id": 2263,
+ "slug": "article-2263",
+ "title": "🛡️ Apache Update Fixes 14 Vulnerabilities: One Critical Flaw Could Allow Remote Code Execution!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Apache Update Fixes 14 Vulnerabilities: One Critical Flaw Could Allow Remote Code Execution!",
+  "Version 2.4.72 of the famous Apache web server has been released to fix 14 security vulnerabilities at once: one critical, four important, four medium, and five low severity.",
+  "The most dangerous is a flaw in the HTTP/2 module that lets a remote attacker corrupt the server's memory and crash its processes, and possibly execute code on the server itself, in versions from 2.4.17 to 2.4.71 when certain reverse hostname lookup settings are enabled.",
+  "Other flaws could allow bypassing digital certificate checks to reach protected pages, bypassing basic login in certain conditions, or crashing the server with specially crafted requests.",
+  "The advice is clear for anyone running a website or server: update to version 2.4.72 immediately, because the flaws are now publicly detailed and attackers read the same announcements you do.",
+  "Simply put: a server powering millions of websites needed an urgent patch, so do you update your servers and programs as soon as updates are released? Or do you postpone them?",
+  "Do you update your servers and programs as soon as updates are released? Or do you postpone them?"
+ ]
+}

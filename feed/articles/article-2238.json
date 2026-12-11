@@ -1,0 +1,24 @@
+{
+ "id": 2238,
+ "slug": "article-2238",
+ "title": "✅ Claude Reviews Code and Approves It: Starting With Silent Monitoring First!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Claude"
+ ],
+ "body": [
+  "✅ Claude Reviews Code and Approves It: Starting With Silent Monitoring First!",
+  "Programming teams can now allow the AI agent Claude to review code changes and officially approve them, in a new experimental feature for team and company plans.",
+  "The way it works is cautious and smart: the team places a rules file defining which changes the agent may approve and who must sign off, and it starts in \"monitoring\" mode where the agent only writes its opinion without approving anything, so you can see for yourself what it would have done.",
+  "After weeks of comparing its decisions with your programmers' decisions, if you find they mostly match, you delete the monitoring line and actual approval begins, and you can make its check a mandatory condition before merging any code.",
+  "The benefit is clear for teams drowning in repetitive routine reviews: senior programmers' time goes to the hard decisions, while the agent handles the simple, safe changes.",
+  "Simply put: AI has become a colleague who signs off on your work, so would you trust its signature after a monitoring period? Or keep approval human forever?",
+  "Would you trust its signature after a monitoring period? Or keep approval human forever?"
+ ]
+}

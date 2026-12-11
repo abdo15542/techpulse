@@ -1,0 +1,24 @@
+{
+ "id": 2260,
+ "slug": "article-2260",
+ "title": "🚗 Micron's New Car Memory: 80% Faster and Over 2 Terabytes per Second!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cars"
+ ],
+ "body": [
+  "🚗 Micron's New Car Memory: 80% Faster and Over 2 Terabytes per Second!",
+  "Micron has begun shipping qualified samples of automotive-grade LPDDR6 memory, becoming the first company to reach this step, with samples now going to selected partners to test in future vehicle platforms.",
+  "The new memory is about 80% faster than the previous LPDDR5X generation, with system data transfer speeds exceeding 2 terabytes per second, along with higher power efficiency.",
+  "Why does a car need all this speed? Because it processes camera, sensor, navigation, and voice-interface data locally and instantly, and driver-assistance systems and self-driving taxis cannot tolerate delay.",
+  "The same memory suits general-purpose robots and humanoid robots, because they share cars' need for speed, reliability, and safety in harsh conditions and over a long operating life, but it is still samples for testing and has not yet reached production cars.",
+  "Simply put: the smart car's brain has become much faster at moving data, so do you expect self-driving cars to get closer? Or is the road still long?",
+  "Do you expect self-driving cars to get closer? Or is the road still long?"
+ ]
+}

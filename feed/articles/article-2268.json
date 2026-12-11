@@ -1,0 +1,24 @@
+{
+ "id": 2268,
+ "slug": "article-2268",
+ "title": "🏦 Bank Forms Sent Sensitive Numbers to Ad Platforms Before You Pressed \"Submit\"!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "🏦 Bank Forms Sent Sensitive Numbers to Ad Platforms Before You Pressed \"Submit\"!",
+  "Security researchers found that online account-opening forms at eight US banks and credit unions were sending applicants' data to major ad platforms while they typed, even if the person never completed or submitted the form at all.",
+  "The data included email address, phone number, and Social Security number, and sometimes driver's license number and the bank account numbers used for the initial deposit, all through marketing tracking tools planted on the form pages.",
+  "The banks said the data was sent in hashed form that cannot be read directly, but researchers stressed that hashing does not make data anonymous, as the platform can match the fingerprint against what it already has, and cracking number-only fingerprints is far easier.",
+  "All eight banks were notified, and only one stopped the collection and deleted the code, while others did not respond, and the lesson for everyone is that what you type into a sensitive form may leave your browser before you decide to send it.",
+  "Simply put: even a form you never submitted may leak your data, so do you carefully review what you type into bank forms? Or do you trust websites?",
+  "Do you carefully review what you type into bank forms? Or do you trust websites?"
+ ]
+}

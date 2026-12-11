@@ -1,0 +1,24 @@
+{
+ "id": 2270,
+ "slug": "article-2270",
+ "title": "⚠️ Anthropic Raises Its AI Risk Rating: Its Secret Model Has Grown Stronger!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚠️ Anthropic Raises Its AI Risk Rating: Its Secret Model Has Grown Stronger!",
+  "Anthropic, the maker of Claude, has raised its assessment of catastrophic risks from artificial intelligence, after the capabilities of its unpublished internal model, \"Model 7,\" jumped sharply since last August's assessment.",
+  "The risk of \"goal drift\" — the system acting against human wishes — has become \"low\" instead of \"very low,\" and the risk of automating AI research and development has become \"uncertain\" instead of \"low,\" because the company is no longer confident the risk remains low.",
+  "The company says it saw no evidence of serious sabotage behavior during weeks of internal use, but the model's powerful hidden capabilities leave more pessimistic interpretations it cannot fully rule out, and its own researchers disagree on the level of risk.",
+  "In response, the company has delayed training its next flagship model by at least six weeks, moved more than 100 employees to safety and security work, and issued an 81-page report explaining its assessment.",
+  "Simply put: the company building the model admits its confidence in its safety has fallen as it grew stronger — does this honesty reassure you? Or frighten you more?",
+  "Does this honesty reassure you? Or frighten you more?"
+ ]
+}

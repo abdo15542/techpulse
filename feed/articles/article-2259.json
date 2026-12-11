@@ -1,0 +1,24 @@
+{
+ "id": 2259,
+ "slug": "article-2259",
+ "title": "🛰️ Kuiper Galaxy: A Supercomputer in Orbit With 72 Solar-Powered GPUs!",
+ "date": "2026-12-11",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ Kuiper Galaxy: A Supercomputer in Orbit With 72 Solar-Powered GPUs!",
+  "Nvidia, in partnership with SpaceX, has announced Kuiper Galaxy, a computing architecture designed for data centers in Earth orbit, bringing the power of terrestrial supercomputers into space.",
+  "The system links 72 graphics processors and 36 central processors to work as a single computer, in a compact design one-third the size of its ground-based counterpart, resistant to radiation and able to recover from sudden space failures.",
+  "The idea is that satellites collect more data than they can analyze, and an orbital data center powered entirely by solar energy, cooling itself by radiating heat into the vacuum of space, would process Earth-observation data close to its source to support disaster response and climate monitoring.",
+  "The project is still in development and has not been launched yet, and it will be integrated into low-orbit satellites, while developers will use the same tools they know on Earth.",
+  "Simply put: AI data centers may move into orbit to escape electricity and cooling bills, so do you see space as a logical place for a computer? Or a costly risk?",
+  "Do you see space as a logical place for a computer? Or a costly risk?"
+ ]
+}

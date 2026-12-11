@@ -1,0 +1,24 @@
+{
+ "id": 2265,
+ "slug": "article-2265",
+ "title": "🔐 Solana Brings Together 60 Companies Against Quantum Computers: Protecting Assets by March 2027!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 Solana Brings Together 60 Companies Against Quantum Computers: Protecting Assets by March 2027!",
+  "The Solana network has launched a working group of 60 companies and institutions to move the network to encryption that resists future quantum computers, including trading platforms, payment companies, digital wallets, and stablecoin issuers.",
+  "The two announced goals are protecting assets on the main network with post-quantum encryption by March 31, 2027, and updating the network's entire consensus mechanism by the end of the same year, and work in this direction began in 2025 and is now accelerating.",
+  "The idea, simply put, is that a sufficiently powerful quantum computer could break current encryption and drain wallets, so preparing early is cheaper than waiting until the danger becomes real.",
+  "But the transition is not free: quantum-resistant signatures are much larger, and a test network showed a drop in processing speed of about 90%, a difficult equation for a network that sells itself on speed.",
+  "Simply put: the encryption race against quantum computers has truly begun, so do you see early preparation as wisdom? Or an exaggeration of fear?",
+  "Do you see early preparation as wisdom? Or an exaggeration of fear?"
+ ]
+}

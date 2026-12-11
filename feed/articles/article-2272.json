@@ -1,0 +1,24 @@
+{
+ "id": 2272,
+ "slug": "article-2272",
+ "title": "💊 AI Designs Antibodies on the First Try: Success on 24 Difficult Targets!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💊 AI Designs Antibodies on the First Try: Success on 24 Difficult Targets!",
+  "Latent Labs, founded by a team that helped develop AlphaFold 2, has launched its Latent-X3 model for designing antibodies with artificial intelligence on the first attempt, without long rounds of trial and error in the lab.",
+  "The company says the model succeeded in finding binders for all 24 difficult targets it was tested on and had not seen in training, including targets buried in the cell surface that are hard to grip — the very problems that stall real drug programs.",
+  "Most striking is that it designed antibodies that distinguish a cancer-linked protein from its normal counterpart, even though the difference between them is a single amino acid, and immune cells were directed to kill the cells carrying the cancerous version while leaving the healthy ones alone.",
+  "On the same launch day, the pharmaceutical giant AbbVie signed a partnership to use the company's models and exclusive versions of them in immunology, neurology and oncology, but all the results still come from the company itself, and the molecules have not yet been tested in a living organism.",
+  "Simply put: drug design could move from years of trial and error to precise calculations — would you trust a drug designed by AI? Or wait for years of testing?",
+  "Would you trust a drug designed by AI? Or wait for years of testing?"
+ ]
+}

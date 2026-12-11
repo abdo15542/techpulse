@@ -1,0 +1,24 @@
+{
+ "id": 2255,
+ "slug": "article-2255",
+ "title": "🏥 MedGemma 2 From Google: Medical AI That Works on Your Phone Without Internet!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏥 MedGemma 2 From Google: Medical AI That Works on Your Phone Without Internet!",
+  "Google has launched its open medical model MedGemma 2 in a small version that runs directly on a phone or laptop, with no internet connection at all.",
+  "The model needs only about 4 to 5 gigabytes of memory, so it runs on modern phones and ordinary computers. It is built on the Gemma 4 family and trained to help developers build smart health apps.",
+  "The big benefit is for rural clinics and hospitals with limited resources, where the internet is intermittent or absent: the model works locally, draws on medical references stored on the device itself, and cites them in its answers so you can verify them.",
+  "An important warning: the model is a starting point for developers, not a medical device, and should not be used directly for diagnosis or treatment decisions without verification and adaptation by specialists. Its predecessor was downloaded more than 10 million times.",
+  "Simply put: medical AI now works without internet, so would you trust a health app on your phone? Or do you prefer the doctor alone?",
+  "Would you trust a health app on your phone? Or do you prefer the doctor alone?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2278,
+ "slug": "article-2278",
+ "title": "🛰️ A Pixel Phone May Send a Satellite SOS After a Car Crash If the Call Fails!",
+ "date": "2026-12-11",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "🛰️ A Pixel Phone May Send a Satellite SOS After a Car Crash If the Call Fails!",
+  "Google is working on a backup plan for the car crash detection feature in Pixel phones: if contacting emergency services proves impossible, the phone sends an automatic text message instead of a call, even via satellite.",
+  "The current feature detects a severe crash and calls emergency services if you do not respond, but in a remote area with no coverage the call may never go out at all. New code in the Personal Safety app adds a notification saying \"could not reach them, sending a message instead.\"",
+  "The message may include your location, the app retries if sending fails, and it may prefer a SIM connected to a satellite network to bypass weak ground coverage, without you needing to point the phone at a satellite as with the current SOS.",
+  "All of this is still code under development that Google has not officially announced, and it is unknown which phones and carriers will support it or when it will arrive, and its success remains dependent on satellite coverage and signal conditions.",
+  "Simply put: an automatic message with your location could save your life where there is no network — do you see it as an essential feature in any phone? Or a secondary extra?",
+  "Do you see it as an essential feature in any phone? Or a secondary extra?"
+ ]
+}
