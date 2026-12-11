@@ -1,0 +1,25 @@
+{
+ "id": 2214,
+ "slug": "article-2214",
+ "title": "🛡️ A Flaw in TeamCity Steals Software Build Secrets: Update Before December 13!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ A Flaw in TeamCity Steals Software Build Secrets: Update Before December 13!",
+  "On December 10, the US cybersecurity agency added a serious flaw in the TeamCity software build platform to its list of actively exploited vulnerabilities, and gave federal agencies until December 13 to fix it.",
+  "The flaw carries the number CVE-2026-136858 and a severity score of 9.1 out of 10, and allows an attacker with no account at all to impersonate an authorized build agent during its registration, intercept builds, reach the secrets and passwords delivered to the agent, and even tamper with the build results themselves.",
+  "A build agent is the computer that receives a program's code, builds it, and publishes it, so compromising it does not mean stealing one server, but threatening the entire software production chain from source to user.",
+  "The flaw affects all self-hosted TeamCity versions before the fixed releases 2026.3, 2026.2.3, and 2026.1.7, while the cloud version has already been fixed by the company itself.",
+  "No successful exploitation cases have been publicly confirmed so far, but exploitation attempts were spotted one day after the flaw was announced, so anyone running their own server should update immediately and review the secrets that passed through their agents.",
+  "Simply put: the most dangerous breach is the one that enters through the factory door, not the store door, so does your company review its secrets after every update? Or just update and forget?",
+  "Does your company review its secrets after every update? Or just update and forget?"
+ ]
+}

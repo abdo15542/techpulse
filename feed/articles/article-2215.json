@@ -1,0 +1,24 @@
+{
+ "id": 2215,
+ "slug": "article-2215",
+ "title": "🔐 Anthropic Stops Claude From Breaking Encryption: Even Certified Researchers!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 Anthropic Stops Claude From Breaking Encryption: Even Certified Researchers!",
+  "On Tuesday, December 8, Anthropic expanded the safety controls in its advanced Claude models, banning work on finding new ways to attack the widely used encryption that protects internet communications and bank data.",
+  "The ban covers attacking current standard algorithms and their quantum-resistant alternatives, and designing secure communication protocols, and applies to all users, including certified security researchers who usually get broader permissions for defensive work.",
+  "The company said its models are advancing quickly in mathematics and cryptography and that controls must keep pace with this progress. The decision came after official US warnings and a joint statement with OpenAI on December 5 about mathematical flaws discovered while testing unpublished models.",
+  "Anthropic acknowledges the ban may halt some legitimate mathematical research, because the same knowledge that proves a protocol's weakness could be used to break it.",
+  "Simply put: an AI company is restricting its own model out of fear of its power, so is this responsible behavior that protects everyone? Or does it sideline honest researchers and leave the field to others?",
+  "Is this responsible behavior that protects everyone? Or does it sideline honest researchers and leave the field to others?"
+ ]
+}

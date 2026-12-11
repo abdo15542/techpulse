@@ -1,0 +1,24 @@
+{
+ "id": 2225,
+ "slug": "article-2225",
+ "title": "🤖 LobsterAI 3: An AI Agent You Control From Your Phone!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 LobsterAI 3: An AI Agent You Control From Your Phone!",
+  "China's NetEase Youdao has announced the release of LobsterAI 3.0, an AI agent that runs on your computer and carries out multi-step tasks, after moving its core engine to a new platform.",
+  "The company says the release is 64% faster in execution, 10.7% better at completing tasks, and uses 21.8% fewer tokens, figures from the company itself that have not yet been independently tested.",
+  "The most important new feature is a phone app for iPhone and Android that lets you send tasks to your computer and control them remotely, with multiple side conversations, better document editing, and integration with platform add-ons.",
+  "Existing users can migrate without losing their data, custom interfaces, or scheduled tasks, and the software remains open source.",
+  "Simply put: your smart agent works on your computer while you are away, so do you trust it with your files? Or is remote control a risk?",
+  "Do you trust it with your files? Or is remote control a risk?"
+ ]
+}

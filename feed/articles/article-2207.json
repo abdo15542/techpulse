@@ -1,0 +1,25 @@
+{
+ "id": 2207,
+ "slug": "article-2207",
+ "title": "📊 Grafana Launches Two Models: One Watches Your Systems, the Other Judges Your Agents!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📊 Grafana Launches Two Models: One Watches Your Systems, the Other Judges Your Agents!",
+  "On December 10, Grafana Labs launched two specialized AI models: the first, o11y-1 Flash, is open-weight and builds monitoring dashboards, writes queries, and investigates outages; the second, Gavel-1, reads AI agent conversations and judges whether the agent actually did what the user asked.",
+  "The problem they address is that agents can fail silently: they work and answer quickly, but with a wrong answer and no warning, and no team can read every conversation to check.",
+  "The first model runs on the company's own infrastructure, so sensitive monitoring data does not leave for an external interface. It was trained on about twelve thousand examples from real work sessions and achieved 81.3% on a monitoring-tasks test, compared with 64.1% for the model it was built on.",
+  "Gavel-1, meanwhile, gives each conversation a probability of success, failure, or partial success, directing humans only to the important cases. It scored 88 out of 100 on the company's internal test, compared with 66 for the previous model, at a quarter of the cost and more than four times the speed.",
+  "The weights are published under an open license that lets teams adapt both models and run them on their own machines, while the larger version of Gavel-1 is in a private cloud preview.",
+  "Simply put: smart agents now have a smart watchdog holding them to account. Will this build real trust in AI at work, or add a new layer of complexity?",
+  "Will this build real trust in AI at work, or add a new layer of complexity?"
+ ]
+}

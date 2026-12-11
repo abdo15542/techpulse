@@ -1,0 +1,24 @@
+{
+ "id": 2217,
+ "slug": "article-2217",
+ "title": "📱 Microsoft Teaches a Small Model to Use Your Phone: It Taps, Types, and Navigates by Itself!",
+ "date": "2026-12-11",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📱 Microsoft Teaches a Small Model to Use Your Phone: It Taps, Types, and Navigates by Itself!",
+  "Microsoft has released the SeCo-GUI model family in four sizes from 0.8 to 9 billion parameters, under an open license. They are AI agents that read Android phone screenshots and perform tapping, typing, scrolling, and navigating inside apps just as a human does.",
+  "The real story is in the training method: over seven rounds, the model generates its own training data from its interaction with apps, builds a map of each app's states, and its mistakes become correction tasks for the next round, without a human team teaching every step.",
+  "The result is a clear leap: the largest model's success in an Android tasks test rose from 45.4% to 61.5%, and even the smallest model jumped from 12.4% to 29%.",
+  "Microsoft published the models and training tools together, so any developer can try the same loop on their apps without a human labeling team.",
+  "Simply put: a small agent learns from its experience on your phone and carries out your tasks inside apps, so would you hand it your phone with confidence? Or fear a wrong tap in a sensitive app?",
+  "Would you hand it your phone with confidence? Or fear a wrong tap in a sensitive app?"
+ ]
+}

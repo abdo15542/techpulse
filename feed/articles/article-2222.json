@@ -1,0 +1,24 @@
+{
+ "id": 2222,
+ "slug": "article-2222",
+ "title": "🎮 Discord Phoenix: The App Rebuilt to Use Less Memory!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🎮 Discord Phoenix: The App Rebuilt to Use Less Memory!",
+  "Discord has begun rolling out a rebuilt version of its app called Phoenix to Nitro subscribers starting December 10, on Windows, Mac, iPhone, and Android, with a free release for everyone once it stabilizes, though no date has been announced yet.",
+  "The new version is written in Rust instead of the old heavy frameworks, and your servers, messages, and settings stay as they are when you switch from within the settings, you can return to the old version at any time, and switching is per device.",
+  "In an independent test on a single phone, Phoenix used about 28% less memory than the current app, 479 MB versus 663 MB, although it used slightly more for rendering the interface.",
+  "But the rollout is gradual over about a week, does not include the browser or Linux during early access, and the cheaper Nitro Basic subscription does not qualify you.",
+  "Simply put: the heavy chat app has become lighter, so is the speed worth an early paid subscription? Or will you wait for the free version?",
+  "Is the speed worth an early paid subscription? Or will you wait for the free version?"
+ ]
+}

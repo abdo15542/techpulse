@@ -1,0 +1,26 @@
+{
+ "id": 2199,
+ "slug": "article-2199",
+ "title": "📞 Samsung Records WhatsApp and Telegram Calls: A Red Button Inside the Call Itself!",
+ "date": "2026-12-11",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "📞 Samsung Records WhatsApp and Telegram Calls: A Red Button Inside the Call Itself!",
+  "Samsung is testing a new feature in One UI 9.5 that records voice calls inside other apps, not just in the Phone app. The feature has already been seen working on a Galaxy S26 Ultra, even though it remains hidden from beta users.",
+  "The supported apps include WhatsApp, Telegram, Google Meet, Messenger, and Instagram, and each app can be enabled with its own toggle in the settings of Samsung's Phone app.",
+  "During a WhatsApp call, a \"Record call\" button appears next to the live translation tools. Tapping it starts a countdown, the other party hears a voice announcement that the call is being recorded, and the button then turns into a timer with a red stop icon.",
+  "After the call ends, the recording is saved in the Voice Recorder app, and the phone's AI can convert it into written text, labeling each speaker and the timing of their speech, and even translate and summarize the transcript.",
+  "But there is a gap in the warning: anyone who joins the call after recording has started may not hear the announcement, so Samsung asks users to tell everyone and obtain their consent.",
+  "The feature has not been officially released yet, and its arrival may vary by phone model, country, and local call-recording laws.",
+  "Simply put: your phone can now record calls in chat apps and transcribe them into text. Is this a useful tool for work and documentation, or a new door to violating call privacy?",
+  "Is this a useful tool for work and documentation, or a new door to violating call privacy?"
+ ]
+}

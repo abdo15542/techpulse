@@ -1,0 +1,25 @@
+{
+ "id": 2203,
+ "slug": "article-2203",
+ "title": "🛒 Siri Co-Founder Builds a Shopping Agent That Negotiates for You: One Agent for the Seller, One for the Buyer!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛒 Siri Co-Founder Builds a Shopping Agent That Negotiates for You: One Agent for the Seller, One for the Buyer!",
+  "Tom Gruber, one of the co-founders of the Siri voice assistant, has founded a new nonprofit organization announced on December 9, whose goal is to set open rules for AI agents that shop on behalf of people and negotiate prices.",
+  "The core idea is to split the AI into two agents: a buyer agent that works solely in your interest, and a seller agent that works in the store's interest. They meet through a public product database, instead of a single assistant advising you while also profiting from ads and sellers.",
+  "Current assistants from major companies may steer you toward options that serve their advertising interests rather than yours, while an independent agent searches sellers' listings, compares, negotiates the best price, and exposes fraudulent deals before you fall for them.",
+  "The buyer agent will be linked to a verified identity through a token signed by a financial institution, so the seller knows it is dealing with a real human, not fake robots.",
+  "The organization held its first meeting in early December, attended by brands, stores, banks, and payment platforms, and plans to publish its first set of standards in mid-January 2027, inviting the commerce community to participate.",
+  "Simply put: soon your smart agent may negotiate with the seller's smart agent over the price of your next phone. Do you trust an agent to buy for you, or do you prefer to see and choose yourself?",
+  "Do you trust an agent to buy for you, or do you prefer to see and choose yourself?"
+ ]
+}

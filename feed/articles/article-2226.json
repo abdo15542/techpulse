@@ -1,0 +1,24 @@
+{
+ "id": 2226,
+ "slug": "article-2226",
+ "title": "💸 A $1,000 Donation Arrived as Just $60: A GitHub Bug Lasted Two Years!",
+ "date": "2026-12-11",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "💸 A $1,000 Donation Arrived as Just $60: A GitHub Bug Lasted Two Years!",
+  "The developer of an open-source maps project discovered that a one-time $1,000 donation through GitHub Sponsors reached him as only $60, because the platform swapped the donation amount and the fees: the $1,000 was counted as fees and the $60 as the donation.",
+  "Reviewing his accounts, he found that about $5,400 in one-time donations had been withheld as fees since September 2024, including more than $4,200 in individual donations that reached him as zero, even though individual donations carry no fees at all and organizational fees are 6% at most.",
+  "GitHub confirmed a hidden billing bug that affected fewer than 20 developers with a total amount of less than $20,000, said the fix has been rolled out and that it paid the overdue amounts directly, and that it is reviewing how it handled an old report of the same problem in 2024.",
+  "The lesson for every developer who relies on donations: review your transaction statement yourself, because big platforms make mistakes too.",
+  "Simply put: a small error in one field swallowed two years of donations, so do you trust platforms without checking? Or do you review every dollar yourself?",
+  "Do you trust platforms without checking? Or do you review every dollar yourself?"
+ ]
+}

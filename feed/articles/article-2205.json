@@ -1,0 +1,25 @@
+{
+ "id": 2205,
+ "slug": "article-2205",
+ "title": "🔬 AutoSim Writes Physics Simulations by Itself: Open Equations, Not a Black Box!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔬 AutoSim Writes Physics Simulations by Itself: Open Equations, Not a Black Box!",
+  "Japanese company Sakana has launched an open-source system called AutoSim, in which coding agents write complete physics simulation programs from observed data, then test them and rewrite them again and again until their predictions match reality.",
+  "The essential difference is that the output is not a mysterious neural network that predicts without explaining, but readable code that a scientist can read, modify, and challenge, because the equations, parameters, and assumptions are all visible in front of them.",
+  "The agent can modify the equations, boundary conditions, calculation method, and parameters together in a single search of up to thirty attempts, keeping a tree of previous versions to build on, and it works with seven well-known coding agents.",
+  "The system was tested on twenty physics datasets, including well-known simulations and real observations such as smoke plumes and oil droplets. It achieved the lowest final-step error on nine of them, outperforming its competitors, and its advantage grew the longer the prediction horizon.",
+  "But the search is not cheap: a single run took on average about ten hours and millions of tokens, so the cost lies in the agent and the computing, not in the free system itself.",
+  "Simply put: AI now writes the laws of physics as open code instead of guessing them in secret. Is this the future of scientific research, or does its high cost limit its spread?",
+  "Is this the future of scientific research, or does its high cost limit its spread?"
+ ]
+}
