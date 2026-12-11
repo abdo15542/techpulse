@@ -1,7 +1,347 @@
 {
- "count": 2106,
- "generated": "2026-12-10T23:18:41.298235Z",
+ "count": 2140,
+ "generated": "2026-12-11T03:11:34.383523Z",
  "articles": [
+  {
+   "id": 2140,
+   "slug": "article-2140",
+   "title": "🔐 A Hack Shakes the Pentagon: A Foreign Actor Breaches Two U.S. Cyber Command Networks!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2139,
+   "slug": "article-2139",
+   "title": "🇨🇳 A New Chinese Wave: \"MiniMax M4,\" \"Qwen4,\" and the Free \"Ling\" Narrow the Gap With America!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2138,
+   "slug": "article-2138",
+   "title": "🎙️ Microsoft Launches \"MAI Transcribe 2.5\": An Hour of Audio to Text in 6 Seconds for 10 Cents!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2137,
+   "slug": "article-2137",
+   "title": "🔥 Meta Cuts the Price of \"Muse Ember 1.1\" by 30%: A Cheaper Agent, Free Until December 15!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2136,
+   "slug": "article-2136",
+   "title": "🌇 OpenAI Switches Off \"GPT-5\" and \"o3\" Today: 6 Models Leave the API for Good!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2135,
+   "slug": "article-2135",
+   "title": "🏢 Alibaba Merges 4 Teams Into One Unit: Enterprise AI Led by a Man in His Thirties!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2134,
+   "slug": "article-2134",
+   "title": "🧬 \"GPT-6.2 Astra\" Analyzes Molecules Like the Experts: It Maps Proteins in Hours Instead of Weeks!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2133,
+   "slug": "article-2133",
+   "title": "⚖️ A New U.S. Law: The AI Developer Pays for Its Agent's Mistakes... \"No Loophole in the Law\"!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2132,
+   "slug": "article-2132",
+   "title": "🛡️ Nvidia Turns the Tables: It Will No Longer Sell Its Chips... It Will Rent Out Whole Systems and Keep Ownership!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2131,
+   "slug": "article-2131",
+   "title": "💰 Nvidia Shuts the Door on China: H200 Shipments Stop for Good, and No Licenses for Its Successor!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2130,
+   "slug": "article-2130",
+   "title": "🖼️ GitHub Turns Code Review into Pictures... 'Projections' Draws What a Change Did Instead of Its Lines!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2129,
+   "slug": "article-2129",
+   "title": "🎵 Spotify Finally Frees the Free Tier... Play Any Song You Want Without Shuffle!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2128,
+   "slug": "article-2128",
+   "title": "📺 Telegram Launches 'Live Stories'... Go Live from Your Story and Interact with Your Audience Moment by Moment!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2127,
+   "slug": "article-2127",
+   "title": "🚀 Europe's Hera Flies Itself in Deep Space... the First Fully Autonomous Maneuver with No Orders from Earth!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2126,
+   "slug": "article-2126",
+   "title": "▶️ Buy Straight from a YouTube Ad: Google Brings Google Pay Checkout to Video Ads!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2125,
+   "slug": "article-2125",
+   "title": "🏆 Muse Sweeps Europe: The No. 1 Free App in Apple's Store in All 27 EU Countries!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2124,
+   "slug": "article-2124",
+   "title": "💰 AI Data Center Spending Jumps 95%: America's Top 4 Clouds Spent $208.7 Billion in a Single Quarter!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2123,
+   "slug": "article-2123",
+   "title": "🎨 Adobe Joins Muse: Photoshop, Lightroom, and Acrobat Work Inside Meta's Agent!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2122,
+   "slug": "article-2122",
+   "title": "📱 Amazon Is Coming Back to Your Pocket: AI Wearables Powered by Alexa Start in 2027!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2121,
+   "slug": "article-2121",
+   "title": "🤖 A Google Engineer Resigns Publicly After 14 Years: The Company Broke Its Promise and the AI Race Is 'Reckless'!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2120,
+   "slug": "article-2120",
+   "title": "🔌 \"Gemini 4\" Officially Arrives in \"OpenClaw\" and Coding Agents... Inside the \"Ultra\" Subscription!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2119,
+   "slug": "article-2119",
+   "title": "🗄️ \"ClickHouse\" Offers \"Postgres\" with No Data Loss... with Just One Backup Copy!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2118,
+   "slug": "article-2118",
+   "title": "🐍 \"Python 3.16\" Removes \"pyio\" for Good: The End of the Pure Version of the Input/Output Library!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2117,
+   "slug": "article-2117",
+   "title": "🎧 \"Transcribe S2\" from Tether: Open Speech Transcription That Beats Nvidia in 25 Languages!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2116,
+   "slug": "article-2116",
+   "title": "🦀 \"Nanoclaw\": An Open-Source AI Assistant That Is Always On... and Answers You from WhatsApp!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2115,
+   "slug": "article-2115",
+   "title": "🤖 The Gemini Agent Reaches Every Company... and \"Minis\" Are Specialized Assistants with Their Own Identity!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2114,
+   "slug": "article-2114",
+   "title": "🔭 Why Did Some Galaxies in the \"Space Spider\" Stop Forming Stars in the Early Universe?",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2113,
+   "slug": "article-2113",
+   "title": "☄️ Comet \"3I/ATLAS\" Resembles Our Solar System's Oldest Meteorites... and Rules Out the Idea That It Was Made!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2112,
+   "slug": "article-2112",
+   "title": "📈 Nasdaq Launches \"Latitude\" Platform for Trading Tokenized Stocks with Same-Day Settlement!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2111,
+   "slug": "article-2111",
+   "title": "💻 HP Unveils New AI Computers... and \"Wolf\" Locks Agents Away in Sandboxes!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2110,
+   "slug": "article-2110",
+   "title": "🔍 Google Teaches Its \"SynthID\" Detector to Read Content Fingerprints... and the \"Verify\" Interface for Images Is Available to Everyone!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2109,
+   "slug": "article-2109",
+   "title": "🤖 \"Claude DoIt\" Finally Leaves the Trial... No Waiting List, in More Than 150 Countries!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2108,
+   "slug": "article-2108",
+   "title": "🔐 Signing Key for \"FiveTran\" Releases Stolen from Inside GitHub!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2107,
+   "slug": "article-2107",
+   "title": "🍫 Nestlé Confirms Its Data Was Breached... and a Ransomware Gang Demands $80 Million!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2106,
    "slug": "article-2106",
