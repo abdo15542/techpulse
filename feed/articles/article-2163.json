@@ -1,0 +1,29 @@
+{
+ "id": 2163,
+ "slug": "article-2163",
+ "title": "🛠️ Google Open-Sources AX: One Coding Agent That Works on Your Computer and on the Company's Servers!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "🛠️ Google Open-Sources AX: One Coding Agent That Works on Your Computer and on the Company's Servers!",
+  "Google has launched an open-source tool called AX that makes an AI agent work the same way on your laptop and on the company's huge servers, without rebuilding its settings from scratch every time.",
+  "The company presented the tool on December 10 through its developer blog, describing it as an \"open-source control plane for AI agent workloads,\" running on top of infrastructure called Agent Substrate, and it is still in a developer preview version numbered 0.4.",
+  "The problem AX solves is known to every team that moves an agent from its computer to shared servers: usually the team rebuilds everything by hand — where the agent runs, what files it starts with, what sites it can reach, and what keys it carries — but with AX all of that is written once in a single file, so the same description works in both places.",
+  "The tool divides the work into four pieces the team declares in simple text files: a \"workspace\" that defines the starting environment, saves a copy of it and gives each task its own copy; a \"gateway\" that lists the sites the agent is allowed to reach and fails any request to another site; a \"task\" that combines the image, workspace, gateway and goal into one isolated run; plus the agent's full lifecycle.",
+  "Its smartest trick concerns secret keys: the agent never sees the real key, only a substitute word, and when it requests something approved, a special proxy adds the real key to the request — so the Gemini key reaches Google without entering the agent's sandbox, while the key itself stays stored in a safe place on the server.",
+  "In the example Google showed, the Antigravity command-line agent fixed a failing test in a small Python project on a local computer, then the tests themselves judged the result and wrote their status to a file — meaning the tests decide success, not the agent's words.",
+  "In a second check task the company verified the isolation: the environment variable carrying the key contained only the word \"substitute,\" yet the connection to the Gemini service succeeded, while a test site failed to load at all, and the test file remained intact as it was, untouched by the agent.",
+  "With a single command called ax promote, the task, its workspace and its gateway were copied to another server cluster and rerun from scratch, finishing after 13 seconds with the same fix, on a cluster costing less than one dollar per hour.",
+  "During the preview phase Google advises pinning the version used, making each goal an independent task, verifying the saved result on resume, and giving the agent its own key — because its requests consume the key's quota even if it never sees it.",
+  "Simply put: one description runs your agent anywhere without it touching your secret keys, so are agents finally moving from experiment to real work? Or is the setup still harder than the benefit?",
+  "Are agents finally moving from experiment to real work? Or is the setup still harder than the benefit?"
+ ]
+}

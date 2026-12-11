@@ -1,0 +1,28 @@
+{
+ "id": 2168,
+ "slug": "article-2168",
+ "title": "📲 Nothing Phone 3 Finally Sends Its Files to iPhone via AirDrop!",
+ "date": "2026-12-11",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Nothing"
+ ],
+ "body": [
+  "📲 Nothing Phone 3 Finally Sends Its Files to iPhone via AirDrop!",
+  "Nothing has begun rolling out an update that adds AirDrop support to the Phone 3 through Google's Quick Share feature, so owners of the phone can send their files to iPhone, iPad and Mac and receive from them without any third-party app.",
+  "The company announced on December 11 that the feature was developed in cooperation with Google and Qualcomm, and that Phone 3 is the first phone with a Snapdragon 8s Gen 4 processor to support it. The update arrives gradually, so it may take days before it reaches all devices.",
+  "The feature lives inside Quick Share — Android's built-in sharing tool — so there is no separate app or complicated settings, and exchange works in both directions: sending and receiving.",
+  "To send a file from a Nothing phone to an Apple device, the Apple device owner sets the AirDrop option to \"Everyone for 10 Minutes,\" so their device appears in Quick Share on the Nothing phone, then photos, videos and documents are sent as usual.",
+  "To receive a file from an iPhone, the Phone 3 owner opens receive mode in Quick Share, so their phone appears in the AirDrop list on the iPhone, but the feature does not work with \"Contacts Only\" mode, so the visibility setting must be changed every time.",
+  "For now, Phone 3 alone gets the feature, and the company said support depends on the chip, which is why its other phones were not included in this rollout.",
+  "The road to this feature was long: Google made Quick Share work with AirDrop for the first time on the Pixel 10 series in November 2025, Nothing chief executive Carl Pei said right after that the company was studying bringing it to its phones, then in April it launched a temporary solution called Nothing Warp based on Google Drive for sharing files with Apple devices, before native support finally arrived.",
+  "If you own a Phone 3, check for the update from Settings, then System, then System update — this update may end one of the most common daily annoyances in homes that mix Android and iPhone devices.",
+  "Simply put: the sharing wall between Android and iPhone is finally cracking, so have you tried sending a file to an iPhone? Or is your phone still off the list?",
+  "Have you tried sending a file to an iPhone? Or is your phone still off the list?"
+ ]
+}

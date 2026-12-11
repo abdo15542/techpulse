@@ -1,0 +1,27 @@
+{
+ "id": 2151,
+ "slug": "article-2151",
+ "title": "🤖 Xiaomi Unveils MiMoMo: a Stronger AI With Just a 0.74% Increase in Size!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 Xiaomi Unveils MiMoMo: a Stronger AI With Just a 0.74% Increase in Size!",
+  "Xiaomi researchers have unveiled a new technique called MiMoMo that makes AI agents stronger without making the model much bigger, in a research paper published on 8 December and presented by the company's model lead Luo Fuli on 10 December.",
+  "The idea is to run part of the model twice: the system re-runs a block of 22 layers inside a huge mixture-of-experts model containing around 700 billion parameters, sharing the experts' parameters between the two passes, while each pass keeps its own attention, routers and components.",
+  "With this trick, the model's size grew by just 0.74%, compared with 38% if the traditional method of expanding depth were used — yet it achieved similar or better results in three AI agent benchmarks.",
+  "In the hardest of these tests, a coding benchmark called DeepSWE, the model's success rate jumped from 23% to 44%, and results improved by between 8.5 and 20.9 percentage points across the three tests.",
+  "More importantly, the new model completed tasks using between 11% and 36% fewer words per attempt — in other words, it works with less effort and reaches the result faster.",
+  "The researchers also found that the technique reduces the problem of overfitting when the same training data is reused several times: validation error fell by 11% when the data was reused eight times.",
+  "Luo Fuli noted that the team will publish more foundational research before launching the next model, MiMo-V3, as open source.",
+  "Simply put: instead of building a bigger, more expensive model, Xiaomi cleverly re-ran the same part twice — will this become the new path for developing AI? Or will huge models remain the answer?",
+  "Will this become the new path for developing AI? Or will huge models remain the answer?"
+ ]
+}

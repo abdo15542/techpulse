@@ -1,0 +1,27 @@
+{
+ "id": 2169,
+ "slug": "article-2169",
+ "title": "🛡️ Critical FortiManager flaw being exploited now: attackers get in with no password!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Critical FortiManager flaw being exploited now: attackers get in with no password!",
+  "Fortinet has warned customers about a critical flaw in its FortiManager and FortiAnalyzer network management software, after it emerged that hackers are actively exploiting it in ongoing attacks.",
+  "The flaw is tracked as CVE-2026-147577 and carries a severity score of 9.6 out of 10. It lies in the login mechanism for the management interface: an attacker with no account at all can send specially crafted requests over the web and run commands on the device as if they were the administrator, with no username and no password.",
+  "What makes FortiManager especially dangerous is that it is no ordinary device — it is the control panel organizations use to manage all their firewalls at once. Whoever takes it over could change the protection rules across the entire network from a single place.",
+  "The company said the flaw was found being exploited in the real world on FortiManager devices, and it published four internet addresses used by the attackers, along with the name of a file the attack leaves on an infected device, so administrators can check whether their devices have been breached.",
+  "The flaw has been added to the US Cybersecurity and Infrastructure Security Agency's list of known exploited vulnerabilities, with federal agencies given until December 13 to fix it — a sign of how serious the danger is and how fast action is needed.",
+  "The affected versions are 7.6.8, 8.0.1 and 8.0.2 of both products, and the fix is available in versions 8.0.3 and 7.6.9 and later. There is no temporary workaround that removes the need to update.",
+  "For those who cannot update right away, the company recommends restricting access to the management interface to trusted addresses only, or temporarily disabling web access, so the gate does not stay open to any attacker who can reach it.",
+  "Simply put: the network protection tool itself has become an open door for attackers. Do you update your organization's security devices as quickly as you update your phones, or is the guard the last to notice?",
+  "Do you update your organization's security devices as quickly as you update your phones, or is the guard the last to notice?"
+ ]
+}

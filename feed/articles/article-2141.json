@@ -1,0 +1,28 @@
+{
+ "id": 2141,
+ "slug": "article-2141",
+ "title": "📦 DHL Confirms Data Breach: Just Two Internal Accounts Opened the Door to the Attackers!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📦 DHL Confirms Data Breach: Just Two Internal Accounts Opened the Door to the Attackers!",
+  "Logistics group DHL confirmed on Thursday, December 10, that an unauthorized party accessed internal information in its systems, including limited data belonging to business customers and employees.",
+  "The company said the attacker used two compromised internal accounts to download the information, without mentioning any ransomware, software vulnerability, or file encryption.",
+  "It explained that most of what was stolen was information it described as \"low sensitivity\" and generally available to most of the company's staff, such as internal guides and procedure documents, though it could later be used in convincing phishing messages.",
+  "The more dangerous part was the attacker's access to a \"limited amount\" of business customer and employee data, and the company's FAQ page confirmed that this data includes personal data.",
+  "The company confirmed that the compromised access has been contained, that its operations and services were not affected, and that it is not aware of any stolen data having been published so far.",
+  "It added that it has not received any public ransom demand, and that it will comply with its reporting obligations and contact affected customers and individuals directly as soon as they are identified.",
+  "What remains unknown so far: how the two accounts were compromised, how many people are affected, what categories of data were stolen, and who is behind the attack.",
+  "The company warned its business customers about suspicious messages or calls claiming a connection to the incident, confirming that it will never ask them to reveal passwords or verification details.",
+  "Simply put: two stolen accounts were enough to steal data from the world's biggest shipping company, so is a strong password enough to protect your account? Or does protection need more than that?",
+  "Is a strong password enough to protect your account? Or does protection need more than that?"
+ ]
+}

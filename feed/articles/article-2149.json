@@ -1,0 +1,28 @@
+{
+ "id": 2149,
+ "slug": "article-2149",
+ "title": "🛡️ Microsoft Issues Emergency Fix for a Critical Flaw in Web Servers — and Hackers Are Exploiting It Now!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Microsoft Issues Emergency Fix for a Critical Flaw in Web Servers — and Hackers Are Exploiting It Now!",
+  "Microsoft has issued an emergency security update for a critical flaw in IIS, its software for hosting websites and business applications on Windows servers, after confirming that hackers are actively exploiting it.",
+  "The flaw is tracked as CVE-2026-105519 and lets an unauthenticated attacker bypass access restrictions on applications; depending on the application's settings, it could lead to sensitive information being exposed, protected functions being accessed, service being disrupted, or commands being executed remotely.",
+  "The company said it released the update outside its usual monthly schedule because the flaw had become public and attackers were using it, and it urged customers to install the fix immediately, giving priority to internet-facing servers and business-critical systems.",
+  "According to researchers at the cybersecurity company Hunters, exploitation of the flaw was observed on 3,004 servers belonging to 2,724 organisations as of Thursday afternoon, with attempts also seen to steal credentials and deploy cryptocurrency mining software on some systems.",
+  "The flaw was uncovered during Microsoft's investigation of another IIS flaw revealed earlier in the week, which researchers called \"Nemesis IIS\".",
+  "The company warned that installing the update alone may not be enough if a server is already compromised, as organisations using classic ASP.NET on the .NET Framework must check whether their machine keys or sensitive information have been exposed.",
+  "It explained that attackers who obtain these keys could keep their access even after the update, and advised rotating compromised keys, stressing that rotation alone does not remove the attacker and does not replace the update.",
+  "The company also recommended completing any required restarts and verifying that the updates were actually installed.",
+  "Simply put: a flaw in software that hosts thousands of websites has become a weapon in hackers' hands — have you updated your servers today? Or is the update still waiting?",
+  "Have you updated your servers today? Or is the update still waiting?"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": 2155,
+ "slug": "article-2155",
+ "title": "⚖️ New report: an AI agent isn't judged by a pretty answer… but by completing the whole task!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚖️ New report: an AI agent isn't judged by a pretty answer… but by completing the whole task!",
+  "Harvey and Sierra published a joint report on December 9 titled \"Complete AI\", posing a single question: what makes an AI agent trustworthy enough to do real work?",
+  "The companies say the answer lies not in the model alone, but in the whole system: the model, the tools, the information and the way it is evaluated — an agent may explain a refund policy perfectly and then fail to actually process the refund.",
+  "The report reaches three conclusions: evaluate the whole task, not just the answer; expect expert judgment to be hard to automate; and look for improvement at every layer of the system.",
+  "In Harvey's legal test, the agent is given a task, case files and requirements written by legal experts, and one task includes 57 criteria — the agent only passes if it meets all of them, so any omission means failure even if the analysis was good.",
+  "In Sierra's customer-service test, the agent is not judged on the quality of its reply, but on whether it actually completed the required action while complying with company policy — such as cancelling a flight in the system, not just telling the customer about it.",
+  "The report found that agents given the exact documents they needed succeeded on the first try only 40% of the time, because finding the information is part of the task, not all of it.",
+  "It also found that AI judges usually agreed with lawyers on the best work, but lawyers agreed with their reasoning in only 64% of cases, and the judges sometimes downplayed critical factual errors.",
+  "Simply put: a smart agent isn't measured by how eloquently it speaks, but by what it actually gets done — would you trust an AI agent to do your work? Or will human review remain essential?",
+  "Would you trust an AI agent to do your work? Or will human review remain essential?"
+ ]
+}

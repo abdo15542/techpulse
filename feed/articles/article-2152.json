@@ -1,0 +1,27 @@
+{
+ "id": 2152,
+ "slug": "article-2152",
+ "title": "🎨 Tencent Launches Hunyuan 3D PolyGen 3.0: a Game-Ready 3D Model in 15 Seconds!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎨 Tencent Launches Hunyuan 3D PolyGen 3.0: a Game-Ready 3D Model in 15 Seconds!",
+  "On 9 December, Tencent launched its new model Hunyuan 3D PolyGen 3.0, which turns complex models into lightweight models ready for game engines, in a step aimed at game and film artists.",
+  "The model comes in two versions: a fast \"Flash\" version that finishes a model in just 15 seconds, and a main version that delivers the final model in about 30 seconds, after a process that used to take artists hours or days.",
+  "The model accepts two inputs: a single image of a concept art piece that it turns into a rotatable model, or an existing high-detail model whose mesh it rebuilds according to the number of faces the user chooses.",
+  "The new release raised geometric precision to 4,096 levels on each axis, compared with 1,024 in the previous generation, and raised the face-count ceiling from 20,000 to 60,000 faces, with the number freely adjustable to suit different levels of detail.",
+  "The model now also separates a model's components automatically, producing a vehicle's body, turret and tracks as separate parts, instead of the artist doing this work by hand.",
+  "Across five official test sets, quad faces averaged 88.6% of the outputs, compared with 58.7% in the previous generation — an important figure because quad faces make a model easier to edit and animate.",
+  "The model is now available through Tencent's asset platform, the Hunyuan 3D Studio, and other platforms, priced at 1.2 yuan per standard task and 0.96 yuan per fast task.",
+  "Simply put: what used to take days of an artist's work now happens in seconds — will AI change the game-making profession? Or will the artist's touch remain irreplaceable?",
+  "Will AI change the game-making profession? Or will the artist's touch remain irreplaceable?"
+ ]
+}

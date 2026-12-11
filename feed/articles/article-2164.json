@@ -1,0 +1,29 @@
+{
+ "id": 2164,
+ "slug": "article-2164",
+ "title": "🐍 Dangerous Flaws in the Famous orjson Library.. And Researchers Build a Safe Alternative!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐍 Dangerous Flaws in the Famous orjson Library.. And Researchers Build a Safe Alternative!",
+  "Security researchers have warned of dangerous flaws in the famous Python library orjson that allow malicious commands to be executed and data to be forged, while the library's maintainer ignored the warnings for months — so the researchers built a safe alternative version themselves.",
+  "Trail of Bits revealed on December 10 that the flaws allow arbitrary code execution when converting untrusted data, and allow an attacker to change what an application reads when parsing untrusted JSON text. The company's team and the OpenAI team discovered them independently, and there is still no fixed release of the original library.",
+  "The numbers show the scale of the risk: the library is downloaded about 8 million times a day, about 3,000 software packages depend on it directly and about 17,000 indirectly, and the latest version 3.13.0 and the entire 3.12 and 3.11 series are affected, back to 3.10.6 released in July 2024, so rolling back to an older version does not work as a temporary fix.",
+  "Among the most dangerous findings: a weakness in a hash function the library uses to speed up storing keys and values, allowing JSON payloads to be forged or rewritten — in the researchers' example, a valid signed access token saying the user is not an admin, together with a group name chosen by the attacker, came out of the library as an admin!",
+  "In another example, a single request placing the word \"admin\" in a worker's memory is enough for a later request with a completely different key to also be read as admin, meaning one error poisons every request after it.",
+  "Both teams discovered the flaws with the help of AI models, then a long story of neglect began: Trail of Bits found the problem on July 25 and wrote to the maintainer on August 6, version 3.12.0 was released on August 14 without a fix, OpenAI found the problems on August 19, the maintainer replied once on August 26 without confirming the flaws or sharing a threat model, and then version 3.13.0 was released on October 7 without fixes either.",
+  "The flaws were registered with official numbers, including CVE-2026-111182, CVE-2026-111186 and CVE-2026-111189, and the November 17 deadline passed with no reply — 103 days after Trail of Bits reported and 90 days after OpenAI reported.",
+  "The solution is now in users' hands: the company advises moving to Python's standard json library or to pydantic-core where they fit, and for everyone else there is Meteor JSON — a temporary version that keeps the same orjson 3.13 interface, was tested against its most important dependent packages, and changes only the vulnerable code and the build system, with a written threat model.",
+  "Trail of Bits will fix confirmed security flaws in the alternative version until May 31, 2027, and asks users to plan to move off it before the maintenance period ends, even though orjson is about ten times faster than the standard library and handles NumPy types.",
+  "Simply put: a library used by millions of developers every day carries deadly flaws with no fix, so have you switched your library today? Or are you still waiting for a release that will never come?",
+  "Have you switched your library today? Or are you still waiting for a release that will never come?"
+ ]
+}

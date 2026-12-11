@@ -1,0 +1,27 @@
+{
+ "id": 2158,
+ "slug": "article-2158",
+ "title": "🐼 CrowdStrike: one operator and a free tool hacked 290 organizations in 60 countries!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐼 CrowdStrike: one operator and a free tool hacked 290 organizations in 60 countries!",
+  "Cybersecurity company CrowdStrike revealed on December 10 that a China-linked hacking group used a free AI tool to target around 290 organizations in around 60 countries and regions since last October.",
+  "The group is called \"Vapor Panda\" in the company's classification, and it used a free framework called \"Artix\" published online this summer, linking language models to traditional hacking tools, letting AI agents scan targets, search for vulnerabilities and move deeper into networks with limited human direction.",
+  "The campaign hit government institutions in at least 41 countries across the Americas, Europe, the Middle East and Asia, as well as targets in space, defense, energy, academia and around 100 research centers.",
+  "Most strikingly, the campaign was probably run by a single operator: they sent around 200 short instructions in Chinese containing target lists, credentials and exploit code, while the agents did the rest and logged more than 357,000 model calls across around 9,000 sessions.",
+  "The agents wrote thousands of programs in Python themselves, searched for vulnerabilities directly on the web and GitHub during the intrusions, and in one case the operator handed the tool a few domains overnight with simple instructions, then returned in the morning to review progress and feed it what was stolen or new code.",
+  "In a single 11-minute burst, the tool locked 129 of 135 accounts in one organization, and one task tried more than 3 million passwords — all at an estimated cost of only between 1,400 and 2,800 dollars on the DeepSeek model.",
+  "The company says the tool has also spread to other Chinese groups, North Korea and a criminal gang in Cambodia, and it expects other actors to follow this campaign's lead, because it is cheap and repeatable.",
+  "Simply put: one operator, a free tool and a bill of less than 3,000 dollars was enough to hack the governments of 41 countries — is updating passwords enough? Or does defense itself need reinventing?",
+  "Is updating passwords enough? Or does defense itself need reinventing?"
+ ]
+}

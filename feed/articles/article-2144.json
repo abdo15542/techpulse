@@ -1,0 +1,28 @@
+{
+ "id": 2144,
+ "slug": "article-2144",
+ "title": "🔐 GitLab Scandal: A Hidden Block in Every Page Commands AI Agents... and Admins Cannot Stop It!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 GitLab Scandal: A Hidden Block in Every Page Commands AI Agents... and Admins Cannot Stop It!",
+  "A security researcher revealed on Wednesday, December 10, that the GitLab platform silently embeds a hidden block of instructions in every issue or task page, directing AI agents without users or system administrators knowing.",
+  "The story began with version 19.2 in July 2026, when the platform added a hidden \"HTML\" block that humans cannot see because its display is disabled, ordering agents to read project files and use the platform's own command-line tool.",
+  "The most serious problem is that the block points to an external link not pinned to the platform's main site, which tracks the latest version of the file, and its content changed 12 times between October and mid-November.",
+  "This means that whoever controls that external file reaches every AI agent working on any version of GitLab in the world, using the developer's own permissions.",
+  "The block appeared on every instance running version 19.2 or later, including instances of major institutions, open-source projects, and a French ministry of education.",
+  "There is no switch or setting that allows an administrator to disable it, and it is not mentioned in the release notes, and the code never even checked whether the administrator had disabled the AI assistant in their instance.",
+  "In version 19.4 in September 2026, the platform added a feature allowing group owners to write custom instructions that reach all sub-projects automatically.",
+  "The platform rushed to release a fix hours after the disclosure, but the researcher described it as merely cosmetic, because the hidden block is still rendered with no way to disable it.",
+  "Simply put: a famous platform whispers orders to AI agents that nobody can see, so do you trust a page that hides instructions from you? Or do agents need a guard before they read any page?",
+  "Do you trust a page that hides instructions from you? Or do agents need a guard before they read any page?"
+ ]
+}

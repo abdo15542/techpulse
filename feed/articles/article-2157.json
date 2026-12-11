@@ -1,0 +1,27 @@
+{
+ "id": 2157,
+ "slug": "article-2157",
+ "title": "🛂 A \"passport\" for every copy of an AI agent… Amazon and Highland test new governance!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛂 A \"passport\" for every copy of an AI agent… Amazon and Highland test new governance!",
+  "Amazon Web Services and Highland revealed on December 10 a prototype for governing AI agents, giving every copy of an agent a signed \"passport\" proving that someone approved it.",
+  "A user sign-in proves who you are, but it does not prove which agent is acting on your behalf, what it was allowed to do, or whether anyone approved it at all — and that is where the passport comes in.",
+  "The passport carries the copy's name, its allowed tools, the person who approved it and its validity period, in the form of a verifiable credential, signed with a key owned by Amazon, while the public key is published so any outside party can verify the document's integrity.",
+  "Every call passes through two independent checkpoints in the Agent Core gateway: the first before the agent starts, and the second before it calls any tool, with each checkpoint verifying the passport's signature, dates and status, then rules written in the Cedar language decide whether the specific action is allowed.",
+  "The system separates writing, approval and activation: whoever built the agent cannot approve its own work, approval is rejected if anything in the draft or review package changes after evaluation, and the passport alone is not enough to run before permission rules are installed and checked to match.",
+  "An operator can pause a copy temporarily and then resume it, or cancel its passport permanently — if a pause stops halfway, the copy stays blocked instead of being left open, and the system alerts operators if a step stalls for more than 15 minutes.",
+  "The two companies defined 11 verification tests for themselves, requiring all of them to pass before the model counts as complete, but they stress that this is a prototype demonstrating the pattern — not a production-ready product and not a certification against a recognized standard — and more work is still needed.",
+  "Simply put: instead of the system trusting an agent's word about itself, every copy now has a passport checked by two guards before every step — will passports solve the chaos of agents? Or will governance keep trailing behind the technology?",
+  "Will passports solve the chaos of agents? Or will governance keep trailing behind the technology?"
+ ]
+}

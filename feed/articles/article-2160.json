@@ -1,0 +1,28 @@
+{
+ "id": 2160,
+ "slug": "article-2160",
+ "title": "🛒 Delivery Company Stuart Hack Leaks Tesco Whoosh Customer Data.. And Passwords Are Safe!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛒 Delivery Company Stuart Hack Leaks Tesco Whoosh Customer Data.. And Passwords Are Safe!",
+  "British supermarket chain Tesco has revealed a leak of customer data from its rapid delivery service Whoosh, after a cyberattack targeted delivery company Stuart, which fulfills the service's orders on its behalf.",
+  "The data the attackers may have accessed included full names, home addresses, phone numbers and dates of birth, while Tesco confirmed that passwords and payment details remained safe and were never touched, and that its own systems were not hacked at all.",
+  "The whole story lies in the supply chain: Stuart is an independent delivery company serving Tesco and other stores, and it holds the customer data needed to deliver rapid orders. When the intermediary is hacked, the store's customer data leaks even though the store's own systems were never touched.",
+  "Tesco has not yet disclosed how many people were affected, when the hack happened, or how the attackers got in, nor has it said whether the attack was ransomware, credential theft or a software flaw. Some customers noticed they received notifications even though they had not ordered through Whoosh for months, raising a question about why the delivery platform keeps old records after delivery is complete.",
+  "The company quickly diverted orders that had been going through Stuart to alternative delivery partners as soon as it learned of the incident, and began contacting customers who may be affected, while Whoosh operations continue without interruption, with no announced financial losses or known attackers.",
+  "Tesco warned its customers about suspicious calls, messages and emails, because the combination of leaked data — name, address, phone number and date of birth — is enough to easily impersonate company representatives, and reminded them that it never asks for a username, password or any account details by phone.",
+  "Whoosh is a big service, not a side project: it operates from more than 1,600 stores, reaches about 75% of British homes, has about 1.5 million customers, and the company expects its sales to exceed 500 million pounds in the 2026/2027 financial year.",
+  "So far there is no evidence that the stolen records have been published, offered for sale or used in fraud, while the Iceland chain — which also uses Stuart — said it does not believe its customers' data was affected.",
+  "Simply put: hacking an intermediary delivery company exposed customer data from Britain's biggest store without the store itself being hacked, so do you know where your data is actually stored? Or do you only trust the name on the storefront?",
+  "Do you know where your data is actually stored? Or do you only trust the name on the storefront?"
+ ]
+}

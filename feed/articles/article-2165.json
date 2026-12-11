@@ -1,0 +1,28 @@
+{
+ "id": 2165,
+ "slug": "article-2165",
+ "title": "🤖 Claude Duet Leaves the Trial: An Assistant That Works for You All Day Without Being Asked!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "🤖 Claude Duet Leaves the Trial: An Assistant That Works for You All Day Without Being Asked!",
+  "Anthropic has opened its practical agent Claude Duet to everyone with no waiting list, after a research trial period: an assistant that watches your email and calendar, picks up tasks on its own, and works for you while you are away.",
+  "The company announced on December 10 that Claude Duet is now available to subscribers of the Pro, Max, Ultra and Team plans, on iOS, Android, Mac and the web, except in the European Economic Area, Britain and Switzerland, where the company is working on adding support.",
+  "The idea differs from an ordinary chatbot: Duet has its own computer and browser in the cloud, so it keeps working while you are away, sends you a short briefing every morning with the day's priorities, overnight updates and preparation for your meetings, alerts you to what is urgent and what can wait, and suggests a time for your next call, builds a presentation you postponed, or turns meeting minutes into a website update.",
+  "The agent runs on the Claude Opus 5.5 model by default, the company's strongest model for everyday knowledge work and computer control, and it maintains context well across long, complex projects.",
+  "The company learned from the trial period that an agent that comes to you on its own must know when to ask and when to work silently, so the new Duet asks permission about a third less often before starting email, calendar and document work, and when it needs a decision it presents a recommendation with it so you can decide quickly. You can also give it a permanent rule — such as posting updates in a specific Slack channel without asking.",
+  "The agent connects to your work tools through more than 15,000 connectors and add-ons in the Claude store, and if there is no connector for a site it uses its remote browser. You can enable computer control on Mac or grant it read-only access to files you choose, and you can watch its browser while it works and take over the task at any moment, then hand it back.",
+  "Because the agent acts on your behalf, the company strengthened protection: a separate security system checks every important action before it is executed to make sure it matches what you asked for, the agent requests your approval before high-risk actions such as payments and deletions, you can delete your history or reset what it remembers, and it asks your permission before learning your writing style.",
+  "You can now start a project or a Claude Code session from the app itself, and Duet messages your sessions and projects without a permission card every time, while a \"Tasks\" tab gathers all its active, saved and past tasks in one place.",
+  "Simply put: an assistant that does not wait for your orders but beats you to them, so do you hand it the keys to your day? Or do you prefer to remain the one who decides every step?",
+  "Do you hand it the keys to your day? Or do you prefer to remain the one who decides every step?"
+ ]
+}

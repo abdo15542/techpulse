@@ -1,0 +1,28 @@
+{
+ "id": 2147,
+ "slug": "article-2147",
+ "title": "💬 WhatsApp Opens the Door to Outside AI Agents — but Your Chats With Them Have No Encryption!",
+ "date": "2026-12-11",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "WhatsApp"
+ ],
+ "body": [
+  "💬 WhatsApp Opens the Door to Outside AI Agents — but Your Chats With Them Have No Encryption!",
+  "WhatsApp has begun rolling out a new feature that lets users chat with AI agents built by outside companies, right inside the app, according to reports published between 8 and 10 December.",
+  "The feature adds a new section called \"Agents\" in the app's settings, where users can add an outside agent, give it a name and a picture, then start a conversation with it in its own separate chat.",
+  "Users can link up to five agents to a single account, and the linking process takes about a minute: WhatsApp generates an API key that the user copies into the platform that runs the agent.",
+  "The feature first appeared in the Android beta in September 2026, then in the iOS beta, and it is now reaching a limited number of users.",
+  "But there is an important price to pay for this feature: conversations with outside agents are not protected by end-to-end encryption, unlike ordinary WhatsApp messages.",
+  "Because the agents are run by outside companies, messages pass through an intermediary service, and the agent provider can receive, process and store the messages in unencrypted form.",
+  "WhatsApp makes it clear that it does not build, run or control these agents, and it did not name any partner at launch, while advising users to review the privacy policy before sharing personal or sensitive information.",
+  "The app also warns that the API key gives full control over the agent and must not be shared with anyone else.",
+  "Simply put: WhatsApp lets you bring smart assistants from outside into your chats, but without encryption — would you send them your secrets? Or is the convenience not worth the risk?",
+  "Would you send them your secrets? Or is the convenience not worth the risk?"
+ ]
+}
