@@ -1,7 +1,1507 @@
 {
- "count": 2228,
- "generated": "2026-12-11T12:30:41.427579Z",
+ "count": 2378,
+ "generated": "2026-12-11T18:34:39.173124Z",
  "articles": [
+  {
+   "id": 2378,
+   "slug": "article-2378",
+   "title": "🎓 Chinese education platform hacked: phone numbers and order data stolen!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2377,
+   "slug": "article-2377",
+   "title": "🛡️ The Nemesis flaw hits thousands of servers: updating alone may not be enough!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2376,
+   "slug": "article-2376",
+   "title": "🚙 A hybrid that goes 141 kilometers on electricity alone: a 32.4 kilowatt-hour battery!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2375,
+   "slug": "article-2375",
+   "title": "🔋 Truck batteries that charge in 20-below cold: a new Chinese brand!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2374,
+   "slug": "article-2374",
+   "title": "🏛️ Shutting down one provider's servers disrupts US states' payments and salaries!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2373,
+   "slug": "article-2373",
+   "title": "🛍️ Manage your store app with an AI chat: ask for the change in plain language!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2372,
+   "slug": "article-2372",
+   "title": "🏭 OpenAI opens its first company in China: its upcoming device will be made there!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2371,
+   "slug": "article-2371",
+   "title": "🎨 Nano Banana 3 breaks your image into layers: edit one element and leave the rest!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2370,
+   "slug": "article-2370",
+   "title": "💧 Malware targets water plants: it manipulates industrial controllers!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2369,
+   "slug": "article-2369",
+   "title": "📱 An iPhone system running inside an Android phone: a free app with no jailbreak!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2368,
+   "slug": "article-2368",
+   "title": "🎮 Witchfire ends early access: full launch in February 2027!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2367,
+   "slug": "article-2367",
+   "title": "🎮 Silksong expansion arrives today for free: the Sea of Sorrow opens its doors!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2366,
+   "slug": "article-2366",
+   "title": "⛏️ $765 million for Australian lithium: the car battery race heats up!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2365,
+   "slug": "article-2365",
+   "title": "🔋 Solid-state battery with 1,205 km range: a sixth maker joins the race!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2364,
+   "slug": "article-2364",
+   "title": "🚗 Volkswagen designs its own car chips: Lambda 51 is coming!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2363,
+   "slug": "article-2363",
+   "title": "📲 Quick Share reaches 12 Android brands: send your files directly to iPhone!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2362,
+   "slug": "article-2362",
+   "title": "🧲 Robot hand feels what it holds slipping: corrects its grip in 67 milliseconds!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2361,
+   "slug": "article-2361",
+   "title": "🤖 Robot learns with its hands in under an hour: 100% success on delicate tasks!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2360,
+   "slug": "article-2360",
+   "title": "💄 Korean beauty platform leaks data of 1.72 million: consultation photos too!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2359,
+   "slug": "article-2359",
+   "title": "🔓 Avant breach hits nearly 11 million people: banking data in hackers' hands!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2358,
+   "slug": "article-2358",
+   "title": "🎬 Edits Gives You 10 GB Free: And a 200 GB Subscription for Five Dollars!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2357,
+   "slug": "article-2357",
+   "title": "🔄 One Million Cars With Batteries That Are Swapped, Not Charged: A Huge Chinese Deal!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2356,
+   "slug": "article-2356",
+   "title": "🔋 BMW's New Battery: 20% More Energy and 30% Faster Range and Charging!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2355,
+   "slug": "article-2355",
+   "title": "💡 A Light-Controlled Neural Synapse: A Tiny Robot Corrects Its Own Path!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2354,
+   "slug": "article-2354",
+   "title": "🧠 AI Agents Design a Brain-Like Chip: A Full Check in Under 3 Hours!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2353,
+   "slug": "article-2353",
+   "title": "🤖 The Factory Robot Learns From a Single Demonstration: Just Two Mistakes in 883 Steps!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2352,
+   "slug": "article-2352",
+   "title": "🔋 Vivo S70 With an 8,000 Battery: Launching December 14 and a Fingerprint That Works With Water!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2351,
+   "slug": "article-2351",
+   "title": "🔥 Xiaomi Tests a Phone With Two Chips: One for AI Alone!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2350,
+   "slug": "article-2350",
+   "title": "👁️ An Artificial Retina for Robots: It Sees and Stores on a Single Chip!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2349,
+   "slug": "article-2349",
+   "title": "🤟 An App That Translates Sign Language Into Speech: The Camera Understands and the Phone Speaks!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2348,
+   "slug": "article-2348",
+   "title": "🤖 A Robot Draws and Plays Chess Without Training: Ready-Made Open-Source Skills!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2347,
+   "slug": "article-2347",
+   "title": "🎬 Video Born While You Watch: 24 Frames and Instructions Every 0.7 Seconds!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2346,
+   "slug": "article-2346",
+   "title": "🚦 Six Flaws in Transport Devices: A Forged Cookie Opens the Door Without a Password!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2345,
+   "slug": "article-2345",
+   "title": "⚽ TikTok Is the Women's World Cup Platform: The First 10 Minutes of Every Match Live!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2344,
+   "slug": "article-2344",
+   "title": "⚡ AI Eases Electricity Congestion by 31%: A Decision in Fractions of a Second!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2343,
+   "slug": "article-2343",
+   "title": "📺 Seven New YouTube Icons: A Retro TV and the Classic Logo on Your Screen!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2342,
+   "slug": "article-2342",
+   "title": "🏦 A Central Bank Imposes the Human on AI: Your Right to a Real Employee Is Preserved!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2341,
+   "slug": "article-2341",
+   "title": "🌕 A Moon Suit at Half the Weight: Short Trips Near the Lander in 2028!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2340,
+   "slug": "article-2340",
+   "title": "🛡️ Three Critical Flaws in a Corporate Help Desk: A Regular Account Could Take Over the Server!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2339,
+   "slug": "article-2339",
+   "title": "👓 Google's Smart Glasses Hit the Market: 12-Megapixel Camera and 9-Hour Battery!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2338,
+   "slug": "article-2338",
+   "title": "🔋 Xiaomi 17T with a 6,500 battery: a leak reveals triple 50-megapixel cameras!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2337,
+   "slug": "article-2337",
+   "title": "🏥 AI medical notes in the UAE: the doctor speaks and the file writes itself!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2336,
+   "slug": "article-2336",
+   "title": "🩺 AI reads a tumor slide: it identifies who needs chemotherapy more accurately!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2335,
+   "slug": "article-2335",
+   "title": "⚔️ Path of Exile 2 is now free for everyone: the full release arrived today!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2334,
+   "slug": "article-2334",
+   "title": "🎮 The Simpsons, Spyro and Forza together: a night of huge game announcements!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2333,
+   "slug": "article-2333",
+   "title": "🤖 300,000 batteries for cleaning robots: they work even during a power outage!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2332,
+   "slug": "article-2332",
+   "title": "📸 Your phone photos just as they are at last: Instagram now accepts 3:4 dimensions without cropping!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2331,
+   "slug": "article-2331",
+   "title": "📱 A phone that opens itself: Samsung is studying a motorized hinge for its foldable phones!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2330,
+   "slug": "article-2330",
+   "title": "🎬 Instagram blends your taste with your friend's: one Reels feed for both of you together!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2329,
+   "slug": "article-2329",
+   "title": "🚀 A boat delayed it by a day: the secret spy mission has finally launched and the booster landed safely!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2328,
+   "slug": "article-2328",
+   "title": "🏢 $929 million for a data center in Singapore: the AI race widens!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2327,
+   "slug": "article-2327",
+   "title": "❄️ Europe punishes fridge hackers: 700 stores had their food spoiled!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2326,
+   "slug": "article-2326",
+   "title": "🌙 NASA prepares Moon base transport: a $45.8 million contract to inspect cargo vehicles!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2325,
+   "slug": "article-2325",
+   "title": "👻 Malware hides its commands in Ethereum transactions: and it read the research that exposed it!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2324,
+   "slug": "article-2324",
+   "title": "🏭 A database with no password in factory systems: a 9.8 out of 10 flaw!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2323,
+   "slug": "article-2323",
+   "title": "🔋 Galaxy Z Fold 9 thinner with a bigger battery: up to 5050 mAh!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2322,
+   "slug": "article-2322",
+   "title": "🛰️ 450 million euros for space eyes over Europe: Pelican satellites at full capacity!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2321,
+   "slug": "article-2321",
+   "title": "🏊 Fitbit Air band measures your heart rate while swimming: plus 12 new sports!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2320,
+   "slug": "article-2320",
+   "title": "🛒 Buy directly from a YouTube ad: pay without leaving the video!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2319,
+   "slug": "article-2319",
+   "title": "📱 iPhone Duo folds a million times and its screen still works: that's 27 years!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2318,
+   "slug": "article-2318",
+   "title": "⌚ Huawei's thinnest watch: 6.9mm and just 27 grams!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2317,
+   "slug": "article-2317",
+   "title": "🛒 The shopping agent pays for you inside the chat: with your approval first!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2316,
+   "slug": "article-2316",
+   "title": "💾 AI memory on cheap drives: the cost drops 99%!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2315,
+   "slug": "article-2315",
+   "title": "🎮 A light version of the battle royale game: just one gigabyte!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2314,
+   "slug": "article-2314",
+   "title": "📞 New filters for your call log: spam, missed, and contacts!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2313,
+   "slug": "article-2313",
+   "title": "🚨 Emergency update for Microsoft servers: a flaw being exploited now!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2312,
+   "slug": "article-2312",
+   "title": "📱 Infinix Hot 70 Pro with a small cube screen and a 6000 battery!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2311,
+   "slug": "article-2311",
+   "title": "🔒 ChatGPT may end your conversation and lock your account for 24 hours!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2310,
+   "slug": "article-2310",
+   "title": "🛡️ AI attacks without humans: a new warning from Kaspersky!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2309,
+   "slug": "article-2309",
+   "title": "💻 Copilot writes a program to call its tools: many steps at once!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2308,
+   "slug": "article-2308",
+   "title": "⚖️ A new law: if your smart agent harms someone, the company pays!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2307,
+   "slug": "article-2307",
+   "title": "🎨 Image, video and sound in one code file: Qwen's strange experiment!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2306,
+   "slug": "article-2306",
+   "title": "🛡️ Two flaws being exploited now in AI protection tools: update immediately!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2305,
+   "slug": "article-2305",
+   "title": "⚖️ Getty loses its appeal: model weights are not a copy of your photos!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2304,
+   "slug": "article-2304",
+   "title": "🚗 Driverless cars cut injury claims by 95%: insurance numbers speak!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2303,
+   "slug": "article-2303",
+   "title": "🛡️ Only one company in ten defends with advanced AI: and hackers are faster!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2302,
+   "slug": "article-2302",
+   "title": "💻 Microsoft's coding model matches the strongest at a tenth of the cost: 52 cents per task!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2301,
+   "slug": "article-2301",
+   "title": "✍️ A model that writes 128 words at once: the image maker enters the world of text!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2300,
+   "slug": "article-2300",
+   "title": "🐼 DeepSeek targets $250 billion: a huge share offering in Shanghai!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2299,
+   "slug": "article-2299",
+   "title": "📱 iPhone 21 could hide your notifications from the person next to you: a new privacy island!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2298,
+   "slug": "article-2298",
+   "title": "❄️ Waterless Data Center Cooling: One Machine Replaces Five Chillers!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2297,
+   "slug": "article-2297",
+   "title": "⌚ A Galaxy Watch Works with iPhone at Last: One Developer Broke the Wall with AI!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2296,
+   "slug": "article-2296",
+   "title": "🌐 The Biggest Outages of 2026: Microsoft First with 3.95 Million Reports in One Day!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2295,
+   "slug": "article-2295",
+   "title": "⌚ Grok Bot Reaches the Apple Watch: Call Your Agent from Your Wrist!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2294,
+   "slug": "article-2294",
+   "title": "🏗️ Two-Thirds of AI Data Centers in Texas Have No Customer: 286 Projects Waiting!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2293,
+   "slug": "article-2293",
+   "title": "📞 A ChatGPT Agent Will Phone on Your Behalf: And It Will Identify Itself as AI!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2292,
+   "slug": "article-2292",
+   "title": "🛡️ Six Critical Flaws in NetScaler: Update Now Before an Attacker Exploits Them!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2291,
+   "slug": "article-2291",
+   "title": "🕵️ A Flaw Exploited Two Months Before Its Fix: Malware That Survives Even a Device Update!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2290,
+   "slug": "article-2290",
+   "title": "💼 Meta's Agent Connects to Your Work Tools: Design, Accounting and Support in One Place!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2289,
+   "slug": "article-2289",
+   "title": "🛡️ Bill Gates Warns: A Major Cyberattack Every Week Next Year!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2288,
+   "slug": "article-2288",
+   "title": "🛡️ A flaw in PAN-OS firewalls is being exploited now: update immediately!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2287,
+   "slug": "article-2287",
+   "title": "📱 Pixel 11 resists quantum computers from its very first boot!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2286,
+   "slug": "article-2286",
+   "title": "🎥 AI that watches a live stream and understands it in less than a tenth of a second!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2285,
+   "slug": "article-2285",
+   "title": "💻 A small model that writes and reviews itself: twice as fast at coding!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2284,
+   "slug": "article-2284",
+   "title": "🏢 Train your model and own it: Palantir opens the door to sovereign AI for companies!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2283,
+   "slug": "article-2283",
+   "title": "🌊 An Indian submersible reaches 503 meters: a step toward depths of 6,000 meters!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2282,
+   "slug": "article-2282",
+   "title": "🛡️ A new tool tells you which vulnerability is running now and exposed to the internet!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2281,
+   "slug": "article-2281",
+   "title": "🏭 AI inside the factory, not in the cloud: a chip that processes 64 video streams!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2280,
+   "slug": "article-2280",
+   "title": "📱 India backs down: WhatsApp will not stop working if you remove your phone's SIM!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2279,
+   "slug": "article-2279",
+   "title": "🔐 MiniMax reins in its M4 model: it got stronger at breaking encryption than expected!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2278,
+   "slug": "article-2278",
+   "title": "🛰️ A Pixel Phone May Send a Satellite SOS After a Car Crash If the Call Fails!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2277,
+   "slug": "article-2277",
+   "title": "📱 Galaxy S27 Starts at 256GB: The Rumor of a Cut to 128 Is Over!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2276,
+   "slug": "article-2276",
+   "title": "🕵️ Hidden Instructions for AI Agents in GitLab Pages: No Button to Turn Them Off!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2275,
+   "slug": "article-2275",
+   "title": "📱 A Small AI Model Sees and Hears on Your Phone Without a Server: Kanana Launches Open!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2274,
+   "slug": "article-2274",
+   "title": "🛡️ AI-Written Code Passes the Test and Stays Dangerous: One in Every 17!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2273,
+   "slug": "article-2273",
+   "title": "💍 Smart Ring Wins a Patent Battle: US Office Rejects All of Its Rival's Claims!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2272,
+   "slug": "article-2272",
+   "title": "💊 AI Designs Antibodies on the First Try: Success on 24 Difficult Targets!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2271,
+   "slug": "article-2271",
+   "title": "🤖 Image Model Maker Buys a Robotics Company: A Deal Worth Hundreds of Millions!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2270,
+   "slug": "article-2270",
+   "title": "⚠️ Anthropic Raises Its AI Risk Rating: Its Secret Model Has Grown Stronger!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2269,
+   "slug": "article-2269",
+   "title": "📱 iQOO 16 with Three 50MP Cameras and an 8,100 Battery: Launching January 7!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2268,
+   "slug": "article-2268",
+   "title": "🏦 Bank Forms Sent Sensitive Numbers to Ad Platforms Before You Pressed \"Submit\"!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2267,
+   "slug": "article-2267",
+   "title": "📱 Microsoft's Sico-GUI: AI That Controls Your Android Phone Without Internet!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2266,
+   "slug": "article-2266",
+   "title": "💻 HP Isolates Every AI Agent in Its Own Box: New Business Computers for 2027!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2265,
+   "slug": "article-2265",
+   "title": "🔐 Solana Brings Together 60 Companies Against Quantum Computers: Protecting Assets by March 2027!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2264,
+   "slug": "article-2264",
+   "title": "🛒 An Agent Buys for You and an Agent Sells: Siri's Creator Sets the Rules for AI Shopping!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2263,
+   "slug": "article-2263",
+   "title": "🛡️ Apache Update Fixes 14 Vulnerabilities: One Critical Flaw Could Allow Remote Code Execution!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2262,
+   "slug": "article-2262",
+   "title": "🚙 America Moves Closer to Banning Connected Chinese Cars: The House Has Passed the Bill!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2261,
+   "slug": "article-2261",
+   "title": "☄️ The Geminid Meteors Peak on Sunday Night: 50 Meteors an Hour With No Equipment!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2260,
+   "slug": "article-2260",
+   "title": "🚗 Micron's New Car Memory: 80% Faster and Over 2 Terabytes per Second!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2259,
+   "slug": "article-2259",
+   "title": "🛰️ Kuiper Galaxy: A Supercomputer in Orbit With 72 Solar-Powered GPUs!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2258,
+   "slug": "article-2258",
+   "title": "📱 Infinix Note 70 Pro Leak: A 7000 Battery and a 144Hz Display!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2257,
+   "slug": "article-2257",
+   "title": "🍏 Four Pro Phones in 2027? Apple May Split the iPhone 20 Pro Into Two Designs!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2256,
+   "slug": "article-2256",
+   "title": "❄️ A Cable-Free Cooling Fan for Your Phone: OnePlus Reveals the Wind God Armor System!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2255,
+   "slug": "article-2255",
+   "title": "🏥 MedGemma 2 From Google: Medical AI That Works on Your Phone Without Internet!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2254,
+   "slug": "article-2254",
+   "title": "🔥 Dawnfire: A Colorful Fantasy Game to Play Solo or With Two Friends in 2027!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2253,
+   "slug": "article-2253",
+   "title": "🌌 Tales of the Abyss Returns: A Full Remake in 2027!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2252,
+   "slug": "article-2252",
+   "title": "🐉 Try Monster Hunter Wilds: Ascendance Free Now Until December 15!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2251,
+   "slug": "article-2251",
+   "title": "🦸 Injustice 3 Finally Announced: The Tyrant Superman Returns Next April 27!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2250,
+   "slug": "article-2250",
+   "title": "⚖️ After Ten Years: A Brand-New Ace Attorney Game From the Series Creator Himself!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2249,
+   "slug": "article-2249",
+   "title": "⌚ Grok Bot Arrives on Apple Watch: Call Your AI Agent From Your Wrist!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2248,
+   "slug": "article-2248",
+   "title": "🏥 Mutabaqa in the UAE: AI verifies your identity at the residency medical check in 90 seconds!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2247,
+   "slug": "article-2247",
+   "title": "🌊 BioShock returns with two games: a full new remake and a fourth instalment in development!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2246,
+   "slug": "article-2246",
+   "title": "🤖 Honor robots in Dubai: customer service, home help, and a flagship phone arriving on 21 December!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2245,
+   "slug": "article-2245",
+   "title": "🎮 Lady Gaga joins The Witcher 4: a ruler hiding a terrifying secret, and release in 2028!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2244,
+   "slug": "article-2244",
+   "title": "🖱️ Dexter-1: a small open model that moves your computer mouse while watching the screen!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2243,
+   "slug": "article-2243",
+   "title": "🛰️ Blue Origin raises more than $10 billion from outside investors for the first time!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2242,
+   "slug": "article-2242",
+   "title": "💡 Lucidian raises $44 million: faster optical links inside AI data centres!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2241,
+   "slug": "article-2241",
+   "title": "🚀 The Tesla and SpaceX merger collapses: a disagreement over price halts the biggest deal in history!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2240,
+   "slug": "article-2240",
+   "title": "🎮 Google's Playground expands to more than 30 countries: describe your game in words and play it instantly!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2239,
+   "slug": "article-2239",
+   "title": "🎬 Edits Plus arrives: 200 GB of cloud storage for video editing at $4.99 a month!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2238,
+   "slug": "article-2238",
+   "title": "✅ Claude Reviews Code and Approves It: Starting With Silent Monitoring First!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2237,
+   "slug": "article-2237",
+   "title": "₿ A Gaming Company Sells All Its Bitcoin: $329 Million and a Clear Loss!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2236,
+   "slug": "article-2236",
+   "title": "🎮 After Five Years of Silence: The Legendary Star Wars Game Returns in a New Edition!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2235,
+   "slug": "article-2235",
+   "title": "💬 TikTok Tests Showing Comments in Search: Your Comment Could Bring You Followers!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2234,
+   "slug": "article-2234",
+   "title": "🔋 The Battery of the Future Enters Robots Before Cars: Samsung Bets on It!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2233,
+   "slug": "article-2233",
+   "title": "✈️ Driverless Robots Carry Luggage at London's Heathrow Airport!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2232,
+   "slug": "article-2232",
+   "title": "💬 They Asked 490,000 AI Users: It Benefits Us... but Harms Others!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2231,
+   "slug": "article-2231",
+   "title": "🧮 An AI Agent Proves Mathematics: One Model Builds and Another Tries to Tear It Down!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2230,
+   "slug": "article-2230",
+   "title": "📱 Android's December Update: 7 Features for Your Phone, Car, and Family!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2229,
+   "slug": "article-2229",
+   "title": "🎬 Samsung Turns Your Photo Into a Video: A Hidden Feature With Eight Styles!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2228,
    "slug": "article-2228",
