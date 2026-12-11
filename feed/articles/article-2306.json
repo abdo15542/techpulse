@@ -1,0 +1,24 @@
+{
+ "id": 2306,
+ "slug": "article-2306",
+ "title": "🛡️ Two flaws being exploited now in AI protection tools: update immediately!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Two flaws being exploited now in AI protection tools: update immediately!",
+  "F5 has warned its customers of two flaws actively exploited in attacks before a fix was issued, in BIG-IP access gateways and in two tools for protecting and testing AI systems.",
+  "The first flaw is more dangerous: an attacker with no privileges at all can execute code remotely on gateways configured with a virtual desktop profile, and there are more than 14600 copies exposed on the internet.",
+  "The second is in tools meant to protect AI itself: someone with high administrative privileges can make the system request internal services on the local network, reaching what they should not reach.",
+  "The US Cybersecurity Agency added both flaws to its list of actively exploited vulnerabilities and gave federal agencies two weeks to fix them, and the company advises installing the latest versions immediately.",
+  "Simply put: even protection tools need protection, so have you updated your company's systems? Or are you waiting until an attacker exploits them?",
+  "Have you updated your company's gateways today?"
+ ]
+}

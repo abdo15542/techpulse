@@ -1,0 +1,24 @@
+{
+ "id": 2307,
+ "slug": "article-2307",
+ "title": "🎨 Image, video and sound in one code file: Qwen's strange experiment!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 Image, video and sound in one code file: Qwen's strange experiment!",
+  "The Qwen team has published a research project called Qwen SVG that generates image, video, text and sound all inside a single code file in SVG format, which browsers understand.",
+  "The idea is that everything becomes clear programmatic text that can be opened and edited value by value, instead of black boxes no one knows what is inside: drawing with paths, motion with animation rules, text with editable elements, and sound with mathematical parameters decoded by code in the browser.",
+  "In their example, 107 lines of code rebuild more than 73 thousand audio samples, and a complete scene with its drawing, motion, subtitles and sound lives in one file.",
+  "But honestly: there is no downloadable model and no published benchmark results yet, and the researchers themselves say it is an initial exploration that does not capture all the complexity of the real world.",
+  "Simply put: one file carrying image, sound and motion, so is this the future of content? Or just a lab experiment?",
+  "Can you imagine a complete video in a code file?"
+ ]
+}

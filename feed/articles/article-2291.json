@@ -1,0 +1,24 @@
+{
+ "id": 2291,
+ "slug": "article-2291",
+ "title": "🕵️ A Flaw Exploited Two Months Before Its Fix: Malware That Survives Even a Device Update!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🕵️ A Flaw Exploited Two Months Before Its Fix: Malware That Survives Even a Device Update!",
+  "Researchers have revealed that an espionage group suspected of links to China exploited a flaw in Microsoft's SharePoint server two months before it was fixed, as part of breaches lasting months against telecom and aviation companies in North America and Europe.",
+  "Most dangerous is malicious boot malware on NetScaler gateway devices that survives restarts, software patching and even an upgrade of the device's own system, reinstalling itself during the update.",
+  "The tools mostly worked inside the server's memory without leaving files on disk, and stole encryption keys to impersonate sessions, move through networks and quietly steal intellectual property.",
+  "Patching or restarting alone is therefore not enough to drive out an attacker once entrenched, and authorities recommend running the updated indicators-of-compromise scanner and reviewing gateway settings immediately.",
+  "Simply put: some breaches live in a device as if it were their home, so do you update and inspect your company's servers? Or settle for a restart?",
+  "Do you update and inspect your servers? Or settle for a restart?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2284,
+ "slug": "article-2284",
+ "title": "🏢 Train your model and own it: Palantir opens the door to sovereign AI for companies!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏢 Train your model and own it: Palantir opens the door to sovereign AI for companies!",
+  "Palantir has announced a partnership bringing the open-weight Inkling models and the Tinker fine-tuning platform to its commercial customers through its AI platform.",
+  "The idea is that a company gathers the traces of its daily decisions, then trains a private model on them, runs it under the same permissions and audit controls, and owns the trained model's weights, data and assets entirely.",
+  "The two models, Inkling 2 Small and Inkling 2 Mini, are available now, and the fine-tuning platform will be offered to interested customers, with a demo on preventing wildfires through preventive power-cut decisions.",
+  "Applications range from hospital operations and supply chains to insurance, where institutions want intelligence that knows their business without handing their data to a closed model that learns from it.",
+  "Simply put: instead of renting a ready-made brain, a company builds its own brain and owns it — is this the future of AI? Or will the giant models stay stronger?",
+  "Is this the future of AI? Or will the giant models stay stronger?"
+ ]
+}

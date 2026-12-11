@@ -1,0 +1,24 @@
+{
+ "id": 2288,
+ "slug": "article-2288",
+ "title": "🛡️ A flaw in PAN-OS firewalls is being exploited now: update immediately!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A flaw in PAN-OS firewalls is being exploited now: update immediately!",
+  "Palo Alto Networks has warned of a serious flaw in its PAN-OS firewall system that is actually being exploited in attacks, with a severity score of 8.3 out of 10.",
+  "The bug lies in verifying the signature of single sign-on messages, so an attacker with no account and no password can send a specially crafted message to disable the firewall or make it request internal services without permission.",
+  "Repeating the attempt restarts the firewall and puts it into maintenance mode, halting network traffic, and the risk affects devices that have enabled a single sign-on profile on remote-access or management portals.",
+  "Fixes have been released for many versions, and the flaw has been added to the official list of exploited vulnerabilities with a deadline for agencies until December 24; restricting management access to trusted addresses reduces the risk temporarily.",
+  "Simply put: the firewall protecting the network can be disabled with a fake sign-in message — do you update your security devices as soon as a fix is released? Or do you put it off?",
+  "Do you update your security devices as soon as a fix is released? Or do you put it off?"
+ ]
+}

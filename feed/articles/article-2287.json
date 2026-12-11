@@ -1,0 +1,24 @@
+{
+ "id": 2287,
+ "slug": "article-2287",
+ "title": "📱 Pixel 11 resists quantum computers from its very first boot!",
+ "date": "2026-12-11",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "📱 Pixel 11 resists quantum computers from its very first boot!",
+  "Google has revealed its progress in moving Android to post-quantum cryptography, encryption designed to withstand future quantum computers that could break today's locks.",
+  "The Pixel 11 phone, with its Tensor G6 processor and Titan M3 security chip, is among the first phones to support secure boot with this encryption, starting from the fixed boot memory the moment the power button is pressed.",
+  "This ties into a chain of trust in Android 17 that includes operating-system verification, hardware-protected keys, and signing apps with a dual signature combining the old and the new together.",
+  "Google has accelerated its plan to complete the transition by 2029 and is working with phone and chip makers to spread the protection, even though there is no immediate crisis today, since the hardware takes years to build.",
+  "Simply put: your phone is being locked today against a computer that does not exist yet — do you see that as early wisdom? Or marketing exaggeration?",
+  "Do you see that as early wisdom? Or marketing exaggeration?"
+ ]
+}

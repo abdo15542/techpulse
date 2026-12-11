@@ -1,0 +1,24 @@
+{
+ "id": 2298,
+ "slug": "article-2298",
+ "title": "❄️ Waterless Data Center Cooling: One Machine Replaces Five Chillers!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "❄️ Waterless Data Center Cooling: One Machine Replaces Five Chillers!",
+  "Karman has raised $320 million at a $1.6 billion valuation, with participation from Google and Microsoft, to build new cooling and power infrastructure for AI data centers, with orders exceeding 3 gigawatts.",
+  "The problem is that every megawatt of computing produces a megawatt of heat, and removing it consumes 20 to 30% of a large center's electricity and millions of gallons of water, until heat and power became a bigger constraint than the chips themselves.",
+  "The company's 10-megawatt machine works with compressed carbon dioxide in a closed loop with no water at all, replaces five conventional chillers, shrinks the cooling footprint by 80% and uses more than 10% less electricity.",
+  "Its new factory produces units totalling 2 gigawatts a year, and the first deliveries are in summer 2027.",
+  "Simply put: the AI race has become a cooling race, so is waterless cooling the solution? Or reducing energy consumption in the first place?",
+  "Is waterless cooling the solution? Or reducing consumption in the first place?"
+ ]
+}

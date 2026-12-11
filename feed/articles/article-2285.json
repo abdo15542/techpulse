@@ -1,0 +1,24 @@
+{
+ "id": 2285,
+ "slug": "article-2285",
+ "title": "💻 A small model that writes and reviews itself: twice as fast at coding!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "💻 A small model that writes and reviews itself: twice as fast at coding!",
+  "Zyphra has launched Zaya 1.5, an open-weight model for coding and agent work, sized at 8.8 billion parameters of which only 1.3 billion are active at a time, with a context of up to 131,000 tokens.",
+  "The trick is that it drafts a batch of tokens at once and then verifies them itself in the same pass, without a separate helper model, speeding up text generation to up to 2.1 times the usual method.",
+  "In the company's tests, the model solved 61.1% of real coding problems, and its average across 16 tests reached the level of a much larger model — but these are the company's numbers and have not yet been independently verified.",
+  "The weights are published under an open license allowing commercial use, with ready support for running tools on modern graphics cards, so any team can try it for itself.",
+  "Simply put: a model that guesses and then corrects itself in the same moment — do you trust companies' numbers about their own models? Or do you wait for an independent test?",
+  "Do you trust companies' numbers about their own models? Or do you wait for an independent test?"
+ ]
+}

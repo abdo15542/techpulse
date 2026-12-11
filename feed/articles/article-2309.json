@@ -1,0 +1,24 @@
+{
+ "id": 2309,
+ "slug": "article-2309",
+ "title": "💻 Copilot writes a program to call its tools: many steps at once!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "💻 Copilot writes a program to call its tools: many steps at once!",
+  "The GitHub Copilot coding assistant can now write a short JavaScript program that links its working steps together, instead of returning to the model after each step on its own.",
+  "The small program can run sequential calls, repeat work across many items, filter huge results, and then return only the final summary, meaning faster tasks, less noise, and lower token costs on repetitive work.",
+  "Security is built in: the programs run locally in a restricted environment with no direct access to your files, network, or terminal outside Copilot's own tools, and every step goes through your usual permissions and protection settings.",
+  "The feature is in public preview and off by default, and it works in the command line, the app, the VS Code editor, and the SDK, across all plans.",
+  "Simply put: the assistant now plans a chain of steps and runs them together, so do you trust it more? Or do you prefer step by step?",
+  "Will you enable the feature in your editor?"
+ ]
+}

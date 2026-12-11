@@ -1,0 +1,24 @@
+{
+ "id": 2297,
+ "slug": "article-2297",
+ "title": "⌚ A Galaxy Watch Works with iPhone at Last: One Developer Broke the Wall with AI!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "⌚ A Galaxy Watch Works with iPhone at Last: One Developer Broke the Wall with AI!",
+  "A developer has succeeded in running Samsung's Galaxy Watch 7 with an iPhone, despite there being no official compatibility between Samsung watches and Apple's system since they moved to Wear OS.",
+  "The developer built his app on an earlier open project and used an AI coding model, so the app now forwards the phone's notifications, calls and music to the watch, and sends its health stats to Apple's Health app.",
+  "But the limits are clear: no replying to messages from the watch, and no ECG or blood pressure measurement. Installation also needs technical steps and sideloading, because it is not in the app store.",
+  "The developer tested the app only on his own devices and invites owners of other watches to test it, with possible bugs because the code was written by AI.",
+  "Simply put: one person broke a wall between two companies, so would you try the unofficial solution? Or buy a compatible watch?",
+  "Would you try the unofficial solution? Or buy a compatible watch?"
+ ]
+}

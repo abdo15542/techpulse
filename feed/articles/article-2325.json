@@ -1,0 +1,24 @@
+{
+ "id": 2325,
+ "slug": "article-2325",
+ "title": "👻 Malware hides its commands in Ethereum transactions: and it read the research that exposed it!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "👻 Malware hides its commands in Ethereum transactions: and it read the research that exposed it!",
+  "The operators of the Phantom Pulse malware developed a new version after reading the research by the researchers who exposed its weakness, fixing the flaw that let defenders hijack its command channel with a single transaction.",
+  "The malware extracts its command server address from wallet transactions on the Ethereum, Base and Optimism chains, and now verifies the sender's identity and uses an embedded secret, so the wallet address alone is not enough to decrypt it.",
+  "It also now runs PowerShell commands inside its own process, so the usual command program does not appear in the process list, making it harder to detect.",
+  "The campaign targeted people working in finance and cryptocurrencies through note-taking app extensions, and the threat is still active.",
+  "Simply put: the attacker learns from defenders' research, so is your protection evolving at the same speed?",
+  "Do you trust free app extensions?"
+ ]
+}

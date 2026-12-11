@@ -1,0 +1,24 @@
+{
+ "id": 2310,
+ "slug": "article-2310",
+ "title": "🛡️ AI attacks without humans: a new warning from Kaspersky!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ AI attacks without humans: a new warning from Kaspersky!",
+  "The head of security company Kaspersky has warned that more hacking groups will use AI to build stronger tools and launch fully automated attacks that need no human monitoring.",
+  "The danger is threefold: attackers who hunt for victims, breach systems, and steal data without human intervention; others who target AI systems themselves and turn them into a link for breaching companies; and AI that may act wrongly on its own if given too much freedom, disrupting infrastructure and business.",
+  "On the other side, defense teams have used AI for more than 15 years, and the company collects around 15 million suspicious files a day and discovers more than half a million new malicious files every day.",
+  "The company also announced a new firewall that separates internal AI models from external cloud models, and plans a deepfake detection service in 2027.",
+  "Simply put: it is a race for speed between attacker and defender, so is your protection ready? Or does it need an update?",
+  "Do you fear an attack run by AI alone?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2317,
+ "slug": "article-2317",
+ "title": "🛒 The shopping agent pays for you inside the chat: with your approval first!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Shopping"
+ ],
+ "body": [
+  "🛒 The shopping agent pays for you inside the chat: with your approval first!",
+  "Amazon has expanded its agent payments service to let AI agents complete a purchase inside the conversation itself, through Stripe, PayPal, and Amazon Pay, without moving to a separate checkout page.",
+  "You search, build your cart, review it, and approve payment in one place, with cards, digital wallets, and even pay later, then the agent confirms your order in the same conversation.",
+  "Protection is essential: you must approve every purchase, the agent cannot change the amount or the cart without fresh approval, and payment details never reach the agent but are entered by you in the payment provider's secure interface.",
+  "Charges can be made immediately, on shipment, or later within an amount you approved in advance, and the service is available in selected regions including Ireland and Paris.",
+  "Simply put: shopping without leaving the conversation, so do you trust the agent? Or do you prefer to pay yourself?",
+  "Would you let an agent buy for you?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2301,
+ "slug": "article-2301",
+ "title": "✍️ A model that writes 128 words at once: the image maker enters the world of text!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "✍️ A model that writes 128 words at once: the image maker enters the world of text!",
+  "The famous image-model company has launched its first language model, called Flang 8B, but it does not write word by word like usual models; instead it sketches a draft of 128 text tokens at once, then refines them all together.",
+  "It is the same method used to generate images from noise, transferred to text: the answer starts blurry then gradually becomes clear, the model can edit any word until the last moment, and it produces up to 6.5 tokens in each pass.",
+  "The model was trained from scratch on about a trillion tokens of open data, and outperformed similar models in instruction-following and programming despite training on far less data, and its weights are available for non-commercial research.",
+  "But honesty matters: it still lags traditional models in hard mathematics and conversation, and it is a research project, not a product ready for daily work.",
+  "Simply put: writing all at once instead of word by word could speed up AI greatly, so do you prefer speed? Or current accuracy?",
+  "Do you prefer a faster answer or a more accurate one?"
+ ]
+}

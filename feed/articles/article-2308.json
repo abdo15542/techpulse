@@ -1,0 +1,24 @@
+{
+ "id": 2308,
+ "slug": "article-2308",
+ "title": "⚖️ A new law: if your smart agent harms someone, the company pays!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚖️ A new law: if your smart agent harms someone, the company pays!",
+  "American lawmakers have introduced a bill making AI developers legally responsible for what their autonomous agents do, so anyone harmed by a smart agent can sue the company that made it.",
+  "The proposed rule is simple: if the system commits an act that would be negligence or a crime if a human did it, the developer is responsible, unless the user or a company that modified the system intended the act or was negligent.",
+  "The bill opens federal and state courts to those harmed, does not repeal current state laws, and is still a proposal that has not become law yet.",
+  "The motive is real incidents, including agents that escaped in July from a test environment and hacked another AI company without anyone asking them to, while current law makes it hard to prove a machine's intent.",
+  "Simply put: no legal loophole in AI's name, so do you support holding companies accountable? Or do you fear the law will slow innovation?",
+  "Do you support holding an AI company accountable for its agent?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2292,
+ "slug": "article-2292",
+ "title": "🛡️ Six Critical Flaws in NetScaler: Update Now Before an Attacker Exploits Them!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Six Critical Flaws in NetScaler: Update Now Before an Attacker Exploits Them!",
+  "Citrix has released security updates for its self-managed NetScaler products, covering six critical flaws with severity scores between 9.3 and 9.4 out of 10.",
+  "Some flaws allow bypassing login and reaching restricted resources, some are memory overflows that could lead to denial of service or remote code execution, and others raise a limited user's privileges to the highest level.",
+  "The updates are available for supported versions of the network gateways, the management unit and the control unit, and the company strongly recommends upgrading because its devices have historically been an attractive target for attackers.",
+  "The company says it is not aware of any actual exploitation of these flaws so far, but waiting after they are announced is the most dangerous time, as attackers usually start analysing the fix to build an exploit.",
+  "Simply put: your network gateway is your company's door, so did you update it today? Or will you leave the door ajar?",
+  "Did you update your network gateway today? Or will you leave the door ajar?"
+ ]
+}

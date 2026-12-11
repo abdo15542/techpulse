@@ -1,0 +1,24 @@
+{
+ "id": 2305,
+ "slug": "article-2305",
+ "title": "⚖️ Getty loses its appeal: model weights are not a copy of your photos!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚖️ Getty loses its appeal: model weights are not a copy of your photos!",
+  "Photo agency Getty has lost its appeal before a British court against Stability AI, maker of the image generator Stable Diffusion, which was trained partly on Getty's photos.",
+  "Getty argued that importing the model into Britain infringed its rights, but the court rejected the argument and upheld an earlier ruling that dismissed most of its case.",
+  "The winning company said the ruling settles core copyright concerns, while Getty called on governments for stronger transparency laws enabling creators to know how their work was used without long, costly lawsuits.",
+  "An important note: Getty dropped in 2025 its claim that generated images copy its photos, because the training happened outside Britain, so the ruling does not settle all questions about training AI on creators' work.",
+  "Simply put: the legal battle over training data is not over, so should companies be allowed to train on your photos without permission? Or must creators be paid?",
+  "Should AI be allowed to train on your work without permission?"
+ ]
+}

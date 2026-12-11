@@ -1,0 +1,24 @@
+{
+ "id": 2313,
+ "slug": "article-2313",
+ "title": "🚨 Emergency update for Microsoft servers: a flaw being exploited now!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 Emergency update for Microsoft servers: a flaw being exploited now!",
+  "Microsoft has issued an emergency security update for its IIS web servers after confirming the exploitation of a critical flaw that lets an attacker with no account bypass access restrictions to applications.",
+  "Depending on the application's settings, sensitive information could be exposed, the service could be disrupted, or code could be executed remotely; the flaw's severity score is 8.1, and administrators were asked to prioritize internet-facing servers and sensitive systems.",
+  "The timing is difficult because a separate flaw in the same infrastructure hit 3157 servers in 2863 organizations, and its earlier update does not fix the new flaw, so both need treatment.",
+  "The most important warning is that the patch alone may not remove an attacker who has already got in, as they may retain access through stolen keys, so inspection and rotating suspected secrets are necessary.",
+  "Simply put: update, then verify, so are your company's servers updated? Or are you waiting?",
+  "Have you updated your server today?"
+ ]
+}

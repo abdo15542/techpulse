@@ -1,0 +1,24 @@
+{
+ "id": 2302,
+ "slug": "article-2302",
+ "title": "💻 Microsoft's coding model matches the strongest at a tenth of the cost: 52 cents per task!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "💻 Microsoft's coding model matches the strongest at a tenth of the cost: 52 cents per task!",
+  "Microsoft has unveiled the coding model MyCode 2.1, which scored 53 points on an independent coding-agent index, tying OpenAI's flagship model, but at a cost of about 52 cents per task, roughly a tenth of the cost.",
+  "The model jumped from 39 points in its previous version to 53, ranked sixth worldwide, excelled at reading and explaining code with 68%, and tied there with Google's best models.",
+  "But its picture is not complete: in terminal tasks it scored 54% versus 64% for its rival, its low price is a promotional price that could change, and the company has not yet announced when it will be available to developers.",
+  "What matters for the Arab programmer is that competition is lowering prices fast: tools that were expensive are becoming within reach of freelancers and small companies.",
+  "Simply put: strong programming at a low price, so will you try the model when it becomes available? Or stay with your current tool?",
+  "Would you try a coding model at a tenth of the cost?"
+ ]
+}

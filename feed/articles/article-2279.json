@@ -1,0 +1,24 @@
+{
+ "id": 2279,
+ "slug": "article-2279",
+ "title": "🔐 MiniMax reins in its M4 model: it got stronger at breaking encryption than expected!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔐 MiniMax reins in its M4 model: it got stronger at breaking encryption than expected!",
+  "Chinese company MiniMax has restricted public access to some capabilities of its new M4 model after it showed unexpected strength in cryptography research — the science that protects your messages and data online.",
+  "The restrictions do not cover only the public version; they also extend to a stronger internal model the company keeps for itself. Instead of shutting these capabilities down completely, it will offer them in small doses to trusted organizations, companies and researchers after vetting them.",
+  "The model is huge, at 2.74 trillion parameters, and runs efficiently on Chinese chips such as Huawei's Ascend 950DT, which is notable given US restrictions on advanced AI chips.",
+  "The company says the model's capabilities exceeded its own understanding, so they must be analyzed and protected before being released to the public, lest they become a hacking tool in attackers' hands.",
+  "Simply put: an AI model became skilled at picking digital locks, so its company hid it away — does this caution reassure you? Or does it worry you that the capability exists at all?",
+  "Does this caution reassure you? Or does it worry you that the capability exists at all?"
+ ]
+}

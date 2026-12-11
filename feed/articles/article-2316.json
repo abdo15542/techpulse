@@ -1,0 +1,24 @@
+{
+ "id": 2316,
+ "slug": "article-2316",
+ "title": "💾 AI memory on cheap drives: the cost drops 99%!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💾 AI memory on cheap drives: the cost drops 99%!",
+  "MiniMax has open-sourced a new engine that moves the temporary conversation memory of huge models onto cheap, fast storage drives, instead of the expensive ultra-fast memory that chokes data centers.",
+  "The idea is that the chip itself reads and writes memory blocks directly on the drives, and the model chooses what it will need two layers ahead, so the data arrives during computation without waiting, and speed in tests matched the expensive memory.",
+  "The result is striking on price: the drive solution cuts the cost per gigabyte by about 99.4% compared with ultra-fast memory, reducing reliance on it and on ordinary computer memory.",
+  "The engine is open source and also supports Huawei chips, but what was published is only the read-and-write engine, not the full operating system.",
+  "Simply put: cheaper AI means cheaper services, so will prices fall for you? Or will the profits stay with the companies?",
+  "Will cheap AI reach you?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2286,
+ "slug": "article-2286",
+ "title": "🎥 AI that watches a live stream and understands it in less than a tenth of a second!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎥 AI that watches a live stream and understands it in less than a tenth of a second!",
+  "The Zhiyuan Institute and Peking University have launched Stream DLM, the first model for understanding streaming video moment by moment built on diffusion language, which generates the answer in a parallel batch rather than word by word.",
+  "The model perceives events as they happen, decides on its own when to respond, and remembers what happened minutes earlier to answer questions about the past — exactly what visual assistants, live commentary and robots need.",
+  "The model achieved advanced results in five comparative tests, and its response time was cut to less than 100 milliseconds across nine chip architectures, including Huawei's Ascend chips.",
+  "The fundamental difference is that usual models wait for the clip to end or generate slowly in sequence, while this one understands and responds while watching, like a person commentating on a match as they watch it.",
+  "Simply put: a camera that understands what it sees and speaks in time — do you see it as a smart assistant? Or an eye watching everything?",
+  "Do you see it as a smart assistant? Or an eye watching everything?"
+ ]
+}

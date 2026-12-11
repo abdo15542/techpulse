@@ -1,0 +1,24 @@
+{
+ "id": 2324,
+ "slug": "article-2324",
+ "title": "🏭 A database with no password in factory systems: a 9.8 out of 10 flaw!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏭 A database with no password in factory systems: a 9.8 out of 10 flaw!",
+  "Two serious flaws have been revealed in industrial connector modules running inside the Ignition platform used in factories and the energy sector worldwide, one of them rated 9.8 out of 10 in severity.",
+  "The problem is that an embedded database accepts connections from any device on the network, and its admin account has no password at all, so an attacker who reaches the port can run commands and execute code with the control gateway's own privileges.",
+  "The second flaw is a built-in, unified admin password across all installations, allowing the database to be stopped silently so alarm records stop with no trace in the logs until a restart.",
+  "The fix is to update to patched versions, or block the ports from every device except the gateway itself, and no actual exploitation is known so far.",
+  "Simply put: the factory's digital door was open with no key, so are your facility's systems updated? Or exposed?",
+  "Do you fear factory systems being hacked?"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": 2281,
+ "slug": "article-2281",
+ "title": "🏭 AI inside the factory, not in the cloud: a chip that processes 64 video streams!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏭 AI inside the factory, not in the cloud: a chip that processes 64 video streams!",
+  "Axelera has partnered with Belgian hardware company AI Blocks to build AI systems that work right where they are installed, for worker safety, equipment monitoring and warehouse management.",
+  "The systems will integrate the Metis processor into boards, cameras and edge devices for factories, warehouses, smart cities and heavy vehicles, where there is no time to wait for a distant server to reply.",
+  "Processing data locally cuts delay and data-transfer costs and protects privacy, and it works in places with limited power and space. Axelera says its chip supports up to 64 video streams at the same time.",
+  "The secret to its efficiency is that some calculations happen inside the memory itself instead of shuttling data back and forth, with processing based on the open RISC-V architecture, reducing power consumption.",
+  "Simply put: a factory camera could understand danger and raise the alarm instantly without the internet — do you prefer fast local intelligence? Or the power of the cloud?",
+  "Do you prefer fast local intelligence? Or the power of the cloud?"
+ ]
+}
