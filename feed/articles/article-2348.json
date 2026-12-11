@@ -1,0 +1,23 @@
+{
+ "id": 2348,
+ "slug": "article-2348",
+ "title": "🤖 A Robot Draws and Plays Chess Without Training: Ready-Made Open-Source Skills!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 A Robot Draws and Plays Chess Without Training: Ready-Made Open-Source Skills!",
+  "A robotics company has launched an open-source skills library for its robots: ten skills in eight types of tasks, including drawing, Chinese chess, the game of Gomoku, tidying a desk, and making a sandwich.",
+  "Each skill is a text instruction file with software tools that an AI agent reads to control the robot, without collecting data and without training a new model, and it works with several models and well-known agent programs.",
+  "The company says every skill was tested on a real robot and that more are coming, but there are no published success rates or execution times so far.",
+  "Simply put: teaching a robot has become writing instructions, not long training, so do you want it in your home?",
+  "Which skill would you teach your robot first?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2377,
+ "slug": "article-2377",
+ "title": "🛡️ The Nemesis flaw hits thousands of servers: updating alone may not be enough!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ The Nemesis flaw hits thousands of servers: updating alone may not be enough!",
+  "Microsoft IIS servers are facing active attacks through a critical flaw called Nemesis with a severity score of 9.8 out of 10, which allows remote code execution without logging in in ASP.NET applications, and research estimated about 3.7 million internet-exposed servers may be vulnerable, not necessarily breached.",
+  "Microsoft was notified of the flaw on December 2 with the help of AI models in security research, and the fix was issued on December 8, then public exploit code appeared and attacks began including ransomware, cryptocurrency mining and credential theft, and even theft of secret keys that could let an attacker return after updating, so checking logs and rotating secrets is advised rather than settling for updating alone.",
+  "Simply put: closing the door is not enough if the thief has already entered, so do you check your servers after every update?",
+  "Do you update your devices as soon as fixes are released?"
+ ]
+}

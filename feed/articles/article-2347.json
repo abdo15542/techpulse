@@ -1,0 +1,23 @@
+{
+ "id": 2347,
+ "slug": "article-2347",
+ "title": "🎬 Video Born While You Watch: 24 Frames and Instructions Every 0.7 Seconds!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Video"
+ ],
+ "body": [
+  "🎬 Video Born While You Watch: 24 Frames and Instructions Every 0.7 Seconds!",
+  "A Chinese company has open-sourced an instant video model that generates the scene while it plays and accepts new instructions in the middle of the stream, at 24 frames per second with motion updates every 0.7 seconds.",
+  "In the company's test, the model ran for more than 24 continuous hours while shape and background stayed stable, changed the color of a cup in a scene with a single text command, and moved cartoon characters and a robot.",
+  "These are the company's results and preliminary press tests, not independent measurements yet, and an instant programming interface for developers was launched with it.",
+  "Simply put: a live stream shaped by your commands moment by moment, so would you use it in your content?",
+  "Do you like video that changes while you watch?"
+ ]
+}

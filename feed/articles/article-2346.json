@@ -1,0 +1,23 @@
+{
+ "id": 2346,
+ "slug": "article-2346",
+ "title": "🚦 Six Flaws in Transport Devices: A Forged Cookie Opens the Door Without a Password!",
+ "date": "2026-12-11",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🚦 Six Flaws in Transport Devices: A Forged Cookie Opens the Door Without a Password!",
+  "A US security agency has warned of six flaws in Shoreline devices used in transport systems around the world, allowing unauthenticated access, running commands with full privileges, and stealing data.",
+  "One flaw accepts a forged cookie carrying only a username with no protection at all, another reads sensitive files from the device, and a third is a single fixed secret in all devices that opens the support menu.",
+  "The fix is in version 9.1.5, and everything before it is affected, and no public exploitation of these flaws is known so far.",
+  "Simply put: transport devices need an urgent update, so do infrastructure flaws scare you?",
+  "Do you trust the security of transport systems in your country?"
+ ]
+}

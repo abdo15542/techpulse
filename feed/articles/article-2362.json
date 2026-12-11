@@ -1,0 +1,22 @@
+{
+ "id": 2362,
+ "slug": "article-2362",
+ "title": "🧲 Robot hand feels what it holds slipping: corrects its grip in 67 milliseconds!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robots"
+ ],
+ "body": [
+  "🧲 Robot hand feels what it holds slipping: corrects its grip in 67 milliseconds!",
+  "The TouchWAM model for robotic hands has been released; it predicts what the hand should feel during movement, and if sensor readings differ from the prediction, it adjusts the finger movement immediately before the object falls, with a median response time of 67 milliseconds.",
+  "The model was trained on 8,048 hours of data, touch data was inferred from video at 404 points on the palm and fingers to make up for a lack of sensors, and the team unified the commands of 12 different hand designs so they could learn together.",
+  "In 10 real tasks with two hands, each with 22 degrees of movement, average success reached 60.1% versus 45.8% for the strongest competitor, and the code and weights are available to developers. Simply put: a hand that feels and corrects itself, so is it getting close to a human hand?",
+  "Would you trust a robot hand to hold your phone?"
+ ]
+}

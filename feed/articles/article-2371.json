@@ -1,0 +1,22 @@
+{
+ "id": 2371,
+ "slug": "article-2371",
+ "title": "🎨 Nano Banana 3 breaks your image into layers: edit one element and leave the rest!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 Nano Banana 3 breaks your image into layers: edit one element and leave the rest!",
+  "Google has launched the Nano Banana 3 model for generating and editing images, focusing on precision and control: you can isolate any element in an image with a tap, a drawing or a description, and edit it alone without touching the rest of the scene.",
+  "The model separates a flat image into layers: the background, the elements and the text, completes what was hidden behind each part, makes the background transparent for creating stickers and icons, changes an element's color with a specific color code or a text's font by name, and raises resolution up to 8K. It is gradually reaching the Gemini app, Search and other services, with a new editor that lets you create four images at once, and ten for paid subscribers.",
+  "Simply put: an image is no longer one piece but editable layers, so will you give up design programs?",
+  "What is the first image you would edit this way?"
+ ]
+}

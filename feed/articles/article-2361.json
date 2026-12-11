@@ -1,0 +1,22 @@
+{
+ "id": 2361,
+ "slug": "article-2361",
+ "title": "🤖 Robot learns with its hands in under an hour: 100% success on delicate tasks!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robots"
+ ],
+ "body": [
+  "🤖 Robot learns with its hands in under an hour: 100% success on delicate tasks!",
+  "Researchers at Stanford University have developed a \"live imitation\" method in which a two-armed robot learns a new task from scratch, with no prior demonstration-recording stage and no separate training: the robot tries, and if it makes a mistake, the supervisor grabs its arms and corrects the movement by hand, and the model trains on the correction immediately.",
+  "In nine real tasks such as cutting paper, cracking an egg and sealing an envelope, the robot achieved 88 to 100% success on seven tasks within 17 to 40 minutes, and on the two hardest tasks, taking a photo and threading a needle, it reached 63–69% within an hour.",
+  "The code is publicly available, and the work is still lab research that has not yet been peer-reviewed. Simply put: correct the robot while it works and it learns faster, so would you teach a robot a task in your workshop?",
+  "What is the first task you would teach a robot?"
+ ]
+}

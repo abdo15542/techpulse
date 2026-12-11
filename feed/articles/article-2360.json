@@ -1,0 +1,22 @@
+{
+ "id": 2360,
+ "slug": "article-2360",
+ "title": "💄 Korean beauty platform leaks data of 1.72 million: consultation photos too!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💄 Korean beauty platform leaks data of 1.72 million: consultation photos too!",
+  "Korean beauty and cosmetic surgery information platform Gangnam Unni has announced the discovery of an additional leak affecting 1.72 million people, following an investigation into an earlier leak that revealed unauthorized access between July 2 and 6 via an API for retrieving consultation records.",
+  "The data included names, contact details, dates of birth, gender and place of residence, along with sensitive information such as clinic visits, the requested procedure and its date, consultation notes, submitted photos and payment data.",
+  "The company apologized for the delay in discovery and reporting, and warned of unknown messages and calls asking for personal or financial data. Simply put: even a medical consultation photo can leak, so do you share your health data with apps?",
+  "Do you trust beauty apps with your data?"
+ ]
+}

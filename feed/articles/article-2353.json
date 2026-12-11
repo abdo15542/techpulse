@@ -1,0 +1,23 @@
+{
+ "id": 2353,
+ "slug": "article-2353",
+ "title": "🤖 The Factory Robot Learns From a Single Demonstration: Just Two Mistakes in 883 Steps!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 The Factory Robot Learns From a Single Demonstration: Just Two Mistakes in 883 Steps!",
+  "A startup led by former Nvidia and Meta researchers has unveiled the RM1 model, which teaches factory robot arms a precise assembly task from a single human demonstration and works on existing arms without buying a new robot.",
+  "The worker guides the robot arm by hand once, then the robot gathers additional data by itself in less than 30 minutes and the model trains in hours, making it ready to work in about half a day instead of months of traditional setup.",
+  "In tests, the model made only two mistakes in 883 assembly steps and inserted a memory module 100 times in a row without error, even though the margin for error is just 0.2 millimeters. It checks its work after every step and retries when needed, and the company has raised $12 million in funding.",
+  "Simply put: teach the robot once and it repeats the task precisely — will this change what factories look like?",
+  "Would you trust a robot that learned from a single demonstration?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2369,
+ "slug": "article-2369",
+ "title": "📱 An iPhone system running inside an Android phone: a free app with no jailbreak!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Android"
+ ],
+ "body": [
+  "📱 An iPhone system running inside an Android phone: a free app with no jailbreak!",
+  "A new free app called iDroid has appeared that lets you run iPhone 14 and Apple Watch Series 9 software inside an Android phone, without changing the phone's system or getting root access.",
+  "The app automatically downloads iOS 27.2.1 and watchOS 27.2 directly from Apple's servers, but a full installation takes up about 50 gigabytes of storage, does not rely on emulating the two devices, and it is not yet clear which features actually work inside the app.",
+  "Simply put: two rival systems in one phone, so would you sacrifice fifty gigabytes to try it?",
+  "Have you ever tried running one phone's system inside another phone?"
+ ]
+}

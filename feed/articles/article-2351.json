@@ -1,0 +1,23 @@
+{
+ "id": 2351,
+ "slug": "article-2351",
+ "title": "🔥 Xiaomi Tests a Phone With Two Chips: One for AI Alone!",
+ "date": "2026-12-11",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Xiaomi"
+ ],
+ "body": [
+  "🔥 Xiaomi Tests a Phone With Two Chips: One for AI Alone!",
+  "According to reports, Xiaomi is working on a phone codenamed Leeds that could be the first to use Qualcomm's Firewall chip, a co-processor dedicated solely to artificial intelligence, with no official confirmation from either company.",
+  "The chip carries its own memory with high internal speed and will work alongside a flagship Snapdragon processor, giving on-device AI tasks an independent path instead of relying on the neural processing unit inside the main processor.",
+  "But the challenge is heat: the chip is designed for sustained consumption of around 8 watts, and an early simulation reached the surface temperature limit after 86 seconds. There is still no confirmed launch date or price.",
+  "Simply put: a second brain inside your phone for AI — is it worth the heat and battery drain?",
+  "Do you prefer AI on your phone or in the cloud?"
+ ]
+}

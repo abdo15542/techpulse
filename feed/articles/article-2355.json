@@ -1,0 +1,23 @@
+{
+ "id": 2355,
+ "slug": "article-2355",
+ "title": "💡 A Light-Controlled Neural Synapse: A Tiny Robot Corrects Its Own Path!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "💡 A Light-Controlled Neural Synapse: A Tiny Robot Corrects Its Own Path!",
+  "Researchers built an artificial neural synapse from two transistors whose current is controlled by ultraviolet light: shining light on one spot raises the current, and on another spot lowers it, and the change can be temporary or saved for later use.",
+  "In tests, 30 light pulses produced 30 different current levels, and the programmed current stayed almost stable throughout 20 minutes of monitoring — a tiny memory written with light.",
+  "Then a synapse was fitted to each side of a small wheeled robot: the robot was 120 degrees off its direction, and the feedback loop gradually brought the two currents closer until it straightened completely, with the current difference falling from 95 to 9 microamps.",
+  "Simply put: balancing two signals corrects movement, just as in the nervous system — could these synapses reach small medical robots?",
+  "Do you like a robot that learns with light?"
+ ]
+}

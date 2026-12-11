@@ -1,0 +1,23 @@
+{
+ "id": 2354,
+ "slug": "article-2354",
+ "title": "🧠 AI Agents Design a Brain-Like Chip: A Full Check in Under 3 Hours!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🧠 AI Agents Design a Brain-Like Chip: A Full Check in Under 3 Hours!",
+  "Researchers at Eindhoven University of Technology in the Netherlands designed a complete brain-inspired chip with the help of AI agents at every step, from describing the logic to the final manufacturability checks.",
+  "After every change, the agents can re-check the entire design in less than three hours — work the researchers say usually takes a specialist months. The agents run on the university's supercomputer with open-weight models, so sensitive data never leaves its place.",
+  "The chip combines a small processor with a spiking neural-network accelerator that sends short signals only when there is new data, saving energy. It has passed the design checks, manufacturing is planned for early 2027, and the critical decisions remain in human hands.",
+  "Simply put: AI is designing AI chips — is the day approaching when the machine designs itself?",
+  "Would you trust a chip designed by artificial intelligence?"
+ ]
+}

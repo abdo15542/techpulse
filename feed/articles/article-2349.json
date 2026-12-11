@@ -1,0 +1,23 @@
+{
+ "id": 2349,
+ "slug": "article-2349",
+ "title": "🤟 An App That Translates Sign Language Into Speech: The Camera Understands and the Phone Speaks!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤟 An App That Translates Sign Language Into Speech: The Camera Understands and the Phone Speaks!",
+  "An app called Mira has launched that recognizes connected Russian sign language and instantly translates it into text and audible speech. It is available free on Android and will reach iPhone before the end of the year.",
+  "Just open the app and sign in front of the camera: a computer-vision model reads the gestures and turns them into text that is read aloud, while a second model recognizes the other person's spoken reply and displays it on the screen.",
+  "The model was trained on videos recorded by about 800 deaf people from different regions, taking local dialects, movement speed, and facial expressions into account. It now masters topics such as banking, restaurants, and everyday life, and is beginning to learn medical terms.",
+  "Simply put: an instant translator in your pocket that breaks the barrier of silence — would you like a version for Arabic sign language?",
+  "Would this app help in your daily life?"
+ ]
+}

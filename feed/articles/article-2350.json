@@ -1,0 +1,23 @@
+{
+ "id": 2350,
+ "slug": "article-2350",
+ "title": "👁️ An Artificial Retina for Robots: It Sees and Stores on a Single Chip!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "👁️ An Artificial Retina for Robots: It Sees and Stores on a Single Chip!",
+  "Researchers at Southern Federal University in Russia have developed a prototype artificial retina designed for robots, combining light sensing, visual data processing, and storage on a single chip.",
+  "Instead of sending the image to a separate external processor, the data is processed and stored inside the chip itself, reducing power consumption in smart devices and speeding up their response time.",
+  "The team is now testing the prototype's stability under different operating conditions, ahead of integrating it in the future into computer-vision systems and industrial robots.",
+  "Simply put: the robot's eye now thinks for itself — are robots approaching the speed of our own vision?",
+  "Would you like a robot that sees faster than it thinks?"
+ ]
+}

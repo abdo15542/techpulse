@@ -1,0 +1,22 @@
+{
+ "id": 2378,
+ "slug": "article-2378",
+ "title": "🎓 Chinese education platform hacked: phone numbers and order data stolen!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎓 Chinese education platform hacked: phone numbers and order data stolen!",
+  "Chinese education company Gaotu has disclosed a security incident it discovered on December 9, in which an unauthorized party obtained a large volume of data that may include phone numbers, display names chosen by users, and course and order information.",
+  "The company said its review so far shows no leak of passwords, email addresses, payment account identifiers or national ID numbers, and that the full scope and number of people affected are still under investigation; it stopped the unauthorized access, fixed the flaw, isolated the affected systems on the same day and notified the authorities, without disrupting access, lessons, streaming or payment, and warned of messages and calls asking to transfer money or share verification codes.",
+  "Simply put: your education data could turn into scam messages, so do you verify before paying anyone?",
+  "Have you ever received a scam in the name of an education platform?"
+ ]
+}

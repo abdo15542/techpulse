@@ -1,0 +1,22 @@
+{
+ "id": 2370,
+ "slug": "article-2370",
+ "title": "💧 Malware targets water plants: it manipulates industrial controllers!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💧 Malware targets water plants: it manipulates industrial controllers!",
+  "Researchers have uncovered new industrial malware called Torn Tag, the tenth known of its kind, and linked it to a threat group called Strovite; it has been used against the water sector in the United States.",
+  "The malware manipulates values in CompactLogix and ControlLogix industrial controllers, and reports point to a campaign that targeted more than two thousand industrial controllers around the world and infected hundreds of them, with the apparent common factor being controllers exposed directly to the internet, so operators are advised to make sure no controller reaches the public network.",
+  "Simply put: a water plant connected to the internet without protection is an open door, so are your city's utilities protected?",
+  "Do you trust the digital security of water and electricity utilities?"
+ ]
+}

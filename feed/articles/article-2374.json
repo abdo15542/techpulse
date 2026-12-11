@@ -1,0 +1,22 @@
+{
+ "id": 2374,
+ "slug": "article-2374",
+ "title": "🏛️ Shutting down one provider's servers disrupts US states' payments and salaries!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏛️ Shutting down one provider's servers disrupts US states' payments and salaries!",
+  "CGI shut down its servers after detecting suspicious activity, so Iowa's payment processing system stopped working, which could delay payments including salaries, and several states were affected; Illinois's accounting system also went down on December 8 after the company shut down its servers for security reasons.",
+  "Iowa said it found nothing indicating its systems were breached, and Illinois said there was no evidence of a data leak, but the incident shows how one provider becomes a single point of failure for entire government services, while unemployment benefit systems in at least seven states remained down in separate incidents.",
+  "Simply put: governments relying on a single provider is a risk, so are your government services fully digital?",
+  "Has a digital government service you needed ever gone down?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2340,
+ "slug": "article-2340",
+ "title": "🛡️ Three Critical Flaws in a Corporate Help Desk: A Regular Account Could Take Over the Server!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ Three Critical Flaws in a Corporate Help Desk: A Regular Account Could Take Over the Server!",
+  "A new update has fixed three critical flaws in the Web Help Desk system for managing technical support requests, the most serious scoring 9.9 out of 10 and allowing commands to be run on the server with only a regular user account.",
+  "A second flaw scoring 9.8 elevates a regular account to administrator, and a third exposes sensitive information without logging in at all, and all affect version 2026.2.1 and earlier.",
+  "The fix is in version 2026.4, there are no reports of actual exploitation so far, and there is no temporary workaround instead of updating.",
+  "Simply put: the support system itself became a door for the attacker, so will you update immediately? Or wait?",
+  "Do you trust the support systems inside your company?"
+ ]
+}

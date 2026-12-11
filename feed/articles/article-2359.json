@@ -1,0 +1,22 @@
+{
+ "id": 2359,
+ "slug": "article-2359",
+ "title": "🔓 Avant breach hits nearly 11 million people: banking data in hackers' hands!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 Avant breach hits nearly 11 million people: banking data in hackers' hands!",
+  "Online lender Avant has revealed a breach affecting the data of nearly 11 million people, after attackers accessed its stored data using the login credentials of one of its third-party providers from April 8, with the first signs of the breach not discovered until October 27.",
+  "The exposed data varies from person to person and may include name, date of birth, Social Security number, phone, email, address, ID card and bank account numbers, as well as credit cards for a limited number of people. An extortion group claimed responsibility and said it published the data after a ransom payment was refused.",
+  "Simply put: one provider's password opened the door to millions of customers, so do you check your bank account regularly?",
+  "Do you change your passwords after every breach?"
+ ]
+}

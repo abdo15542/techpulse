@@ -1,0 +1,24 @@
+{
+ "id": 2336,
+ "slug": "article-2336",
+ "title": "🩺 AI reads a tumor slide: it identifies who needs chemotherapy more accurately!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Health"
+ ],
+ "body": [
+  "🩺 AI reads a tumor slide: it identifies who needs chemotherapy more accurately!",
+  "Researchers have developed an artificial intelligence model that reads digital tumor tissue slides along with a patient's data to estimate the risk of breast cancer returning within five years, and whether chemotherapy would add a real benefit.",
+  "In an evaluation involving 6,735 participants from a major clinical trial, the model outperformed the current genetic test in the accuracy of risk prediction.",
+  "Most importantly: among intermediate-risk patients, the model identified about 11% as high-risk who might benefit from chemotherapy, and treatment for them was associated with a 47% lower risk of recurrence.",
+  "The study is retrospective and needs future trials before being adopted as a treatment decision, but it could spare many patients harsh treatment they do not need.",
+  "Simply put: an old slide in the archive could answer the treatment question, so would you trust AI to help the doctor, or do you fear its mistakes?",
+  "Do you support AI entering treatment decisions?"
+ ]
+}

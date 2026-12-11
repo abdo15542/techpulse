@@ -1,0 +1,22 @@
+{
+ "id": 2373,
+ "slug": "article-2373",
+ "title": "🛍️ Manage your store app with an AI chat: ask for the change in plain language!",
+ "date": "2026-12-11",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🛍️ Manage your store app with an AI chat: ask for the change in plain language!",
+  "The MobiLoud platform for building e-commerce store apps has launched a new feature that lets teams manage their iOS and Android apps from inside the AI assistants they already use, such as Claude and ChatGPT.",
+  "The assistant connects to the app via the MCP protocol, so the team requests updates in plain language, the assistant shows what it proposes to change, and after the store approves, the company reviews and tests the change before publishing it to customers, such as adding an app-only offer page, a new tab or a discount message. The feature is included in the Business and Enterprise plans.",
+  "Simply put: updating your app has become a conversation, not a programming project, so would you manage your store this way?",
+  "Do you trust AI to manage your app?"
+ ]
+}
