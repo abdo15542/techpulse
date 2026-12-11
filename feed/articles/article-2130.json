@@ -1,0 +1,27 @@
+{
+ "id": 2130,
+ "slug": "article-2130",
+ "title": "🖼️ GitHub Turns Code Review into Pictures... 'Projections' Draws What a Change Did Instead of Its Lines!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "GitHub"
+ ],
+ "body": [
+  "🖼️ GitHub Turns Code Review into Pictures... 'Projections' Draws What a Change Did Instead of Its Lines!",
+  "GitHub Next launched \"Projections,\" an open-source prototype under the MIT license, with the slogan \"review code changes without reading code.\"",
+  "The tool draws what a change did to the shape of the system, such as a database schema, dependencies, or CI jobs, instead of listing the changed lines.",
+  "It consists of three parts: an extractor that reads the repository and writes a JSON snapshot, a differ that compares two snapshots, and a viewer that draws the result in the browser.",
+  "It ships with more than 40 built-in extractors: Rails, Django, and Prisma schemas; npm, Cargo, Go, Python, and .NET dependencies; TypeScript, Rust, Go, Swift, and Python interfaces; GitHub Actions jobs; and Terraform.",
+  "A pull-request review command reviews a change without running its code; a scan command scans the latest changes; and the viewer has four modes: diff, side-by-side, animated, and scan.",
+  "The tool is a pre-1.0 prototype, the current version is \"v0.4.0,\" and breaking changes before 1.0 are \"almost guaranteed\" according to the README.",
+  "In a practical example, a change in the MyBee app modified 20 files and added 717 lines, and the tool showed a single new table, \"FamilyExports,\" with five columns; a CI change in Hono deleted 36 lines and showed two deleted jobs, \"AWS Lambda\" and \"Lambda@Edge.\" And pull-request branch code only runs with the trust flag.",
+  "Simply put: code review has become a picture showing what changed in the system instead of hundreds of lines — would you review code with pictures? Or do you prefer reading the lines yourself?",
+  "Would you review code with pictures? Or do you prefer reading the lines yourself?"
+ ]
+}

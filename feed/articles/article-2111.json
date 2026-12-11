@@ -1,0 +1,25 @@
+{
+ "id": 2111,
+ "slug": "article-2111",
+ "title": "💻 HP Unveils New AI Computers... and \"Wolf\" Locks Agents Away in Sandboxes!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💻 HP Unveils New AI Computers... and \"Wolf\" Locks Agents Away in Sandboxes!",
+  "HP announced on December 9 at the Amplify conference in Seattle a new lineup of AI devices.",
+  "The \"ElitePad G2i\" tablet: a 13-inch touch OLED screen, Intel Core Ultra Series 3 processors, Wi-Fi 7 and optional 5G, selling in January 2027 for $2,719 with the keyboard and pen.",
+  "The \"EliteBook X G3i\" and \"EliteBook X Flip G3i\" laptops: Intel Core Ultra Series 4 processors, neural processing unit performance of up to 70 trillion operations per second, and a 14-inch 3K OLED screen, expected in 2027, with reports pointing to March 2027.",
+  "\"HP Wolf for AI\" runs every AI agent in its own hardware-isolated micro virtual machine, and it is free by default for most HP business computers, with a free community version for developers coming in December 2026.",
+  "The \"ZBook Ultra G3a 14\" and \"Z2 Mini G3a\" workstations come with AMD Ryzen AI Max Pro 400 processors with up to 16 cores and up to 192 GB of unified memory, arriving in February 2027, with \"ZGx Fury\" in development in collaboration with Red Hat and Nvidia.",
+  "Simply put: new computers designed to run AI agents on the device itself, with a security system that locks every agent in its own cage so it cannot tamper with the rest of the system; would you buy a computer designed for AI agents? Or wait until these machines prove themselves?",
+  "Would you buy a computer designed for AI agents? Or wait until these machines prove themselves?"
+ ]
+}

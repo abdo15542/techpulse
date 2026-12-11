@@ -1,0 +1,27 @@
+{
+ "id": 2134,
+ "slug": "article-2134",
+ "title": "🧬 \"GPT-6.2 Astra\" Analyzes Molecules Like the Experts: It Maps Proteins in Hours Instead of Weeks!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧬 \"GPT-6.2 Astra\" Analyzes Molecules Like the Experts: It Maps Proteins in Hours Instead of Weeks!",
+  "OpenAI announced on Wednesday, December 10, new research testing the ability of its \"GPT-6.2 Astra\" model to analyze cryo-electron microscopy data, a technique that images biological molecules at near-atomic resolution.",
+  "Together with Lego Biosciences, the company introduced a new benchmark called \"CryoAnalysis Bench,\" with 100 tasks: 50 for rebuilding maps, 30 for building atomic models, 10 for a full pipeline from raw movies to model, and 10 for improving local resolution.",
+  "The model was asked to work alone inside an isolated container with no internet, writing its own programs for motion correction, particle picking, and density refinement, without relying on well-known tools in the field such as RELION and Coot.",
+  "On three standard samples, the model's accuracy came close to that of experts, within 0.1 angstroms: 1.50 angstroms for apoferritin, 1.76 for beta-galactosidase, and 2.03 for the 20S proteasome.",
+  "In building atomic models, the model's structures matched the deposited structures in more than 80% of complexes, and even outperformed expert models in some cases, such as the \"Huntingtin-HAP40\" and \"SPT-ORM1\" models.",
+  "The model completed some analyses in just a few hours, while the traditional method takes weeks of expert work — a step that could speed up drug discovery and our understanding of diseases.",
+  "But the results come from the company itself and from a benchmark it designed with its partner, and have not yet undergone independent verification, and its performance dropped on the hardest targets, such as the influenza virus hemagglutinin trimer.",
+  "Simply put: an AI that reads images of molecules and builds their models by itself in hours — will this cut years off scientific research? Or are we still at the start of the road?",
+  "Will this cut years off scientific research? Or are we still at the start of the road?"
+ ]
+}

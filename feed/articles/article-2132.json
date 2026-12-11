@@ -1,0 +1,26 @@
+{
+ "id": 2132,
+ "slug": "article-2132",
+ "title": "🛡️ Nvidia Turns the Tables: It Will No Longer Sell Its Chips... It Will Rent Out Whole Systems and Keep Ownership!",
+ "date": "2026-12-11",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Nvidia"
+ ],
+ "body": [
+  "🛡️ Nvidia Turns the Tables: It Will No Longer Sell Its Chips... It Will Rent Out Whole Systems and Keep Ownership!",
+  "In his third appearance before Congress this month, Nvidia CEO Jensen Huang announced on Thursday, December 10, a radical change in how the company sells its AI hardware.",
+  "The company said it will adopt an \"end-to-end compliance business model,\" delivering fully integrated computer systems to cloud providers instead of selling chips on their own.",
+  "Nvidia will retain ownership of these systems throughout their use, and will require cloud providers to disclose the identity of every end user and obtain a license from the U.S. Department of Commerce where required.",
+  "The company will run regular on-site inspections to verify that its customers comply with security standards, and will require all regional cloud customers outside the United States to use its open-source \"Fleet Intelligence\" software, which monitors graphics processing units after deployment.",
+  "The new model will start with the company's latest generation of servers, \"Vera Rubin,\" which entered high-volume production this year.",
+  "Huang said these measures would have prevented chips from being diverted to China through a cloud company in Singapore, adding: \"A cloud provider cannot resell systems it does not own.\"",
+  "Simply put: Nvidia is stopping chip sales and switching to renting out systems while monitoring them for their entire lifetime — will this stop chips from being smuggled to China? Or is the problem deeper than the sales model?",
+  "Will this stop chips from being smuggled to China? Or is the problem deeper than the sales model?"
+ ]
+}

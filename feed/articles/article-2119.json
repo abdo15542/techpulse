@@ -1,0 +1,24 @@
+{
+ "id": 2119,
+ "slug": "article-2119",
+ "title": "🗄️ \"ClickHouse\" Offers \"Postgres\" with No Data Loss... with Just One Backup Copy!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Databases"
+ ],
+ "body": [
+  "🗄️ \"ClickHouse\" Offers \"Postgres\" with No Data Loss... with Just One Backup Copy!",
+  "ClickHouse announced on December 9 that its managed Postgres service now offers synchronous high availability with a single backup copy, in public preview, instead of two as was customary.",
+  "The secret is a new lightweight container called \"WALisner\" that receives the WAL log and writes it to disk before confirming the operation, replacing the second backup copy, with no data loss on failure.",
+  "The company promises latencies under a millisecond on NVMe disks, and the service is available in all public regions on Amazon Web Services and Google Cloud.",
+  "As for open-sourcing \"WALisner\", it is planned in a later blog post and has not been released yet.",
+  "Simply put: a database that loses nothing when it fails, and costs one backup copy instead of two, so does cutting database costs matter to you? Or is safety alone enough for you?",
+  "Does cutting database costs matter to you? Or is safety alone enough for you?"
+ ]
+}

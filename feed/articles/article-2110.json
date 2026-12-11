@@ -1,0 +1,23 @@
+{
+ "id": 2110,
+ "slug": "article-2110",
+ "title": "🔍 Google Teaches Its \"SynthID\" Detector to Read Content Fingerprints... and the \"Verify\" Interface for Images Is Available to Everyone!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔍 Google Teaches Its \"SynthID\" Detector to Read Content Fingerprints... and the \"Verify\" Interface for Images Is Available to Everyone!",
+  "Google announced on December 10 an update to its \"SynthID\" detector: it now checks C2PA Content Credentials in uploaded images, video, and audio, alongside invisible watermarks.",
+  "The detector now also checks the marks of new partners: OpenAI, Nvidia, Kakao, and Apple, plus a new partner, Higen.",
+  "The \"Verify AI API\" on Google Cloud is now generally available for images, bringing C2PA checks and broader AI-image detection together in a single interface.",
+  "Simply put: the hidden watermark alone is no longer enough, so the detector now also reads the content's attached identity card to know where it came from; will this make it easier to spot fake images? Or will forgers find a new way?",
+  "Will this make it easier to spot fake images? Or will forgers find a new way?"
+ ]
+}

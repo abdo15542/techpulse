@@ -1,0 +1,27 @@
+{
+ "id": 2136,
+ "slug": "article-2136",
+ "title": "🌇 OpenAI Switches Off \"GPT-5\" and \"o3\" Today: 6 Models Leave the API for Good!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌇 OpenAI Switches Off \"GPT-5\" and \"o3\" Today: 6 Models Leave the API for Good!",
+  "OpenAI stopped offering 6 models through its API today, Friday, December 11: \"GPT-5,\" \"GPT-5 mini,\" \"GPT-5 nano,\" \"GPT-5 Pro,\" \"o3,\" and \"o3 Pro.\"",
+  "The company had notified developers of this date on June 11, a full 6 months ago, so the shutdown is no surprise — but many people forget such deadlines until the last moment.",
+  "The official replacements are \"GPT-6.2 Sol\" instead of \"GPT-5\" and \"o3,\" \"GPT-6.1 Tera\" instead of the mini version, and \"GPT-6 Luna\" instead of the nano version, with a \"Pro\" tier for the professional versions.",
+  "The trap that catches many people is that the short names die with the dated versions, so any program still pointing to \"GPT-5\" will receive an error instead of an answer, and will not switch automatically to a newer model.",
+  "After 4 more days, on December 15, enterprises will lose the ability to create new self-service fine-tuning jobs.",
+  "On the same day, \"Custom GPTs\" will retire across all ChatGPT plans, and their instructions and files will move to \"Add-ons,\" except for federal workspaces and some enterprises that received a delay until February 28, 2027.",
+  "On January 14 comes the next wave: \"GPT-4o\" and \"GPT-4.1\" will also leave the API.",
+  "Simply put: models that were the talk of the world a year ago are disappearing from the API today — have you updated your programs to the replacements? Or will your code suddenly stop working?",
+  "Have you updated your programs to the replacements? Or will your code suddenly stop working?"
+ ]
+}

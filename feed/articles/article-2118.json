@@ -1,0 +1,24 @@
+{
+ "id": 2118,
+ "slug": "article-2118",
+ "title": "🐍 \"Python 3.16\" Removes \"pyio\" for Good: The End of the Pure Version of the Input/Output Library!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🐍 \"Python 3.16\" Removes \"pyio\" for Good: The End of the Pure Version of the Input/Output Library!",
+  "Python's developers removed the \"pyio\" module from version 3.16, the pure version written in Python itself of the input/output module \"io\", leaving only the version written in C.",
+  "The removal came because the two versions drifted apart over time, and \"pyio\" had no known users; the change was recorded under number GH-134124.",
+  "The removal arrives in version \"3.16.0 alpha 3\", expected on December 15, 2026, after an exception was granted from rule \"PEP 399\", which requires a pure version of every module.",
+  "As for repealing \"PEP 399\" itself entirely, it is still just a proposal under discussion, with no decision taken yet.",
+  "Simply put: Python is getting rid of an old copy no one uses anymore, so does this affect you as a developer? Or do internal language changes not matter to you?",
+  "Does this affect you as a developer? Or do internal language changes not matter to you?"
+ ]
+}

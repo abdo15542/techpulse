@@ -1,0 +1,27 @@
+{
+ "id": 2140,
+ "slug": "article-2140",
+ "title": "🔐 A Hack Shakes the Pentagon: A Foreign Actor Breaches Two U.S. Cyber Command Networks!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A Hack Shakes the Pentagon: A Foreign Actor Breaches Two U.S. Cyber Command Networks!",
+  "News reports said on Thursday, December 10, that a foreign actor breached two internal networks of the U.S. Cyber Command, the military body responsible for protecting Pentagon networks and carrying out cyber operations.",
+  "The report, citing two informed sources, said the scale of the damage is still unclear, and it is not yet known who the hacker is or whether information was stolen, and neither the Pentagon nor Cyber Command has officially confirmed the incident.",
+  "Separately, the Pentagon ordered on December 4 a halt to all software development work and its temporary isolation, until new security requirements are issued, after a campaign targeting the Defense Department's software supply chains.",
+  "On the same day, access to \"Platform One,\" the Air Force's software deployment platform, was restricted after an AI company working in national security discovered Chinese code in some of the platform's software and reported it to military authorities last month.",
+  "The Defense Department said the shutdowns are a planned effort to modernize unclassified networks and strengthen their security, and that core missions, operational platforms, and classified communications will not be affected, while another source said the security measure was not planned.",
+  "This is the second time in two months that access to a major Air Force computing network has been restricted, after access to \"Cloud One\" was restricted last month following a breach.",
+  "The incident comes amid a series of breaches hitting federal agencies in recent weeks, including the Central Intelligence Agency, the Department of Agriculture, and the Federal Bureau of Investigation.",
+  "Simply put: the very body tasked with protecting the U.S. military's networks has itself been hacked — can anyone protect themselves in the cyber world? Or is the attack always faster than the defense?",
+  "Can anyone protect themselves in the cyber world? Or is the attack always faster than the defense?"
+ ]
+}

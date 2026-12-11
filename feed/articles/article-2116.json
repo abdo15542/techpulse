@@ -1,0 +1,25 @@
+{
+ "id": 2116,
+ "slug": "article-2116",
+ "title": "🦀 \"Nanoclaw\": An Open-Source AI Assistant That Is Always On... and Answers You from WhatsApp!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🦀 \"Nanoclaw\": An Open-Source AI Assistant That Is Always On... and Answers You from WhatsApp!",
+  "\"Nanoclaw\" is an AI assistant that is \"always on\", open source under the MIT license, which you host on your own machine, from the company Nanoko and built by developer Gabriel Cohen.",
+  "Each agent runs inside its own Linux container, with its own workspace, memory, tools, and files, so no agent can reach another agent's data, in isolation built on the principle of least privilege.",
+  "Nanoclaw works with Claude Code, Codex, Cursor, and OpenCode, and you can reach it from WhatsApp, Slack, Telegram, Discord, Signal, iMessage, and more.",
+  "The idea began with a sales bot on WhatsApp built on OpenClaw that ran a full sales pipeline, then turned into a general agent platform.",
+  "The repository was created on January 31, 2026, and collected 31,254 stars and 12,570 forks, while the commercial \"Nano\" platform is still in a private preview with a waitlist.",
+  "Simply put: an AI assistant that belongs to you alone, runs on your machine, and answers you from messaging apps, so would you host your own assistant yourself? Or do you prefer a ready-made cloud assistant?",
+  "Would you host your own assistant yourself? Or do you prefer a ready-made cloud assistant?"
+ ]
+}

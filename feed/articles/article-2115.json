@@ -1,0 +1,25 @@
+{
+ "id": 2115,
+ "slug": "article-2115",
+ "title": "🤖 The Gemini Agent Reaches Every Company... and \"Minis\" Are Specialized Assistants with Their Own Identity!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 The Gemini Agent Reaches Every Company... and \"Minis\" Are Specialized Assistants with Their Own Identity!",
+  "Google began on December 9 rolling out the Gemini agent globally to organizations of all sizes, after launching it at the \"Gemini at Work\" conference in October, with early customers including AirAsia NEXT and Deloitte.",
+  "Alongside it, Google announced \"Minis\": specialized agents you direct in plain language. A personal Mini is an extension of your own agent, reaching only the systems and data you give it, and interacting with you alone.",
+  "A team Mini, by contrast, is a work colleague with a verified corporate identity, its own email, a Workspace account, a Drive space, a calendar, and a cloud computer, yet it starts with no default access to your email, chats, or private files.",
+  "The agent is available directly inside Google Workspace: in Gmail with one-click delegation, and in Chat and Docs; it is optimized for the Gemini 4 Neon model and routes tasks between Gemini 4 Argon and Hydrogen.",
+  "Admins can enable Anthropic's Claude Opus 5.5 and Sonnet 5.5 models starting today, while OpenAI models enter preview next week, and the Team Standard plan starts with a free 30-day trial for up to 5 seats.",
+  "Simply put: an AI assistant that works for your whole team, with a small dedicated assistant for every task, so would you want an agent working for you in your email and files? Or is an assistant that waits for your orders safer for you?",
+  "Would you want an agent working for you in your email and files? Or is an assistant that waits for your orders safer for you?"
+ ]
+}

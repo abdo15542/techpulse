@@ -1,0 +1,24 @@
+{
+ "id": 2108,
+ "slug": "article-2108",
+ "title": "🔐 Signing Key for \"FiveTran\" Releases Stolen from Inside GitHub!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 Signing Key for \"FiveTran\" Releases Stolen from Inside GitHub!",
+  "Between December 8 and 9, from 22:12 UTC until 01:35, three GitHub accounts with write access — an automation account called \"Buildkite-FiveTran\" and two personal accounts — pushed six malicious payloads that steal secrets into the \"Terraform Provider-FiveTran\" and \"Go-FiveTran\" repositories, and four of them ran inside GitHub Actions test jobs without needing to be merged.",
+  "The payloads encrypt the stolen secrets with the attacker's RSA key and smuggle them out without any external server, hidden inside public commits, job artifacts, and logs.",
+  "Most dangerously, one payload pulled the provider's release-signing key — a private 4096-bit GPG key with its passphrase — into a test job, and the encrypted dump was about 7 KB larger (about 11,322 bytes versus 1,830 bytes), which strongly suggests the key was stolen; with it, the attacker could sign a release that Terraform would accept as coming from FiveTran.",
+  "The company advises staying on provider version 1.9.58 or older, and on 1.3.22 or older of the Go-FiveTran library, until the company confirms the key has been rotated; no malicious release has appeared so far, and the latest release (1.9.58, dated December 2) has not changed, and it is still unknown how the accounts gained write access.",
+  "Simply put: attackers stole secrets from inside the development platform itself, and may have taken with them the key that signs official releases; do you review the versions of the tools you use before updating them? Or do you trust that an official signature is enough?",
+  "Do you review the versions of the tools you use before updating them? Or do you trust that an official signature is enough?"
+ ]
+}

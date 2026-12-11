@@ -1,0 +1,26 @@
+{
+ "id": 2137,
+ "slug": "article-2137",
+ "title": "🔥 Meta Cuts the Price of \"Muse Ember 1.1\" by 30%: A Cheaper Agent, Free Until December 15!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔥 Meta Cuts the Price of \"Muse Ember 1.1\" by 30%: A Cheaper Agent, Free Until December 15!",
+  "Meta launched version 1.1 of its smallest model, \"Muse Ember,\" on Monday, December 8, designed for repetitive tasks inside agents, such as pulling invoice numbers and routing documents, while a larger model plans the task.",
+  "The standard price is $0.07 per million input tokens and $0.35 per million output tokens, with $0.002 for cached tokens — 30% less than version 1.0.",
+  "Meta also removed the long-context surcharge that used to triple the price above 200,000 tokens, so the price is now the same at any length, up to one million tokens.",
+  "The model is free until 11:59 p.m. Pacific Time on December 15, through \"Meta Models,\" \"Google Cloud,\" \"OpenCode,\" \"OpenRouter,\" \"Oracle,\" and \"Vercel.\"",
+  "Meta says the new version is smarter in agents, coding, and multimodal tasks, citing an example: moving 16 language analysts from Python to Rust cost $0.24 with a single agent, compared with $5.78 with the old setup.",
+  "But an independent test noted a downside: the rate of invented answers rose to 24.2%, compared with 17.4% in the previous version — cheaper may come with more errors.",
+  "Simply put: a small model that is 30% cheaper and free for a week — will you build your agents on it? Or is its accuracy not worth the savings?",
+  "Will you build your agents on it? Or is its accuracy not worth the savings?"
+ ]
+}

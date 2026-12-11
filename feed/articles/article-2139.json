@@ -1,0 +1,26 @@
+{
+ "id": 2139,
+ "slug": "article-2139",
+ "title": "🇨🇳 A New Chinese Wave: \"MiniMax M4,\" \"Qwen4,\" and the Free \"Ling\" Narrow the Gap With America!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🇨🇳 A New Chinese Wave: \"MiniMax M4,\" \"Qwen4,\" and the Free \"Ling\" Narrow the Gap With America!",
+  "Three Chinese labs filled the week with cheap new models, at a time when the major labs launched no flagship model, shifting the competition to cutting costs.",
+  "MiniMax launched its \"M4\" model on December 3, which it describes as its smartest model yet, priced at $0.80 per million input tokens.",
+  "The company says it merged 28 specialized models into a single model and redesigned how memory is stored, so it now needs a quarter of the space its predecessor needed.",
+  "Alibaba launched the first open model from the \"Qwen4\" family on December 4, \"Qwen4-35B-A3B,\" which reads text, images, and video, and runs on a single server or even on a Mac.",
+  "On the same day, Ant Group, the company behind the Alipay app, published the open weights of its multimodal \"Ling-3.2-Flash\" model, designed for multi-step coding and working with documents, after offering it through its API on November 5.",
+  "The market believes the gap between free Chinese models and paid American models is narrowing week by week.",
+  "Simply put: powerful Chinese models, free or cheap, arrive every week — will you choose the free model? Or are American models still worth their price?",
+  "Will you choose the free model? Or are American models still worth their price?"
+ ]
+}

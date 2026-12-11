@@ -1,0 +1,24 @@
+{
+ "id": 2107,
+ "slug": "article-2107",
+ "title": "🍫 Nestlé Confirms Its Data Was Breached... and a Ransomware Gang Demands $80 Million!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🍫 Nestlé Confirms Its Data Was Breached... and a Ransomware Gang Demands $80 Million!",
+  "Nestlé confirmed on December 10 that unauthorized parties accessed company data, including employee information and data of some consumers and partners, while stressing that its business operations were not affected.",
+  "A ransomware gang called \"Emperor\" claims it stole 360,000 files totaling 51 GB, including employee records, ID photos, payment records, and customers' personal data, and is demanding a ransom of $80 million in Bitcoin or Monero, threatening to publish the data around December 26, at the end of a 20-day deadline that began on December 6.",
+  "At the same time, a second group called \"The Cabal\" claims it stole and published 987,400 records from the company's Microsoft Entra ID directory, including names, email addresses, job titles, phone numbers, and account details.",
+  "The company had said on December 7 that it was only investigating signs of an incident, so the December 10 statement was the first official confirmation that a breach had occurred, without naming the attacker or confirming the ransom figures circulating.",
+  "Simply put: a giant company admitted that its employees' and customers' data was stolen, and a gang is threatening to publish it unless $80 million is paid; do you trust that your data is safe with big companies after a breach of this scale? Or has ransom become the usual price of data?",
+  "Do you trust that your data is safe with big companies after a breach of this scale? Or has ransom become the usual price of data?"
+ ]
+}

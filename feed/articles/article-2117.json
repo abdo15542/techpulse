@@ -1,0 +1,24 @@
+{
+ "id": 2117,
+ "slug": "article-2117",
+ "title": "🎧 \"Transcribe S2\" from Tether: Open Speech Transcription That Beats Nvidia in 25 Languages!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎧 \"Transcribe S2\" from Tether: Open Speech Transcription That Beats Nvidia in 25 Languages!",
+  "Tether AI Research launched on December 10 two open-source \"Transcribe S2\" models for transcribing speech into text, through the Q-Fac team.",
+  "The larger model, \"Transcribe S2-0.6B\", with 627 million parameters, covers 25 European languages, and beat Nvidia's \"Parakeet-TDT-0.6B-v3\" in all 25 tests of the Open ASR Leaderboard, with 19% fewer errors in English and 17% in the other languages.",
+  "The smaller model, \"Transcribe S2-250M-EU-SUB\", with 254 million parameters, covers 8 languages, and GGUF versions of both models were released to run on phones and laptops.",
+  "Both models are under the Apache 2.0 license for research and education, and they work for batch transcription only, with no live streaming.",
+  "Simply put: open-source speech transcription that beats Nvidia's model and runs on your phone, so would you try open-source models? Or do you trust commercial models more?",
+  "Would you try open-source models? Or do you trust commercial models more?"
+ ]
+}

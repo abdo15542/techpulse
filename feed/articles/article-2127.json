@@ -1,0 +1,27 @@
+{
+ "id": 2127,
+ "slug": "article-2127",
+ "title": "🚀 Europe's Hera Flies Itself in Deep Space... the First Fully Autonomous Maneuver with No Orders from Earth!",
+ "date": "2026-12-11",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🚀 Europe's Hera Flies Itself in Deep Space... the First Fully Autonomous Maneuver with No Orders from Earth!",
+  "In a first for any European deep-space mission, the Hera spacecraft fired its engines and changed course without any supervision from the ground control center, using its own cameras to calculate and execute the maneuver.",
+  "The autonomous guidance, navigation, and control system carried out the entire task; normally, engineers send precisely calculated commands for every step.",
+  "Hera is flying around the asteroids Didymos and its moon Dimorphos at a distance of 25 to 30 km, in an unusual rectangular orbit, changing course by 90 degrees every 3 to 4 days — and this 90-degree turn is what it executed autonomously for the first time.",
+  "Confirmation of success came just hours later, when scheduled contact resumed, because the antenna moves during maneuvers and contact is temporarily interrupted.",
+  "The system was built by a consortium led by the Spanish company GMV; the asteroid framing camera takes a picture every 48 seconds, along with a star tracker and a laser altimeter.",
+  "The system was previously tested on the Moon and Earth and during the Mars flyby, where it tracked dozens of surface features, and was reactivated about 100 km from the asteroids.",
+  "From February 2027, Hera will rely more on autonomous navigation to get closer; after deploying the Juventas and Milani CubeSats, the spacecraft will calculate its path in real time to avoid collisions, paving the way for an autonomous landing on the moon and other bodies.",
+  "Simply put: a spacecraft changed its own course without anyone on Earth telling it what to do — would you trust a spacecraft that flies itself in space? Or is human control safer?",
+  "Would you trust a spacecraft that flies itself in space? Or is human control safer?"
+ ]
+}
