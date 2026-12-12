@@ -1,0 +1,23 @@
+{
+ "id": 2422,
+ "slug": "article-2422",
+ "title": "🛡️ An exposed server reveals the hacking of 238 firewalls!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ An exposed server reveals the hacking of 238 firewalls!",
+  "Researchers discovered on December 11 a server that a ransomware operator had left exposed without a password, revealing that they had hacked 238 FortiGate firewalls in 27 countries to steal credentials and infiltrate corporate networks.",
+  "The server contained stolen firewall configurations, company passwords, administrator session files and ransomware encryption tools, and the attacker would export the firewall configuration and extract stored passwords to enter through virtual private networks and target backups and virtual systems.",
+  "The attacker also planted hidden administrator accounts with names that look official, and used an automation feature in the firewall to recreate them automatically if deleted, and it is still unknown how they first obtained administrator privileges.",
+  "Simply put: the firewall itself needs its accounts reviewed, so does your organization look for strange administrator accounts?",
+  "Do you review administrator accounts on your network devices?"
+ ]
+}

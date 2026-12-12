@@ -1,0 +1,23 @@
+{
+ "id": 2416,
+ "slug": "article-2416",
+ "title": "🏗️ An attacker impersonates a build worker and receives software secrets!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏗️ An attacker impersonates a build worker and receives software secrets!",
+  "On December 10, a serious vulnerability rated 9.1 in the TeamCity software build tool was added to the list of actively exploited vulnerabilities, after exploitation attempts were observed one day after its disclosure.",
+  "The vulnerability allows an attacker with no account, if they reach the server, to impersonate an authorized build worker, displace the real worker and receive its tasks, obtaining the credentials and secrets sent to it and being able to falsify build results or publish booby-trapped files.",
+  "The fix is available in recent versions and a patch plugin for older versions, and experts advise checking logs and rotating secrets if there is suspicion, because one booby-trapped file spreads to everything that depends on it.",
+  "Simply put: whoever breaches the build line plants danger inside the product itself, so is your company's build line protected?",
+  "Do you regularly review your build tool logs?"
+ ]
+}

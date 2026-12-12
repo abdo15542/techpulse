@@ -1,0 +1,23 @@
+{
+ "id": 2405,
+ "slug": "article-2405",
+ "title": "🔥 A login flaw restarts the firewall again and again!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔥 A login flaw restarts the firewall again and again!",
+  "Palo Alto Networks has spotted attempts to exploit a flaw rated 8.3 out of 10 in the PAN-OS firewall system, through a specially crafted single sign-on response with no account required.",
+  "An attacker can push the firewall to request internal services, or restart it repeatedly until it enters maintenance mode and stops protecting the network, provided the single sign-on profile is actually in use.",
+  "Fixes are ready for current versions, and the remaining maintenance-branch fixes arrive on December 16, so anyone using single sign-on should update before the firewall itself becomes a weak point.",
+  "Simply put: a firewall that restarts itself on a stranger's request protects no one — are your company's firewalls updated regularly?",
+  "When was your network firewall last updated?"
+ ]
+}

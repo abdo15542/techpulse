@@ -1,0 +1,23 @@
+{
+ "id": 2401,
+ "slug": "article-2401",
+ "title": "🧠 An open model rivals the strongest restricted hacking models!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "🧠 An open model rivals the strongest restricted hacking models!",
+  "The UK AI Safety Institute tested the open “Kimi K3.1 Pro” model on simulated corporate networks that must be breached step by step, and it completed a 23-step attack chain in 3 attempts out of 10.",
+  "The surprise is that the restricted “Claude Mythos 5” model completed it in only two attempts out of 10, even though its test was run with its safeguards disabled, while the open model worked as-is and refused no task.",
+  "The cost of a single success is only about $42, and the institute warned that the number of attempts was small, but the message is clear: a capability that was restricted in June had become available for download by October.",
+  "Simply put: powerful hacking tools are now in almost everyone's hands — are corporate defenses ready for this acceleration?",
+  "Do powerful open hacking models scare you?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2400,
+ "slug": "article-2400",
+ "title": "🐍 A Python library downloaded 238 million times a month with no fix for its flaws!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐍 A Python library downloaded 238 million times a month with no fix for its flaws!",
+  "On December 10, researchers revealed serious vulnerabilities in “orjson”, the fast data-processing library for the Python language, which is downloaded about 238 million times every month and is included in thousands of projects.",
+  "One flaw allows data keys to be swapped, so that a signed access token read by the standard Python library as an ordinary user was read by the affected library as a full administrator.",
+  "The bigger problem is that the developer did not release a fix before the November 17 deadline, so there is still no safe version, and researchers advise moving to another library or a temporary alternative version.",
+  "Simply put: one small library can open the administrator's door in thousands of apps — do you know which libraries your project depends on?",
+  "Do you review your project's libraries when a flaw appears with no fix?"
+ ]
+}

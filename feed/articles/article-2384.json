@@ -1,0 +1,22 @@
+{
+ "id": 2384,
+ "slug": "article-2384",
+ "title": "🎙️ Gemini transcribes 8 hours of audio at once, in 93 languages!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ Gemini transcribes 8 hours of audio at once, in 93 languages!",
+  "Google has launched two speech-to-text models: one for live calls and voice agents that supports 88 languages and works even with poor phone lines and noise, and another for recordings that processes up to eight hours in a single request and supports 93 languages.",
+  "The second model timestamps every word and distinguishes up to eight speakers in short recordings, the word error rate has fallen to 2.2%, and it is about 30% faster than its predecessor. Both models are available to developers and will power YouTube's automatic translation and the Gemini app.",
+  "Simply put: a full day's lecture becomes accurate text at the press of a button, so would you give up taking notes?",
+  "Do you use voice transcription in your work or studies?"
+ ]
+}

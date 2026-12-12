@@ -1,0 +1,23 @@
+{
+ "id": 2415,
+ "slug": "article-2415",
+ "title": "🚨 12 vulnerabilities in NetScaler, some with no login!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 12 vulnerabilities in NetScaler, some with no login!",
+  "Citrix issued fixes for twelve vulnerabilities in NetScaler devices that provide remote access to applications and services, and are often exposed on the internet by the nature of their work.",
+  "Some vulnerabilities can be exploited without authentication; they are memory flaws in gateway, login and load-balancing services that could lead to remote command execution, and another vulnerability affects every device regardless of its settings and could stop it or leak part of its memory.",
+  "No public exploits have been observed so far, but the recommendation is to upgrade immediately even if the conditions do not apply, restrict access to management addresses and remove unused services.",
+  "Simply put: the remote-access gateway is the first thing an attacker knocks on, so is your gateway updated?",
+  "Are remote-access devices in your company updated immediately?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2426,
+ "slug": "article-2426",
+ "title": "💥 Chaos ransomware gang dismantled, four suspects arrested!",
+ "date": "2026-12-11",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Ransomware"
+ ],
+ "body": [
+  "💥 Chaos ransomware gang dismantled, four suspects arrested!",
+  "German police and international partners have dismantled the technical infrastructure of the Chaos ransomware gang, seized its dark-web leak and extortion sites, and arrested four suspects in Ukraine.",
+  "Investigators link the gang to more than 670 victims worldwide, at least 40 of them in Germany, and to ransom demands totaling more than $500 million. They believe it previously operated under two other names before rebranding.",
+  "Taking down the leak sites weakens the gang's ability to pressure victims by publishing their stolen data, and shows that changing its name does not erase the trail of investigations across countries.",
+  "Simply put: separate, tested backups remain the strongest defense, so do you have a copy the network cannot reach?",
+  "Do you keep a backup that is disconnected from the internet?"
+ ]
+}

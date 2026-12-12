@@ -1,0 +1,22 @@
+{
+ "id": 2391,
+ "slug": "article-2391",
+ "title": "🧠 A decision model that answers in 100 milliseconds and sees 32 images!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 A decision model that answers in 100 milliseconds and sees 32 images!",
+  "An internet infrastructure company has launched the second generation of its decision-making model, which reads texts, structured data and images and answers all questions in a single pass, accepting up to 32 images in one request instead of four images previously.",
+  "The model responds in about 100 milliseconds for a typical request, its weights are open under a license that allows self-hosting, and its price is 24 cents per million input tokens with no charge for output.",
+  "Simply put: fast AI specialized in classification and judgment instead of long conversation, so do your apps need a decision or a dialogue?",
+  "Where do you use fast AI models in your work?"
+ ]
+}

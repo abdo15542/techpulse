@@ -1,0 +1,22 @@
+{
+ "id": 2385,
+ "slug": "article-2385",
+ "title": "🎨 Edit your photo with one sentence on your own device: Ideogram 4.6 is open!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 Edit your photo with one sentence on your own device: Ideogram 4.6 is open!",
+  "Ideogram has released the downloadable weights of its 4.6 Dev model, a 9.3-billion-parameter model that generates images from text and edits an existing image with a single sentence, such as changing the color of one element while leaving the background and lighting as they are.",
+  "The two compressed versions, 21 and 14 gigabytes in size, run on a single graphics card with 24 gigabytes of memory, and output goes up to 4096×4096 pixels. Commercial use is free only for those whose annual income is under one million dollars, and results from the downloaded version may differ from the cloud service.",
+  "Simply put: professional photo editing on your own device without a subscription, so would you give up the designer?",
+  "Do you edit your photos with artificial intelligence?"
+ ]
+}

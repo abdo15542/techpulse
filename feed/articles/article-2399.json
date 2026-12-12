@@ -1,0 +1,23 @@
+{
+ "id": 2399,
+ "slug": "article-2399",
+ "title": "🏛️ A cyberattack halts an entire country's passports and IDs for a full day!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏛️ A cyberattack halts an entire country's passports and IDs for a full day!",
+  "Czechia's Interior Ministry precautionarily shut down all of its systems after a cyberattack it described as serious and very powerful, disrupting the citizen portal and the digital ID app on Friday, December 11.",
+  "Population registration procedures, ID cards, passports and driving licenses also stopped across the whole country, because the services are linked to a single network and the ministry could not isolate one part from the rest.",
+  "Officials said quickly disconnecting from the internet likely prevented data theft, but the criminal investigation is still under way with the police, cybersecurity agencies and intelligence services taking part.",
+  "Simply put: one government network with no separations means a single attack can halt an entire country — are your country's services segmented, or all in one basket?",
+  "Do you rely on digital ID in your daily transactions?"
+ ]
+}

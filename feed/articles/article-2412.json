@@ -1,0 +1,23 @@
+{
+ "id": 2412,
+ "slug": "article-2412",
+ "title": "🔥 Cloudflare opens an AI engine 44% faster, then leaves it!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "🔥 Cloudflare opens an AI engine 44% faster, then leaves it!",
+  "Cloudflare published on December 11 its Infire engine for running artificial intelligence models as open source, an engine it built in the Rust language to extract higher performance from each graphics card.",
+  "In internal tests on a large coding model with eight powerful cards, the engine achieved about 44% faster pre-processing and about 14% faster decoding than a well-known competing engine, and separated the processing and generation stages onto independent servers.",
+  "Despite that, the company said the engine is a generation behind others in supporting new models, and it will not use it in new deployments, but is publishing it as a research reference for developers to learn from and try its improvements.",
+  "Simply put: even the fastest engine loses if it does not keep up with new models every month, so do you choose speed or broader support?",
+  "Do you prefer open-source tools in AI projects?"
+ ]
+}

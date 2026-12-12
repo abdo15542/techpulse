@@ -1,0 +1,23 @@
+{
+ "id": 2403,
+ "slug": "article-2403",
+ "title": "🛡️ A login bypass in FortiManager is being exploited now, with no password!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A login bypass in FortiManager is being exploited now, with no password!",
+  "Exploitation has been confirmed of a serious flaw rated 9.6 out of 10 in the FortiManager network management tool, allowing an attacker with no account at all to bypass the management interface and run commands with specially crafted requests.",
+  "The flaw also affects its sister log-analysis tool, and there is no temporary default fix; instead, systems must be upgraded to the two patched versions, and one known indicator of compromise has been published to search for in systems.",
+  "December 13 was set as the deadline for U.S. federal agencies to apply the fix, because central management tools control many firewalls at once.",
+  "Simply put: whoever breaches the management tool holds the keys to the whole network — are your company's management interfaces exposed on the internet?",
+  "Do you know where your network's management interfaces are?"
+ ]
+}

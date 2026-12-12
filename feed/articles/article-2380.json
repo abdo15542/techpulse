@@ -1,0 +1,22 @@
+{
+ "id": 2380,
+ "slug": "article-2380",
+ "title": "⚠️ Anthropic raises its AI risk rating: models are developing their successors!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚠️ Anthropic raises its AI risk rating: models are developing their successors!",
+  "Anthropic has raised its rating of the risk of AI systems being used to develop newer models from \"low\" to \"uncertain,\" because rapid progress could accelerate development beyond what humans can monitor.",
+  "The company said its newest internal model showed far greater capabilities than its August models, that it had observed improvements the AI developed itself and that were fit for real use, and that it had postponed starting training of its next advanced model until January to strengthen security. The risk of catastrophic harm remains low in its assessment, but it has increased.",
+  "Simply put: the model's own maker is no longer sure the risk is low, so should we slow the AI race?",
+  "Does it worry you that AI might develop itself?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2406,
+ "slug": "article-2406",
+ "title": "💻 A development server flaw hides malicious code inside battery data!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💻 A development server flaw hides malicious code inside battery data!",
+  "Attackers are exploiting a critical flaw rated 9.1 out of 10 in the Vite front-end build tool, sending a single request to an exposed development server to read files and run commands on the developer's machine.",
+  "After gaining entry, they download a file disguised as a battery-calculation tool, hide its encrypted code inside fake battery-chemistry data tables, then run it in memory and connect to a control server disguised as cloud system traffic every 30 seconds.",
+  "The fix was released last month, so the tool must be updated immediately and development servers must never be exposed on the internet, because they were made for experimentation, not for facing attackers.",
+  "Simply put: an exposed test server can hand over the developer's whole machine — are your team's development servers closed to the internal network?",
+  "Do you sometimes expose your development server on the internet?"
+ ]
+}

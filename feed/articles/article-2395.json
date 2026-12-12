@@ -1,0 +1,22 @@
+{
+ "id": 2395,
+ "slug": "article-2395",
+ "title": "🤖 A two-legged robot works on a real production line!",
+ "date": "2026-12-11",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🤖 A two-legged robot works on a real production line!",
+  "A bipedal humanoid robot completed a field test at a Korean auto-parts factory, loading engine parts into a straightening machine, then walking about 10 meters to the output side and arranging the finished parts on a cart, continuously exchanging timing signals with the existing line equipment.",
+  "The robot learned to walk through millions of virtual simulations and to grasp parts from human demonstrations, in Korea's first integration of its kind between a bipedal robot and real production equipment in continuous work.",
+  "Simply put: the robot is no longer a stage show, but a worker on a line — will it take factory jobs?",
+  "Do you see humanoid robots in factories soon?"
+ ]
+}

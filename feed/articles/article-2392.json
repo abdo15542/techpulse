@@ -1,0 +1,22 @@
+{
+ "id": 2392,
+ "slug": "article-2392",
+ "title": "🔎 One search that understands text, image, audio and video together!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔎 One search that understands text, image, audio and video together!",
+  "The team behind a Chinese messaging app has released an open-source model that puts texts, images, audio and video in a single digital space, so a clip can be searched for with an image, or an image with an audio description, because it understands video frames and hears its audio together.",
+  "The model scored 65.4 points in a standard multimodal test, clearly outperforming previous models, and it is aimed at developers building search and content matching across different media.",
+  "Simply put: a search engine that does not just read words but sees and hears, so would it make finding your files easier?",
+  "Do you search your photos and videos with words?"
+ ]
+}

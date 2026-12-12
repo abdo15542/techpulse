@@ -1,0 +1,23 @@
+{
+ "id": 2425,
+ "slug": "article-2425",
+ "title": "🏭 An empty password threatens power and factory systems!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏭 An empty password threatens power and factory systems!",
+  "A US cybersecurity agency warned on December 10 of two critical flaws, rated 9.8 out of 10, in industrial connectivity units used in the energy sector around the world.",
+  "One flaw allows connecting to a database account whose password is empty and running program commands with administrator privileges, while the other involves a hard-coded management password shared across installations that can shut down the server without leaving any trace in the log until it restarts.",
+  "The warning also covered six flaws in a transportation systems product that allow running commands with root privileges, bypassing logins, and reading files without permission. All have been fixed in a new release that users are advised to upgrade to.",
+  "Simply put: an empty password in an industrial system could bring down an entire service, so does your organization review its default accounts?",
+  "Have you changed the default passwords on your devices?"
+ ]
+}

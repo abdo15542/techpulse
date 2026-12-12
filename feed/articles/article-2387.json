@@ -1,0 +1,22 @@
+{
+ "id": 2387,
+ "slug": "article-2387",
+ "title": "🇹🇷 Turkey launches Bilge: AI in its own language, running on its own devices!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🇹🇷 Turkey launches Bilge: AI in its own language, running on its own devices!",
+  "Turkey has launched the Bilge family of Turkish-language AI models as open weights that can be downloaded and run on institutions' and developers' own systems, not a chat website, so that sensitive data stays inside the country.",
+  "The two models, with 1 billion and 9 billion parameters, were trained from scratch with a Turkish text tokenizer that processes a word in 1.4 tokens instead of 3 in foreign models, cutting computing and energy costs by half, and there is a 27-billion-parameter translation model between Turkish and English, with a larger version planned for June 2027.",
+  "Simply put: a country builds AI in its own language so its data does not travel, so does Arabic need its own sovereign model?",
+  "Do you support a sovereign Arabic AI model?"
+ ]
+}

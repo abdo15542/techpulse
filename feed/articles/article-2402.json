@@ -1,0 +1,23 @@
+{
+ "id": 2402,
+ "slug": "article-2402",
+ "title": "📧 A flaw in Cisco's email gateway gives attackers root privileges!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📧 A flaw in Cisco's email gateway gives attackers root privileges!",
+  "A serious flaw in Cisco's secure email gateway is now being exploited, allowing an attacker with a specially crafted email header to run commands with root privileges, the highest privilege in the system.",
+  "The flaw affects anti-spam engines older than a specific version, and the update does not require a restart, but the danger is that an attacker with root privileges may erase traces of their entry from local logs.",
+  "Updating alone is therefore not enough if compromise is suspected; network logs must be reviewed and passwords and encryption materials renewed, and December 12 was set as the deadline for U.S. federal agencies.",
+  "Simply put: the email gateway is the door guard, and if the guard falls, the attacker enters without a trace — are your company's gateways updated immediately?",
+  "Do updates for your protection devices arrive automatically?"
+ ]
+}

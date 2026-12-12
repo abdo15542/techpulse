@@ -1,0 +1,22 @@
+{
+ "id": 2390,
+ "slug": "article-2390",
+ "title": "💻 A malicious editor extension copied 4,300 internal repositories!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💻 A malicious editor extension copied 4,300 internal repositories!",
+  "The final report on last May's breach raised the number of internal repositories copied from a major programming platform to about 4,300 repositories, after the attack began with a malicious code editor extension that stole login tokens from one employee's computer and remained available for only 11 minutes before being deleted.",
+  "The attacker also ran unauthorized operations in 11 repositories to extract secrets, and copied the update-signing key for the enterprise version, so it was rotated. The investigation found no evidence of access to customer accounts or their repositories, and the affected companies were notified on December 10.",
+  "Simply put: one small automatic update can open a huge door, so do you review your editor's extensions?",
+  "Do you enable automatic updates for your programs' extensions?"
+ ]
+}

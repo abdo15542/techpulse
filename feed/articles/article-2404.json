@@ -1,0 +1,23 @@
+{
+ "id": 2404,
+ "slug": "article-2404",
+ "title": "🚨 Two flaws are being exploited now in F5 and AI guardrails!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 Two flaws are being exploited now in F5 and AI guardrails!",
+  "F5 has confirmed exploitation of two flaws in its products, the first allowing remote command execution in the secure access interface when the virtual desktop feature is enabled.",
+  "The second affects the web interface in AI guardrail and red-team tools — tools that are supposed to protect AI applications themselves from attacks.",
+  "Experts advise searching for affected systems and deleting unused virtual desktop files immediately, because every feature enabled without need is an extra door for attackers.",
+  "Simply put: even AI protection tools need protection — do you review the features enabled in your systems?",
+  "Do you delete unused features from your devices?"
+ ]
+}
