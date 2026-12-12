@@ -1,0 +1,22 @@
+{
+ "id": 2902,
+ "slug": "article-2902",
+ "title": "🗄️ A database that writes two million rows per second!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Databases"
+ ],
+ "body": [
+  "🗄️ A database that writes two million rows per second!",
+  "Pinecone raised the default write limit in its vector database on December 11 to two million rows per second per namespace, four times the previous limit, with a technology it calls materialized writes.",
+  "The problem was that a conditional bulk update, such as archiving all of a given year's documents, was executed sequentially, blocking the small writes behind it and making results stale. The new solution predicts the outcome of the update and prepares the affected rows in parallel, then verifies them and applies them in the original order, and if the data changed during preparation it fixes the differing part instead of dropping the write. The company says the prediction was right in 99.3% of production traffic, and that average application time fell from 222 milliseconds to 0.97 milliseconds, 229 times faster, without changing write behavior for the user. But the speedup is limited to updates touching a thousand rows or fewer, larger ones take the old path, the figures come from the company itself, and there may still be a short delay before a write appears in search.",
+  "Simply put: prepare in parallel, apply in order.",
+  "Which matters more to you: write speed or freshness of results?"
+ ]
+}

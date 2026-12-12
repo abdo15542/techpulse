@@ -1,0 +1,22 @@
+{
+ "id": 2897,
+ "slug": "article-2897",
+ "title": "🛡️ Cisco buys a six-month-old AI security company!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r490-w490-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ Cisco buys a six-month-old AI security company!",
+  "Cisco has acquired stealth startup Crimson Ray, which builds AI security tools, for an undisclosed amount, in its fourth deal this year, and the company's team will join its Splunk unit.",
+  "The company was founded last June by veteran engineers from Google, Microsoft and a well-known network security company, and built what it calls an AI fabric for security teams: software that sits on top of existing tools and gathers their context into one workspace to speed up investigations, then completed investigations are saved as reusable AI agents with a formal audit level. Cisco's goal is for Splunk's security agents to be auditable and subject to human oversight, especially as Splunk recently launched dedicated security agents reaching general availability in 2027. No customers of the acquired company were named, making the deal a purchase of a team and technology as much as of a product. It is one link in a deliberate build-up this year: Cisco previously bought companies for AI monitoring, agent credentials and identity measurement, in a market gathering around AI agent security.",
+  "Simply put: a race to build a complete guard for AI agents.",
+  "Who watches the AI agents that watch your network?"
+ ]
+}

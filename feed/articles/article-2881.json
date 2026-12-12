@@ -1,0 +1,22 @@
+{
+ "id": 2881,
+ "slug": "article-2881",
+ "title": "✈️ A breach hits a major African airline!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "✈️ A breach hits a major African airline!",
+  "Kenya Airways announced on December 11 that it had detected unauthorised activity on one of its internal platforms and contained it, activated response protocols and regulators, and brought in specialist experts.",
+  "The announcement came after a ransomware group listed the company on its leak site on December 10, claiming to have stolen 244 gigabytes of internal files including flight safety audits, aircraft maintenance and cargo handling, with a publication countdown around December 13. The company said its preliminary investigation found no impact on customer information, and that its flights are operating normally. The group published no samples and did not explain how it got in, whether it encrypted anything, or what it is demanding, and the claimed size and content of the files are unconfirmed by the company or any independent party.",
+  "Simply put: confirmed activity, and a claimed theft not yet proven.",
+  "Do you worry about your data when booking flights?"
+ ]
+}

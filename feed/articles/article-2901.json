@@ -1,0 +1,22 @@
+{
+ "id": 2901,
+ "slug": "article-2901",
+ "title": "💻 A small model makes the coding agent's small decisions!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "💻 A small model makes the coding agent's small decisions!",
+  "Beijing company AIX Coder released an open-source model called AIX Decision-4B on December 11 that does not write code, but handles the small repeated judgments during a coding agent's work: which tool to call next, whether to compress the context, which model to switch to, and whether a change matches the engineering rules.",
+  "Large models are skilled at complex reasoning and generating code, but an agent makes small decisions at every step, and sending them all to a large model is slow and token-hungry. The new model was trained on decision scenarios drawn from about 200 open-source software projects, and returns its judgment with a probability, so the team can choose automatic execution, escalation to a large model, or asking a human. It runs on a single graphics card, which suits keeping code and logs inside the company network. Its weights, running code and six ready-made skills for a well-known programming tool were published with it, under an open license. In the company's own test it scored 92.5% accuracy, and in a third-party test 81.32%, ahead of its competitors by about 7 points, but the advance has not yet been independently reproduced.",
+  "Simply put: small decisions for a small, cheap model.",
+  "Would you let a coding agent decide on its own?"
+ ]
+}

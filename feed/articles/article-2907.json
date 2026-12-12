@@ -1,0 +1,22 @@
+{
+ "id": 2907,
+ "slug": "article-2907",
+ "title": "☢️ A cyber incident shuts down the British Atomic Energy Authority's email!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "☢️ A cyber incident shuts down the British Atomic Energy Authority's email!",
+  "The UK Atomic Energy Authority suffered a cyber incident that began on December 9, so it shut down some Microsoft services as a precaution, and its staff are still unable to access email and Teams, according to reports published on December 12.",
+  "The authority said in a notice dated December 11 that all its operational sites and activities remain safe and secure, and that recovery work is under way as part of a measured, phased return to normal operations. The authority leads Britain's research into nuclear fusion, which makes any breach of its systems sensitive, but there is no announced evidence yet of the attacker's identity or of sensitive information leaking. The incident comes amid a recent wave of cyber attacks around the world, with Britain's National Cyber Security Centre warning in November that the country must prepare for a possible AI-backed attack on critical infrastructure within the next two years.",
+  "Simply put: the fusion sites are safe, and email is down.",
+  "Is our critical infrastructure ready for AI attacks?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2900,
+ "slug": "article-2900",
+ "title": "🎨 55 image and video models in one studio!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ImageGeneration"
+ ],
+ "body": [
+  "🎨 55 image and video models in one studio!",
+  "Platform Hue AI launched a browser-based creative studio on December 12 that brings together image and video generation models from competing companies in one account, with shared credits and a single library for your work.",
+  "The studio offers about 30 image models and 25 video models, including well-known models from Google, OpenAI, ByteDance and others, instead of scattered subscriptions with each company. The idea came from a designer on its team who kept a spreadsheet matching each creative task with the most suitable model for it, and that spreadsheet became the basis of the platform's model picker. The company does not train its own models or promote a model of its own, so it can add new ones quickly. Everything works in the browser with no installation, and it has ready one-click apps such as photo restoration and movie posters, plus editing tools like image upscaling and background removal. It also connects to well-known AI assistants, so you can request image or video generation from inside your usual conversation.",
+  "Simply put: all the competing models under one roof.",
+  "Do you prefer one model, or trying them all?"
+ ]
+}

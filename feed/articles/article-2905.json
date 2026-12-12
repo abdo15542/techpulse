@@ -1,0 +1,22 @@
+{
+ "id": 2905,
+ "slug": "article-2905",
+ "title": "⚡ AI eases congestion on power lines in fractions of a second!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚡ AI eases congestion on power lines in fractions of a second!",
+  "Google DeepMind presented two models on December 11, Canus-PST and Canus-Switch, that suggest in fractions of a second how to reroute electricity away from overloaded lines, using equipment that already exists.",
+  "The first adjusts phase-shifting transformers, which control how much power passes through each line, and the second decides which substation switches to open or close to change the grid's connections. They combine a graph neural network with a power-flow solver, suggesting valid settings without costly changes in power station output. In a simulation of a realistic American grid with more than a thousand substations, the first cut total overload by 31% at a speed a hundred to a thousand times faster than a traditional optimizer, and the second cut load by 21% in a grid with 15 switches. But the results are simulation only, the two models handle the equipment separately rather than together as control rooms do, and they need expert evaluation, rigorous testing and comparison with live operation before any real use.",
+  "Simply put: send the electricity down the least crowded road.",
+  "Would you trust AI to run your country's power grid?"
+ ]
+}

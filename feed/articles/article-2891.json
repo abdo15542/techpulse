@@ -1,0 +1,22 @@
+{
+ "id": 2891,
+ "slug": "article-2891",
+ "title": "🧊 A flat photo turns into a 3D model!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r490-w490-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Copilot"
+ ],
+ "body": [
+  "🧊 A flat photo turns into a 3D model!",
+  "Microsoft has quietly launched a new AI feature for its Copilot assistant called Copilot 3D, which turns an ordinary two-dimensional photo into a three-dimensional model that can be rotated and viewed from different angles.",
+  "The feature is experimental and runs through the Copilot Labs platform, which is dedicated to testing new ideas before they are officially adopted, and the company said it is available to all users worldwide provided they sign in with a personal Microsoft account. The idea is that the AI guesses the shape of the hidden parts of the object in the photo and builds a complete model from them, something that previously required specialized design software and expertise. Because it is experimental, the quality of the results or the usage limits may change, or the feature may be discontinued if it does not succeed. The company has not announced details about file formats or whether the resulting models can be 3D printed.",
+  "Simply put: one photo is enough for AI to build a complete model.",
+  "What will you turn into a 3D model first?"
+ ]
+}

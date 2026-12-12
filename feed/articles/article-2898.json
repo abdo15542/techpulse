@@ -1,0 +1,22 @@
+{
+ "id": 2898,
+ "slug": "article-2898",
+ "title": "🧠 $30 million to understand what AI has learned about the world!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧠 $30 million to understand what AI has learned about the world!",
+  "Startup World Mechanics launched in San Francisco on December 9 with a $30 million seed funding round, to build tools that examine what AI models have actually learned about the physical world before they control robots and machines.",
+  "Its central question is not whether the model gives the right answer on a test, but whether engineers can understand the concepts it has learned, how they affect its decisions, and why it behaves strangely in a new situation. The difference is dangerous: a language model that writes a poor sentence can be corrected, but a model that errs in the position of a surgical tool, a vehicle or an industrial component could cause physical harm. And traditional tests do not always explain why a system succeeded in one scenario and failed in another. The company is building ways to trace a model's internal patterns back to its training examples, so developers discover hidden assumptions and weak points and fix them precisely instead of gathering bigger data and retraining. It says its early collaborations include surgical care and security, it intends to release its tools and methods publicly, and it plans a Montreal office in early 2027. But the size of the round does not prove the technology's commercial maturity.",
+  "Simply put: open the black box before the robot moves.",
+  "Would you trust a robot when you do not understand how it decides?"
+ ]
+}

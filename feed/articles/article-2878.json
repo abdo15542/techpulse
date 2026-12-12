@@ -1,0 +1,22 @@
+{
+ "id": 2878,
+ "slug": "article-2878",
+ "title": "📡 A radar that does not go blind even if parts of it are destroyed!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DefenceTech"
+ ],
+ "body": [
+  "📡 A radar that does not go blind even if parts of it are destroyed!",
+  "Bulgarian company RXTX came out of stealth on December 10 with a €3.2 million pre-seed funding round to build a distributed early-warning radar that works continuously and keeps watching even if some of its transmitting nodes are lost.",
+  "The problem is that air defence relies on expensive sensors that must survive cheap threats: a drone costing $20,000 to $50,000 can destroy a radar worth $120 million to more than $500 million, and a radar's emissions reveal its location. The company's answer is to distribute the transmitting elements and make them cheap and replaceable like consumables, while the receivers are silent and broadcast nothing, with no physical or wireless link or line of sight between the nodes. Each receiver works with many transmitters watching the target from several angles, making it hard for stealth targets to escape, and losing a transmitter reduces coverage without disabling the system. Field tests proved the technology by detecting a drone in a basin whose terrain makes low targets hard to see, and the money now funds a prototype for operational trials.",
+  "Simply put: many cheap eyes instead of one expensive eye.",
+  "Will distributed radars succeed against cheap drones?"
+ ]
+}

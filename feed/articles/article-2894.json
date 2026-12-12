@@ -1,0 +1,22 @@
+{
+ "id": 2894,
+ "slug": "article-2894",
+ "title": "🤖 Teach your robot a new skill with just a written file!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r490-w490-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Teach your robot a new skill with just a written file!",
+  "Chinese company Unitree launched an open-source library called Robot Skills on December 11 that lets a software AI agent, such as Claude Code or Codex, operate its robots through written instructions and limited tools, without collecting data or training a model.",
+  "Each skill is a written instruction file accompanied by tool code for taking photos, moving the arm, opening and closing the gripper, and returning to the starting point, all within safe limits. This way the robot can draw, play board games and tidy a desk, according to the company. The library started with ten skills for eight types of tasks verified on real robots, then jumped within a day to 17 skills for fifteen types, because a skill is a written procedure, not a trained model. But the measurements are tuned to a single reference setup: a pen-sorting skill, for example, is written for a specific box and pens of certain lengths, and must be recalibrated at every new site. Six home skills have not yet been tested end to end on real hardware, and the demo videos are sped up. The library has an open license and covers three models of the company's robots.",
+  "Simply put: write the skill, and let the agent carry it out with the robot's body.",
+  "What is the first skill you would teach a robot in your home?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2888,
+ "slug": "article-2888",
+ "title": "🤖 An AI that works a full day without stopping!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r490-w490-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🤖 An AI that works a full day without stopping!",
+  "OpenAI launched its new model, GPT 6.3 Astra, on December 11, with a \"persistence\" mode that lets the model work on a single complex problem for many hours, sometimes more than a full day, without human intervention.",
+  "Instead of short back-and-forth replies, the model gets extended computing time to test hypotheses, review its assumptions and refine its results, on tasks such as migrating huge codebases, simulating apps across multiple scenarios, or difficult research. The company says its internal tests showed large gains on open mathematical problems and AI hardware kernel development, but persistence mode consumes about twice the output tokens and costs roughly three times the \"maximum\" setting. New, too, is native audio and video processing, so the model understands tone of voice and movement directly rather than through transcripts. The company also achieved 25% faster serving and three times the usage limit for paid-plan subscribers compared with the previous release, with stricter security restrictions because the model has become better at turning known vulnerabilities into working attacks.",
+  "Simply put: an assistant that never tires or sleeps until the task is done.",
+  "Would you leave an AI working alone for a full day on your project?"
+ ]
+}

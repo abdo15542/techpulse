@@ -1,0 +1,22 @@
+{
+ "id": 2880,
+ "slug": "article-2880",
+ "title": "📱 The iPhone system running inside an Android phone!",
+ "date": "2026-12-12",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "📱 The iPhone system running inside an Android phone!",
+  "A Chinese developer released version 0.4 of the experimental iDroid app, which runs an iOS 27.2.1 system environment inside Android phones without processor emulation.",
+  "The app itself is small, only 20 megabytes, because it is a gateway rather than a full system: it connects to Apple's servers and downloads the full system image for the iPhone 14 series, which is over 20 gigabytes. The project works because both systems are built on ARM processors, and it replaces Apple's kernel with an alternative kernel that allows booting on compatible Android hardware. You need a 64-bit processor, at least 8 gigabytes of memory and about 50 gigabytes of free space. You can open Settings, browse the internet, run some apps and hear audio, but the App Store and Apple's native services are unavailable because they are encrypted. The app is not officially authorised, and access to it may be restricted in the future.",
+  "Simply put: a glimpse of the iPhone world without buying an iPhone.",
+  "Would you try another system on your phone?"
+ ]
+}

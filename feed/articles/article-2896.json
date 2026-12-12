@@ -1,0 +1,22 @@
+{
+ "id": 2896,
+ "slug": "article-2896",
+ "title": "🌊 A data center floating on the ocean, powered by its heat!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r490-w490-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Energy"
+ ],
+ "body": [
+  "🌊 A data center floating on the ocean, powered by its heat!",
+  "American startup Drog, only six months old, has raised $20 million in a seed round to build floating data centers powered by ocean heat energy, and plans to deploy a prototype with a capacity of several megawatts in early 2028.",
+  "Its founder, a former naval pilot, says building a data center on land, from the ground and permits to the electricity connection, takes 8 to 10 years, while demand for AI computing has multiplied tenfold in three years. Its technology is ocean thermal energy conversion: warm surface water cools the servers, then boils ammonia that drives a turbine generating electricity, and cold water pumped from a depth of a thousand meters condenses the gas to repeat the cycle. Previous attempts died because carrying electricity to shore through undersea cables is expensive, so the company flipped the equation: put the consumer next to the generator, since the servers are compact and their output is data that leaves cheaply through fiber. Each ship is designed to stay at sea for about a decade before major maintenance, the marine design has received preliminary approval from an American classification society, and the company is buying its first ship now. But the technology has not yet been proven at commercial scale of this size.",
+  "Simply put: move computing to the energy instead of moving energy to the computing.",
+  "Will AI data centers soon float on the seas?"
+ ]
+}

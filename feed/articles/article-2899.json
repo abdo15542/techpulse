@@ -1,0 +1,22 @@
+{
+ "id": 2899,
+ "slug": "article-2899",
+ "title": "📱 An iPhone flaw is published, with no fix yet!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📱 An iPhone flaw is published, with no fix yet!",
+  "A researcher published a description on December 11 of a flaw called Hotdog affecting iOS systems from 15.0 to 27.3, and Apple had not issued a fix for it at the time of publication.",
+  "The flaw is a sandbox escape, the mechanism that keeps each app away from other apps' files. With it, an app on the phone can read and modify other apps' data folders, and reach the media library and the user library, with exceptions being the keychain, the permissions system, and direct health data. The researcher says he reported it to Apple on July 24 and published after five months with no fix, and there is no official identifier for the flaw yet and no public comment from the company. Importantly, there is no evidence that opening a website is enough to hack you; the flaw is used by an app already running on the phone, and the danger comes if you install a malicious app. So do not install apps from unknown developers, do not keep your wallet recovery phrases as a photo or a note, and enable automatic updates and install the fix as soon as it comes out.",
+  "Simply put: the danger is in the malicious app, not in a passing link.",
+  "Do you install apps from outside the official store?"
+ ]
+}
