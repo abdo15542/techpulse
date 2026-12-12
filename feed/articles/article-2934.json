@@ -1,0 +1,22 @@
+{
+ "id": 2934,
+ "slug": "article-2934",
+ "title": "🐦 AI picks what the expert reviews: from 217 hours to 10!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Environment"
+ ],
+ "body": [
+  "🐦 AI picks what the expert reviews: from 217 hours to 10!",
+  "The Acorn method won the best paper award at the NeurIPS 2026 conference on December 7, because it picks for the expert the wildlife recordings and photos most worth reviewing first.",
+  "Forest cameras and audio recorders collect more than experts can check, so models classify species automatically, but their errors can spoil a study's conclusions. Instead of reviewing everything or the highest confidence first, the method feeds the classifier's scores into a statistical model that estimates where the species lives, then sends the expert the samples that narrow the uncertainty in the conclusion most. In a simulation of reviewing forest recordings, expert time fell from 217 hours to 10 hours per species, and in camera photos from 125 hours to 3.5. But it is a simulation revealing classifications that already exist, not new fieldwork, and the method is for one species and one season so far.",
+  "Simply put: do not review the most, review what changes the answer.",
+  "Do you trust AI to choose what you review yourself?"
+ ]
+}

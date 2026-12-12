@@ -1,0 +1,22 @@
+{
+ "id": 2913,
+ "slug": "article-2913",
+ "title": "🌐 Perplexity gives its agent a real browser that reads text, not images!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🌐 Perplexity gives its agent a real browser that reads text, not images!",
+  "Perplexity added a real browser tool to its agent interface on December 10, so the agent can click, fill in forms and read what changed, instead of stopping at search and fetching pages.",
+  "The browser runs inside the agent's isolated environment, and the key difference is that it sees the page as structured text describing every button and field, not a screenshot whose positions it has to guess. The model writes a short program that opens the page, interacts with it and reads the result, and if a click fails the browser tells it why so it can act without a new model call. The tool has 23 functions: tabs, clicking, typing, and uploading and downloading files. In the company's example, an agent gathered a list of the 20 most popular projects with their licenses in 106 browser actions at a cost of $0.14. In its own test, its tool outperformed competitors' tools on the three models tested but cost more per task, a company test of itself that should not be taken alone.",
+  "Simply put: the agent browses by structured text, not visual guesswork.",
+  "Would you let an agent fill in forms in your name?"
+ ]
+}

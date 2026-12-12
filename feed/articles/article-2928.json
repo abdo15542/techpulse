@@ -1,0 +1,22 @@
+{
+ "id": 2928,
+ "slug": "article-2928",
+ "title": "⚛️ A qubit that fixes its own errors: $64 million and a 2030 goal!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "⚛️ A qubit that fixes its own errors: $64 million and a 2030 goal!",
+  "Canadian company Nord Quantique announced on December 7 a second closing of its first round, raising it to $64 million at a $1.4 billion valuation, with more than 90% of the money Canadian.",
+  "The big problem with quantum computers is that qubits, their units of computation, make errors quickly, so every useful logical qubit needs many physical qubits to correct its errors. The company's approach is different: it builds error correction into the qubit itself using superconducting bosonic codes, and claims a one-to-one ratio between physical and logical qubits, which would make the machine smaller and cheaper if it works. The round includes a first closing of $30 million announced earlier, and the new money is $34 million. The company has been selected for a Canadian government program and a US initiative to benchmark quantum computers, and its goal is a fault-tolerant computer by 2030, but that is a goal, not a result achieved yet.",
+  "Simply put: instead of an army of correctors around every qubit, a qubit that corrects itself.",
+  "Do you believe one qubit is enough for one logical qubit?"
+ ]
+}

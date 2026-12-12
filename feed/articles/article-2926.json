@@ -1,0 +1,22 @@
+{
+ "id": 2926,
+ "slug": "article-2926",
+ "title": "🐍 Serious flaws in a Python library downloaded 8 million times a day, with no fix!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🐍 Serious flaws in a Python library downloaded 8 million times a day, with no fix!",
+  "Security researchers disclosed on December 10 unpatched flaws in the popular orjson library for Python that allow code execution and forging what an application reads, while the maintainer has not responded to reports since August.",
+  "The library processes JSON data around ten times faster than the standard library, is downloaded around 8 million times a day, and is depended on by 3,000 packages directly and 17,000 indirectly. A flaw in the cache lets an attacker make one key impersonate another: in the demonstration, the application read a valid admin permission even though the signed token said false, without breaking the signature. Other flaws in writing allow code execution when processing untrusted data. Affected versions run from 3.10.6 in July 2024 to the latest 3.13.0, and rolling back to an older version is not a solution. The advice: move to the standard library or an alternative, or a temporary patched version called Meteor JSON maintained until May 2027.",
+  "Simply put: a library with a silent maintainer has become a danger to thousands of applications.",
+  "Do you know which libraries your project's libraries depend on?"
+ ]
+}

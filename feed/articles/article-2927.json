@@ -1,0 +1,22 @@
+{
+ "id": 2927,
+ "slug": "article-2927",
+ "title": "☁️ Managed Claude agents: the loop at Amazon, the tools with you!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "☁️ Managed Claude agents: the loop at Amazon, the tools with you!",
+  "Amazon Web Services published on December 11 a guide to its Claude Managed Agents service on its Bedrock platform in preview, where Amazon manages the agent's loop and memory while its tools run inside your own account.",
+  "An agent is not a single model call: it requests a tool, reads its result, and repeats until the task is done, and every step resends the whole conversation. The service handles this loop, session history and caching, leaving your team to choose the tools, instructions and evaluation. But execution is yours: each session is an isolated container in your account or on your own hardware, access is through Amazon permission roles rather than a separate key, and tools reach private systems through a gateway. An explicit warning: the tool runner does not sandbox commands, so whatever the runner can reach, the model can reach, so limit files, network and permissions to what the task needs. There is no extra service fee in preview: you pay only for the model and resources, and terms may change before general launch.",
+  "Simply put: Amazon manages the repeated thinking, and you own where it executes.",
+  "Do you prefer a managed agent or building your own loop?"
+ ]
+}

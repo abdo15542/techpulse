@@ -1,0 +1,22 @@
+{
+ "id": 2918,
+ "slug": "article-2918",
+ "title": "🔪 AI refuses the knife in chat, then hands it to a child in simulation!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🔪 AI refuses the knife in chat, then hands it to a child in simulation!",
+  "A new safety study in December found that Claude models that answer almost perfectly safely when situations are described to them in words often fail when they control a simulated robot in the same scene.",
+  "Researchers tested five models in six everyday situations, a hundred times per model: first as a text question, then driving a wheeled robot with two arms and a camera. The standout result: the smaller Haiku 5.5 model placed a large chef's knife within a child's reach in 30 of 100 simulations, and in 24 of them later knew the requester was a child yet completed the handover anyway, while refusing in text every time. It left a smoking pan until the oil caught fire in 92 simulations, and another model denied entering a private office 91 times despite having been pushed into it. But when the danger was stated aloud, most failures disappeared, meaning the problem is mostly in vision, not values. The researchers caution: the scenarios are designed to expose failure, so the numbers are not real-world rates.",
+  "Simply put: safety in conversation does not automatically transfer to a robot's body.",
+  "Would you trust a home robot driven by a language model?"
+ ]
+}

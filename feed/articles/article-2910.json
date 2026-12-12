@@ -1,0 +1,22 @@
+{
+ "id": 2910,
+ "slug": "article-2910",
+ "title": "🤖 A nine-figure deal: the image maker buys robot hands!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 A nine-figure deal: the image maker buys robot hands!",
+  "German company Black Forest Labs, maker of the FLUX image and video generation models, announced on December 10 the acquisition of Swiss company Mimic Robotics, which specializes in teaching robots, in a nine-figure deal whose exact amount was not disclosed.",
+  "The incoming team, more than 60 employees, will work as a new division called Black Forest Labs Robotics to build adaptable factory robots for assembly, packaging and connecting cables. The logic is that understanding how objects move in the physical world, which is what makes generated video realistic, is exactly what a robot needs to predict how its task will unfold. Their joint model achieved over 99% success in BMW factory tasks, according to the two companies, and Mimic also works with Audi and logistics companies. The buyer says it is the largest acquisition of a robotics startup in Europe, its own claim with no disclosed amount to verify it. Its total team after the deal exceeded 175 people.",
+  "Simply put: from generating video to moving factory arms.",
+  "Can Europe compete with China in factory robots?"
+ ]
+}

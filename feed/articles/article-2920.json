@@ -1,0 +1,22 @@
+{
+ "id": 2920,
+ "slug": "article-2920",
+ "title": "🏦 A banking assistant that pays for you: ING launches execution, not answers!",
+ "date": "2026-12-12",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Banking"
+ ],
+ "body": [
+  "🏦 A banking assistant that pays for you: ING launches execution, not answers!",
+  "Dutch bank ING plans to launch a conversational AI assistant in the Netherlands in the first quarter of 2027 that executes payments and transactions for customers, rather than merely answering questions.",
+  "The idea is that you ask by voice or text and the bank carries out the transaction. The bank already uses an agentic assistant in mortgage applications since June: it analyzes the application, explains the possibilities and suggests steps, but the employee remains responsible for assessment and the final decision. What is new is that the execution step itself moves to the assistant for payments. But the announcement does not clarify amount limits, how identity is verified, who bears the error if the assistant misunderstands your request, or whether the launch extends to other markets. A recent survey found 72% of bank customers who already use AI would allow an agent one financial task, with an automatic-approval ceiling of $500.",
+  "Simply put: from an assistant that answers to an agent that executes, with responsibility not yet settled.",
+  "Would you let an AI assistant pay your bills?"
+ ]
+}

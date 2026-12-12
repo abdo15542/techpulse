@@ -1,0 +1,22 @@
+{
+ "id": 2911,
+ "slug": "article-2911",
+ "title": "📡 The base station becomes the robot's brain on 6G!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Telecoms"
+ ],
+ "body": [
+  "📡 The base station becomes the robot's brain on 6G!",
+  "South Korea's SK Telecom showcased at a 6G exhibition in Incheon from December 8 to 11 base stations equipped with AI computing power that act as a brain for robots and control vehicles remotely.",
+  "The idea is to split the work: the humanoid robot handles simple tasks such as recognizing objects, while the nearby base station handles understanding the situation and making decisions, improving performance and reducing the robot's power consumption. In an industrial safety patrol service trialled at a petrochemical plant, if cameras spot a fire, a four-legged robot is sent, the base station analyzes its video and alerts the control system, and keeping the computing on site means sensitive data does not leave the premises. The company also demonstrated remote control of vehicles with no self-driving capability, and radio-wave sensing that locates vehicles and drones without cameras. But these are exhibition demos and industrial trials, not yet a commercial 6G network.",
+  "Simply put: the brain is in the base station, the body is the robot.",
+  "Would you trust a robot that thinks over the network?"
+ ]
+}

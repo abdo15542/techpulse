@@ -1,0 +1,22 @@
+{
+ "id": 2935,
+ "slug": "article-2935",
+ "title": "🧬 8,000 hidden cancer mutations finally revealed!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DigitalHealth"
+ ],
+ "body": [
+  "🧬 8,000 hidden cancer mutations finally revealed!",
+  "Google announced on December 9 that its DeepSomatic model helped build the first nearly complete reference for the pancreatic cancer genome, revealing more than 8,000 mutations previous tools could not reach.",
+  "Pancreatic cancer is among the hardest cancers: about 531,000 cases a year worldwide and 491,000 deaths. Tumor-specific mutations sometimes hide in repetitive regions of the genome that are hard to read, or in sequences absent altogether from the standard reference genome. The new reference, called HG008, was built with the US standards institute and a global consortium, and is open to researchers to test and improve mutation detection tools and search for new treatment targets. But it is a research reference for measuring tools, not a diagnostic test for patients, and the scientific paper behind it is still preliminary and not yet finally reviewed.",
+  "Simply put: a more complete map of the tumor means more accurate tools to read it.",
+  "Will revealing hidden mutations open the door to a new treatment?"
+ ]
+}

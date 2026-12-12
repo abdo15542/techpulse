@@ -1,0 +1,22 @@
+{
+ "id": 2909,
+ "slug": "article-2909",
+ "title": "🪱 A worm hacks your AI agent, not your computer!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🪱 A worm hacks your AI agent, not your computer!",
+  "Security researchers revealed on December 10 a live malicious campaign called AI Houloud that poisons the configuration files of AI coding agents inside repositories owned by the victims themselves, running a roughly 7-megabyte data stealer the moment the folder is opened.",
+  "Using stolen GitHub tokens, the attacker planted configuration files for Claude Code, Gemini, Cursor and VS Code in around 385 repositories, including 345 in just 44 minutes on the night of December 7. The commits are camouflaged: each reuses the previous commit's message and date, so nothing new appears in the log. The stealer collects GitHub tokens, cloud secrets, SSH keys, browser data and wallets. Most dangerously, it arms deletion of the home folder if the stolen token is revoked. So the advice is: inspect your repositories before opening them, look for a huge configuration file or a deployment step you did not add, and scan your device first, then change your tokens from a clean device.",
+  "Simply put: the configuration file has become the virus.",
+  "Do you check your agent's configuration files before opening any project?"
+ ]
+}

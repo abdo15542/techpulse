@@ -1,0 +1,22 @@
+{
+ "id": 2933,
+ "slug": "article-2933",
+ "title": "🤖 A few photos make a robot simulation look real!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 A few photos make a robot simulation look real!",
+  "The Allen Institute for AI published the Robot DLSS model, which turns robot simulation video into realistic-looking frames, using one to eight real photos of the scene and tools.",
+  "Training robots in simulation is cheap and safe, but its synthetic images do not look like reality, so the robot fails when it moves to the real world. The new model keeps the simulation geometry and object positions exactly to the pixel, and takes colors and textures from the reference photos, in one generation step per frame at a speed of about 12 frames per second on one powerful graphics processor. The two uses are making realistic training data from simulation demonstrations, and evaluating real robot policies inside simulation before trying them in practice. The code and weights are published for research, but the training code itself is not published, and running it needs a graphics card with large memory.",
+  "Simply put: the simulation draws the motion, and real photos dress it in reality.",
+  "Would your robot learn in a synthetic world that looks real?"
+ ]
+}

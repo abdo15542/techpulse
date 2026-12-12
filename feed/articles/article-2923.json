@@ -1,0 +1,22 @@
+{
+ "id": 2923,
+ "slug": "article-2923",
+ "title": "🛑 An instant stop button for the out-of-control AI agent!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛑 An instant stop button for the out-of-control AI agent!",
+  "Redpanda launched on December 8 a kill switch for AI agents that cuts off a rogue agent instantly at the data gateway, because only 4 in 10 large companies can stop their agent within seconds.",
+  "A survey of 400 technology executives at companies using or trialling agents showed only 56% can stop an agent accessing sensitive data within seconds, falling to 4 in 10 at larger companies, and 79% fear unnoticed access to data that should not be touched. The switch works with deterministic rules outside the agent itself, so it cannot change or bypass them, and stops any agent passing through the gateway even if the company itself launched it, automatically or by human decision. Every rule is first tested on the agent's real activity for seven days before being activated. With it comes a query tool that combines many calls into one question and cuts token costs by up to ten times, according to the company's internal tests.",
+  "Simply put: rules outside the agent, because it will not stop itself.",
+  "Can your company stop its AI agent within seconds?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2936,
+ "slug": "article-2936",
+ "title": "🧪 1,000 cloud sandboxes test a model in one day!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧪 1,000 cloud sandboxes test a model in one day!",
+  "Sandbase raised seed funding of millions of dollars on December 11, and published an evaluation that ran more than 1,000 isolated cloud environments completing more than 3,100 tasks in parallel within 24 hours.",
+  "The platform gives developers one key connecting them to more than 2,000 models and interfaces, and cloud sandboxes with a terminal, file system and real browser so the agent can carry out its task and deliver complete work: a website, a game or a report. In the evaluation, the median task cost was $0.43 and its median time 23 minutes. In a small comparison of 10 three-dimensional tasks, the MiniMax M4 model won in 24 of 40 judgments against a famous rival, at an average cost of $0.29 versus $3.18. But the sample is small and the two running environments differ, so that does not prove general superiority or a permanent elevenfold cheapness.",
+  "Simply put: measure the agent by its finished work, not exam questions.",
+  "Do you choose your model by price or by quality of work?"
+ ]
+}

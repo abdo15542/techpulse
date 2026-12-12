@@ -1,0 +1,22 @@
+{
+ "id": 2917,
+ "slug": "article-2917",
+ "title": "🔬 A Korean lab runs 24 hours, with robots doing the experiments!",
+ "date": "2026-12-12",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🔬 A Korean lab runs 24 hours, with robots doing the experiments!",
+  "The Ulsan National Institute of Science and Technology in South Korea opened on December 9 two autonomous biology and chemistry laboratories that operate around the clock, where AI and robots run experiments instead of researchers.",
+  "The two labs cover 256 square meters with investment of around 4 billion won, and contain automated liquid-dispensing units and automated synthesis units. In the biology lab, an algorithm designs the experiment sequence, robotic arms dispense drug doses to cells and organoids, and their efficacy and toxicity are analyzed with 3D imaging. In the chemistry lab, several candidate materials are synthesized at once by varying mixtures and temperature, for battery electrode materials, drug components and hydrogen catalysts, then their performance is evaluated. The institute plans to open the labs to outside researchers and local companies that cannot buy advanced equipment. But the opening proves the setup, not the results: no speed or cost figures compared with traditional experiments have been published yet.",
+  "Simply put: the robot repeats the experiment, the researcher thinks.",
+  "Would you trust results from a lab that never sleeps?"
+ ]
+}

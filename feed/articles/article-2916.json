@@ -1,0 +1,22 @@
+{
+ "id": 2916,
+ "slug": "article-2916",
+ "title": "🔎 A watchdog spots your agent's silent failure within 15 minutes!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔎 A watchdog spots your agent's silent failure within 15 minutes!",
+  "Raindrop launched its Issue Discovery 2.0 system on December 10 to monitor AI agents in production in real time and without supervision, saying it detects most problems within 15 minutes.",
+  "The problem with agents is that their failure is usually silent: the program does not crash, but the agent hallucinates, misuses a tool or changes its behavior after a model update, and the team only learns of it from a user complaint. The system analyzes every run with internal classifiers designed for agents at a fraction of the cost of a language-model review, combines hundreds of signals to detect unexpected failure the moment it happens, shows when the problem began, how many users were affected and which software change caused it, and learns from the team's feedback, improving over time. The company claims an 80% reduction in agent failures and analysis of tens of billions of runs monthly, marketing figures from the company itself with no independent verification. The broader lesson is that monitoring agents has become a product in its own right.",
+  "Simply put: who watches the agent when it errs in silence?",
+  "Does every AI agent need a watchdog?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2912,
+ "slug": "article-2912",
+ "title": "🔐 Claude Code tightens its automatic approvals: no approval without a check!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🔐 Claude Code tightens its automatic approvals: no approval without a check!",
+  "Anthropic released version 2.1.345 of its Claude Code programming tool on December 10, with two tightenings to the automatic mode that runs commands without asking the user each time.",
+  "First: terminal commands inside the sandbox are now checked like any other command, so an auto-allow setting merely because a command is sandboxed no longer approves it on its own, and the always-ask rule now covers them too. Second: approvals from hooks embedded in skills, commands and agents you install are now ignored in automatic mode, while hooks from your own settings and extensions still count. In practice, an unattended run that used to pass silently may now stop and ask, and that is intentional: a skill you installed should not approve on your behalf. The release also adds resuming a workflow that failed or that you stopped, and new administrative settings. So if your automation stops after the update, check your ask rules and where your approval hooks live first.",
+  "Simply put: sandboxing alone is no longer a pass.",
+  "Do you leave a coding agent running unattended?"
+ ]
+}

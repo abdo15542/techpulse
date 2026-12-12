@@ -1,0 +1,22 @@
+{
+ "id": 2925,
+ "slug": "article-2925",
+ "title": "❄️ Cooling that boils on the chip: $125 million with no water!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCenters"
+ ],
+ "body": [
+  "❄️ Cooling that boils on the chip: $125 million with no water!",
+  "Zuta Core raised its funding round to $125 million on December 9 by adding $25 million, to expand liquid cooling for AI chips that uses no water at all.",
+  "AI processors have roughly tripled in power over three generations, and multi-kilowatt processors are now arriving, so cooling has become a limit on what a data center can house at all. Instead of chillers and water towers, the company passes a non-conductive liquid directly over the processor: it boils on contact with the hot silicon and the vapor carries the heat away in a two-phase cycle, and because it is non-conductive it can come close to electronics without the danger of water. Its new design is a single loop from chip to heat rejection, with no chillers and no water loop in the building, and it claims cooling cost of only around 3% of computing power, but the figure comes from a computational model, not independent measurement. The technology is deployed at more than 80 sites on three continents.",
+  "Simply put: a liquid boiling on the chip is safer than water around it.",
+  "Would you trust a liquid boiling over your processor?"
+ ]
+}

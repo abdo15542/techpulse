@@ -1,0 +1,22 @@
+{
+ "id": 2914,
+ "slug": "article-2914",
+ "title": "🦊 AI finds 146 flaws in Firefox in 3 weeks!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🦊 AI finds 146 flaws in Firefox in 3 weeks!",
+  "An agentic workflow built on the GPT-6 Cyber model found 146 flaws in the current Firefox code in around 3 weeks, including 17 high-severity ones, according to a customer story published on December 11 quoting a Mozilla engineer.",
+  "The design is the biggest lesson: each target goes to an agent in its own virtual machine with Mozilla's testing tools, and a result only counts if it produces a reproducible case, such as one that crashes the browser. A second agent then reviews the result, checks the first did not modify the code to manufacture the crash, and assesses severity. The system then proposes a fix and a test case that two human engineers review before merging. But the number has no independent audit: the story does not say how many flaws were fixed or in which versions, and no post from Mozilla itself confirms the count yet. Mozilla's whole security program found and fixed in 2026 around 8 times what it did in 2025, a figure for the program, not these flaws alone.",
+  "Simply put: one agent hunts, one agent doubts, and humans decide.",
+  "Would you trust a fix proposed by AI?"
+ ]
+}

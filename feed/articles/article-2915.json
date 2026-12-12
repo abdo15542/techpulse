@@ -1,0 +1,22 @@
+{
+ "id": 2915,
+ "slug": "article-2915",
+ "title": "🏥 Britain: update your smart medical device without approval every time!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HealthTech"
+ ],
+ "body": [
+  "🏥 Britain: update your smart medical device without approval every time!",
+  "The UK Medicines and Healthcare products Regulatory Agency published draft guidance for public consultation on December 11 allowing makers of software and smart medical devices to agree in advance on the limits of permitted changes, instead of a new regulatory process with every update.",
+  "The idea is called predetermined change control plans: at certification, the manufacturer specifies what may change in the device, how the change will be made and assessed, and what evidence, testing and monitoring are required, and can even propose a defined range of changes instead of listing every update. Anything outside the limits is subject to the usual requirements. The logic is that medical device software needs to change faster than traditional devices, and new data may improve its performance and benefit to patients. But it is a draft, not yet an effective right: consultation is open until February 12, 2027, it applies to devices placed on the market in Great Britain, and it awaits parliamentary legislation that may amend it.",
+  "Simply put: limits agreed in advance, faster updates within them.",
+  "Would you accept a medical device that changes after you buy it?"
+ ]
+}

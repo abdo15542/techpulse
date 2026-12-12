@@ -1,0 +1,22 @@
+{
+ "id": 2919,
+ "slug": "article-2919",
+ "title": "👁️ A million AI eye screenings in three countries!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DigitalHealth"
+ ],
+ "body": [
+  "👁️ A million AI eye screenings in three countries!",
+  "Google announced on December 11 that its model for screening diabetic retinopathy has passed a million screenings in hundreds of clinics in India, Thailand and Australia, ten years after the first study.",
+  "Diabetic retinopathy is a leading cause of preventable blindness, and more than 400 million people with diabetes are at risk of it. The model was trained in 2016 on more than 128,000 retinal images graded by 54 eye doctors, and matched the doctors' accuracy. But Google does not run the screenings itself: it licensed the model to local partners who obtained approvals in their countries, so in Thailand it became part of a national screening program in more than 140 hospitals, and in India around a thousand screenings a day. A nurse photographs the back of the eye and the alert appears in the same visit instead of weeks later. The partners' goal is more than 6 million free screenings over ten years, but field accuracy and screening cost have not been published yet.",
+  "Simply put: the model has been ready for a decade, and local partners got it to people.",
+  "Would you let AI examine your eyes before a doctor?"
+ ]
+}
