@@ -1,0 +1,23 @@
+{
+ "id": 2494,
+ "slug": "article-2494",
+ "title": "🗂️ KDE Apps Update: Files in Columns!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Linux"
+ ],
+ "body": [
+  "🗂️ KDE Apps Update: Files in Columns!",
+  "The KDE Gear 26.12 bundle was released on December 10, the last major update to KDE apps in 2026, led by the Dolphin file manager, which now displays nested folders in side-by-side columns.",
+  "Dolphin also adds pinned tabs and detaching a tab into a separate window, the Kate text editor gains publishing over a secure connection to servers, and the Okular document reader gains digital signatures and exporting a single page as an image.",
+  "The music player now plays songs without gaps between them, and the book reader supports more formats including PDF, and the bundle will reach rolling Linux distributions soon.",
+  "Simply put: one update touches your files, texts, music, and books, so do you update your apps all at once?",
+  "What is your favorite KDE app?"
+ ]
+}

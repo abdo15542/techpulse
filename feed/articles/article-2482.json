@@ -1,0 +1,23 @@
+{
+ "id": 2482,
+ "slug": "article-2482",
+ "title": "🖱️ Open-Source App Configures 276 Gaming Mice on Linux!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🖱️ Open-Source App Configures 276 Gaming Mice on Linux!",
+  "On December 11, the open-source OpenMouse app arrived on Linux, letting users configure gaming mice without the manufacturers' software, which is usually released only for Windows and Mac.",
+  "The app supports 276 models from 43 brands and controls movement sensitivity, polling rate, lift-off height, button remapping, macros and lighting, depending on what each device actually supports.",
+  "Its drivers were developed through community effort to reverse-engineer device protocols. It works as a standalone desktop app or from the browser, with battery monitoring and configuration profiles that switch automatically depending on the game.",
+  "Simply put: one mouse and one app instead of an app for every company — does the absence of manufacturer software on Linux bother you?",
+  "Do you tweak your mouse settings, or leave them as they are?"
+ ]
+}

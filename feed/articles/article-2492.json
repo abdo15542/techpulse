@@ -1,0 +1,23 @@
+{
+ "id": 2492,
+ "slug": "article-2492",
+ "title": "📡 Your Router System Is Ending Support for Old Versions!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📡 Your Router System Is Ending Support for Old Versions!",
+  "The OpenWrt project, the open-source operating system for routers, changed its policy on December 10: security updates are now only for the latest stable version, not for every version for a full year as before.",
+  "That leaves only the 25.12 series supported until the next major release expected in February 2027, and anyone running 24.10 or older should upgrade immediately, or replace the device if it is no longer compatible.",
+  "The reason is the limited resources of a small volunteer team, which preferred a promise it can keep over a broad promise it cannot fulfill. A final release of the old series will come within two weeks and will not fix all known vulnerabilities.",
+  "Simply put: a router without security updates is an open door to your digital home, so do you know your router's system version?",
+  "When did you last update your router?"
+ ]
+}

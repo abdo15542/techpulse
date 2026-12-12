@@ -1,0 +1,23 @@
+{
+ "id": 2522,
+ "slug": "article-2522",
+ "title": "💬 Discord Is Being Rebuilt to Feel Lighter!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "💬 Discord Is Being Rebuilt to Feel Lighter!",
+  "Early access began on December 10 to a rebuilt version of the Discord app called Project Phoenix, written in Rust instead of the Electron framework on computers and the React Native framework on phones, with a promise of faster performance and lower memory use.",
+  "Early access will reach subscribers to the Nitro plan within days and is enabled from Settings by choosing Phoenix, and the company is asking users for feedback and bug reports before a wider launch.",
+  "No date has yet been announced for the new version to reach everyone, as it is still in an early testing stage where many things may change.",
+  "Simply put: The famous chat app is rebuilding itself from scratch to run lighter on your device, so does Discord weigh down your computer?",
+  "What is the heaviest app on your device today?"
+ ]
+}

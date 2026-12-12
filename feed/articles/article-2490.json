@@ -1,0 +1,23 @@
+{
+ "id": 2490,
+ "slug": "article-2490",
+ "title": "🏥 Medical AI That Runs on Your Phone Without Internet!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏥 Medical AI That Runs on Your Phone Without Internet!",
+  "Developers can now try the small MedGemma 2 medical model locally on the device itself, after on-device support was announced on December 8. It is an open model for health developers, not a substitute for a doctor.",
+  "The small model needs about 4 to 5 GB of active memory in its compressed form, and runs on phones and computers with at least 12 GB of total memory, without sending every request to a distant server.",
+  "In a demo, the model reads local documents and answers with citations to passages from them, but checking the correctness of the citation and the answer remains essential, and it must not be used to diagnose patients without qualified evaluation and supervision.",
+  "Simply put: health data stays inside the building if the model runs locally, so do you prefer that to the cloud?",
+  "Would you trust medical AI that works offline?"
+ ]
+}

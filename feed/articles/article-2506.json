@@ -1,0 +1,23 @@
+{
+ "id": 2506,
+ "slug": "article-2506",
+ "title": "🪟 An Old Display System Learns to Live Inside the New One!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Linux"
+ ],
+ "body": [
+  "🪟 An Old Display System Learns to Live Inside the New One!",
+  "On December 11, version 1.10 was released of the Wayserver project, a complete rewrite of the old X11 display server in the safe Rust language, and its biggest update yet with 82 changes across 408 files.",
+  "The most important novelty is that old applications now run inside the modern Wayland desktop, each in its own window, with a shared keyboard, mouse, and clipboard, without a full intermediary server.",
+  "The release also adds a real security isolation layer that prevents each application from spying on other windows and their clipboard — a flaw that haunted the old system since the 1980s. The project passed all the drawing tests, even if it still trails the original in general compatibility.",
+  "Simply put: instead of burying old technology, the project brings it back safely inside the new — do you still use old applications?",
+  "What is the oldest program you still rely on?"
+ ]
+}

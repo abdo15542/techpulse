@@ -1,0 +1,23 @@
+{
+ "id": 2500,
+ "slug": "article-2500",
+ "title": "🎬 Browser Video on Linux Gets Lighter on Your Graphics Card!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Linux"
+ ],
+ "body": [
+  "🎬 Browser Video on Linux Gets Lighter on Your Graphics Card!",
+  "On December 11, version 0.0.19 was released of NVIDIA's open-source library that enables hardware-accelerated video decoding on the company's graphics cards under Linux, so the browser plays video on the card instead of straining the processor.",
+  "The release improves support for the Chrome and Chromium browsers, whose acceleration began in the previous release, and fixes the wrong card being chosen on dual-card machines, distortions in AV1 video decoding, and VP8 video freezing.",
+  "It also fixes decoding of common video formats stalling at certain scenes, and memory errors when switching streams or resolution during playback. The library is already included in most modern Linux distributions, even if its updates arrive late.",
+  "Simply put: lighter video means longer battery life and a cooler computer — does video strain your machine?",
+  "Which browser do you watch video on?"
+ ]
+}

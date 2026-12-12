@@ -1,0 +1,23 @@
+{
+ "id": 2515,
+ "slug": "article-2515",
+ "title": "🌐 An open browser engine can now open Google Docs!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Software"
+ ],
+ "body": [
+  "🌐 An open browser engine can now open Google Docs!",
+  "Version 0.9 of Servo, an open-source browser engine written in the safe Rust language, was released on December 11 with 585 changes from 67 contributors, and it can now open Google Docs when experimental features are enabled.",
+  "The release adds native pop-up menus and dialog windows without JavaScript, smarter forms that show whether what you type is correct or wrong, and fixes for Arabic pages read right to left in scrolling and menus.",
+  "Most importantly, performance jumped 55 percent in a well-known speed test since September, and average memory consumption dropped from about 2,833 to 1,063 megabytes, though some verification challenges on websites still don't pass.",
+  "Simply put: a lightweight, safe browser engine is competing with the giants step by step — do you care more about browser speed or website compatibility?",
+  "Which browser do you trust every day?"
+ ]
+}

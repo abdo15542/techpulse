@@ -1,0 +1,23 @@
+{
+ "id": 2524,
+ "slug": "article-2524",
+ "title": "🔬 175 Papers at a Single AI Conference!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔬 175 Papers at a Single AI Conference!",
+  "Microsoft announced on December 11 that 175 papers by its researchers and partners had been accepted at NeurIPS 2026, one of the largest artificial intelligence conferences, with seven of them chosen for oral presentation to attendees.",
+  "Among the seven papers are an agent that navigates using a written instruction without an image of the destination, a vision model that points to the location of evidence in an image with precise coordinates, and a study that reviewed 40 papers on AI bias in screening resumes and found that changing a small choice in the testing method flips the result in 38 to 81 percent of cases.",
+  "The papers also include three-dimensional alignment guaranteed to be optimal, predicting rare extreme events with little data, and reconstructing three-dimensional scenes with much smaller models.",
+  "Simply put: The AI race is also measured by the number of papers, not just the size of models, so do you follow scientific conference news?",
+  "What research do you wish would change your daily life?"
+ ]
+}

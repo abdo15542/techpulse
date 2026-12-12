@@ -1,0 +1,23 @@
+{
+ "id": 2505,
+ "slug": "article-2505",
+ "title": "🎮 A Linux Game Mod Manager Expands to Role-Playing Games!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎮 A Linux Game Mod Manager Expands to Role-Playing Games!",
+  "On December 11, version 2.6.5 was released of Amethyst, the free tool for managing game mods on Linux, adding support for famous role-playing games such as the Pathfinder series and Rogue Trader, along with other smaller games.",
+  "The tool is a native Linux alternative to the famous Windows tools, connecting directly to the mod store without a compatibility layer, which matters especially for owners of Linux handheld gaming devices.",
+  "The release adds a wizard for cooperative play, shortcuts for mod comments, and about twenty fixes, but it also adds automatic crash reports that can be turned off in the settings.",
+  "Simply put: modding games on Linux has become easier without Windows tools — do you play on Linux at all?",
+  "Which game could you not do without mods for?"
+ ]
+}

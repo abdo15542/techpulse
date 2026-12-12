@@ -1,0 +1,23 @@
+{
+ "id": 2502,
+ "slug": "article-2502",
+ "title": "⚡ A Small Open Model That Writes at Double Speed!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚡ A Small Open Model That Writes at Double Speed!",
+  "On December 10, Zayfra released an open-weights model under a free license, sized at 8.8 billion parameters with only 1.3 billion active for each word, yet it scored 61.1 percent on a well-known coding test.",
+  "Its speed comes from a clever trick: the model itself guesses the next words in one batch and then verifies them in the same pass, reaching about 1,200 words per second on a single powerful graphics card, roughly double its normal speed.",
+  "But the full speed needs specific professional hardware and special runtime software, while on an ordinary computer it runs the usual slow way, and all the performance figures come from the company itself and have not yet been verified by others.",
+  "Simply put: a small, fast, open model could change the cost of running AI — do you try open models on your own machine?",
+  "What matters more to you: speed or intelligence?"
+ ]
+}

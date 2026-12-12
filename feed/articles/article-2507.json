@@ -1,0 +1,23 @@
+{
+ "id": 2507,
+ "slug": "article-2507",
+ "title": "🔄 PC Games Run More Smoothly on Phone Processors!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🔄 PC Games Run More Smoothly on Phone Processors!",
+  "On December 11, a fix update was released for the open-source FEX emulator, which translates programs and games for traditional PC processors to run on energy-efficient ARM processors under Linux, and is the foundation for running Windows games on modern handheld devices.",
+  "The update carries three fixes: a hang when launching subprocesses with the experimental cache memory, long paths on memory cards in handheld gaming devices that used to break game launching, and an error in counting processor cores for compatibility applications.",
+  "It comes a week after the big December release, which added new AI instructions and a speedup approaching double for protection checks in some games, so the project is building today for what games will need years from now.",
+  "Simply put: fast translation between processors means your whole game library on a handheld device — do you prefer handhelds?",
+  "Which game do you wish you could play anywhere?"
+ ]
+}

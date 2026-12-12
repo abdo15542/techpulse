@@ -1,0 +1,23 @@
+{
+ "id": 2479,
+ "slug": "article-2479",
+ "title": "🔐 Test Wallet Signs With Keys Built to Resist Quantum Computers!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 Test Wallet Signs With Keys Built to Resist Quantum Computers!",
+  "On December 12, a test network launched that lets users create a digital wallet and sign test transfers with \"post-quantum\" keys, designed to withstand powerful quantum computers that could one day break today's encryption.",
+  "The trial runs only on a test network, so real wallets and assets are unaffected. The system verifies signatures from two standard algorithms, with tools for developers to build similar apps.",
+  "The quantum threat is not imminent, according to those behind the trial, but building and testing protection early is easier than hastily changing millions of wallets. Next steps include upgrading accounts without any action from the user.",
+  "Simply put: the new lock is being tested today, before anyone appears who can break the old one — have you thought about your wallet's security ten years from now?",
+  "Would you trust a wallet that is not preparing for the future?"
+ ]
+}

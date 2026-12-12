@@ -1,0 +1,23 @@
+{
+ "id": 2504,
+ "slug": "article-2504",
+ "title": "🧭 A Browser That Splits Your Screen and Locks Your Spaces With Your Fingerprint!",
+ "date": "2026-12-12",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🧭 A Browser That Splits Your Screen and Locks Your Spaces With Your Fingerprint!",
+  "On December 10, version 1.26 was released of the open-source Zen browser, built on Firefox 162. Its biggest novelty is a rebuilt split view: each half of the screen gets its own toolbar and a menu for arranging windows side by side or stacked on top of each other.",
+  "Workspaces can now be locked with a fingerprint or password, so they disappear until you confirm your identity, and they lock on their own after five minutes of inactivity or when the device sleeps.",
+  "The browser also adds a developer mode that appears automatically on local development pages, but it still has no support for the famous streaming services on Windows and Mac, and no official phone app.",
+  "Simply put: one browser could separate your work from your life and lock both — do you split your screen while browsing?",
+  "Which browser do you use every day?"
+ ]
+}

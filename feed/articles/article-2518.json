@@ -1,0 +1,23 @@
+{
+ "id": 2518,
+ "slug": "article-2518",
+ "title": "🛡️ More than $450,000 for AI that hunts vulnerabilities!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ More than $450,000 for AI that hunts vulnerabilities!",
+  "The FreeBSD Foundation received additional funding of more than $450,000 on December 11 to extend its project that uses artificial intelligence to discover security vulnerabilities in its open-source system through June 2027.",
+  "The work splits into two tracks: one develops AI tools that catch vulnerabilities before code enters the system, and the other triages reported vulnerabilities and fixes them quickly, then the two tracks merge into a single effort next March.",
+  "The funding comes after a first six-month phase that began in the middle of the year, and the project's details and progress are published openly so any other open project facing a flood of vulnerability reports can benefit.",
+  "Simply put: AI now searches for system vulnerabilities before attackers do — would you trust AI to review your system's code?",
+  "Do you update your system as soon as security fixes are released?"
+ ]
+}

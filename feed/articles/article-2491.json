@@ -1,0 +1,23 @@
+{
+ "id": 2491,
+ "slug": "article-2491",
+ "title": "🌙 A New Linux Desktop Is Being Born in 2027!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Linux"
+ ],
+ "body": [
+  "🌙 A New Linux Desktop Is Being Born in 2027!",
+  "The Noctalia team announced on December 10 its plan to build a complete desktop environment for Linux in 2027, after its project had been just a shell on top of other systems.",
+  "In one week, the team released its own file manager on December 7 and its own window compositor the next day, and will combine them with the shell and login screen into one consistent experience from start to finish.",
+  "There is no release schedule or published technical plan yet, and development will largely pause between December 21 and January 4 for the holidays, with details to come during 2027.",
+  "Simply put: instead of patching together pieces from scattered projects, the team is building the whole house itself, so can a new desktop succeed in crowded Linux?",
+  "What matters most to you in your desktop?"
+ ]
+}

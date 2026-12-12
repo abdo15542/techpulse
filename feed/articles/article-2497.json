@@ -1,0 +1,23 @@
+{
+ "id": 2497,
+ "slug": "article-2497",
+ "title": "💾 Copy Your Disk Without Touching the Original!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Software"
+ ],
+ "body": [
+  "💾 Copy Your Disk Without Touching the Original!",
+  "Version 3.3.5-7 of Clonezilla Live was released on December 9, a system that boots from portable memory to copy and restore disks and partitions. Its most important new feature is protection enabled by default that prevents writing to the source disk during copying.",
+  "If you choose options that require writing to the source, the program asks you to resolve the conflict before continuing, and handling of Windows partitions has improved with separate options to clear the error flag from the source and the target.",
+  "It can now also rebuild degraded storage arrays, and problems with disk-to-disk copying and resizing partitions were fixed. It is built on recent packages from December 3.",
+  "Simply put: the most dangerous backup mistake is writing over the original, so do you keep a copy of your disk?",
+  "When did you take your last full backup?"
+ ]
+}

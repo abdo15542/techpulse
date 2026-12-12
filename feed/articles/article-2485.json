@@ -1,0 +1,23 @@
+{
+ "id": 2485,
+ "slug": "article-2485",
+ "title": "🛡️ Nine Serious Flaws in a Free Hosting Control Panel!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Nine Serious Flaws in a Free Hosting Control Panel!",
+  "On December 11, nine vulnerabilities were published in Hestia, the free panel for managing hosting servers, three of which give an attacker full root privileges on the server.",
+  "The most serious is a flaw rated 9.8 that lets an attacker with no login at all obtain a root terminal if the web terminal is enabled. Another elevates an ordinary panel user to root through scheduled tasks or settings fields.",
+  "The fix is in version 1.9.7, which covers all nine flaws. Users are advised to update immediately, disable the web terminal if it is not needed, and restrict the panel port to trusted addresses.",
+  "Simply put: if the panel managing your site, email and domains falls, everything falls with it — do you update your hosting panel regularly?",
+  "Do you know which control panel version is on your server?"
+ ]
+}

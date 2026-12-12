@@ -1,0 +1,23 @@
+{
+ "id": 2525,
+ "slug": "article-2525",
+ "title": "👁️ New Rules: Watch AI Even If It Tries to Hide!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "👁️ New Rules: Watch AI Even If It Tries to Hide!",
+  "The UK AI Security Institute published on December 10 the first drafts of three technical practices for frontier AI developers: monitoring high-risk internal uses, transparency around automating AI research and development, and documenting the risks of high-stakes activities before they begin.",
+  "The monitoring draft requires a company to prove that harmful activity will be detected and stopped in time even if the model tries to avoid detection, and that safety claims be testable and supported by evidence verified by an independent party.",
+  "The practices are voluntary and create no new legal obligations, and following them does not mean certification that a company is safe; they are first versions for discussion that will be developed over the coming months with companies and experts taking part.",
+  "Simply put: What is now required is not general safety promises but proof that can be examined, so do you support binding rules instead of voluntary ones?",
+  "Who do you think should monitor AI companies?"
+ ]
+}

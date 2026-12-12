@@ -1,0 +1,23 @@
+{
+ "id": 2516,
+ "slug": "article-2516",
+ "title": "🎮 AI compresses game textures to a fraction of 1/18!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎮 AI compresses game textures to a fraction of 1/18!",
+  "Intel announced on December 11 that it has open-sourced a neural compression technology for game textures, shrinking the size of the material images that cover surfaces in games by up to 18 times compared with the original uncompressed textures, easing storage and graphics card memory.",
+  "The package is complete for developers: compression and decompression tools and a visual editor to check quality, under a free license allowing any game engine to integrate it, and it works on modern Intel, AMD and Nvidia cards.",
+  "But the big number is measured against textures that were uncompressed to begin with, the current build tools are aimed at Windows 11, and the technology has not yet been tested in real games by independent parties.",
+  "Simply put: smaller games that are lighter on your card could become possible — does game size bother you today?",
+  "How much space does the biggest game on your device take?"
+ ]
+}

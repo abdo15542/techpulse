@@ -1,0 +1,23 @@
+{
+ "id": 2528,
+ "slug": "article-2528",
+ "title": "💻 A Coding Model Rivals the Giants at a Tenth of the Cost!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Coding"
+ ],
+ "body": [
+  "💻 A Coding Model Rivals the Giants at a Tenth of the Cost!",
+  "Microsoft unveiled on December 10 its coding model MAI Code 2.1, which scored 53 points on an independent coding-agent benchmark, matching the GPT-6.2 Astra model and ahead of other competitors, after its predecessor had scored only 39 points.",
+  "The cost per task is around $0.52, roughly a tenth of its competitor's cost, but it is calculated at promotional prices whose end date and regular price afterward have not been announced.",
+  "The model is especially strong at reading and explaining code, at 68 percent on a repository-understanding test, and weaker at terminal tasks, at 54 percent versus 64 percent for its competitor, and it will reach developers later with no set date.",
+  "Simply put: The coding model race has become a price race too, not just a power race, so do you use an AI coding assistant?",
+  "What matters more to you: a model's power or its price?"
+ ]
+}

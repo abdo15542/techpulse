@@ -1,0 +1,23 @@
+{
+ "id": 2523,
+ "slug": "article-2523",
+ "title": "🛡️ Thirty Vulnerabilities Fixed in One Go!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Thirty Vulnerabilities Fixed in One Go!",
+  "Security releases for the GitLab code management platform were issued on December 9 as versions 19.6.3, 19.5.10 and 19.4.12, fixing 30 vulnerabilities: two high severity, 22 medium and 6 low, with a strong recommendation to update all self-managed installations immediately.",
+  "The most serious vulnerability allows, under certain conditions, a registered user to run code in merge request pipelines with access to secrets and runners dedicated to protected branches, while the second allows running pipelines on protected branches and tags without permission.",
+  "The cloud version is already updated, and very old versions before 19.4 receive no fix in this round and must instead be upgraded, and there is no evidence that any of the vulnerabilities have been exploited so far.",
+  "Simply put: If you run a GitLab server yourself, the update cannot wait, so do you keep your work tools up to date?",
+  "When was the last time you updated a program out of fear of a vulnerability?"
+ ]
+}

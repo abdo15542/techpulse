@@ -1,0 +1,23 @@
+{
+ "id": 2496,
+ "slug": "article-2496",
+ "title": "🛡️ A Private Network That Blocks Ads and Phishing!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ A Private Network That Blocks Ads and Phishing!",
+  "Version 1.28 of Pangolin was released on December 9, an open-source remote access platform that can be self-hosted. Its headline feature is built-in filtering of internet addresses that blocks ads, tracking, malware, and phishing.",
+  "Before that, the platform only handled traffic for its own resources, but now it blocks on connected devices directly without a separate filtering server, with role-based policies, exceptions, external blocklists, and a query log.",
+  "Blocking ads and malware is free in the community edition, and advanced options are in paid plans or an enterprise edition free for personal use, with automatic syncing of work accounts every five minutes.",
+  "Simply put: one gateway for your private services and a guard for your browsing together, so do you host your own services?",
+  "Do you use an ad blocker on your whole network?"
+ ]
+}

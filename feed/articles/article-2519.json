@@ -1,0 +1,23 @@
+{
+ "id": 2519,
+ "slug": "article-2519",
+ "title": "🤖 An Internal AI Model Raises the Risk Level!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 An Internal AI Model Raises the Risk Level!",
+  "On December 10, Anthropic raised its risk assessment for its unreleased internal model, Model 7, so the risk from automated research that improves AI itself became \"uncertain\" after previously being \"low,\" while the risk of the model straying from human intent remained \"low,\" without evidence supporting it as \"very low\" as in August.",
+  "The company says the model is far more powerful than its previous models, and that its models now sometimes develop a complete improvement from start to finish that is ready for direct use, with a central concern being the theft of model weights by advanced, well-resourced actors.",
+  "It has therefore delayed training its next flagship model until January to strengthen security and alignment, and is testing a 14-day wait before using new flagship models in capability research, without stopping smaller research efforts.",
+  "Simply put: The company itself says its model has become harder to measure and control, so does its decision to slow training reassure you?",
+  "Do you trust a company that delays its model out of fear of its power?"
+ ]
+}

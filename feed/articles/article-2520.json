@@ -1,0 +1,23 @@
+{
+ "id": 2520,
+ "slug": "article-2520",
+ "title": "📦 Moving a Thousand Terabytes in Under Six Hours!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Data"
+ ],
+ "body": [
+  "📦 Moving a Thousand Terabytes in Under Six Hours!",
+  "An open-source tool called HF Stream was launched on December 11 to copy data from Amazon S3 storage to storage buckets on the Hugging Face platform, using parallel cloud functions billed by the minute, so the data never passes through your computer or network.",
+  "In its largest test, the tool moved 1,017 terabytes spread across 11.7 million files in five hours and 40 minutes, at a function cost of less than one dollar per terabyte and an average speed of around 50 gigabytes per second.",
+  "But verification compares the number, sizes and names of files, not their contents, you need a positive balance on the platform, and small files hit a limit of roughly a thousand files per second per bucket.",
+  "Simply put: Moving a huge data library has become a fast cloud task that never touches your device, so do you move your data between services often?",
+  "What is the largest file you have ever moved?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2493,
+ "slug": "article-2493",
+ "title": "📊 A Monitoring Dashboard That Undoes Your Mistakes!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Software"
+ ],
+ "body": [
+  "📊 A Monitoring Dashboard That Undoes Your Mistakes!",
+  "Version 13.4 of Grafana, the platform for monitoring systems and displaying their data, was released on December 10. Its headline feature is undo and redo inside dashboards, keeping the last 100 changes in the session even after saving.",
+  "You can also select multiple panels with one key and move them together to a row or tab, or delete them all at once, and the new query editor is now available to everyone after a trial period.",
+  "Variables are now shared between dashboards from one central place instead of being redefined in each dashboard, and table display has improved with sorting, coloring, and highlighting for JSON data.",
+  "Simply put: one mistake in a monitoring dashboard is no longer a disaster, so would you wish for an undo button in all your programs?",
+  "Which program do you need undo in most?"
+ ]
+}

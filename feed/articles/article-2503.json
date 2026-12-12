@@ -1,0 +1,23 @@
+{
+ "id": 2503,
+ "slug": "article-2503",
+ "title": "🗄️ A Database Tool Fixes 14 Vulnerabilities at Once!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🗄️ A Database Tool Fixes 14 Vulnerabilities at Once!",
+  "On December 10, version 9.20 was released of pgAdmin 4, the most popular open-source graphical tool for managing Postgres databases, carrying 129 fixes and features, including fixes for 14 security vulnerabilities.",
+  "The most dangerous vulnerability allowed logging in with no proof of identity at all in server mode, another bypassed the second verification step, and a third exposed users' files and the shared server owner's secrets to the other users.",
+  "The release also adds modern login for database servers and a button to test the connection before saving, but it drops support for old connection keys, so they must be updated before upgrading.",
+  "Simply put: your database management tool is another door into your data — do you update it as soon as fixes are released?",
+  "When did you last update your server management tools?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2486,
+ "slug": "article-2486",
+ "title": "🎬 Open Video Engine Fixes Its Security Flaws!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🎬 Open Video Engine Fixes Its Security Flaws!",
+  "On December 11, version 1.28.10 of GStreamer was released, the open-source media framework many programs rely on to play and stream audio and video across different systems.",
+  "The release carries security and playback fixes, including seamless video looping, color handling for WebM files, crashes in certain interface applications, and memory leaks.",
+  "Problems with GPU video processing and live WebRTC streaming were also fixed. Upgrading as soon as possible is recommended, and ready-made packages for phone and computer systems will be available soon.",
+  "Simply put: one hidden library plays video for many apps, and its flaw reaches them all — do you update your software regularly?",
+  "Do you know which libraries your video player relies on?"
+ ]
+}

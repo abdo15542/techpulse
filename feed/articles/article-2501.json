@@ -1,0 +1,23 @@
+{
+ "id": 2501,
+ "slug": "article-2501",
+ "title": "🎵 An AI Agent That Starts Your Work Before You Ask!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎵 An AI Agent That Starts Your Work Before You Ask!",
+  "On December 10, the Claude Duet agent left the research preview stage and became generally available with no waiting list, in more than 150 countries, for paid-plan subscribers on phone, computer, and the web.",
+  "The agent is proactive: it checks your connected tools such as email and calendar, starts tasks on its own, and keeps working even if you close the screen, then shows you what it accomplished for review.",
+  "In the general release it now completes more steps on its own, interrupts the user about a third less, and shows its activity more clearly, with a new tab that gathers ongoing, saved, and past tasks.",
+  "Simply put: the assistant no longer waits for your question — it starts before you. Do you want it acting on its own?",
+  "What task do you wish would start before you ask for it?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2495,
+ "slug": "article-2495",
+ "title": "⌨️ The tmux Terminal Fixes Its Crashes!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Software"
+ ],
+ "body": [
+  "⌨️ The tmux Terminal Fixes Its Crashes!",
+  "Version 3.8a of tmux was released on December 10, the tool for splitting the terminal into multiple windows that programmers and server administrators rely on. It is a maintenance update fixing three crashes.",
+  "The fixes covered tree mode, ending sessions and menus, zooming floating windows, and nested layouts that went beyond the terminal bounds, and autocomplete for option and layout names has returned.",
+  "An annoying delay when pressing the Escape key in some terminals was also fixed, along with drawing wide characters around popup windows and light theme colors, and the update will arrive through the usual distribution channels.",
+  "Simply put: a small tool at the heart of many people's work, and its crash stops the whole session, so do you use the terminal daily?",
+  "How many windows do you usually open in your terminal?"
+ ]
+}
