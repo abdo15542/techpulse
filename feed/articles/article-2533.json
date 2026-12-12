@@ -1,0 +1,23 @@
+{
+ "id": 2533,
+ "slug": "article-2533",
+ "title": "🛡️ New Security Rules for Predictive AI!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ New Security Rules for Predictive AI!",
+  "The US National Institute of Standards and Technology, NIST, published on December 11 two initial drafts in a series of controls for securing AI systems, the first explaining the methodology, and the second proposing a set of security and privacy controls specifically for predictive AI systems.",
+  "Predictive AI is what forecasts outcomes from data, such as estimating risks or failures before they happen, and the draft links each control to the risks it addresses and to the stages of a system's life from its building to its operation, so every party in the supply chain knows its responsibility.",
+  "Public comments are open until February 12, 2027, and the institute plans to issue other volumes in 2027 for generative AI, agentic AI, and developing AI software securely.",
+  "Simply put: written rules to protect systems that make decisions from predictions, so does our country need similar rules?",
+  "Do you trust a decision an AI builds on a prediction?"
+ ]
+}

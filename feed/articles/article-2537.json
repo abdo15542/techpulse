@@ -1,0 +1,23 @@
+{
+ "id": 2537,
+ "slug": "article-2537",
+ "title": "🔐 An Agent That Inspects Your Network's Encryption From the Inside!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 An Agent That Inspects Your Network's Encryption From the Inside!",
+  "Redwood AI announced on December 11 the completion of technical validation of a lightweight software agent that works inside the client's own network, to inspect internal systems that cloud scanning tools usually cannot reach, and inventory where encryption is used in them.",
+  "The agent scans approved internal points and sends its results over an outbound-only encrypted connection without opening an inbound door to it, reporting the algorithms used, certificate properties, and service settings, without exposing internal systems to the public internet.",
+  "The goal is for governments, banks, and sensitive institutions to know where a future quantum computer might threaten them, so they plan to upgrade their encryption to the quantum-resistant standards completed in 2024, and the company says the agent is still on its way toward actual launch.",
+  "Simply put: an internal inventory of encryption before the quantum computer arrives, so does your institution know where its encryption is?",
+  "Do you worry about your data from the computers of the future?"
+ ]
+}

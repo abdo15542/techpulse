@@ -1,0 +1,23 @@
+{
+ "id": 2531,
+ "slug": "article-2531",
+ "title": "📱 The Feature to Run Your Computer From Your Phone Is Shutting Down for Good!",
+ "date": "2026-12-12",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📱 The Feature to Run Your Computer From Your Phone Is Shutting Down for Good!",
+  "Anthropic announced on December 11 the retirement of the Dispatch feature in its Claude assistant for all users, the feature that let you message the assistant from your phone so it would work on your desktop computer using your local files and apps.",
+  "With its shutdown, it is no longer possible to send new messages through it, and scheduled tasks that remained on the computer will no longer run, while tasks previously moved to the cloud continue, so the company advises reviewing your tasks before recreating them to avoid duplication.",
+  "The feature's memories and conversations do not transfer on their own, but saving options are available from the desktop app settings for at least 30 days from the retirement notice appearing, and the alternatives are cloud work or experimental projects, neither of which exactly matches the old feature.",
+  "Simply put: a convenient feature has been closed and the alternatives are different from it, so will you miss running your computer from your phone?",
+  "Have you tried asking AI to work on your computer's files remotely?"
+ ]
+}

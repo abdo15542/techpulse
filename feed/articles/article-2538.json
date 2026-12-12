@@ -1,0 +1,23 @@
+{
+ "id": 2538,
+ "slug": "article-2538",
+ "title": "🌐 Does the Agent Really See the Web Page? A Test of a Thousand Sites!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌐 Does the Agent Really See the Web Page? A Test of a Thousand Sites!",
+  "Expand published on December 11 an open-source test called MD Bench 2 that measures AI agents' ability to read real web pages, across a thousand different sites with one page from each site, because most agents convert the page to simple text in which marks, tables, and images are lost.",
+  "The result was that a model reading screenshots of pages topped the list with a verified correct-answer rate of 72.8 percent, while the best text-fetching tools reached 59.9 percent, and in one example nine of 14 systems erred because a small cancellation mark in a pricing table disappeared when the page was converted to text.",
+  "The test is open for any researcher to verify, and its conclusion is that a model's strength does not compensate for information deleted before it reaches it, so what the agent reads matters more than who reads.",
+  "Simply put: the agent may read all the words and err because a small mark was lost, so do you trust its summary of a pricing page?",
+  "Have you ever checked information an agent gave you from a site?"
+ ]
+}

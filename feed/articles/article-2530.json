@@ -1,0 +1,23 @@
+{
+ "id": 2530,
+ "slug": "article-2530",
+ "title": "🚆 AI Guards Trains and Power Grids!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🚆 AI Guards Trains and Power Grids!",
+  "Japanese companies Hitachi and Sakana AI announced on December 11 an alliance to build AI-powered cyber defense for infrastructure systems, such as railways, power grids, and factories, alongside a sovereign AI platform that keeps sensitive data under its owners' control.",
+  "The plan combines a language-based security platform from Sakana with Hitachi's expertise in industrial operating systems: the AI inspects code and settings for vulnerabilities, estimates their impact on real equipment and production lines, then proposes a fix and verifies it.",
+  "But the final decision remains with a human expert who approves before any fix is applied to a running system, and the technology will be tested inside Hitachi's train, energy, and manufacturing environments, with a new Japanese model planned for a small version release in spring 2027.",
+  "Simply put: the AI proposes and the human approves before dangerous systems are touched, so does this arrangement reassure you?",
+  "Do you trust AI to protect your city's power grid?"
+ ]
+}

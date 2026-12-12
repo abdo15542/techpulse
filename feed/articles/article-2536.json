@@ -1,0 +1,23 @@
+{
+ "id": 2536,
+ "slug": "article-2536",
+ "title": "⛏️ A Coding Agent That Works While You Sleep on a Small Computer!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Coding"
+ ],
+ "body": [
+  "⛏️ A Coding Agent That Works While You Sleep on a Small Computer!",
+  "Version 0.4.0 of the open Codemine tool was released on December 11, a small server that runs coding agents on your repositories while you are away, so they open merge requests and issues ready for review instead of you waiting for them while you work.",
+  "The agent's tasks are ready in advance: replying to reviewers' comments, resolving merge conflicts, reviewing requests, triaging issues, updating libraries, deleting dead code, fixing documentation, and security auditing, and you can write custom tasks that start at an event you choose such as a comment, a review request, or a new code push.",
+  "The tool's developer has run it on a small Raspberry Pi 5 computer for months and says he has merged more than 1300 requests from it, and every task leaves a receipt showing what it opened and how much it cost, with limits on the number of tasks so it does not devour your balance.",
+  "Simply put: an assistant that cleans your code in the background and comes back to you with ready requests, so would you leave an agent working on your project while you sleep?",
+  "What is the first boring task you wish an agent would do for you?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2534,
+ "slug": "article-2534",
+ "title": "⚖️ A Model That Decides and Doesn't Talk: Answers in 100 Milliseconds!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚖️ A Model That Decides and Doesn't Talk: Answers in 100 Milliseconds!",
+  "Cloudflare launched on December 11 the second generation of its Clef 2 model, a decision model that does not write free text, but reads texts, data, and images then answers questions with defined options with probabilities for each option in a single pass.",
+  "The new version accepts up to 32 images in a single request instead of four images previously, replies in about 100 milliseconds in a typical request, is up to 2.7 times faster than its predecessor on long inputs, and at the same price: 0.24 dollars per million input tokens and no charge for output tokens.",
+  "Its weights are open under a free license, and the company says it is more accurate than its predecessor especially in classification, reasoning, and tool selection, but it does not accept audio or video, which is the task of another model from the same family.",
+  "Simply put: AI specialized in fast decisiveness between options instead of chatting, so do you prefer a short, decisive answer?",
+  "Where do you need a fast decision from AI in your day?"
+ ]
+}
