@@ -1,0 +1,23 @@
+{
+ "id": 2477,
+ "slug": "article-2477",
+ "title": "📦 Seven vulnerabilities in a Linux package manager fixed all at once!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r448-w448-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📦 Seven vulnerabilities in a Linux package manager fixed all at once!",
+  "A 6.1.1 security update was released on December 11 for the \"RPM\" package manager, which installs and verifies software in major Linux distributions, fixing seven medium-severity vulnerabilities, the highest scoring 7.8 out of 10.",
+  "Most of the vulnerabilities are command injection through malicious file and archive names, so a carefully crafted file name turns into commands executed with system privileges when packages are built or unpacked, and one of them is a memory overflow that signature checking of files can reach.",
+  "The greatest risk is to automated build systems that process files from external sources, and the fix has reached the major distributions, so updating alone is enough.",
+  "Simply put: the tool that installs everything should be cleaner than everything, so do you update your server regularly?",
+  "Do you install packages from sources you do not know?"
+ ]
+}

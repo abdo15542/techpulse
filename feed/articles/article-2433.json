@@ -1,0 +1,23 @@
+{
+ "id": 2433,
+ "slug": "article-2433",
+ "title": "🔎 A small search model beats giant models in half the time!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔎 A small search model beats giant models in half the time!",
+  "Databricks launched a specialized search model called Instructed Retriever-2 on December 11. It works as a sub-agent that the main agent calls to write search queries and re-rank results, returning only the best evidence.",
+  "The single model searches three types of enterprise data: tables and dashboards, passages within documents, and messages, tickets, and files in connected work apps, whether what is needed is a financial contract, a conversation, or a scanned receipt.",
+  "The company says its model is more accurate than leading models in about half the response time, and that its broad and deep search mode, which combines wide parallel search with deep sequential search, achieved the highest search quality score among the models tested and is about four times faster than a large rival model, with all figures coming from the company's own measurements.",
+  "Simply put: a small model specialized in search could replace a slow, expensive giant, so will models specialize further?",
+  "Would you prefer one giant agent or a team of specialized models?"
+ ]
+}

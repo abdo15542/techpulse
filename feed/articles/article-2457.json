@@ -1,0 +1,23 @@
+{
+ "id": 2457,
+ "slug": "article-2457",
+ "title": "📱 The iPhone system runs as an app inside Android!",
+ "date": "2026-12-11",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "📱 The iPhone system runs as an app inside Android!",
+  "An open project called iDroid has appeared, passing five thousand stars in a single week, claiming to run the latest iPhone system's user space as-is on top of Android, without modifying the system itself.",
+  "Technically, the idea is that Android's Linux kernel answers the iPhone system's calls through a translation layer, while the graphical interface is drawn through Android's graphics library, so apps think they are running on an iPhone while the hardware is entirely Android.",
+  "Debate continues over what running the system really means and the limits of compatibility and performance, but the project reopens an old dream: one phone running apps from both rival camps together.",
+  "Simply put: the walls of closed systems are cracking again, so would you wish for iPhone apps on Android?",
+  "Did you choose your phone for its system or for its apps?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2464,
+ "slug": "article-2464",
+ "title": "🎲 A free game engine saves your graphics card memory!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🎲 A free game engine saves your graphics card memory!",
+  "Version 4.8 of the open-source Godot game engine was released on December 10, and its biggest novelty is texture streaming: image details are not loaded in full into the graphics card's memory, only as much as the camera needs, with a memory cap set by the developer.",
+  "The release also adds a ready-made node for motion trails behind swords, rockets, and car tires without external add-ons, and a huge speedup to deleting nodes: deleting 16,000 nodes now takes 14 milliseconds instead of 3.1 seconds.",
+  "The editor now also installs Android build tools by itself, while C# developers now need the latest development environment.",
+  "Simply put: a free engine with no royalties is approaching the big players, so have you tried making a game yourself?",
+  "Do you prefer free engines or paid ones?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2475,
+ "slug": "article-2475",
+ "title": "🗂️ Linux desktop libraries get an update: faster copying and lighter icons!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r448-w448-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🗂️ Linux desktop libraries get an update: faster copying and lighter icons!",
+  "Version 6.33 of the \"KDE\" libraries was released on December 11; they are more than eighty libraries that build the \"Plasma\" desktop and its applications on Linux, in a regular monthly update.",
+  "The file-access engine now copies in batches to common Windows file systems, making large file transfers faster, and icon caching has improved so applications open more lightly.",
+  "System \"intents\" discovery has also been added to open files with the right application, along with color highlighting for project files in new programming languages, and window backgrounds now follow the system theme throughout.",
+  "Simply put: small improvements every month make a mature desktop, so do you use Linux on your computer?",
+  "Do you prefer small monthly updates or big yearly ones?"
+ ]
+}

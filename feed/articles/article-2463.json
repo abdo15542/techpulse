@@ -1,0 +1,22 @@
+{
+ "id": 2463,
+ "slug": "article-2463",
+ "title": "✈️ Half a million passengers' data stolen from a payment provider!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "✈️ Half a million passengers' data stolen from a payment provider!",
+  "Ryanair announced on December 11 that a breach at the external payment service provider Apex affected the personal data of around 500,000 of its customers.",
+  "What was stolen includes names, contact details, and booking reference numbers, but no payment information, and the company says its internal systems were not touched, and it has stopped payments through the provider until the incident ends.",
+  "Simply put: your data can be stolen from a company you never dealt with directly at all, so do you review what you share when booking?",
+  "Do you receive phishing messages carrying your real booking number?"
+ ]
+}

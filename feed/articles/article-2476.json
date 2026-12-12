@@ -1,0 +1,23 @@
+{
+ "id": 2476,
+ "slug": "article-2476",
+ "title": "🌐 The Linux system manager stops machines from stealing internet names!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r448-w448-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌐 The Linux system manager stops machines from stealing internet names!",
+  "The third candidate for release 263 of \"systemd\" was issued on December 11; it is the system manager that boots most modern Linux distributions and manages their services, with final fixes before the stable release.",
+  "The most notable change is a security one: virtual machines registered on the device are no longer identified on the network except by a single-word name without dots, so they cannot impersonate a real name on the internet and block its original site.",
+  "And anyone who requests a subdomain under a machine's name will receive a reply that the name does not exist, so no one can register a machine that hijacks the world's names or shadows them.",
+  "Simply put: one name without dots closes an entire impersonation door, so did you know your device identifies its machines by name?",
+  "Do you manage Linux servers yourself?"
+ ]
+}

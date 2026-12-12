@@ -1,0 +1,23 @@
+{
+ "id": 2470,
+ "slug": "article-2470",
+ "title": "🧊 A few photos are enough to build a complete 3D place!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r448-w448-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧊 A few photos are enough to build a complete 3D place!",
+  "A new artificial intelligence model was released on December 11 that turns a single photo, or just a few photos, of a room or a street into a complete 3D model, even without knowing the positions of the cameras that took them.",
+  "The model first draws the surface points visible in the photos, then generates the parts the camera never saw at all to complete the scene, and it was trained only on synthetic scenes yet works on real photos indoors and outdoors.",
+  "But the hidden parts are a guess, not a measurement, and may not match reality, and running it locally needs a graphics card with at least 48 gigabytes of memory, while its use is limited to non-commercial research only.",
+  "Simply put: a photo from your phone could become a complete virtual tour, so would you trust a place that AI completed?",
+  "Do you think this would be useful for real estate and games?"
+ ]
+}

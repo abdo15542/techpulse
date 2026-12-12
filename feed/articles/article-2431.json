@@ -1,0 +1,23 @@
+{
+ "id": 2431,
+ "slug": "article-2431",
+ "title": "🐧 Linux kernel flaws give attackers root privileges!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐧 Linux kernel flaws give attackers root privileges!",
+  "A US cybersecurity agency added a Linux kernel flaw to its list of actively exploited vulnerabilities on December 9. It is a race condition in BPF programs tied to network sockets that lets a local user elevate their privileges.",
+  "The same day, two other flaws in network protocol sockets, named Use-After-Rebirth, were disclosed. They allow local privilege escalation and container escapes under certain conditions, and proof-of-concept code granting root privileges on a vulnerable Ubuntu system was published, with no confirmation yet of exploitation in real attacks.",
+  "The risk is greatest on shared servers and container nodes running untrusted code. Fixing it requires installing a patched kernel from your distribution and then rebooting, because rebuilding a container image alone does not fix the host kernel.",
+  "Simply put: an ordinary user could become the server's full administrator, so have you updated your server kernel and rebooted it?",
+  "Do you reboot your servers after kernel updates or put it off?"
+ ]
+}

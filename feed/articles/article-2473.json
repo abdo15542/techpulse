@@ -1,0 +1,23 @@
+{
+ "id": 2473,
+ "slug": "article-2473",
+ "title": "🧠 A venerable AI library enters maintenance mode and its new features stop!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r448-w448-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🧠 A venerable AI library enters maintenance mode and its new features stop!",
+  "The famous \"TensorFlow\" machine-learning library entered maintenance mode with its 2.22 release, issued on December 9, which is the last release in its history to add new features.",
+  "From now on, updates will be limited to fixing critical bugs, updating components and supporting new Python versions, while anyone starting new AI projects is advised to use other, newer tools.",
+  "Systems running on the library will not stop, and will keep receiving security fixes, but no date has been announced for the end of maintenance, so teams should plan their move at leisure.",
+  "Simply put: even the tools that created the AI era retire, so did you ever learn programming with it?",
+  "Do you prefer a stable old tool or always the newest one?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2438,
+ "slug": "article-2438",
+ "title": "🕷️ Plum Castle hides even after a device restart!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🕷️ Plum Castle hides even after a device restart!",
+  "A China-linked espionage group called Plum Castle was revealed on December 11. It exploits Citrix NetScaler gateways and SharePoint servers and hides the source of its attacks behind a network of compromised devices including phones, storage systems, and routers.",
+  "In May 2026, the group used an unpatched SharePoint flaw two months before its update was released to regain access to previously compromised servers without leaving files, and it deploys malicious boot software on NetScaler gateways that survives restarts and even firmware updates.",
+  "From there it can modify settings in memory and open full control shells, so an organization thinks it has cleaned the device while the attacker remains in control through every restart and routine maintenance. The group targeted the telecommunications and aerospace sectors in North America and Europe.",
+  "Simply put: a restart does not always mean clean, so do you examine your network edge devices in depth?",
+  "Do you trust that updating a device removes every hidden compromise?"
+ ]
+}

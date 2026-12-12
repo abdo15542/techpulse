@@ -1,0 +1,23 @@
+{
+ "id": 2474,
+ "slug": "article-2474",
+ "title": "🛟 A lightweight Linux rescue system arrives with a new kernel!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r448-w448-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🛟 A lightweight Linux rescue system arrives with a new kernel!",
+  "Version 2026.12 of the \"Grml\" system was released on December 11; it is a live Linux system that boots from a disc or memory stick to rescue broken devices, recover data and repair booting without installation.",
+  "The release is built on Linux kernel 7.3.6 and updated packages, and runs on ordinary computer processors and ARM64 processors, with a lightweight graphical interface.",
+  "The old session manager in the consoles has been replaced with the newer \"tmux\" tool, and automatic cloud configuration is enabled by default to set up the system at boot in virtual environments.",
+  "Simply put: a small rescue disc could save an entire computer, so do you keep a rescue copy for your device?",
+  "Have you ever tried repairing a computer with a live system before?"
+ ]
+}

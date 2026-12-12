@@ -1,0 +1,23 @@
+{
+ "id": 2453,
+ "slug": "article-2453",
+ "title": "🐍 Serious Unpatched Flaws in a Library Used by Millions!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐍 Serious Unpatched Flaws in a Library Used by Millions!",
+  "Security researchers revealed on December 10 critical flaws in the popular orjson library for data processing in Python, allowing malicious code execution when processing untrusted data and the forging of complete data payloads, including login tokens with admin privileges.",
+  "Worse still, there is no official fix yet: the developer was notified in August, then a new release came out without acknowledging the reports, and the disclosure deadline expired in November, while around 20,000 packages depend on the library and it is downloaded 8 million times a day.",
+  "Researchers advise moving to the language's standard library or safe alternatives, or adopting a corrected version prepared by the research team, which will maintain it until May 2027, warning against rolling back to older releases because they are affected too.",
+  "Simply put: one small library can open a door in thousands of applications, so do you know your apps' libraries?",
+  "Do you update your projects' libraries regularly or leave them?"
+ ]
+}

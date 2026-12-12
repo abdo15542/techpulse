@@ -1,0 +1,23 @@
+{
+ "id": 2459,
+ "slug": "article-2459",
+ "title": "🚌 Five flaws in the Linux message bus all at once!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚌 Five flaws in the Linux message bus all at once!",
+  "The Ubuntu distribution fixed on December 8 five flaws in the D-Bus system through which Linux programs exchange messages with each other, the worst a flaw that lets a local attacker forge replies and raise their privileges.",
+  "Other flaws allow crashing the service or exhausting the device's resources, and one of them lets an attacker with no authentication at all disable communications if the bus is exposed on the network in a non-default configuration.",
+  "The fix has reached all supported Ubuntu releases, and updating the system is enough to get it, while not exposing the bus on the network at all except out of necessity is recommended.",
+  "Simply put: a small component at the heart of the system can open a big door, so do you update your system regularly?",
+  "Do you use Linux on your personal computer?"
+ ]
+}

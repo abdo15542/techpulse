@@ -1,0 +1,23 @@
+{
+ "id": 2447,
+ "slug": "article-2447",
+ "title": "🐛 The GPT-6 Cyber Model Found 81 Serious Flaws in Firefox!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐛 The GPT-6 Cyber Model Found 81 Serious Flaws in Firefox!",
+  "OpenAI has unveiled its GPT-6 Cyber model, specialized in discovering and verifying exploitable vulnerabilities within the scope researchers define, and classified it at the highest level of cyber risk.",
+  "The model reproduced 1,724 vulnerabilities in the Linux kernel and built working exploits for 948 of them, and provided evidence of 81 previously unknown serious flaws in the Firefox browser, many of which have since been patched.",
+  "Most importantly, it avoided out-of-scope services in 99.93% of trap tests, and is initially available to a select group of vetted customers via the API and coding tool, with plans to expand access.",
+  "Simply put: a model that hacks in order to defend and patch before attackers do, so would you trust it inside your systems?",
+  "Do you support using AI to find vulnerabilities before criminals do?"
+ ]
+}

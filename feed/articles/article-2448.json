@@ -1,0 +1,23 @@
+{
+ "id": 2448,
+ "slug": "article-2448",
+ "title": "🌐 Gemini in Chrome Applies Your Saved Skills Automatically!",
+ "date": "2026-12-11",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🌐 Gemini in Chrome Applies Your Saved Skills Automatically!",
+  "Google announced on December 10 that Gemini in the Chrome browser now recognizes on its own which saved skill fits your page and task and applies it, without you invoking it with a command every time.",
+  "A skill is a reusable set of instructions, such as your email writing style or how you compare products, and you can now create one through a conversation, attach reference files to it, and import skills from compatible tools, while each skill is checked before saving for malicious injection and harmful links.",
+  "The browser supports up to 100 active skills and applies at most one per request, automatic activation can be turned off for each skill, it asks for your confirmation before sensitive actions such as sending an email, and the update is rolling out gradually to the desktop version.",
+  "Simply put: teach the browser your way once and it remembers it, so do you trust it to apply it automatically?",
+  "What is the first skill you would save in your browser?"
+ ]
+}

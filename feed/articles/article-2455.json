@@ -1,0 +1,23 @@
+{
+ "id": 2455,
+ "slug": "article-2455",
+ "title": "🔓 Two Samba flaws let attackers steal your file-sharing session!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 Two Samba flaws let attackers steal your file-sharing session!",
+  "The Samba service for sharing files over networks fixed two serious flaws on December 10, the worst rated 9.8 out of 10: the service was not checking that re-authentication belonged to the same user, so an attacker could hijack the victim's session even with signing and encryption enforced.",
+  "The second flaw, rated 8.1, lets an attacker on the network path forge signed messages by reusing encryption values, and Microsoft fixed its Windows counterpart back in September.",
+  "The problem is that well-known storage systems have not received the fix yet and will get it in upcoming updates. For now, disabling file sharing if it is not used, enforcing transport encryption, and confining the port to the storage network only are recommended, and there is no public exploitation so far.",
+  "Simply put: sharing your files inside the network is not automatically safe, so do you know which services are open on your network?",
+  "Do you share files between your devices over your home network?"
+ ]
+}

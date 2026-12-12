@@ -1,0 +1,23 @@
+{
+ "id": 2429,
+ "slug": "article-2429",
+ "title": "🤖 GPT-6.3 Astra sees motion and hears sound together!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 GPT-6.3 Astra sees motion and hears sound together!",
+  "OpenAI launched its new flagship model, GPT-6.3 Astra, on December 11, saying it is smarter, faster, and better at collaborating. It has begun reaching ChatGPT and Codex subscribers on the Plus, Pro, Business, Education, and Enterprise plans.",
+  "For the first time, the model can perceive motion and sound directly, understanding how speech, sound, and action relate to one another and catching details that written text or still images might miss. Usage limits have also tripled for Plus, Pro, and Business subscribers compared with the previous version.",
+  "The model adds a persistent mode in which it works on its own for hours, and sometimes more than a day, on a single request, revisiting its assumptions and improving each attempt, while API pricing remains unchanged: $8 for input and $40 for output per million tokens.",
+  "Simply put: the new model does not just read, it watches, listens, and works on its own for a long time, so will your work change with it?",
+  "Would you trust a model to work alone for more than a day on a single task?"
+ ]
+}

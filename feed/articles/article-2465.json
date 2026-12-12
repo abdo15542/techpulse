@@ -1,0 +1,23 @@
+{
+ "id": 2465,
+ "slug": "article-2465",
+ "title": "⌨️ A text editor with multiple cursors finally without add-ons!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "⌨️ A text editor with multiple cursors finally without add-ons!",
+  "Version 0.13 of the open-source Neovim text editor has been released, and its biggest novelty is multiple-cursor editing built into the core of the editor without any external add-on: you place cursors in several places and the edit is applied to all of them at once.",
+  "Remote editing has also improved: the editor discovers its sessions and remote servers automatically, and you can leave the session running after closing the terminal and return to it later without losing your work.",
+  "But caution before upgrading: there are breaking changes in settings and keyboard shortcuts, so reviewing them first is recommended.",
+  "Simply put: a feature users waited years for has officially arrived, so do you write your code in the terminal or in a graphical editor?",
+  "Have you tried multiple-cursor editing before?"
+ ]
+}

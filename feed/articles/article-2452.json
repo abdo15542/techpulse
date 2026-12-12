@@ -1,0 +1,23 @@
+{
+ "id": 2452,
+ "slug": "article-2452",
+ "title": "⚠️ AI Code Passes the Tests but Is Unsafe: One in Every 17!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "⚠️ AI Code Passes the Tests but Is Unsafe: One in Every 17!",
+  "NVIDIA researchers found in a study published on December 11 that 5.9% of GPU computing kernels written by AI models that passed result tests carry confirmed memory-safety violations, roughly one in every seventeen kernels.",
+  "The researchers tested eight AI models on a specialized benchmark, revealing flaws such as memory bounds overruns and thread races that ordinary output tests do not catch, and even two of the best twelve kernels shipped by a production optimization framework were unsafe.",
+  "The lesson is that code passing a test does not mean it is safe, especially in software that runs directly on hardware, and that memory and security review must accompany any AI-written code before it is published.",
+  "Simply put: AI writes code that works but may be dangerous, so do you review your AI's code before running it?",
+  "Do you trust code that no human has read?"
+ ]
+}

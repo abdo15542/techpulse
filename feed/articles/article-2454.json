@@ -1,0 +1,23 @@
+{
+ "id": 2454,
+ "slug": "article-2454",
+ "title": "🗄️ TrueNAS 27 arrives with built-in cloud storage and browser sharing!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Storage"
+ ],
+ "body": [
+  "🗄️ TrueNAS 27 arrives with built-in cloud storage and browser sharing!",
+  "TrueNAS 27, the system for managing home and office storage units, has been released. It is the first release in a new annual scheme named by year number instead of the old fish names, and it runs on a modern Linux kernel with an advanced file system.",
+  "The headline additions are built-in object storage compatible with the well-known cloud storage interface, so every folder becomes an independent unit, file sharing from the browser with instant search, running containers with graphics card passthrough, and extensions to connect it to other virtualization platforms.",
+  "But caution is advised before upgrading: there have been reports of the file-sharing service breaking after the update, and the release does not yet include critical security fixes issued this week, so waiting for the corrective update is recommended.",
+  "Simply put: your home file server has become a complete private cloud, so do you prefer your storage with you or with the companies?",
+  "Do you own a network storage unit at home?"
+ ]
+}

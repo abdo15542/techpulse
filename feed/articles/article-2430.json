@@ -1,0 +1,23 @@
+{
+ "id": 2430,
+ "slug": "article-2430",
+ "title": "🎮 Fnatic hack steals data of more than 305,000 users!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎮 Fnatic hack steals data of more than 305,000 users!",
+  "British esports organization Fnatic confirmed on December 11 that it was hit by a sophisticated, AI-powered cyberattack, after a criminal group claimed responsibility and published the stolen archive.",
+  "The breach affected account information for more than 305,000 users, including more than 265,000 unique email addresses, with records spanning from 2021 through December 2026. The leaked data included usernames, email addresses, and encrypted passwords.",
+  "The organization said its team secured its systems, fixed the vulnerabilities, and notified the authorities, and advised users to change their password on any other account using the same one. Internal conversations and authentication system data may also have been stolen, with no confirmation regarding banking data.",
+  "Simply put: one reused password can open all your accounts, so do you use a different password for each account?",
+  "Have you changed your reused passwords after the last hack you heard about?"
+ ]
+}

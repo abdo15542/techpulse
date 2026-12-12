@@ -1,0 +1,23 @@
+{
+ "id": 2458,
+ "slug": "article-2458",
+ "title": "🧬 AlphaFold AI maps cell signals with 150 million predictions!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Health"
+ ],
+ "body": [
+  "🧬 AlphaFold AI maps cell signals with 150 million predictions!",
+  "Google DeepMind launched on December 11 the AlphaFold Kinome model, built on its third generation, with more than 150 million predictions of chemical signal sites inside proteins across six types of living organisms.",
+  "The model targets a huge gap in biology: more than 95% of known phosphate sites in proteins still have no known enzyme responsible for controlling them, and these are the signals that switch the cell's functions on and off.",
+  "The predictions are now available in the public AlphaFold database for researchers around the world, which could speed up understanding diseases and designing drugs that target specific signal pathways instead of slow trial and error.",
+  "Simply put: the map of cell signals has become searchable like a city map, so is a drug designed for each patient getting closer?",
+  "Do you trust that artificial intelligence will truly change medicine?"
+ ]
+}

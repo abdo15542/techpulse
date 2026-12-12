@@ -1,0 +1,23 @@
+{
+ "id": 2449,
+ "slug": "article-2449",
+ "title": "🎙️ Gemini Transcribes 8 Hours of Audio at Once, in 93 Languages!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ Gemini Transcribes 8 Hours of Audio at Once, in 93 Languages!",
+  "On December 10, Google launched two new speech transcription models: one for instant live streaming and another for long files, covering 93 languages with automatic recognition of the spoken language.",
+  "The file model processes a recording of up to 8 hours in a single request, around 30% faster than the previous generation, with timing for every word and distinction of up to 8 speakers in short recordings, at a word error rate of just 2.2%.",
+  "The live streaming model, meanwhile, is designed for phone calls, background noise and rapid turn-taking, and developers can add up to a thousand terms specific to their field to improve accuracy, while both models have already begun working in automatic video caption translation.",
+  "Simply put: a whole lecture or a long meeting becomes accurate text in minutes, so do you use audio transcription in your work?",
+  "Do you trust automatically transcribed text without human review?"
+ ]
+}

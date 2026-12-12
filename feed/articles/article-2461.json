@@ -1,0 +1,23 @@
+{
+ "id": 2461,
+ "slug": "article-2461",
+ "title": "🔓 A \"secure\" connection that never checks the server's identity at all!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 A \"secure\" connection that never checks the server's identity at all!",
+  "A flaw rated 7.4 out of 10 was revealed on December 10 in Apache Camel components that connect applications to RabbitMQ message servers: when the encrypted connection is chosen, the program never checks the server's certificate or its name at all.",
+  "The result is that an attacker on the network path can pretend to be the server, read and modify messages, and steal the login data sent when connecting, even though the connection looks encrypted and secure.",
+  "The flaw has existed since version 4.4.0, and the fix is in 4.24.0 only, while the two older maintenance lines have no fix and using the direct component with an explicit certificate store is recommended for them.",
+  "Simply put: encryption without identity verification is a lock on an open door, so do your systems really check certificates?",
+  "Have you updated the integration libraries in your projects recently?"
+ ]
+}

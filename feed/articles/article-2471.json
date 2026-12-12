@@ -1,0 +1,23 @@
+{
+ "id": 2471,
+ "slug": "article-2471",
+ "title": "🔍 The AI-made content detection tool now reads a file's record!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r448-w448-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔍 The AI-made content detection tool now reads a file's record!",
+  "The tool for checking AI-made content was updated on December 10, so it now examines uploaded images, video and audio for \"content credentials\" alongside the hidden watermark inside the file itself.",
+  "Content credentials are a signed record that travels with the file and tells where it came from and how it was edited, while the hidden watermark stays inside the image itself, so if the record is deleted the watermark remains, and vice versa.",
+  "Developers have also been given a service that combines both checks together for images, with the participation of major companies and a new partner specializing in AI-made video.",
+  "Simply put: two different pieces of evidence are better than one, so do you check images before believing them?",
+  "Should every image carry a record of its source?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2466,
+ "slug": "article-2466",
+ "title": "🖥️ A programming language for supercomputers turns 20!",
+ "date": "2026-12-11",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🖥️ A programming language for supercomputers turns 20!",
+  "Version 2.11 of the Chapel language, designed for parallel computing on supercomputers and graphics cards, was released on December 11, celebrating 20 years since its first open-source release in December 2006.",
+  "The release adds better support for dynamically loaded libraries, compatibility with the latest graphics card tools from various companies without bias, shorter compile times, and ready-made Linux packages that reduce the need to build from source.",
+  "Simply put: one language in which you write a program that runs on thousands of processors, so had you heard of it before?",
+  "Are you interested in programming supercomputers and artificial intelligence?"
+ ]
+}

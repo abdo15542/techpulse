@@ -1,0 +1,23 @@
+{
+ "id": 2446,
+ "slug": "article-2446",
+ "title": "🕵️ The 'Agent Time Machine' Replays What the AI Did, Step by Step!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🕵️ The 'Agent Time Machine' Replays What the AI Did, Step by Step!",
+  "On December 9, Zscaler launched new security tools for monitoring AI agents inside companies, led by the 'Agent Time Machine', which reconstructs and replays an agent's activity to speed up investigations and understand its impact.",
+  "The suite includes discovering agents and stopping their malicious actions on devices, servers and containers, protecting sensitive data from leaking, and mapping agents' relationships with data and tools to uncover excessive-access risks.",
+  "It also protects against voice attacks by scanning audio streams in real time to prevent jailbreaking and data poisoning, because a single compromised agent can move through the network and leak data at machine speed.",
+  "Simply put: every smart agent needs someone watching it and recording its steps, so would you trust an agent with no record?",
+  "Should everything a smart agent does at your work be recorded?"
+ ]
+}

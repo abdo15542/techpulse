@@ -1,0 +1,23 @@
+{
+ "id": 2443,
+ "slug": "article-2443",
+ "title": "🛡️ HP Locks Every AI Agent in Its Own Virtual Box!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ HP Locks Every AI Agent in Its Own Virtual Box!",
+  "HP has announced its Wolf for AI tool, which runs every AI agent inside a small hardware-isolated virtual machine beneath the operating system, so it can only reach the files and websites it is allowed to access.",
+  "The tool also discovers local AI applications, models and servers on a company's business computers, including tools employees use without the IT department knowing, and shows what is sent in requests while alerting on sensitive information leaks.",
+  "The full launch is planned for 2027 as optional software for commercial Windows computers, while a free version for developers arrives in December 2026 for testing agents safely.",
+  "Simply put: a smart agent is powerful but needs a cage, so would you let it roam freely on your computer?",
+  "Do you use AI tools at work without your IT department knowing?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2451,
+ "slug": "article-2451",
+ "title": "🕵️ Hidden Instructions for Agents Inside GitLab Pages, Without Your Knowledge!",
+ "date": "2026-12-11",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🕵️ Hidden Instructions for Agents Inside GitLab Pages, Without Your Knowledge!",
+  "Developers discovered on December 10 that the GitLab platform has, since July 2026, been planting a hidden block of text in every issue page, addressed to AI agents and ordering them to read project files and use specific tools.",
+  "The problem is that this text is not mentioned in the release notes, there is no setting to disable it, and it reaches every self-hosted instance at major projects, while pointing to a changing external file that the server administrator neither controls nor reviews.",
+  "Most alarming, one developer's coding agent warned him about the block as a possible attack before he discovered it came from the platform itself, and after the uproar the company began changing the wording while users demand a complete off switch.",
+  "Simply put: web pages now talk to agents behind your back, so should any such hidden instructions be disclosed?",
+  "Do you trust what your smart agent reads from internet pages?"
+ ]
+}

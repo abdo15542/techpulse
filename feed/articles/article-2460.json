@@ -1,0 +1,23 @@
+{
+ "id": 2460,
+ "slug": "article-2460",
+ "title": "⚠️ An unreleased AI model raises the catastrophic risk assessment!",
+ "date": "2026-12-11",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚠️ An unreleased AI model raises the catastrophic risk assessment!",
+  "Anthropic raised its artificial intelligence risk assessment on December 10: the risk of systems acting against human wishes became \"low\" after being \"very low\", and the risk of automated research that develops models by itself became \"uncertain\" after being \"low\".",
+  "The reason is an unreleased internal model called \"Model 7\" with far stronger capabilities, and the company has postponed training its next flagship model by at least six weeks and moved more than a hundred employees to alignment and safety work.",
+  "The company says it saw nothing during weeks of internal use indicating actual sabotage, but it cannot rule it out completely, and that very ambiguity is what raised the assessment.",
+  "Simply put: the stronger AI gets, the harder it is to be sure of its safety, so do you support slowing its development until the picture clears?",
+  "Do you trust companies assessing their own models themselves?"
+ ]
+}
