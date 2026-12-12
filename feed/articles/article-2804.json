@@ -1,0 +1,22 @@
+{
+ "id": 2804,
+ "slug": "article-2804",
+ "title": "🖱️ AI that clicks your company systems' buttons for you!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🖱️ AI that clicks your company systems' buttons for you!",
+  "Japan's TechTouch announced on December 11 an AI agent that operates company system screens directly, entering data and attaching files even in systems with no programming interfaces, as long as they run in a browser, and without any change to the system itself.",
+  "The agent reads screen elements structurally rather than guessing from images, works inside each employee's browser with only their permissions, and leaves the final confirmation to a human before any sensitive request, with a full audit log of every operation. Department agents are available from today, and connecting it to companies' internal agents is in early trials with an official launch around spring 2027.",
+  "Simply put: AI now has hands that click the buttons, while your eye stays on the confirm button.",
+  "Would you let AI fill in your daily work forms?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2837,
+ "slug": "article-2837",
+ "title": "⏪ A tool that takes an AI agent back to before the mistake!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⏪ A tool that takes an AI agent back to before the mistake!",
+  "The free tool Hureka launched on December 11, a version control system built for AI agents that saves every reasoning step and tool call as a checkpoint you can return to.",
+  "When an agent drifts off course or makes a mistake in a chain of steps, the developer can restore the agent's context to an earlier point instead of starting from zero, though the tool only restores the agent's context and does not undo external effects that already happened, such as a message already sent. It is one of the new tools that appeared this week for testing, monitoring and fixing agents' mistakes.",
+  "Simply put: an undo button for the agent's mind, not for its actions in the world.",
+  "Does every AI agent need an undo button, in your view?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2833,
+ "slug": "article-2833",
+ "title": "✏️ A free design editor that opens Figma files and works offline!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "✏️ A free design editor that opens Figma files and works offline!",
+  "Open-source design editor Open Pencil launched on December 7, opening and saving Figma files and running on your device with no account or server, at an install size of only around 20 MB for Mac, Windows, Linux and the browser.",
+  "The editor lets AI agents edit every layer of a design, not just read it, exports to images, PDF files and React and Vue code, and turns any web page into editable layers. The project has earned around 10,500 stars on GitHub since last February, but Figma file compatibility is still under development and interactive prototypes are not yet supported, while the optional cloud version has a free 300 MB plan.",
+  "Simply put: your design files are yours, on your device, with no subscription.",
+  "Do you prefer open-source tools over monthly subscriptions?"
+ ]
+}

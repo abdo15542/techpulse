@@ -1,0 +1,22 @@
+{
+ "id": 2828,
+ "slug": "article-2828",
+ "title": "🧪 Failed experiments become fuel for science AI with $12.5 million!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧪 Failed experiments become fuel for science AI with $12.5 million!",
+  "Startup Delightful AI raised $12.5 million in seed funding on December 11, just four months after its founding, to turn unpublished scientific and clinical research records, including failed experiments, into training data for AI models.",
+  "The company builds simulated laboratory and clinic environments where models train with reinforcement learning, and is launching a paid network of scientists and doctors who evaluate how models reason. More than 20 individual investors from major tech and research institutions took part in the round, and the company says many secrets are locked in failed experiments and disorganized clinical records nobody has read.",
+  "Simply put: what the lab threw in a drawer may teach AI medicine.",
+  "Would you trust an AI model that learned from experiments never published at all?"
+ ]
+}

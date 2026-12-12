@@ -1,0 +1,22 @@
+{
+ "id": 2818,
+ "slug": "article-2818",
+ "title": "🛡️ $35 million to set strict limits for AI agents!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ $35 million to set strict limits for AI agents!",
+  "Cybersecurity company Formal has raised $35 million in a new round, taking its total funding to more than $40 million, selling a platform that restricts what AI agents can do inside company systems at the network layer itself.",
+  "A smart agent needs access to databases and tools to work, but giving it broad permissions is a big risk. The company's platform stands between the agent and the system and inspects every request, allowing a specific operation and blocking others, hiding sensitive data, and handing over passwords itself so the agent never carries them. The company says it secures billions of requests daily for customers including well-known software companies.",
+  "Simply put: the agent works, but within drawn boundaries it cannot cross.",
+  "Would you trust an AI agent accessing your company data with restricted permissions?"
+ ]
+}

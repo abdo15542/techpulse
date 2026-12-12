@@ -1,0 +1,23 @@
+{
+ "id": 2795,
+ "slug": "article-2795",
+ "title": "🤖 A New AI Model Sees Motion and Hears Sound Together!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🤖 A New AI Model Sees Motion and Hears Sound Together!",
+  "OpenAI has launched its GPT-6.3 Astra model with stronger abilities in coding, understanding video and audio, visual design and carrying out tasks autonomously, and it has begun reaching users with three times the usage for paid plan subscribers compared with its predecessor.",
+  "The model processes video and audio together instead of relying on transcripts or still images, linking changes in tone of voice to what happens on screen and catching sounds outside the camera's view. It has also improved at creating and editing video and animation.",
+  "In a coding test it scored 67.3%, beating its rivals, according to the company.",
+  "Simply put: AI no longer reads about the scene — it watches and hears it.",
+  "Have you tried asking AI to make a complete video?"
+ ]
+}

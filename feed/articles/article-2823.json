@@ -1,0 +1,22 @@
+{
+ "id": 2823,
+ "slug": "article-2823",
+ "title": "🔐 $19 million to replace old encryption before AI breaks it!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 $19 million to replace old encryption before AI breaks it!",
+  "Security company QIZ has raised $19 million in a new round, taking its total funding to $36 million after a $17 million seed round in July, selling a service that assesses the strength of organizations' encryption, tests its weaknesses and plans its replacement.",
+  "Its platform maps every type of encryption used across networks, applications and the cloud, builds a complete inventory of them, then proposes moving to newer standards resistant to quantum computers. The funding comes days after an official American call to speed up the move to post-quantum encryption, and the company says many large organizations' defenses are twenty years old.",
+  "Simply put: before buying a new lock, know where your old locks are in the first place.",
+  "Does your company know where it uses encryption across all its systems?"
+ ]
+}

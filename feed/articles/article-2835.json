@@ -1,0 +1,22 @@
+{
+ "id": 2835,
+ "slug": "article-2835",
+ "title": "🐼 A tool that tracks an AI agent's steps and grades its performance!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🐼 A tool that tracks an AI agent's steps and grades its performance!",
+  "PandaProbe launched on December 6 to trace and evaluate AI agent runs and suggest guidance to improve the next attempt, part of a new wave of tools for testing and monitoring agents that appeared this week.",
+  "When an agent gets a task wrong, a developer needs to know which step went off course and why, so the tool records the full run path and evaluates it instead of leaving room for guesswork. The free plan includes 1,000 events a month, and the startup plan is $299 a month, prices that may change, so check them before paying.",
+  "Simply put: before fixing the agent, know exactly where it went wrong.",
+  "Do you trust an AI agent whose steps you cannot trace?"
+ ]
+}

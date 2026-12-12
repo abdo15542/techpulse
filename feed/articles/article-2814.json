@@ -1,0 +1,22 @@
+{
+ "id": 2814,
+ "slug": "article-2814",
+ "title": "🌐 Drupal 12 arrives with 61% less code and support until 2030!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Software"
+ ],
+ "body": [
+  "🌐 Drupal 12 arrives with 61% less code and support until 2030!",
+  "The twelfth version of the Drupal content management system was released on December 12, with a lighter core carrying 61% less code than its predecessor, security updates supported until December 2030, and an upgrade path requiring PHP version 8.5.",
+  "Performance improved clearly: database queries on a cold start fell from 468 to 194, style and JavaScript file compression improved by 15 to 25%, with a modern admin navigation bar, dark mode and a full-screen editor. The release removed more than 400 old programming interfaces and moved nine modules to external contributed projects.",
+  "Simply put: a lighter, faster system, and one considered upgrade instead of a full rebuild.",
+  "Is your website still running on an old content management system?"
+ ]
+}

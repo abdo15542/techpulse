@@ -1,0 +1,22 @@
+{
+ "id": 2831,
+ "slug": "article-2831",
+ "title": "📱 85 flaws in Android 17: check your update date!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "📱 85 flaws in Android 17: check your update date!",
+  "A critical security alert was issued on December 7 for Android 17 phones carrying a security update older than December 1, 2026, after Google fixed 85 flaws in its new release, including one critical flaw and three that allow remote code execution.",
+  "Most of the flaws raise the privileges of an app or attacker beyond what is allowed, and some can crash the phone or leak data, while Google says it knows of no active attacks exploiting them so far. The check is simple: open Settings, then “About phone”, and read the “Android security update” date; if it is before December 1, install your manufacturer's update as soon as it arrives, and ideally reach the December 5 update, which adds fixes for processor chips.",
+  "Simply put: one date in Settings tells you whether your phone is protected.",
+  "Do you know the date of the last security update on your phone?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2830,
+ "slug": "article-2830",
+ "title": "🗄️ One data platform for humans and AI agents together!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🗄️ One data platform for humans and AI agents together!",
+  "French data platform Altertable launched on December 11, bringing a company's records, product events and technical logs into one governed store, so humans, applications and AI agents all query the same tables with the same definitions.",
+  "The platform can also query existing databases and warehouses without copying them, so a single query can combine accounts from one database with subscriptions from another warehouse. An always-on internal agent watches the team's metrics, investigates changes and comes back with evidence and a proposed fix, not an empty alert. The free plan offers 10 GB of compressed storage, paid plans start at $49 a month with unlimited seats and queries, and the company, founded in 2025, has raised €2.5 million.",
+  "Simply put: the definition of an “active customer” is taught once, for everyone.",
+  "Does your company suffer from different definitions of the same number?"
+ ]
+}

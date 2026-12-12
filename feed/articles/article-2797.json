@@ -1,0 +1,23 @@
+{
+ "id": 2797,
+ "slug": "article-2797",
+ "title": "💻 A Coding Platform Links Customer Complaints to Code Review!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "💻 A Coding Platform Links Customer Complaints to Code Review!",
+  "Linear presented at its Orbit event a new version built around AI agents, connecting customer feedback, planning documents and code review in one place.",
+  "A feature for understanding customer signals gathers scattered feedback around shared problems, documents provide a space for specifications and decisions that agents edit, and the cloud coding agent accepts requests from the platform or Slack, returns a merge request, verifies changes in running apps and replies to review comments.",
+  "Linear, founded in 2019 as an alternative to Jira, serves more than 50,000 organizations and its annual recurring revenue exceeds $100 million.",
+  "Simply put: writing code has become the easy part; the hard part is deciding what to build and reviewing what was built.",
+  "Would you trust an AI agent to write and review your product's code?"
+ ]
+}

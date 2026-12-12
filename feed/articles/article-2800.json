@@ -1,0 +1,22 @@
+{
+ "id": 2800,
+ "slug": "article-2800",
+ "title": "💡 Testing light chips for $1 instead of $20!",
+ "date": "2026-12-12",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💡 Testing light chips for $1 instead of $20!",
+  "Finland's Havuja has raised 3 million euros to expand its Runco platform for testing and calibrating optical components and to grow sales in the United States. These components carry data between chips with light in AI data centers, and also go into augmented reality glasses and quantum computers.",
+  "Today, each optical component is tested individually at a cost of up to $20, and testing eats up about a third of manufacturing cost. The company is targeting up to 50 times higher throughput and a testing cost below $1 per component, and its revenue has already passed 1 million euros this year despite being founded in 2025.",
+  "Simply put: light is faster than copper, but testing its parts is the bottleneck.",
+  "Will optical data centers reach your phone soon?"
+ ]
+}

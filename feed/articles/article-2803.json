@@ -1,0 +1,22 @@
+{
+ "id": 2803,
+ "slug": "article-2803",
+ "title": "🦾 $15 million for robots that learn by writing code!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robots"
+ ],
+ "body": [
+  "🦾 $15 million for robots that learn by writing code!",
+  "China's Logic Origin has raised more than 100 million yuan, about $15 million, in an early round to build code-driven physical AI infrastructure, going public on December 10 after being founded in August 2026.",
+  "Instead of making a general-purpose robot or new hardware, the company develops software that makes models generate control code to direct a robot's movements, and trains them inside a physical sandbox built from real operation videos, for precise industrial and service tasks where contact is hard to control. It will spend the funding on expanding the tasks and objects covered by training and on developing edge computing.",
+  "Simply put: the robot's brain writes its own movement instructions and practices them virtually.",
+  "Would you trust a robot that learned its task from code alone?"
+ ]
+}
