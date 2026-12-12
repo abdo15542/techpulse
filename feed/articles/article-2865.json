@@ -1,0 +1,22 @@
+{
+ "id": 2865,
+ "slug": "article-2865",
+ "title": "✈️ A fourth breach hits a European airline in one week!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "✈️ A fourth breach hits a European airline in one week!",
+  "Polish airline LOT announced on December 12 that attackers had downloaded part of its data after stealing the login credentials of an external provider that handles passenger claims, entering with valid credentials without breaking the company's own defences.",
+  "The company's systems detected the breach and cut off access immediately, limiting the scale of the incident, but the download had already happened before the shutdown. The company has not yet announced how many passengers are affected or whether the downloaded data is personal or financial, and is working with government cybersecurity bodies to determine what was stolen and harden its systems. This is the fourth breach to hit a European airline in days, and each time the door was the external provider, not the company.",
+  "Simply put: the strongest lock is useless if the neighbour's key is stolen.",
+  "Do you change your airline account password after every breach?"
+ ]
+}

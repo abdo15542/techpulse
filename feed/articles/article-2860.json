@@ -1,0 +1,22 @@
+{
+ "id": 2860,
+ "slug": "article-2860",
+ "title": "🏨 A breach exposes guests' bookings at a British hotel chain!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏨 A breach exposes guests' bookings at a British hotel chain!",
+  "British hotel chain Premier Inn told its guests on December 11 that an unauthorised party had accessed their names, phone numbers, email addresses, and booking details, including hotel location and stay dates.",
+  "The company confirmed that payment-card data and financial information were not touched, temporarily suspended modifying and cancelling bookings online during the investigation, and is issuing new booking numbers for bookings starting from December 14. It warned guests about scam messages that may arrive via WhatsApp or email asking them to confirm a booking or pay, stressing that it never asks for payment through links. The number of people affected has not been announced yet.",
+  "Simply put: booking data alone is enough to craft a convincing scam message.",
+  "Do you check booking messages before clicking their links?"
+ ]
+}

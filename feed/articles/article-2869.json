@@ -1,0 +1,22 @@
+{
+ "id": 2869,
+ "slug": "article-2869",
+ "title": "🎙️ $6 million for an AI voice your company alone owns!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎙️ $6 million for an AI voice your company alone owns!",
+  "Paris lab Blint raised €5.56 million ($6 million) in a pre-seed round on December 11 to help companies train AI voice models they own themselves, instead of renting ready-made ones.",
+  "The team came from Sonos, where it built voice control for its speakers. Its argument is that the strongest ready-made voice models get about one conversation in five wrong in real use, and that running them costs at least $2 an hour. Its platform connects a company to its voice data, evaluates the model on it, then trains and deploys it in days instead of months, and the model remains the company's property, running on its servers or its cloud. The company says running costs are up to 40 times lower, and that a model it built to understand children's speech in French outperformed nine ready-made services.",
+  "Simply put: a voice designed for your product, not a generic voice for everyone.",
+  "Would you prefer a voice assistant that understands your dialect precisely?"
+ ]
+}

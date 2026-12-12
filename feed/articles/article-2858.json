@@ -1,0 +1,22 @@
+{
+ "id": 2858,
+ "slug": "article-2858",
+ "title": "🔬 $355 million for a quantum computer that fixes its own errors!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "🔬 $355 million for a quantum computer that fixes its own errors!",
+  "Atom Computing raised $355 million in a late-stage round on December 8, taking its value to $5.9 billion, bringing what it has received during 2026 alone in funding and government contracts to more than $780 million.",
+  "The company builds quantum computers based on neutral atoms held by laser beams, and has previously passed a thousand quantum units, reaching 1,180 units. Its most important idea is 'logical units': grouping many units together so that if one makes an error because of noise, the rest correct it, keeping the calculation reliable. The goal is for companies and organisations to buy quantum systems and put them on their own premises directly, instead of waiting for the cloud.",
+  "Simply put: a quantum computer that does not collapse at the first error.",
+  "Will quantum computers reach companies soon, or are they still laboratory machines?"
+ ]
+}

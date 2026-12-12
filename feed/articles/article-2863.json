@@ -1,0 +1,22 @@
+{
+ "id": 2863,
+ "slug": "article-2863",
+ "title": "🔍 Google's tool reveals the origin of images, video, and audio!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔍 Google's tool reveals the origin of images, video, and audio!",
+  "Google updated its SynthID tool for detecting AI-made content on December 10, so it now examines uploaded images, video, and audio for signed origin data showing who made the file and how it was edited, alongside the hidden watermark that AI models plant inside the content itself.",
+  "The tool reads the marks of several partners, including AI, glasses, and video-translation companies, and a new AI video-making partner has joined them. Google also launched a programming interface for companies that combines checking origin data and detecting AI-made images in a single request.",
+  "Simply put: two proofs of a file's origin instead of one.",
+  "Do you check where images came from before sharing them?"
+ ]
+}

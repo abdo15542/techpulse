@@ -1,0 +1,22 @@
+{
+ "id": 2866,
+ "slug": "article-2866",
+ "title": "🛡️ Data of 70,000 customers and suppliers in an Australian store breach!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Data of 70,000 customers and suppliers in an Australian store breach!",
+  "Australian tools store chain Bunnings discovered on December 9 that a cybercriminal had accessed the data of around 70,000 of its customers and suppliers, and announced the incident on December 10 after containing it.",
+  "The data accessed was limited to names, email addresses, and phone numbers, and did not include passwords, dates of birth, card data, or purchase history. The flaw was in the account systems of its websites in Australia and New Zealand, its app, and limited supplier systems, and it has been fixed. The company is contacting those affected directly and warning everyone about suspicious messages and calls asking for personal or financial data, and its services are working as usual.",
+  "Simply put: name, phone, and email are the start of every scam.",
+  "Are you wary of messages that know your name and number?"
+ ]
+}

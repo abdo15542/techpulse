@@ -1,0 +1,22 @@
+{
+ "id": 2871,
+ "slug": "article-2871",
+ "title": "🚚 A cyberattack halts Suntory shipments in Japan for a full day!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🚚 A cyberattack halts Suntory shipments in Japan for a full day!",
+  "Japan's Suntory group announced on December 11 that it had halted shipments of its food products and drinks inside Japan that day, after discovering on December 10 that the group's shipping systems had been hit by a cyberattack.",
+  "The impact was limited to domestic shipments, and shipments abroad were not affected. The company set up an alternative system and resumed shipping on December 12, and apologised to its customers and partners for the inconvenience, but refused to disclose details of the attack for security reasons. The incident is a reminder that breaching a single logistics system can freeze the movement of a giant company's products, even if its factories and warehouses remain intact.",
+  "Simply put: the trucks are ready, but the system directing them stopped.",
+  "Do companies have a backup plan if shipping systems go down?"
+ ]
+}
