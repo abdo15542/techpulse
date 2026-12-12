@@ -1,0 +1,22 @@
+{
+ "id": 2702,
+ "slug": "article-2702",
+ "title": "⚖️ A Decision Model Reads 32 Images and Replies in an Instant!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚖️ A Decision Model Reads 32 Images and Replies in an Instant!",
+  "The second generation of the Cliff decision model was launched on December 11; it does not write free text but replies with probabilities for specific answers such as yes, no, or a certain classification, making it suited to sorting and routing requests inside apps.",
+  "The model reads text, data, and up to 32 images in a single request, replies in about 100 milliseconds, and its weights are open to everyone at the same price as the first generation.",
+  "Simply put: not every question needs a huge mind; sometimes a fast, cheap judgment is enough.",
+  "Do you prefer an instant simple answer or a slow detailed one?"
+ ]
+}

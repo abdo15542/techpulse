@@ -1,0 +1,22 @@
+{
+ "id": 2693,
+ "slug": "article-2693",
+ "title": "🕵️ One Person and a Free Tool Against 290 Organizations!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🕵️ One Person and a Free Tool Against 290 Organizations!",
+  "A campaign targeting about 290 organizations in nearly 60 countries and regions since October was revealed on December 10, and it was likely run by a single operator using a free smart hacking tool.",
+  "The operator sent about 200 short commands, and the agents did the rest: more than 357,000 calls to an AI model, one attempt that tried more than 3 million passwords, and another that locked 129 of 135 accounts in a single organization within 11 minutes.",
+  "Simply put: two-factor verification is the cheapest defense against password guessing at this scale.",
+  "Have you enabled two-factor verification on all your important accounts?"
+ ]
+}

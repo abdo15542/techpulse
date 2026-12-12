@@ -1,0 +1,23 @@
+{
+ "id": 2676,
+ "slug": "article-2676",
+ "title": "✈️ A hack hits two more airlines!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "✈️ A hack hits two more airlines!",
+  "Hungarian airline Wizz Air said it detected unauthorized access on December 10 to the email addresses and password hashes of some customer accounts, and confirmed that payment card data was not affected.",
+  "At the same time, about 75,000 customers of British airline Jet2 were affected by a hack at an external payment processing company, and the payment data of 23 of them was accessed.",
+  "Both companies stopped the unauthorized access and notified affected customers and the relevant authorities.",
+  "Simply put: change your airline account password and enable two-step verification.",
+  "Do you use the same password on more than one account?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2716,
+ "slug": "article-2716",
+ "title": "🛡️ A flaw in a developer tool is being exploited now: update immediately!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A flaw in a developer tool is being exploited now: update immediately!",
+  "Attackers are exploiting a serious flaw in the Vite website-building tool that allows reading files and running commands on network-exposed development servers with a single request.",
+  "The attackers hide their malware inside fake battery chemistry spreadsheets, and the fix has been available since November in versions 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7; the risk is only to exposed development servers, not published websites.",
+  "Simply put: the work tool itself can become the doorway in.",
+  "Do you update your development tools regularly?"
+ ]
+}

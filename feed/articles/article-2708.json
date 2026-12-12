@@ -1,0 +1,22 @@
+{
+ "id": 2708,
+ "slug": "article-2708",
+ "title": "🕵️ Malware That Survives Updating the Device Itself!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🕵️ Malware That Survives Updating the Device Itself!",
+  "A hacking group active between July 2025 and July 2026 against telecom and aviation companies in North America and Europe was revealed; it exploited an unknown flaw in SharePoint servers about two months before it was fixed.",
+  "The most dangerous part is that its malicious tool lives at the start of network devices' boot process, so it survives even updating the device's own system, meaning an update alone does not expel it; the suspected device must be rebuilt from scratch.",
+  "Simply put: some hacks are not fixed by updating, but by rebuilding.",
+  "Did you know that updating your device may sometimes not be enough?"
+ ]
+}

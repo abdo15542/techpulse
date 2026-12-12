@@ -1,0 +1,22 @@
+{
+ "id": 2704,
+ "slug": "article-2704",
+ "title": "🌐 A Full Browser in the Hands of an AI Agent!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🌐 A Full Browser in the Hands of an AI Agent!",
+  "Developers were given the ability on December 10 to grant AI agents a full browser running in an isolated environment, so the agent opens pages, clicks, types, takes screenshots, and downloads files without the developer building any browsing infrastructure themselves.",
+  "Every step is recorded in the response, from the URLs opened to the elements clicked, and the cost is calculated by runtime: 3 cents per 20 minutes, in addition to the model cost.",
+  "Simply put: the agent no longer just reads about the internet, but browses it with its own hands.",
+  "Would you let an agent click and fill in forms for you?"
+ ]
+}

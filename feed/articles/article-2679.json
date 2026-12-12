@@ -1,0 +1,23 @@
+{
+ "id": 2679,
+ "slug": "article-2679",
+ "title": "🔐 AI finds a flaw in internet encryption!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 AI finds a flaw in internet encryption!",
+  "Researchers at Anthropic found in October, with help from as-yet-unreleased AI models, a weakness in the elliptic-curve cryptography mathematics that protects websites and payments, and researchers at OpenAI reproduced roughly the same result in November.",
+  "Both companies confirmed the discovery without revealing its nature, briefed US officials on it, and said there is no immediate danger to the public and that modern quantum-resistant encryption standards are unaffected.",
+  "The real danger is that encrypted data recorded today could be decrypted years later as models grow stronger, which is why browser and digital certificate upgrades are accelerating, and you are advised to always update your phone and browser.",
+  "Simply put: the internet's lock has not been broken, but its makers have started changing it early.",
+  "Do you update your phone and browser as soon as updates are released?"
+ ]
+}
