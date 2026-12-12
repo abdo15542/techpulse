@@ -1,0 +1,22 @@
+{
+ "id": 2946,
+ "slug": "article-2946",
+ "title": "🔥 Sovereign AI detects fires: from 26 to 88.4%!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔥 Sovereign AI detects fires: from 26 to 88.4%!",
+  "Salesforce presented on December 11 the Missionforce Foundry platform for sovereign AI, which lets government bodies and regulated companies build, own and run AI inside their security boundaries without their data leaving their control.",
+  "The platform has five layers owned by the customer: applications and agents through one gateway with the caller's permissions and an audit log, open-weight or private models trained later on mission data and promoted with human approval, a live digital representation of operations, a data layer that connects to sources without copying, and computing on infrastructure the customer chooses from private centers to offline edge devices. A governed improvement loop learns from experts' corrections and publishes nothing without human approval. In a forest fire detection example, training a model on a decade of open satellite images, from 2015 to 2025, raised the detection rate from 26 to 88.4% at false alarms of 1%. But the figures are from the company's internal test, and no prices, customers or implementation dates are announced.",
+  "Simply put: your AI, data and weights inside your own walls.",
+  "Do you prefer rented AI or AI you fully own?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2942,
+ "slug": "article-2942",
+ "title": "💡 Memory lighting software turns into a backdoor in your computer!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💡 Memory lighting software turns into a backdoor in your computer!",
+  "G.Skill confirmed in a security notice dated December 7 that software download links on its official website were modified without permission to point to malicious files, and that it removed the affected links on December 5 and is still investigating.",
+  "The danger affects any software downloaded from the site on November 30 or after, and the modified links were on the support page for the illuminated Trident Z, Trident Z5 and Ripjaws M5 memory. The malicious file is an unsigned installer impersonating the lighting control program, installs itself to start with Windows login, and abuses a legitimate signed application with a modified file to send the computer and user name to the attackers and download additional malware. The company's advice is strict: do not run files downloaded in that period and delete them, change passwords from another trusted device while the computer is off, and seriously consider a clean Windows installation if you ran the file, because the malware's extent and commands are unknown.",
+  "Simply put: even the official site can distribute danger if its link is swapped.",
+  "Do you check a program's signature before installing it?"
+ ]
+}

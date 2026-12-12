@@ -1,0 +1,22 @@
+{
+ "id": 2967,
+ "slug": "article-2967",
+ "title": "🛡️ One million euros for AI that stops fraud before your money leaves!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ One million euros for AI that stops fraud before your money leaves!",
+  "On December 9, Danish company Fraxis raised one million euros in a pre-seed round from BSV Tech, the DTU SkyFactory centre and the Export and Investment Fund of Denmark, to move fraud detection to before payment.",
+  "Its technology warns consumers about fraud such as fake online stores and phishing, gives financial institutions information to block payments to fraudsters, and says its AI, which judges fraud operators, detects it in real time. It works by gathering live data from external sources, including its own anti-fraud app, to identify suspicious sites and the payment infrastructure fraudsters use, then passes suspicious activity to banks. Among its customers is the GoWish social shopping app, where it says it identified up to 90% of malicious fraud sites in real time. It was founded by two former students at the Technical University of Denmark, and will use the money to bring the technology to more banks and e-commerce platforms and to expand internationally. But the 90% figure is the company's claim at a single customer, the valuation is undisclosed, and the test is actually cutting losses, not counting sites.",
+  "Simply put: a line of defence outside the bank's walls, before the money goes out.",
+  "Would you want a real-time warning before every suspicious payment?"
+ ]
+}

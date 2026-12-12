@@ -1,0 +1,22 @@
+{
+ "id": 2943,
+ "slug": "article-2943",
+ "title": "📶 A flaw makes the Wi-Fi password worthless in famous routers!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📶 A flaw makes the Wi-Fi password worthless in famous routers!",
+  "A security researcher published on December 12 a long list of flaws in MediaTek's closed MT WiFi driver, with ready attack code, without informing the company or router makers first.",
+  "The most dangerous flaws allow a nearby attacker to join a WPA2 or WPA3 network without knowing the password, and it was tested wirelessly on a GL.iNet Flint 2 router with the latest stable firmware, with the attacker completing the handshake and obtaining a network address. Turning off WPS does not protect, as the bypass works while it is disabled. There is also key recovery from a captured login, frames that reboot the router without a password, and a way to kick connected devices off. The driver is present in some Asus, TP-Link, Xiaomi, GL.iNet and Cudy routers, but there is no confirmed list of models yet, and the practical test was on one router. The temporary recommendation: move to the OpenWrt system where the hardware supports it.",
+  "Simply put: the network lock is sound, but the doorman opens for a stranger.",
+  "Do you know which Wi-Fi driver runs inside your router?"
+ ]
+}

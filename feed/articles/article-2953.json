@@ -1,0 +1,22 @@
+{
+ "id": 2953,
+ "slug": "article-2953",
+ "title": "🤖 A robot that learns from code written by AI, not just a neural network!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 A robot that learns from code written by AI, not just a neural network!",
+  "Chinese company Logic Origin stepped into public view on December 10 with an angel round of more than 100 million yuan, around $15 million, led by lidar maker Hesai Technology.",
+  "The company was founded only in August 2026 and is building a code-led physical AI architecture: instead of training a robot's policy as a neural network alone, its models generate policy code, and that code is then trained inside a physical sandbox built from real operating videos. It is led by the former chief executive for world models at Horizon Robotics, with Horizon and investors in navigation and energy also taking part in the funding, and it has a strategic partnership with Sharpa. The new money will expand the sandbox's tasks and objects and its edge computing infrastructure. It is striking that the backers are the makers of the hardware robots depend on, but there is no announced valuation and no published performance results yet for a company only months old.",
+  "Simply put: a robot reads its instructions as code, and trains in a simulation built from reality.",
+  "Would you trust a robot that learned from code written by AI?"
+ ]
+}

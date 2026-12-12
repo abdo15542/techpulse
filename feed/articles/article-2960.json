@@ -1,0 +1,22 @@
+{
+ "id": 2960,
+ "slug": "article-2960",
+ "title": "🔐 A signing flaw threatens Ledger wallet keys: update, then move your funds!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A signing flaw threatens Ledger wallet keys: update, then move your funds!",
+  "On December 11, Ledger warned of a flaw in its devices that could let an attacker infer the private key after that key has signed enough transactions, and asked those exposed to update and then move their funds.",
+  "The flaw is in the randomness interface in the shared software development kit, and it affects Taproot accounts that sent Bitcoin with an app older than version 2.6.0, and seven other apps: Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar. Recovery phrases are not affected, and Taproot accounts that only received funds are safe. The company found around one Bitcoin in transactions consistent with possible exploitation, while two outside parties counted 25 suspicious withdrawals worth 5.67 Bitcoin and an upper bound at risk between 1,211 and 1,646 Bitcoin, and their figures prove neither theft nor which device signed. Updating alone does not protect an account that has signed before, because old signatures are public on the chain, so moving to a new account after updating is the protection, and never trust an update message or link or a request for your recovery phrase.",
+  "Simply put: the public signature itself became a key for anyone who collects enough of it.",
+  "Have you updated your wallet and moved your funds if you are among those exposed?"
+ ]
+}

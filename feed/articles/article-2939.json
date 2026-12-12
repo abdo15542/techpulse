@@ -1,0 +1,22 @@
+{
+ "id": 2939,
+ "slug": "article-2939",
+ "title": "🎮 A hack reveals who stands behind players' characters!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎮 A hack reveals who stands behind players' characters!",
+  "Fenris Creations announced on December 11 that a third party obtained on December 5 internal credentials for the login service in the game EVE Online, and used them to collect account information on a wide scale before the incident was discovered on December 9 and the loophole closed.",
+  "What was taken: email addresses, usernames and character names for most accounts, and full name and date of birth for some, especially accounts created before June 2019. The danger of the collection is that characters are now linked to each other, to their account and email, and some to their real owner, in a game that depends on secrecy, spies and alternate accounts. Passwords and payment data were not affected, and there is no evidence of account takeover or data publication. The advice: enable two-step verification in the game and your email, change your password if you used it elsewhere, and beware phishing messages that use your character name to look official.",
+  "Simply put: your password was not stolen, but the map of your characters was.",
+  "Do you enable two-step verification on your gaming accounts?"
+ ]
+}

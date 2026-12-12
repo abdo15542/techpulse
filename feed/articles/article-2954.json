@@ -1,0 +1,22 @@
+{
+ "id": 2954,
+ "slug": "article-2954",
+ "title": "🦾 One demonstration is enough: a factory robot learns assembly in half a day!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 One demonstration is enough: a factory robot learns assembly in half a day!",
+  "On December 11, Reflection Robotics unveiled its RM-1 model, which it says learns precise assembly tasks from just a single demonstration, and announced a $12 million seed round.",
+  "The company is small, just six people, founded by former researchers at Nvidia and Meta. Its claim is that the robot goes from demonstration to operation in around half a day, using the arms factories already own instead of buying new hardware. That matters because programming assembly robots is traditionally slow and expensive, so if learning from one example holds up, automation comes within reach of smaller factories and changing tasks. But details are scarce: no published accuracy figures, no names of factories that have tried it, and no independent confirmation that the half day includes safety and quality tuning. Until documented field trials appear, the claim remains an exciting promise rather than a proven result.",
+  "Simply put: teach the robot once, and let it repeat with precision.",
+  "Is one demonstration enough to teach a robot a precise task?"
+ ]
+}

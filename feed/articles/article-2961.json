@@ -1,0 +1,22 @@
+{
+ "id": 2961,
+ "slug": "article-2961",
+ "title": "☁️ A breach halts the Terraform cloud service and reaches its customers!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "☁️ A breach halts the Terraform cloud service and reaches its customers!",
+  "On December 11, IBM-owned HashiCorp confirmed that a breach of its HCP Terraform cloud service affected a small group of customers it notified directly, and the service has been down since Wednesday with no announced return date.",
+  "The service, formerly known as Terraform Cloud, was shut down by the company to contain unauthorised access while it strengthens its security before bringing it back, and the incident page still shows a full outage including a second service, HCP Waypoint. The danger is that the service may store state files, variables, provider credentials and user, team and organisation tokens, but the bulletin does not say any of them were reached by the attackers. Software customers run themselves is not affected, and the authenticity of the six published product releases has been verified. This came after an attack on continuous integration systems that used two automation accounts to push secret-stealing code to 12 repositories, without reaching a default branch or a release, and the company does not say the two incidents are linked.",
+  "Simply put: a platform that manages companies' infrastructure stopped, and its stored secrets are the question.",
+  "Do you know where your cloud infrastructure keys are stored?"
+ ]
+}

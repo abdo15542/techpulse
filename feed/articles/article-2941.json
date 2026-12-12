@@ -1,0 +1,22 @@
+{
+ "id": 2941,
+ "slug": "article-2941",
+ "title": "⚙️ A new robot joint every 90 seconds from every line!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "⚙️ A new robot joint every 90 seconds from every line!",
+  "T5 Robot announced on December 11 that its ten automated joint module assembly lines have all entered production, with each line finishing a ready joint module every 90 seconds, with automated assembly and inspection.",
+  "A joint module combines a motor, gearbox, position sensor and drive electronics in one piece, and it shapes the humanoid robot's performance and cost, as actuators represent 40 to 60% of its material cost. The company's factories extend over 80,000 square meters and contain more than 1,000 machining and assembly machines making precision parts, motors, modules and complete robot hardware, and making components in-house cut the module cost by more than 60% compared with buying from outside, according to the company. Every module is tested before leaving the line, and can be traced down to the screws used in it, and complete robots pass a 24-hour endurance run before shipping. The company delivers custom models within a month and reaches mass production within three, but the cost and speed figures are from its own announcement, with no independent verification.",
+  "Simply put: identical joints at factory speed, not handmade parts.",
+  "Will cheaper joints put a humanoid robot within your reach?"
+ ]
+}

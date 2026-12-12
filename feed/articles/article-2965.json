@@ -1,0 +1,22 @@
+{
+ "id": 2965,
+ "slug": "article-2965",
+ "title": "🤖 Offensive AI searches breached servers for keys that keep it in after patching!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🤖 Offensive AI searches breached servers for keys that keep it in after patching!",
+  "Researchers said on December 11 that attackers using the Artex offensive AI framework searched for machine keys, database credentials and other secrets on servers they breached through the Nemesis IIS flaw in classic ASP.NET.",
+  "The flaw, numbered CVE-2026-142748, lets anyone who reaches an IIS server running classic ASP.NET on .NET Framework execute code with web application privileges in a single request, and it affects Exchange, SharePoint and third-party applications, not ASP.NET Core or .NET 5 and later. It was fixed on Tuesday and mass exploitation began within around a day, and on one server the first command came around a second after the attackers' code was compiled and the search continued for 21 minutes for machine keys, account data and password hashes, with no word that any search succeeded. A tracking party counted 3,374 servers at around 3,051 organisations hit since exploitation began, and new infections slowed by around 98%, but the danger now lies in those already breached. The advice is to install Tuesday's and Thursday's updates, restart the server and replace machine keys if a breach is suspected, because patching alone does not remove access gained with stolen keys.",
+  "Simply put: closing the door is not enough if the thief copied the key.",
+  "Does your organisation check its old servers before AI searches them?"
+ ]
+}
