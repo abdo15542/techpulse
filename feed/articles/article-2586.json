@@ -1,0 +1,23 @@
+{
+ "id": 2586,
+ "slug": "article-2586",
+ "title": "🗄️ 4,300 Internal Repositories Copied in One Breach!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🗄️ 4,300 Internal Repositories Copied in One Breach!",
+  "GitHub confirmed on December 10 that last May's breach was bigger than first announced, as the contents of about 4,300 of the company's private internal repositories were copied, about 500 more than the first estimate, exposing limited data provided by enterprise customers such as names and business contact details.",
+  "The chain began with a malicious code-editor extension that auto-updated on an employee's computer and stole their access token. The attacker then ran unauthorized automation jobs in 11 internal repositories to extract secrets, and downloaded 3,566 repositories as archives in about one hour.",
+  "The platform confirms customers' own repository data was not touched, and that one copied repository held a signing key for its enterprise version updates, and the key has been rotated. Affected customers were notified directly on December 10, and the incident has been contained since May 23.",
+  "Simply put: one editor extension opened thousands of repositories — do you review your extensions?",
+  "When did you last review the code-editor extensions on your machine?"
+ ]
+}

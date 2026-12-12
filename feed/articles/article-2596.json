@@ -1,0 +1,23 @@
+{
+ "id": 2596,
+ "slug": "article-2596",
+ "title": "🔐 A Flaw Was Fixed, but the Stolen Secrets Still Work!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 A Flaw Was Fixed, but the Stolen Secrets Still Work!",
+  "A serious flaw rated 9.8 out of 10 in Microsoft's cloud API management service was fixed on the service side on November 19, but announced in December as actively exploited, targeting institutions in Norway, including energy companies.",
+  "The bug in the service's legacy layers let an attacker with no account perform administrative operations on the instance, including managing the secrets themselves, so whoever stole credentials before the fix still has them working today.",
+  "Nothing is installed here, but every institution must treat the service's secrets and tokens as exposed and rotate them all, along with the associated key-vault secrets, and disable the old direct management interface.",
+  "Simply put: fixing the door does not change the stolen keys — have you rotated your secrets?",
+  "Do you rotate your service keys after every security fix?"
+ ]
+}

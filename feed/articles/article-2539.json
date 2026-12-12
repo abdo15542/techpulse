@@ -1,0 +1,23 @@
+{
+ "id": 2539,
+ "slug": "article-2539",
+ "title": "📦 An archive that saves AI models from disappearing!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📦 An archive that saves AI models from disappearing!",
+  "An open-source project called OpenFace appeared on December 11, aiming to preserve permanent copies of open-weight AI models and their data, so they stay downloadable even if their original site deletes them or shuts down.",
+  "The idea is not to store models on a single server, but to distribute them among volunteers' devices using peer-to-peer file sharing, with digital fingerprints for every file proving the copy you downloaded matches the original and has not been tampered with. On launch day, the index held 227 repositories totaling about 29 terabytes.",
+  "But hands-on testing showed the project is still in its early days: most data actually came from the original site because the number of participants is still small, and some of its tools do not yet work smoothly, so it is more a promise for the future than a ready alternative today.",
+  "Simply put: a model library distributed across people's devices instead of one server — would you trust a copy kept by volunteers?",
+  "Has a program or file you relied on ever disappeared?"
+ ]
+}

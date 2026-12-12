@@ -1,0 +1,23 @@
+{
+ "id": 2553,
+ "slug": "article-2553",
+ "title": "🦞 A desktop agent that accompanies you on the phone!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🦞 A desktop agent that accompanies you on the phone!",
+  "A new version of Lobster AI, the open-source desktop AI agent, was released on December 11, focusing on making the computer and phone experience one connected product.",
+  "Custom agent settings are now synced to the cloud by default when sync is enabled, while respecting the boundaries of personal and organizational workspaces, and remote sync speed and recovery of stopped or interrupted sessions have improved.",
+  "The iPhone and Android apps also gained in-conversation attachments, video playback and layouts for tablets and foldable phones, and a clearer update experience showing what changed after a restart.",
+  "Simply put: your agent and its settings follow you between devices — do you use an open-source agent?",
+  "Do you prefer a local agent or a cloud one?"
+ ]
+}

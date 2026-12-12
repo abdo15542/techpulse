@@ -1,0 +1,23 @@
+{
+ "id": 2580,
+ "slug": "article-2580",
+ "title": "✈️ Half a Million Passengers' Data Leaked from a Payment Provider!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "✈️ Half a Million Passengers' Data Leaked from a Payment Provider!",
+  "An Irish airline confirmed on December 11 that a breach at the payment service provider it deals with exposed data of about 500,000 passengers, including names, contact details, and booking reference numbers, without any payment data being touched.",
+  "The breach happened in the provider's systems, not the company's own, and the provider stopped processing its payments until remediation is complete, while the company notifies affected passengers and protects their bookings from any unauthorized change.",
+  "The practical danger is not the card but convincing fraud: whoever knows your name and booking number can craft a message that looks official about a payment problem or refund, so enter the company's app or website directly and do not follow links in unexpected messages.",
+  "Simply put: your booking number has become a key to deceiving you — do you check before you pay?",
+  "Do you receive travel messages that look a little too real?"
+ ]
+}

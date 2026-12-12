@@ -1,0 +1,23 @@
+{
+ "id": 2595,
+ "slug": "article-2595",
+ "title": "🌐 The Web App Install Button Finally Leaves the Menu!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🌐 The Web App Install Button Finally Leaves the Menu!",
+  "Microsoft announced on December 11 a new Web Install interface letting websites place a clear install button inside their page, instead of hiding the option in browser menus, so you install the web app with a tap you can see in front of you.",
+  "Developers have two ways: a ready-made install element managed by the browser, or a programmatic command giving them greater control over the experience. Any website can even act as a store displaying several web apps and installing them from one place.",
+  "But the browser remains the decision-maker: no installation without your approval, as its own confirmation window appears, and the installed app opens in its own window with an icon on the taskbar. The feature is available by default in Edge and Chrome 158 and newer, on Windows, Mac, Linux, and ChromeOS.",
+  "Simply put: a clear button instead of searching menus — will you install web apps more?",
+  "Do you prefer a light web app or a full traditional program?"
+ ]
+}

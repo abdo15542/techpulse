@@ -1,0 +1,23 @@
+{
+ "id": 2569,
+ "slug": "article-2569",
+ "title": "🔋 Malicious Code Hides Inside Battery Data!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔋 Malicious Code Hides Inside Battery Data!",
+  "On December 11, active exploitation was spotted of a serious flaw in Vite, the tool for building website front ends and development servers, rated 9.1 out of 10. It allows reading files and running commands on a machine with a single request to a development server exposed on the network, and its fix was released last month.",
+  "After breaking in, attackers scout the machine, then download a file disguised as a battery-management app. It hides its encrypted code inside a fake battery-chemistry data table, from which a remote-control tool emerges in memory and contacts its server every 30 seconds, disguised as container-management system traffic.",
+  "The campaign has not yet been attributed to any known actor, and the advice is clear: update Vite to the latest release, and do not expose your development server to the internet — it was made for local testing, not public confrontation.",
+  "Simply put: an innocent-looking battery table carries a backdoor — is your development server exposed?",
+  "When did you last update your project build tools?"
+ ]
+}

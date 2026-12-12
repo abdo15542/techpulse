@@ -1,0 +1,23 @@
+{
+ "id": 2540,
+ "slug": "article-2540",
+ "title": "💻 A coding agent that finally shares your terminal!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "💻 A coding agent that finally shares your terminal!",
+  "Version 1.0 of Crush, a coding agent that runs inside the terminal and connects to many AI models, was released on December 10 after about 19 months of development, with a built-in catalog of 1,950 models from 44 providers.",
+  "The biggest new feature is that it opens a real terminal inside the agent itself: it can run commands in front of you, or hand you the keyboard with one press for sensitive parts such as passwords and verification codes, then resume work after you, so things do not stall waiting for input it cannot provide.",
+  "It also now summarizes long conversations while keeping the most recent part verbatim so the error text you are working on is not lost, and uses unified system commands that work the same way on Linux, Mac and Windows. The program is about 110 megabytes and starts in less than a tenth of a second.",
+  "Simply put: a coding assistant you share the screen and keyboard with — would you let it work on your project?",
+  "What is the first programming task you would hand to an AI agent?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2574,
+ "slug": "article-2574",
+ "title": "🪪 A Bill: Register Your Identity Before Downloading the Model!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🪪 A Bill: Register Your Identity Before Downloading the Model!",
+  "A bipartisan US bill called TRACE was introduced on December 9, requiring open-source platforms such as Hugging Face and GitHub to register the identity of everyone who uploads or downloads powerful AI models, agents, and hacking tools developed by foreign adversaries, foremost China.",
+  "Its sponsors say state-backed hackers use free open AI tools to automate attacks on American targets and sensitive infrastructure, and that anonymous downloading today leaves investigators in the dark when a tool appears in an attack.",
+  "The bill is not law yet, but it shifts oversight from computing chips to the moment of download itself: a platform hosting a Chinese model must know who is using it, so abusers can be held accountable.",
+  "Simply put: downloading a model may soon need an ID card — is that protection or restriction?",
+  "Would you accept registering your identity in exchange for open models?"
+ ]
+}

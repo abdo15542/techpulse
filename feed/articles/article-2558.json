@@ -1,0 +1,23 @@
+{
+ "id": 2558,
+ "slug": "article-2558",
+ "title": "💻 A computer that isolates AI agents in boxes!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💻 A computer that isolates AI agents in boxes!",
+  "HP announced a new lineup of business devices on December 10, most notably the ElitePad G2i tablet with a 13-inch screen, which it describes as the thinnest commercial Windows tablet, and two EliteBook X G3i computers with fourth-generation Intel processors and local AI capability of up to 70 trillion operations per second.",
+  "The most important software novelty is Wolf for AI, a tool that isolates each AI agent inside a small hardware-protected virtual machine below the operating system, so a compromised agent cannot tamper with the rest of the device. A free version will be released this month and the full one in 2027.",
+  "The Adaptive Compute layer also tunes the device's resources so your current tasks take precedence over agents working in the background, and the devices arrive in stages from January 2027.",
+  "Simply put: agents working around the clock inside locked boxes — does that reassure you?",
+  "Would you let an AI agent work on your computer all day?"
+ ]
+}

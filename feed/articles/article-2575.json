@@ -1,0 +1,24 @@
+{
+ "id": 2575,
+ "slug": "article-2575",
+ "title": "🧠 A Data Center Running on Living Brain Cells!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧠 A Data Center Running on Living Brain Cells!",
+  "Cortical Labs in Melbourne is building what it describes as the world's first biological data center, computing with living human neurons grown on silicon chips inside office and warehouse space. Its systems have learned to play Pong, then the game Doom this year.",
+  "The company's argument is energy: a supercomputer may draw up to 30 million watts, while the human brain runs on about 20 watts, so biological computing is presented as an answer to data centers choking on AI's demand for electricity.",
+  "The racks of neural cultures are treated as one integrated beehive, accomplishing together what a small farm alone cannot, and the cells are trained by reward: a predictable wave signal on success and a burst of random noise on failure — reinforcement learning inside a dish.",
+  "The nearest benefit is not robots but neuroscience, disease modeling, and personalized medicine, such as studying a disease's development in a specific patient's cells, and the waiting list for access to the systems stretches into next year.",
+  "Simply put: living cells are learning inside server racks — is this the future of computing?",
+  "Would you trust a computer that needs food, not just electricity?"
+ ]
+}

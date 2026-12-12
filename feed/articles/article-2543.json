@@ -1,0 +1,23 @@
+{
+ "id": 2543,
+ "slug": "article-2543",
+ "title": "🛡️ Protection for web pages inside apps!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Protection for web pages inside apps!",
+  "Approov launched new protection libraries for iPhone and Android on December 10 that close an old gap: web pages embedded inside apps, such as payment and account management pages, were connecting to the app's servers without identity proof equivalent to what the app itself gets.",
+  "The solution places a short-lived signed token in the embedded page's cookie store, so it accompanies every request to protected servers. It is protected from being read by scripts and from being sent to other sites, without the web team needing to change any code.",
+  "The token is dedicated to embedded-page traffic alone, so if it is copied outside, the app's original server rejects it. The library supports iPhone with system 15 and later and Android from relatively old versions, and it is still in a trial stage numbered 1.0.0.",
+  "Simply put: the payment page inside your app now carries a signed ID card — do you feel reassured paying inside apps?",
+  "Do you prefer paying inside the app or in the browser?"
+ ]
+}

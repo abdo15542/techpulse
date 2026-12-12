@@ -1,0 +1,23 @@
+{
+ "id": 2548,
+ "slug": "article-2548",
+ "title": "🧰 An agent that searches for its tools instead of carrying them all!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧰 An agent that searches for its tools instead of carrying them all!",
+  "Version 1.6.0 of the LangChain library for building AI applications was released on December 10, and its star is tool search: the agent now searches its large tool catalog and loads only what it needs, instead of putting definitions of hundreds of tools in every request.",
+  "The search works in three ways: inside your app by keyword matching or by meaning, or by handing it to the model provider's own built-in tool search. It now also distinguishes each user's tools separately, so one user's agent does not see another's tools.",
+  "The benefit is that the model's memory is not wasted on definitions it does not need, and its choice of the right tool improves. The version also added an option to specify which errors deserve switching to a backup model, and raised the minimum versions of accompanying libraries, something to note before upgrading.",
+  "Simply put: a huge toolbox from which the agent opens only the right drawer — have you tried an agent with many tools?",
+  "How many tools does your agent really need for one task?"
+ ]
+}

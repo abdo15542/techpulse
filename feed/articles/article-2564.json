@@ -1,0 +1,23 @@
+{
+ "id": 2564,
+ "slug": "article-2564",
+ "title": "🛡️ A small model that hunts your personal data!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ A small model that hunts your personal data!",
+  "Cisco launched the open-weight PII Scanner model on December 11, with only 141 million parameters. It detects personal identifiers in texts across 12 categories and runs on an ordinary processor without a graphics card.",
+  "The model was trained on about 1.12 million examples from more than 70 public datasets, and the company says it is two to ten times faster than three competing detectors and consumes 94 to 97 percent less graphics memory.",
+  "It is used as a preliminary filter examining huge data traffic before more expensive detection stages, but its results come from the company's own tests, and running it requires executing code from its repository that deserves review first.",
+  "Simply put: a light privacy guard before sending your text to AI — does your company need it?",
+  "Do you review your personal data before pasting it into any conversation?"
+ ]
+}

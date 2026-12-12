@@ -1,0 +1,23 @@
+{
+ "id": 2555,
+ "slug": "article-2555",
+ "title": "🔐 A read permission that exposes server keys!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 A read permission that exposes server keys!",
+  "A serious flaw was disclosed on December 11 in Incus, software for managing containers and virtual machines, with a severity score of 9 out of 10, allowing someone with read-only permission to see the full server configuration including credentials.",
+  "With this information an attacker can steal interface tokens and private keys, and even grant themselves full administrative permissions on the server. Storage keys may also leak through virtual machine log files and backups.",
+  "The fix is in version 7.7.0, and exploitation of the flaw has not been confirmed yet, but its severity calls for quick updating and restricting access to management interfaces.",
+  "Simply put: someone who could only view can now take control — do you update your servers immediately?",
+  "When did you last update your server management software?"
+ ]
+}

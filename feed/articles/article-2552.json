@@ -1,0 +1,23 @@
+{
+ "id": 2552,
+ "slug": "article-2552",
+ "title": "💻 Your subscription works inside external coding tools!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "💻 Your subscription works inside external coding tools!",
+  "Google began a 30-day trial on December 9 allowing Google AI Ultra subscribers to use Gemini 4 models inside seven external coding tools, including OpenCode, OpenClaw and Hermes, until January 9, 2027.",
+  "Subscribers get a separate monthly quota for these tools that does not reduce their limits in the Gemini app or AI Studio, covering four models from the strongest for complex tasks to the lightest for everyday tasks.",
+  "The connection grants the tool permission to run the models only, without access to email, files or interface keys, and can be disconnected at any time. Developers' feedback will decide whether the trial is extended or expanded.",
+  "Simply put: one subscription that works where you actually code — do you prefer an external tool?",
+  "What coding tool do you use every day?"
+ ]
+}

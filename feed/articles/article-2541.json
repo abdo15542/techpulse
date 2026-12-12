@@ -1,0 +1,23 @@
+{
+ "id": 2541,
+ "slug": "article-2541",
+ "title": "🔑 141 cryptography scientists demand open models!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔑 141 cryptography scientists demand open models!",
+  "On December 11, 141 cryptography researchers published an open letter demanding that Anthropic and OpenAI reverse new restrictions preventing their strongest models from being used to test the security of the cryptography used on the internet.",
+  "The restrictions came after the two companies announced on December 5 that unpublished models of theirs had discovered an old mathematical weakness in some cryptographic systems, so they withheld the details and restricted cryptanalysis research, while the scientists say trust in cryptography was historically built on public attempts to break it and their failure.",
+  "The signatories, who include winners of the highest computing prizes and designers of global encryption standards, are not asking for unlimited access, but for controlled access with narrow safeguards, because barring independent researchers does not stop attackers from using other models. Neither company had responded publicly by the evening of December 11.",
+  "Simply put: those who guard encryption need the strongest tools to test it — do you support controlled access for researchers?",
+  "Do you trust encryption that only its owner has tested?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2598,
+ "slug": "article-2598",
+ "title": "⚡ Your AI Question Uses 15 Seconds of TV Power!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚡ Your AI Question Uses 15 Seconds of TV Power!",
+  "On December 9, OpenAI published the first detailed measurement of the cost of a single question in ChatGPT and its coding tool: a typical question uses 0.33 watt-hours, the electricity of a TV for fifteen seconds, and water the size of a sesame seed.",
+  "But the average is nearly nine times higher, at 2.9 watt-hours, because the heaviest ten percent of questions, such as agent tasks and long coding sessions, consume more than half of all the electricity. A light question is almost free, while heavy work is the real bill.",
+  "The measurement uses July 2026 data and includes cooling and idle power, but excludes training and enterprise requests through the API. Even so, the average cost per question fell 27% between March and July despite questions getting longer.",
+  "Simply put: your question is light and your agent is heavy, so which do you use more?",
+  "Does this number change how you use AI?"
+ ]
+}

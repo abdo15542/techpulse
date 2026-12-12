@@ -1,0 +1,23 @@
+{
+ "id": 2565,
+ "slug": "article-2565",
+ "title": "🧠 A cap that reads your brain signals locally!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧠 A cap that reads your brain signals locally!",
+  "Sabi announced on December 11 a collaboration with AMD to run personal AI models on the device itself in support of a new generation of consumer brain-computer interfaces, with planned demos at a tech exhibition in early 2027.",
+  "Sabi is developing a cap that translates neural signals into intentions and actions without contact, after collecting more than 100,000 hours of labeled neural data to build the ability to turn thoughts into text, with encryption and strict consent.",
+  "It also launched an open-weight model with 27 billion parameters, steered by brain signals and running locally on AMD processors, so sensitive signals do not leave your device for a data center.",
+  "Simply put: your thoughts turn into commands without leaving your head — would you try it?",
+  "What is the first command you want to execute just by thinking about it?"
+ ]
+}

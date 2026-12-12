@@ -1,0 +1,23 @@
+{
+ "id": 2573,
+ "slug": "article-2573",
+ "title": "🏷️ One Detector Reads the Watermark and the Provenance Record!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏷️ One Detector Reads the Watermark and the Provenance Record!",
+  "Google updated its SynthID tool for detecting AI content on December 10, so it now checks uploaded images, video, and audio for digitally signed Content Credentials, alongside hidden watermarks from Google and its partners, including OpenAI, Nvidia, Apple, and a new partner, HeyGen.",
+  "On the same day, Google Cloud made the Verify AI API for images generally available, combining in a single call a check of the provenance and edit record with broader detection of whether an image was likely AI-generated.",
+  "The idea is that two proofs are better than one: a hidden mark inside the content itself, and a signed record telling where the file came from and what was edited in it, giving the checker fuller context in one place.",
+  "Simply put: an image now has both a fingerprint and a lineage record — will forgery get harder?",
+  "Do you check where images come from before believing them?"
+ ]
+}

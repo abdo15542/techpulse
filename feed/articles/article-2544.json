@@ -1,0 +1,23 @@
+{
+ "id": 2544,
+ "slug": "article-2544",
+ "title": "🕵️ A network-check app hiding spyware!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🕵️ A network-check app hiding spyware!",
+  "Researchers revealed on December 11 that an app in the iPhone store called My Sport, presented as a tool for checking call quality and connection speed and showing nearby network towers, was hiding spyware they named UltraMob, targeting users in Italy.",
+  "The app stayed in the store for about six months, from March 31 until Apple deleted it on October 7 after the researchers reported it. The spying did not work on everyone: it needed a special activation code and a shortcut on the phone, indicating specific people were targeted, and no actual victim is known so far.",
+  "When activated and granted permissions, the malware could record even after the phone was locked, track location, and copy contacts, photos and video. An update on September 30 added copying WhatsApp messages and their media on some phones through a flaw Apple later fixed.",
+  "Simply put: an innocent-looking app asked for permissions with convincing excuses — do you review your apps' permissions?",
+  "When did you last review the microphone and photo permissions on your phone?"
+ ]
+}

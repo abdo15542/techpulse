@@ -1,0 +1,23 @@
+{
+ "id": 2584,
+ "slug": "article-2584",
+ "title": "🎨 One File Draws, Moves, and Speaks in Code!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 One File Draws, Moves, and Speaks in Code!",
+  "China's Qwen team announced on December 11 a system that generates image, video, text, and audio all as code inside a single editable graphics file, instead of pixels and sound waves humans cannot read or edit directly.",
+  "In the demo, a short 4.4-second scene: the drawing describes the character and the cup of tea, motion code moves it, language code writes the dialogue, and audio code encodes frequencies in 64-millisecond segments the browser reassembles into audible sound.",
+  "Every element is grouped and named in the code, so a color, movement, or tone can be changed by altering numbers. But the model itself is not available to download yet; what is published is a technical report and samples only, with no public service.",
+  "Simply put: a whole video in one text file — is this the start of media editable like speech?",
+  "Do you prefer media where you can edit every part yourself?"
+ ]
+}

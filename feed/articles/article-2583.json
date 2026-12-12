@@ -1,0 +1,23 @@
+{
+ "id": 2583,
+ "slug": "article-2583",
+ "title": "🧮 A Library That Taught a Whole Generation Enters Maintenance Mode!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧮 A Library That Taught a Whole Generation Enters Maintenance Mode!",
+  "Google announced with the TensorFlow 2.22 release that its famous machine-learning library is entering maintenance mode, so new features stop for good and future work is limited to fixing critical bugs, updating dependencies, and security fixes.",
+  "The last feature-bearing release adds Python 3.14 support and packages for modern graphics processors, and the library will stay stable for systems running it in production, without the company announcing a date for the end of maintenance.",
+  "For new projects, Google directs developers to the Keras interface on top of JAX or PyTorch, and to running PyTorch on its own chips, while users of the small-device version move to a newer alternative.",
+  "Simply put: a banner fell quietly after a whole decade — is your project ready to move?",
+  "Are you still building new projects on a library in maintenance mode?"
+ ]
+}

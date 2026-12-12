@@ -1,0 +1,23 @@
+{
+ "id": 2547,
+ "slug": "article-2547",
+ "title": "🐍 Your script's settings inside its own file!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🐍 Your script's settings inside its own file!",
+  "Version 0.17.7 of Ruff was released on December 10. It is a fast tool written in Rust that checks and formats Python code and catches its common errors, and it includes experimental support for reading a script's settings from inside the file itself.",
+  "This means a single script can carry its checking settings in a special comment at the top of the file, so you do not need a separate settings file for a small project, and the settings travel with the script wherever you copy it. The feature is still in preview.",
+  "The version also improved the names of 196 checking rules to make their meaning clearer, and fixed 23 bugs, including ones related to the upcoming Python 3.15, re-checking after a pile-up of file events in watch mode, and ordering diagnostic messages before merging them.",
+  "Simply put: one file carrying its code and its settings together — do you prefer that or a separate settings file?",
+  "How many code-checking tools do you use in your projects?"
+ ]
+}

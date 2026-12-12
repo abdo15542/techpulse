@@ -1,0 +1,23 @@
+{
+ "id": 2591,
+ "slug": "article-2591",
+ "title": "📦 An Archive Distributes Open Models on Volunteers' Disks!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📦 An Archive Distributes Open Models on Volunteers' Disks!",
+  "OpenFace launched on December 11, a permanent archive for open models that stores no model file on its servers, but distributes copies across volunteers' devices through a file-sharing network, with each volunteer choosing the disk space they donate.",
+  "On launch day the index reached 227 repositories totaling about 29 terabytes, and every small block of the files is checked with a digital fingerprint before being saved, so any modified copy fails the check. Anyone can copy the whole index to a small server or a university mirror.",
+  "But a practical test on launch day found downloads still actually come from the models' original platform, and blocking it gave zero bytes over the network, so full independence is not yet proven and depends on the number of volunteers.",
+  "Simply put: the open model needs someone to keep it — would you give your disk some space?",
+  "Would you trust a model copy coming to you from strangers' devices?"
+ ]
+}

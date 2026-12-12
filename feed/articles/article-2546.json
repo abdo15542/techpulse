@@ -1,0 +1,23 @@
+{
+ "id": 2546,
+ "slug": "article-2546",
+ "title": "🗄️ A database that moves without losing any information!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🗄️ A database that moves without losing any information!",
+  "Version 1.31.0 of CloudNativePG was released on December 10. It is an open-source tool that manages Postgres databases on container platforms, and the first release after the project was accepted into the Cloud Native Computing Foundation, built from 479 changes by 50 contributors.",
+  "The most important improvement is that a planned switchover from a primary server to its standby now waits until the standby has received all the data the primary published, so no information is lost during the switch. Changing a server's resource size is also now possible without restarting it, and logs are exported directly to modern monitoring tools.",
+  "The version supports Postgres 19 and makes it the default for new clusters. Together with its accompanying maintenance release, it fixed a flaw that wrote role password fingerprints into import logs, so anyone who used that import and kept the logs should change the passwords and delete the logs.",
+  "Simply put: switching a database server now waits for copying to complete — do you fear data loss during a switch?",
+  "What matters more to you: switching speed or a guarantee of no loss?"
+ ]
+}

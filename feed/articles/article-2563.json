@@ -1,0 +1,23 @@
+{
+ "id": 2563,
+ "slug": "article-2563",
+ "title": "🏅 An open model wins a mathematics medal!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏅 An open model wins a mathematics medal!",
+  "The FM-Pochi-32B model, with thirty-two billion parameters, was released on December 11 after scoring 21 out of 42 in the 2026 International Mathematical Olympiad, equivalent to a bronze medal as judged by human experts, and 28 out of 42 in the 2025 edition.",
+  "The novelty is that it is the first fully open model to reach medal level: its weights, training data, code, intermediate checkpoints, reasoning traces and correction logs were published, not the weights alone as usual.",
+  "The weights were frozen before the 2026 exam began, which negates suspicion of training on the questions after their publication, and makes the result verifiable and reproducible by any researcher.",
+  "Simply put: a medal with no secrets — will openness change the AI race?",
+  "Do you prefer an open model or a stronger closed one?"
+ ]
+}

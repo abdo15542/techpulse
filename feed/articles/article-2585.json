@@ -1,0 +1,23 @@
+{
+ "id": 2585,
+ "slug": "article-2585",
+ "title": "📱 Spyware Survives Restarting and Updating!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📱 Spyware Survives Restarting and Updating!",
+  "A report revealed on December 10 that the Thai opposition leader's phone was hacked with commercial spyware at least five times between February and June 2026, at politically sensitive moments around the February elections and what followed.",
+  "Most dangerous is that some of the program's functions, including stealing messages, were designed to survive phone restarts and operating-system updates, through permanent changes in system files planted by the first infections — so access likely continued uninterrupted from February until evidence collection began in November.",
+  "The program can upload the call log and encrypted app messages after decrypting them on the device itself. The attack has not been attributed to a specific client, although the company sells only to governments, and Apple has since February changed the service the attacker entered through.",
+  "Simply put: an update alone does not evict a spy that has settled into the system — is your phone truly safe?",
+  "Do you trust that restarting cleans your phone of spying?"
+ ]
+}

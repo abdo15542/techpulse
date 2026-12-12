@@ -1,0 +1,23 @@
+{
+ "id": 2577,
+ "slug": "article-2577",
+ "title": "🇹🇷 Turkish AI Models Run on Your Device, Not Your Cloud!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🇹🇷 Turkish AI Models Run on Your Device, Not Your Cloud!",
+  "Turkish research center TUBITAK BILGEM released on December 11 the Bilge family of Turkish-focused language models as downloadable weights rather than a hosted service, so they run on companies' and institutions' own devices without their texts and documents passing through anyone else's servers.",
+  "Three models are available immediately: a base model with nine billion parameters trained from scratch on Turkish-priority data, a 27-billion-parameter translator between English and Turkish, and an embedding model for semantic search, with two more models awaited. The family was trained on 250 billion high-quality text units filtered from about a trillion Turkish words.",
+  "Its standout advantage is word-tokenization efficiency: 1.4 units per Turkish word versus 3 in common foreign tools, meaning processing roughly half as expensive. But the base model needs at least 24 gigabytes of graphics-card memory, and it lagged clearly behind a Chinese rival in a Turkish mathematics test.",
+  "Simply put: AI in your language runs at your place and your data never leaves your building — would you want an Arabic version?",
+  "Do you prefer a weaker local model or a stronger cloud one?"
+ ]
+}

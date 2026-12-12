@@ -1,0 +1,23 @@
+{
+ "id": 2559,
+ "slug": "article-2559",
+ "title": "🔑 AI chips for rent, not for sale!",
+ "date": "2026-12-12",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Companies"
+ ],
+ "body": [
+  "🔑 AI chips for rent, not for sale!",
+  "Nvidia announced on December 10 that it will retain ownership of the computing systems it supplies to regional cloud providers abroad, instead of selling them, starting immediately with the newest Vera Rubin chips, which have entered mass production.",
+  "Every system will undergo periodic physical and technical checks verifying the chips' identity and location, and providers will be required to disclose their end users and obtain the necessary American export licenses before granting any access.",
+  "The declared goal is to prevent advanced chips from being smuggled to China, since a provider cannot resell a system it does not own. But the model shifts the risks of expensive hardware becoming obsolete onto Nvidia itself, and some customers may refuse renting, preferring ownership.",
+  "Simply put: the chip remains its maker's property wherever it works — will the market accept that?",
+  "Do you prefer buying your hardware or renting it with its updates?"
+ ]
+}

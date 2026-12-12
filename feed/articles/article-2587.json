@@ -1,0 +1,23 @@
+{
+ "id": 2587,
+ "slug": "article-2587",
+ "title": "💻 A Decades-Old Language Loses a Vote for the First Time!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "💻 A Decades-Old Language Loses a Vote for the First Time!",
+  "For the first time in the history of C++, the draft of its new standard, C++26, lost the national bodies' vote after being approved in March, so it returned to the committee for review. Most objections concerned the contracts feature, described as the most controversial in the standard.",
+  "Contracts let you write checkable conditions before and after a function. The committee refused to delete them and kept them, adding a tag guaranteeing a given contract is enforced and the program stops on violation whatever the build settings, plus improvements in reflection and memory management.",
+  "The amended draft was re-approved for the second vote, but its success is not guaranteed, because committee consensus does not mean national bodies' consensus, and in parallel additions for the next standard, C++29, were approved.",
+  "Simply put: one safety feature stalled a whole language standard — is it worth all this controversy?",
+  "Do you prefer strict conditions that stop your program, or flexibility without checks?"
+ ]
+}

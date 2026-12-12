@@ -1,0 +1,23 @@
+{
+ "id": 2582,
+ "slug": "article-2582",
+ "title": "💬 A Chat App Rebuilt to Eat Less Memory!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "💬 A Chat App Rebuilt to Eat Less Memory!",
+  "The early beta rollout began on December 10 of a fully rebuilt version of the Discord app called Phoenix, written in Rust instead of the Electron framework on computers and the React Native framework on phones.",
+  "The core promise is faster performance and far lower memory and processor use, as the new version gets rid of a whole browser that was bundled inside the old app and consumed resources even while idle.",
+  "The beta is available first to paid subscribers from the app settings over the coming days, with a request for feedback and crash reports before the wide launch, and it will later reach everyone for free, with no announced date yet.",
+  "Simply put: the same app in a lighter body — will you notice the difference on your device?",
+  "Which app devours your device's memory more than any other?"
+ ]
+}

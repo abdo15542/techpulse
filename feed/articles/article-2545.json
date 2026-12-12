@@ -1,0 +1,23 @@
+{
+ "id": 2545,
+ "slug": "article-2545",
+ "title": "🐙 A separate identity for each of your work accounts!",
+ "date": "2026-12-12",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🐙 A separate identity for each of your work accounts!",
+  "Version 4.0 of the GitHub desktop app was released on December 10, with a fundamental change for anyone who mixes a work account with a personal one: each account now has its own name and email for the changes saved under its name.",
+  "Previously, a project linked to the work account might carry your personal email or vice versa because the name and email came from one general setting. Now each project automatically uses its account's identity, you choose the account when creating a new project, and sharing identities with other tools is optional and off by default.",
+  "The second new feature is that the AI assistant no longer writes just one save message, but plans and splits the changes you choose into small focused saves, each with its own message. It is available in all paid assistant plans, and the app itself is free.",
+  "Simply put: no more accidentally saving work changes under your personal name — do you mix two accounts?",
+  "Has your personal email ever appeared in a work project?"
+ ]
+}

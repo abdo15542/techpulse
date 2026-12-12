@@ -1,0 +1,23 @@
+{
+ "id": 2594,
+ "slug": "article-2594",
+ "title": "⏳ Your Agent Keeps Working While Waiting for the Slow Tool!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⏳ Your Agent Keeps Working While Waiting for the Slow Tool!",
+  "Anthropic launched asynchronous tools for its Claude model on December 9, generally available in the messages API, and in public beta for its managed agents.",
+  "Previously the agent waited for each tool's result before continuing, so a test taking twenty minutes froze the whole task. Now your app tells it the result is coming later, so it writes release notes, for example, while tests run, then handles errors when results arrive.",
+  "The feature works on Opus 4.8 models and newer, and helps with long tests, huge data analysis, and searching many documents, provided the agent has other work to do while waiting.",
+  "Simply put: waiting has become working time — how many tasks does your agent freeze?",
+  "Do you prefer a fast agent or one that never stops?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2597,
+ "slug": "article-2597",
+ "title": "📧 One Message Opens Your Mailbox to Someone Else, and There Is No Fix Yet!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📧 One Message Opens Your Mailbox to Someone Else, and There Is No Fix Yet!",
+  "On December 6, Microsoft disclosed a serious zero-day flaw rated 9.3 out of 10 in Outlook on the Web on on-premises Exchange servers, confirmed it is being actively exploited, and it was added to the list of exploited vulnerabilities with a fix deadline that ended on December 10.",
+  "A carefully crafted message opened in the web interface runs code inside the reader's session, letting an attacker read their mail and send messages in their name. Cloud mail is unaffected, while the older 2016 and 2019 versions will never receive a fix because their support has ended.",
+  "December updates that fixed 1,329 vulnerabilities did not fix this one, so the only protection for now is a temporary measure enabled by the emergency mitigation service, and every administrator should make sure it is applied and not blocked on every server.",
+  "Simply put: your on-premises mailbox has no patch, so have you checked the temporary measure?",
+  "Does your organization still run its mail on its own servers?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2579,
+ "slug": "article-2579",
+ "title": "🏭 A Fake Build Worker Steals Your Program's Secrets!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🏭 A Fake Build Worker Steals Your Program's Secrets!",
+  "A critical flaw rated 9.1 out of 10 in the TeamCity software build server was added on December 10 to the list of actively exploited vulnerabilities, after exploitation attempts began just one day after it was announced on December 2.",
+  "The flaw lets an attacker with no account impersonate an authorized build worker, displacing the real worker and receiving the build tasks assigned to it — along with deployment keys, cloud tokens, and package-repository passwords the server passes over. They can even forge build results or publish modified files that carry into other projects.",
+  "The fix is in versions 2026.1.7, 2026.2.3, and 2026.3. Those who cannot restart should install the security patch plugin, restrict access to the worker path to trusted addresses, and search the server log for non-empty authorization tokens for a registered worker.",
+  "Simply put: whoever controls the build does not need to crack your password — is your build server updated?",
+  "Do you know who can add a build worker to your server?"
+ ]
+}

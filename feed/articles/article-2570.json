@@ -1,0 +1,23 @@
+{
+ "id": 2570,
+ "slug": "article-2570",
+ "title": "🚪 Two Exploited Flaws in Remote Access Gateways!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🚪 Two Exploited Flaws in Remote Access Gateways!",
+  "F5 warned on December 10 of two flaws being actively exploited in its products. The most dangerous is in the BIG-IP access management module, rated 9.8 out of 10, allowing an attacker with no account at all to run their code inside the heart of the device that processes network traffic, provided the virtual desktop profile is enabled.",
+  "The second is in its AI protection and penetration-testing tools, allowing a high-privilege administrator to reach internal network services when a non-default setting is enabled. It has been fixed in a new release, while urgent fixes for every affected branch address the first.",
+  "Both flaws were added on December 9 to the list of known exploited vulnerabilities, with deadlines for US agencies ending December 12 for the most dangerous and December 23 for the second, without revealing who is behind the attacks or their scale.",
+  "Simply put: the door guard itself has become a door — are your company's gateways updated?",
+  "Do you know which devices guard your network's remote access?"
+ ]
+}

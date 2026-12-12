@@ -1,0 +1,23 @@
+{
+ "id": 2592,
+ "slug": "article-2592",
+ "title": "🦊 AI Finds 146 Flaws in Your Browser in Three Weeks!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🦊 AI Finds 146 Flaws in Your Browser in Three Weeks!",
+  "It was announced on December 11 that an agent system Mozilla built around a specialist security model found 146 flaws in the current Firefox browser code in about three weeks, 17 of them high severity.",
+  "The design is the most important lesson: a first agent searches the code and tests hypotheses, then a first gate requires a reproducible crash, a second agent tries to refute the discovery and classify its severity, and finally a human engineer writes the fix and another engineer reviews it before merging.",
+  "It has not been announced how many flaws were actually fixed or in which release, so the number so far is the account of the company owning the model, while Mozilla's whole security program found and fixed in 2026 about eight times what it found in 2025.",
+  "Simply put: one agent hunts, one doubts, and a human decides — is your browser updated?",
+  "Do you trust flaws AI finds before human review?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2551,
+ "slug": "article-2551",
+ "title": "📞 An AI agent that makes phone calls on your behalf!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📞 An AI agent that makes phone calls on your behalf!",
+  "OpenAI has begun testing the ability of Dots agents inside ChatGPT to make phone calls on behalf of the user, with a small group of users for now.",
+  "The agent will always identify itself at the start of the call as an artificial intelligence assistant, so the other party does not think they are speaking to the account owner themselves.",
+  "The company has not announced a date for the wide launch, the permissions required, or how each call is approved, and some users fear the recipient will hang up as soon as they learn the caller is automated.",
+  "Simply put: your assistant may book and inquire by phone for you — would you trust it with an important call?",
+  "What is the first call you want an AI agent to make on your behalf?"
+ ]
+}

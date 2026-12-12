@@ -1,0 +1,23 @@
+{
+ "id": 2567,
+ "slug": "article-2567",
+ "title": "🤖 A raw model with no safety brakes!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 A raw model with no safety brakes!",
+  "Thinking Machines lab released the Inkling 2 Mini Base model on December 11, with 26.4 billion parameters. It is the raw starting point on which its assistant published in November was built, available under an open license at about 20 gigabytes in size.",
+  "The model accepts text and images and completes prompts like autocomplete, with no training in following instructions and no refusals or safety barriers, so the lab warns against deploying it directly as a chatbot; it is for researchers who want to shape its personality themselves.",
+  "Two thirds of the model's experts were pruned after initial training, then it was treated with distillation from a larger internal model, so its probabilities reflect that teacher's effect, not the training data alone, and no independent performance tests have been published for it.",
+  "Simply put: a raw mind waiting for someone to raise it — do you prefer raw or ready-made?",
+  "Do you trust a model that was not trained to refuse?"
+ ]
+}

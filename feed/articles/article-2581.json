@@ -1,0 +1,23 @@
+{
+ "id": 2581,
+ "slug": "article-2581",
+ "title": "🔑 329 AI Keys Stolen from Plain Text!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔑 329 AI Keys Stolen from Plain Text!",
+  "An analytics platform revealed on December 11 that an attacker chained several flaws between December 6 and 8 to reach its internal systems and stole 329 AI service keys belonging to its customers, most of them 250 keys for Google services.",
+  "The keys were not stolen from an encrypted vault, but found written in plain text inside AI chat logs, database queries, and settings processors. The attacker also viewed the names and emails of 321 customers, with no evidence of downloading analytics data or session recordings.",
+  "The stolen keys were revoked in cooperation with their providers, the platform logged out all its users as a precaution, and it is now adding screening that deletes secrets from texts before storing them, because a stolen key means running models at its owner's expense.",
+  "Simply put: your key inside a chat log is treasure for an attacker — where do you store your keys?",
+  "Have you ever pasted a secret key into a chat or a query?"
+ ]
+}

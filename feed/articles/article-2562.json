@@ -1,0 +1,23 @@
+{
+ "id": 2562,
+ "slug": "article-2562",
+ "title": "🚗 Ready-made driving intelligence that mounts on your car!",
+ "date": "2026-12-12",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🚗 Ready-made driving intelligence that mounts on your car!",
+  "Helm launched the OpenBox platform on December 11, ready-made physical AI software allowing companies to adapt perception, driving and simulation technologies to their own vehicles, industrial machines and robots.",
+  "The platform includes instant two- and three-dimensional perception for highway, city, mining and construction driving, camera-based driving capabilities such as steering, lane keeping and speed control, and automatic classification of raw sensor data without manual labeling.",
+  "It also simulates rare and dangerous scenarios from a few examples, and adapts to new cameras, radars and environments, while the customer's data remains their property and is not used to train others' models without permission.",
+  "Simply put: instead of building a car's intelligence from scratch, take it ready-made and adapt it — do you trust ready-made driving?",
+  "What is the first machine you want to drive itself?"
+ ]
+}

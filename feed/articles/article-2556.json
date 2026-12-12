@@ -1,0 +1,23 @@
+{
+ "id": 2556,
+ "slug": "article-2556",
+ "title": "🛡️ A fake certificate that bypasses login!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ A fake certificate that bypasses login!",
+  "A high-severity flaw scoring 8.6 was published on December 11 in OpenAM, an access management and login system, allowing authentication to be bypassed through a digital certificate containing special characters in its owner's name.",
+  "The reason is that the system merges certificate values into the user directory query without sanitizing them, so an attacker can alter the query before login completes, to match other accounts, explore directory data, or disable the service.",
+  "The fix is in version 16.1.2. Until updating, it is advised to disable certificate authentication if it is not necessary, accept certificates only from trusted authorities, and restrict access to trusted networks.",
+  "Simply put: a deceptive digital ID card opens the door — are your systems up to date?",
+  "Does your company use login with digital certificates?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2588,
+ "slug": "article-2588",
+ "title": "🎙️ Speech Transcription for Eight Hours and 93 Languages!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ Speech Transcription for Eight Hours and 93 Languages!",
+  "Google launched on December 10 two new models for turning speech into text: one instant model for calls and voice agents, and another for recorded files that processes audio up to eight hours long, with timing for every word and distinguishing up to eight voices in short clips.",
+  "The instant model is tuned for compressed phone lines, short replies amid noise, and account codes spoken letter by letter, and covers 88 languages, while the file model covers 93 languages. Both detect the language automatically and follow whoever switches language mid-sentence.",
+  "A list of up to a thousand specialist terms, such as medicine and law names, can be attached so they are written correctly. The technology has begun working in automatically translating all YouTube videos and in the Gemini app, and reaches the browser and the coding tool soon.",
+  "Simply put: your long meeting has become text timed to every word — would you rely on it at work?",
+  "What is the longest recording you wish you could turn into text with one tap?"
+ ]
+}
