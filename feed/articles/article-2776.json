@@ -1,0 +1,23 @@
+{
+ "id": 2776,
+ "slug": "article-2776",
+ "title": "🛡️ $370 Million for Cyber Defense That Fixes Itself!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ $370 Million for Cyber Defense That Fixes Itself!",
+  "Belgian cybersecurity company Aikido has raised $370 million in a round that lifted its value to $4 billion — four times its value less than a year ago — with an Abu Dhabi sovereign wealth fund affiliate among the new investors.",
+  "The company says the time between a vulnerability being announced and exploitation being attempted used to be measured in months and is now measured in hours with AI: when two serious flaws were announced in October, exploitation attempts reached tens of thousands within 45 minutes, then millions.",
+  "So its platform does not just find flaws in code, cloud, apps and devices — its agents verify the real risk, write the fix, test it and deploy it autonomously. More than 200,000 teams use it, and it plans to grow from 400 employees to over 700 in 2027.",
+  "Simply put: finding the flaw has become easy; the real race is fixing it before the attacker.",
+  "Would you trust an AI agent to deploy security fixes on its own?"
+ ]
+}

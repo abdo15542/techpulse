@@ -1,0 +1,23 @@
+{
+ "id": 2785,
+ "slug": "article-2785",
+ "title": "🛍️ Store Breach Exposes Birth Dates and Purchase History!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛍️ Store Breach Exposes Birth Dates and Purchase History!",
+  "Australian department store chain David Jones, with 38 locations in Australia and New Zealand, has announced a cyber incident in its customer information system in which an outside party accessed names, emails, addresses, phone numbers, birth dates and old purchase history.",
+  "The company says credit card data is not in that system. It stopped in-store redemption of reward vouchers sent by email and asked customers to reset their passwords, while redemption continues online, in the app and with gift cards.",
+  "The company has not announced when the activity began, how many people are affected or who the attacker is. The investigation is ongoing and the list of data may grow, and the practical risk is that a scam message mentioning your real purchases and birth date looks very convincing.",
+  "Simply put: your purchase history could become scam bait designed just for you.",
+  "Do you reset your password immediately when a breach is announced?"
+ ]
+}

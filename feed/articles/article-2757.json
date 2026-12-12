@@ -1,0 +1,23 @@
+{
+ "id": 2757,
+ "slug": "article-2757",
+ "title": "🔐 A flaw in a cold wallet threatens its owners' coins!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A flaw in a cold wallet threatens its owners' coins!",
+  "French company Ledger, maker of offline crypto storage devices, has confirmed a security flaw that could endanger certain accounts using old versions of its Bitcoin app after sending funds from newer-format addresses.",
+  "The company then expanded its warning hours later to include seven other coin apps, attributing the flaw to a defect in its software development kit that weakened the generation of random numbers used in signing transactions.",
+  "The company issued fixes and urged those affected to update their devices and move their funds when needed, while researchers spotted 22 addresses with previous suspicious losses and estimated that about 1,211 Bitcoin could be at risk, without proof that all of them belonged to the company's users or were actually stolen.",
+  "Simply put: even a wallet not connected to the internet needs its security updates.",
+  "Do you update your crypto wallet regularly?"
+ ]
+}

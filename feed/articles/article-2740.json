@@ -1,0 +1,23 @@
+{
+ "id": 2740,
+ "slug": "article-2740",
+ "title": "🛡️ A breach hits a children's education app and their parents' data!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A breach hits a children's education app and their parents' data!",
+  "On December 11, Nazara announced a security incident at its subsidiary operating the children's education app Kiddopia, after an unauthorized party entered cloud systems with exposed login credentials.",
+  "The affected data may include contact, account and transaction information, limited payment card data without their full numbers, and in a few cases bank account details and identity documents, and the investigation is still ongoing to confirm the true scale.",
+  "The company contained the incident and the service was not disrupted, and it notified data protection authorities in India, Britain and Ireland.",
+  "Simply put: one children's app with exposed login credentials can open a door to the whole family's data.",
+  "Do you check the permissions of your children's apps?"
+ ]
+}

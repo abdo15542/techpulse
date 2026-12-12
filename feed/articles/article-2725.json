@@ -1,0 +1,22 @@
+{
+ "id": 2725,
+ "slug": "article-2725",
+ "title": "🛠️ The game Rust builds its own engine from scratch!",
+ "date": "2026-12-12",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r473-w473-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🛠️ The game Rust builds its own engine from scratch!",
+  "The game Rust is moving from the Unity engine to an in-house engine its developers built specifically for it, and the server version has been available since December 3 on a test branch on Steam.",
+  "The team aims to make the player version available before the end of the year, the engine relies on Vulkan only, and the minimum performance of a busy official server jumped from 27 to 217 frames per second.",
+  "Simply put: an engine designed for one game could mean greater smoothness when crowded.",
+  "Does frame rate matter more to you than graphics?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": 2778,
+ "slug": "article-2778",
+ "title": "🔐 Ad Platform Breach Copies Encrypted Passwords!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 Ad Platform Breach Copies Encrypted Passwords!",
+  "British classified ads platform Gumtree has announced temporary unauthorized access to part of its systems, discovered and stopped quickly, during which basic account and contact data for some users was copied.",
+  "The copied data included names, email addresses and passwords in a protected encrypted form rather than readable text, plus phone numbers for some customers, while no financial information, payment cards or bank account numbers were copied because they are not stored in the affected systems.",
+  "The company emailed those affected on December 11 and said anyone who did not receive a message was not affected. It brought in independent specialists, notified the British data protection authority, and advised changing passwords directly through the official website or app, and anywhere else they were reused.",
+  "Simply put: encryption protects your password, but reusing it opens other doors.",
+  "Do you use the same password on more than one account?"
+ ]
+}

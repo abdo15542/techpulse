@@ -1,0 +1,23 @@
+{
+ "id": 2786,
+ "slug": "article-2786",
+ "title": "✈️ Airline Account Breach Exposes Emails and Password Fingerprints!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "✈️ Airline Account Breach Exposes Emails and Password Fingerprints!",
+  "Hungarian low-cost airline Wizz Air announced it discovered on December 10 that an unauthorized party accessed the email addresses linked to customer accounts and their password fingerprints — mathematical representations that verify sign-in without storing the original password.",
+  "The company confirmed the passwords themselves were not directly exposed and payment card data was not affected, did not announce how many people were affected, and said it secured the system, stopped the access, applied security updates and is monitoring its systems closely.",
+  "It urged those affected to change their passwords quickly and beware of messages impersonating it, because a fingerprint can be cracked if the password is weak and exposed emails raise phishing risk. There is no confirmed link to a payment provider incident that hit two other European airlines.",
+  "Simply put: even a password fingerprint deserves an immediate change when it leaks.",
+  "Do you change your password at the first security warning?"
+ ]
+}

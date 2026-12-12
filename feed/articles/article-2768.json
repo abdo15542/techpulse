@@ -1,0 +1,23 @@
+{
+ "id": 2768,
+ "slug": "article-2768",
+ "title": "🔐 Your fingerprint instead of a password to buy apps!",
+ "date": "2026-12-12",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "🔐 Your fingerprint instead of a password to buy apps!",
+  "Google has begun notifying users that confirming app purchases and in-app purchases in the Google Play store will by default use fingerprint or face recognition instead of a password, with the change arriving gradually over the coming weeks.",
+  "The switch applies to anyone who registered a fingerprint or face on their device and did not choose another confirmation method themselves, and it is possible to return to a password from the 'Payments and subscriptions' settings then 'Purchase verification', and to choose confirmation every time or every 30 minutes.",
+  "But an important warning: any fingerprint or face registered on the device can confirm purchases for all accounts on it, so a child you shared the device with could buy if they registered their fingerprint on it, and apps for children under twelve always request confirmation.",
+  "Simply put: buying is now a touch of a finger, so pay attention to who registered their fingerprint on your phone.",
+  "Do you prefer confirming your purchases with your fingerprint or with a password?"
+ ]
+}

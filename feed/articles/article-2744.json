@@ -1,0 +1,23 @@
+{
+ "id": 2744,
+ "slug": "article-2744",
+ "title": "💻 A third emergency update fixes Bluetooth calls in Windows 11!",
+ "date": "2026-12-12",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computers"
+ ],
+ "body": [
+  "💻 A third emergency update fixes Bluetooth calls in Windows 11!",
+  "On December 11, Microsoft released a third emergency update in four days to fix a bug that broke hands-free Bluetooth calls in Windows 11, after the month's security update caused it.",
+  "The computer paired with the phone successfully, but calls through the phone-link app did not work and the dial pad disappeared, while Bluetooth headsets were unaffected because they work differently.",
+  "The update installs automatically, but processor-speed reporting in Task Manager is still broken awaiting a later fix.",
+  "Simply put: one update broke the calls, and three updates followed to fix them.",
+  "Have you faced problems after recent Windows updates?"
+ ]
+}

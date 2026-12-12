@@ -1,0 +1,23 @@
+{
+ "id": 2771,
+ "slug": "article-2771",
+ "title": "🎙️ $6 Million for an AI Voice Your Company Owns!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎙️ $6 Million for an AI Voice Your Company Owns!",
+  "Paris lab Blint has raised €5.56 million ($6 million) in seed funding to help companies train, run and own AI voice models instead of renting ready-made APIs.",
+  "The company says the strongest voice models get roughly one in five conversations wrong on real traffic, and the cheapest systems cost at least $2 an hour, while its platform lets firms connect voice data, evaluate open models, train them and deploy them in days instead of months, at up to 40 times lower running cost.",
+  "In a test transcribing French children's speech, the company says its model beat nine leading closed APIs with 50% fewer critical errors and transcripts in under 300 milliseconds, and it will start onboarding partners in the first quarter of 2027.",
+  "Simply put: your product's voice could become an asset you own, not a service you rent.",
+  "Would you trust a voice assistant that gets one in five conversations wrong?"
+ ]
+}

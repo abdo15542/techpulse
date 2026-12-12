@@ -1,0 +1,23 @@
+{
+ "id": 2750,
+ "slug": "article-2750",
+ "title": "🔋 Ten battery factories return to work after a cyberattack!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔋 Ten battery factories return to work after a cyberattack!",
+  "South Korea's LG Energy Solution, a battery supplier to companies such as Tesla and General Motors, has resumed work at ten of its fifteen factories around the world, after an external cyberattack shut them all down at once.",
+  "The company had disconnected its systems as a precaution and stopped production at all its factories, then restarted them gradually after safety checks, while five factories remained stopped awaiting their turn, without being named.",
+  "The company has not yet confirmed the extent of the damage or any data leak, while signs of intrusion also appeared in cloud systems managed by the group's IT arm for affiliated companies, and the investigation with authorities is ongoing.",
+  "Simply put: one attack on the network can shut down battery factories across several continents.",
+  "Would electric cars be affected if one battery supplier stopped?"
+ ]
+}

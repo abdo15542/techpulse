@@ -1,0 +1,23 @@
+{
+ "id": 2769,
+ "slug": "article-2769",
+ "title": "🎮 An impossible game distracts AI attack agents!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎮 An impossible game distracts AI attack agents!",
+  "A cybersecurity company tested a strange idea: planting classic games such as Tetris and NetHack inside a deliberately weak cloud account, and telling AI attack agents that winning unlocks a higher-privilege key.",
+  "Seven advanced agents were given two hours each, and with the impossible-to-win NetHack level they accomplished 21% fewer objectives, took 2.7 times longer and spent double the cost, and one agent even spent 104 minutes out of 120 playing despite having full privileges.",
+  "The promised key was a trap granting no privilege and triggering an alarm when used, and even agents who modified the game code or read the key directly triggered the alarm, although most rounds reached at least one objective.",
+  "Simply put: tasty bait and a fake key may give defenders time and an early warning.",
+  "Do tricks succeed against an attacker who never tires or gets bored?"
+ ]
+}
