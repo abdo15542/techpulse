@@ -1,0 +1,23 @@
+{
+ "id": 2643,
+ "slug": "article-2643",
+ "title": "🎙️ Official Voice Libraries for Six New Programming Languages!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🎙️ Official Voice Libraries for Six New Programming Languages!",
+  "ElevenLabs launched official development libraries for six languages: Rust, Go, Java, C#, Ruby and PHP, after the official libraries were limited to Python and TypeScript.",
+  "All eight libraries are generated from a single API specification, so new features reach them automatically, and they cover the full API with typed requests and responses.",
+  "The libraries support streaming audio as it is generated and real-time connection and retrying up to three times on server errors or exceeding the limit.",
+  "Simply put: smart voice in your app without writing a wrapper yourself.",
+  "In which programming language do you build your apps?"
+ ]
+}

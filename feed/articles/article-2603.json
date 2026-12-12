@@ -1,0 +1,23 @@
+{
+ "id": 2603,
+ "slug": "article-2603",
+ "title": "✨ An Open Model with a Million-Token Context That Runs on Your Desk!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "✨ An Open Model with a Million-Token Context That Runs on Your Desk!",
+  "On December 10, Meta announced a new open-weight model called Muse Spark Open, designed for coding, software development, and complex multi-step tasks, with hundreds of billions of parameters and a context window of up to one million tokens.",
+  "Notably, a partnership with Apple will bring the model to Mac Studio machines running the M5 Ultra chip, so developers can run AI agents that work through consecutive steps directly on their devices without sending their code to outside servers.",
+  "Open weights mean any team can download the model, run it, and modify it on its own hardware, instead of paying for every request to a cloud service.",
+  "Simply put: a giant model living on your desk, so do you trust local processing?",
+  "Do you prefer AI on your device or in the cloud?"
+ ]
+}

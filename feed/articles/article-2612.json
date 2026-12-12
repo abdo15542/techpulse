@@ -1,0 +1,23 @@
+{
+ "id": 2612,
+ "slug": "article-2612",
+ "title": "🛠️ One Platform Gathers Coding Agents and Reviews Their Code!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛠️ One Platform Gathers Coding Agents and Reviews Their Code!",
+  "On December 9, Linear unveiled a new generation of its platform including Workbench, a cloud coding environment that works with any coding agent, its own agent Linear Code, which is available now, and a review agent that checks code against previous plans and decisions and is in beta.",
+  "Workbench is still in an optional beta and brings cloud and local agents together in one place, while other tools arrive later, such as Signals for customer feedback and Autopilot for automatically sorting tasks.",
+  "The idea is that planning, building, and reviewing happen on one platform, reducing switching between many tools while developing software.",
+  "Simply put: a team of coding agents under one roof, so does it replace the programmer?",
+  "Do you trust an AI agent to review code written by another agent?"
+ ]
+}

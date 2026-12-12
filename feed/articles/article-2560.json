@@ -1,0 +1,23 @@
+{
+ "id": 2560,
+ "slug": "article-2560",
+ "title": "🏦 A browser extension that swaps your transfer recipient!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🏦 A browser extension that swaps your transfer recipient!",
+  "A fraud tool named WalletLink was disclosed on December 10, based on a malicious extension for the Chrome browser on Windows, targeting 14 banking apps and changing the bank transfer recipient and sometimes its amount at the moment of confirmation.",
+  "The tool hides the change from you by rewriting the following screens so you see your original details, prevents downloading the confirmation receipt, and may even replace the bank's support numbers with the fraudsters' numbers and steal login details and verification codes.",
+  "The extension arrives via a fake invoice attachment or a fake verification page asking you to paste a command, and disguises itself with a name starting with Cloud followed by random letters. Removing it alone is not enough; it is advised to scan the computer and change passwords from a clean device.",
+  "Simply put: your screen says one thing and the bank receives another — do you review transfer details in the phone app?",
+  "When did you last check your browser extensions?"
+ ]
+}

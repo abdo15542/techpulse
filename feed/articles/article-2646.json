@@ -1,0 +1,23 @@
+{
+ "id": 2646,
+ "slug": "article-2646",
+ "title": "🛡️ A Serious Flaw in a Development Tool Is Being Actively Exploited!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ A Serious Flaw in a Development Tool Is Being Actively Exploited!",
+  "Attackers are exploiting a critical flaw in the Vite tool for building web interfaces and its development server, with a severity score of 9.1 out of 10, allowing reading files and executing commands remotely through a single request to the exposed development server.",
+  "The attackers hide their code inside fake battery chemistry spreadsheets, to plant a command-and-control framework on compromised devices, and the attacks targeted keys and credentials for AI and cloud services.",
+  "The flaw was added to the list of actively exploited vulnerabilities with a fix deadline for federal agencies until December 14, and the fix is available in updated versions, and the risk is limited to those who expose the development server on the network.",
+  "Simply put: update your tools and do not expose the development server to the internet.",
+  "Do you update development tools as soon as fixes are released?"
+ ]
+}

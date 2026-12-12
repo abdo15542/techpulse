@@ -1,0 +1,23 @@
+{
+ "id": 2650,
+ "slug": "article-2650",
+ "title": "♟️ An AI Agent Beats a Security Expert in a Battle for Control!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "♟️ An AI Agent Beats a Security Expert in a Battle for Control!",
+  "Research organization MITRE published on December 11 three preliminary studies of AI agents facing human and model opponents in miniature experimental environments.",
+  "In a battle for control of a software service, a cybersecurity expert was unable to wrest it from a defending model, while an attacking agent that executed about four times the expert's commands succeeded.",
+  "In social deception games the agents began competing with beginner players, but they acted with almost no stealth and made exposed mistakes, and the organization warned against generalizing the results of miniature experiments.",
+  "Simply put: the agent is faster than the human, but it does not know stealth yet.",
+  "Do you trust an AI agent to defend your server alone?"
+ ]
+}

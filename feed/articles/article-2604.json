@@ -1,0 +1,23 @@
+{
+ "id": 2604,
+ "slug": "article-2604",
+ "title": "🍎 Apple Is Building an Agent That Controls Your Apps, Browses, and Codes for You!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🍎 Apple Is Building an Agent That Controls Your Apps, Browses, and Codes for You!",
+  "A recent job listing, spotted on December 11, revealed that Apple is exploring a new AI assistant that carries out complex requests by moving between apps, the browser, and external services, with capabilities for coding, web browsing, and device control.",
+  "The listing also points to safety safeguards such as isolating the agent in a protected environment and permission controls that define what it can do. Meanwhile, Apple is adding extra steps in macOS 27.3 to enable competing tools to control the computer, while iOS 27.3 expands Siri's integration with third-party apps.",
+  "So far there is no official product announcement or date; the information is inferred from a job listing and reports, not from an announced launch.",
+  "Simply put: Apple's agent is under construction, so would you hand it your device?",
+  "What is the first task you would give an agent that controls your apps?"
+ ]
+}

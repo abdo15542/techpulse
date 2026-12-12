@@ -1,0 +1,23 @@
+{
+ "id": 2618,
+ "slug": "article-2618",
+ "title": "🛡️ Six Vulnerabilities in a Popular Website Server: Update Now!",
+ "date": "2026-12-12",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Six Vulnerabilities in a Popular Website Server: Update Now!",
+  "On December 9, nginx released version 1.30.9 to fix six security vulnerabilities that could disrupt website traffic or expose server memory in certain configurations, with the same fixes in the mainline version 1.31.11.",
+  "The most dangerous is a flaw letting a remote attacker read uninitialized memory from the server process without logging in, but under specific configuration conditions, while other flaws could crash server processes or overflow their memory in request and video processing.",
+  "These vulnerabilities are separate from the earlier November ones, so anyone who updated then also needs the December update, with priority for internet-facing servers.",
+  "Simply put: one update closes six doors, so is your server up to date?",
+  "Do you update your software as soon as a security fix is released, or put it off?"
+ ]
+}

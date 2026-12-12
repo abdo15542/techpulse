@@ -1,0 +1,23 @@
+{
+ "id": 2628,
+ "slug": "article-2628",
+ "title": "⚡ AI Reroutes Grid Electricity in Fractions of a Second!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚡ AI Reroutes Grid Electricity in Fractions of a Second!",
+  "Google DeepMind presented two models on December 11 to tackle power grid congestion, when there is enough energy but some lines are full, so electricity does not reach where it is needed.",
+  "The first model suggests transformer settings that direct the flow of power, and the second suggests substation switches to open or close, and both work in fractions of a second.",
+  "In simulations of American grids, the first reduced overloads by 31 percent at a speed 100 to 1,000 times faster than traditional methods, and the second reduced them by 21 percent, and testing is still in simulation before any real use.",
+  "Simply put: electricity is directed intelligently instead of being wasted, so will it reach your country?",
+  "Do you trust AI to run your city's power grid?"
+ ]
+}

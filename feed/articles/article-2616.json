@@ -1,0 +1,23 @@
+{
+ "id": 2616,
+ "slug": "article-2616",
+ "title": "🧠 An AI Agent That Remembers Your Decisions and Has Its Own Account!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 An AI Agent That Remembers Your Decisions and Has Its Own Account!",
+  "On December 9, Microsoft announced that agent memory in Copilot Studio is now generally available, so an agent keeps useful context across conversations and recurring tasks, such as remembering a buyer's preferences and the decisions in an ongoing purchase case.",
+  "In a beta version, agents get their own accounts and identity in Microsoft 365 to take part in Teams and Outlook as a digital colleague, and an agent can also browse web apps through the Edge browser, enter information, and complete tasks.",
+  "Users keep control of their personal memories, and administrators can set limits on agents' spending and monitor their consumption.",
+  "Simply put: an agent that remembers and has its own email, so would you treat it as a colleague?",
+  "Are you comfortable with an AI agent remembering all your work decisions?"
+ ]
+}

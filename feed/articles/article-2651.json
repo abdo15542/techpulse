@@ -1,0 +1,23 @@
+{
+ "id": 2651,
+ "slug": "article-2651",
+ "title": "💼 A Finance Assistant Reads Your Screen Before You Ask!",
+ "date": "2026-12-12",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Business"
+ ],
+ "body": [
+  "💼 A Finance Assistant Reads Your Screen Before You Ask!",
+  "Microsoft rolled out Copilot chat inside the Dynamics 365 Finance and Supply Chain apps in public preview, reading the context of the page, the selected record and the company.",
+  "You can ask it about late purchase orders or what needs your attention today, and the answer comes as a summary, table or chart with links to the original records.",
+  "It can also draft new purchase requests, but it shows the change and asks for your confirmation before saving, and always works within your account permissions.",
+  "Simply put: you ask about your work in your language, and the assistant knows where you stand.",
+  "Do you trust a smart assistant to prepare purchase requests for your review?"
+ ]
+}

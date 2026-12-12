@@ -1,0 +1,23 @@
+{
+ "id": 2657,
+ "slug": "article-2657",
+ "title": "🏥 An open medical model that runs inside the hospital!",
+ "date": "2026-12-12",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Health"
+ ],
+ "body": [
+  "🏥 An open medical model that runs inside the hospital!",
+  "Google has released MedGemma 2, an open model for healthcare developers, trained to read electronic health records and medical literature.",
+  "The model can query patient records and calculate clinical risk scores, and it runs on the organization's own devices, so sensitive data stays inside.",
+  "The first generation was downloaded more than 10 million times and developers built more than 1,000 derivative models on it, but it is a tool for developers, not a medical device for direct diagnosis.",
+  "Simply put: medical AI that stays within the hospital walls.",
+  "Would you prefer your health data to stay only inside your hospital?"
+ ]
+}
