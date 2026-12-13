@@ -1,0 +1,22 @@
+{
+ "id": 3136,
+ "slug": "article-3136",
+ "title": "📓 A 9.4-rated SiYuan flaw hides code in your imported notes calendar!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📓 A 9.4-rated SiYuan flaw hides code in your imported notes calendar!",
+  "On December 10, a serious flaw rated 9.4 was published in the SiYuan notes app before version 3.9.0, allowing code injection through an unencoded database-field identifier inside calendar attributes, so the code runs when you display the calendar.",
+  "The attack path is that a specially crafted compressed import file is sent to you, you import it and then open the calendar view, and the malicious identifier executes code with the desktop app process's permissions. This is more dangerous than an ordinary web page, because the desktop app may reach your local files depending on your account permissions. The flaw is stored code injection, meaning the danger stays inside the imported data until the app displays it. The fix is in version 3.9.0, so update before importing files from others, and do not import a notes archive from a source you do not trust, especially if you will open its calendar or databases. Wide exploitation has not been confirmed, but the basic attack condition is one action by you: importing, then viewing.",
+  "Simply put: an imported notes file may carry code, not just text.",
+  "Do you import notes files from people you do not know?"
+ ]
+}

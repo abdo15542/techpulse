@@ -1,0 +1,22 @@
+{
+ "id": 3120,
+ "slug": "article-3120",
+ "title": "🔓 A 9.4-rated Socket Proxy flaw opens server files to containers!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 A 9.4-rated Socket Proxy flaw opens server files to containers!",
+  "On December 12, a vulnerability rated 9.4 was published in Socket Proxy, the tool that sits between clients and the Docker interface to restrict what they can do, as the option limiting which host folders may be mounted inside containers did not check every form of request, so it could be bypassed in four ways.",
+  "The check assumed the request path carries the interface version number, while Docker accepts the same path without a number, it did not recognise a mount that looks like an ordinary storage volume but is in fact a host folder, it did not check creating a named volume backed by a host folder and then using only its name, it accepted inheriting mounts from another container, and it passed through malformed requests it could not parse. The result is that a client allowed to create containers, services or volumes can mount any host folder outside the list, read and modify its files and perhaps take full control of the host, with the danger clearest for limited-permission service clients. The fix in version 1.13.0 unifies paths, checks mount options and rejects inheritance and malformed requests, but the tool remains a request filter, not an isolation sandbox, so creation permissions should only be granted to already-trusted clients.",
+  "Simply put: an allowlist that does not check every request format is not an allowlist.",
+  "Would you trust a single filter to protect your container interface?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3134,
+ "slug": "article-3134",
+ "title": "🗂️ Claude Explore gathers your colleagues' tools so you adapt them instead of building from scratch!",
+ "date": "2026-12-13",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Smartphones"
+ ],
+ "body": [
+  "🗂️ Claude Explore gathers your colleagues' tools so you adapt them instead of building from scratch!",
+  "On December 9, Anthropic launched the experimental Claude Explore page on web and desktop, to discover the tools, dashboards and small apps your colleagues made by describing them to Claude, and use them as they are or make your own copy and adapt it.",
+  "The problem it addresses is that a tool usually stays with its maker and whoever they sent it to, so another team rebuilds the same thing. Company pages are available to Team and Enterprise plans, enabled by default on the Team plan while the Enterprise owner must turn them on, and they are not in the mobile app or for organisations ready for health-privacy rules. Administrators can highlight selected tools, and only work you can already open appears, so the page makes nothing public and does not widen access permissions. There is also a carefully curated public page to browse, but it is unavailable in the European Union and Britain. Before copying a colleague's tool, review what files and saved data it carries, as the copy may inherit more than you see.",
+  "Simply put: a company tool library stops reinventing the wheel every time.",
+  "Do you reuse your colleagues' tools or build your own from scratch?"
+ ]
+}

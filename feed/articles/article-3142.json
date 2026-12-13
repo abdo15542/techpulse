@@ -1,0 +1,22 @@
+{
+ "id": 3142,
+ "slug": "article-3142",
+ "title": "📹 BlackVue Camera Flaw Scores 10, Exploit Published, and the Company Has Not Responded!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📹 BlackVue Camera Flaw Scores 10, Exploit Published, and the Company Has Not Responded!",
+  "A dangerous memory overflow flaw in the BlackVue K970X Plus dashcam running firmware 1.003 was published on December 12 with a score of 10 out of 10, and its exploit is publicly available while the company has not responded to early disclosure and no fix has been announced.",
+  "The flaw is in an embedded web handler for managing location data, which does not check the length of a value sent to it before copying it into fixed-size memory, so a long input overflows and writes over adjacent memory that controls the execution path. An attacker needs no password and no click from the user; reaching the camera's interface over the network is enough, and that could put recordings, location history, and the device's communications at risk, while a compromised fleet camera becomes an entry point into the network it joins. Widespread exploitation has not been confirmed yet, but until a fix appears, the solution is to isolate the camera's interface from the internet and shared networks and disable remote access whenever possible.",
+  "Simply put: a dashcam with an exposed web interface could become a door into your network.",
+  "Is your dashcam's interface connected to your home or work network?"
+ ]
+}

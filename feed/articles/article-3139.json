@@ -1,0 +1,22 @@
+{
+ "id": 3139,
+ "slug": "article-3139",
+ "title": "🛰️ Kepler and SES Link Two Satellites by Laser Across Different Orbits for 15 Minutes!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🛰️ Kepler and SES Link Two Satellites by Laser Across Different Orbits for 15 Minutes!",
+  "Kepler and SES announced on December 10 the success of a 15-minute optical laser link between a data relay satellite belonging to the former and the latter's Meosphere Pathfinder 1 mission aboard the Gravitas satellite, despite their different orbits and orbital planes.",
+  "What matters is that the two laser terminals came from different manufacturers but were built to a common standard, so they were able to find each other, establish a stable connection, and exchange a continuous stream of data in both directions without passing through a ground station. This means satellites from different companies could become a single network that moves data between orbital layers and chooses alternative routes when needed, instead of each system staying closed to its own hardware. But the experiment was a short compatibility proof, and neither the transfer speed nor the data volume was announced, so it does not mean a complete operational network is finished yet.",
+  "Simply put: one common standard let two companies' satellites talk by laser.",
+  "Do you prefer an open satellite network for all companies or one closed system?"
+ ]
+}

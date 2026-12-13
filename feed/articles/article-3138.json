@@ -1,0 +1,22 @@
+{
+ "id": 3138,
+ "slug": "article-3138",
+ "title": "🌡️ Omen Raises $47 Million for Sensors That Monitor AI Center Coolant!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🌡️ Omen Raises $47 Million for Sensors That Monitor AI Center Coolant!",
+  "It was announced on December 13 that Omen has raised $47 million, including a $31 million round that closed in June, to build sensors that continuously monitor the liquid cooling AI chips in data centers.",
+  "The sensors measure temperature, acidity, and contaminants moment by moment, because deteriorating coolant quality can weaken chip performance or shut chips down and cause major losses. The company says it has $100 million in contracts with large institutions and data center operators, that its team numbers about 40 people, and that it manufactures its sensors itself in 45,000 square feet of production space in San Francisco and Irvine. Instant diagnosis could also reduce water waste, since it detects localized contamination before an operator has to drain the entire cooling system. But the contract value comes from the company itself and its details are undisclosed, and the real test is preventing actual failures in working centers, not the size of the contracts alone.",
+  "Simply put: the health of the cooling water has become part of the health of the AI chip itself.",
+  "Did you know that coolant could shut down an entire data center?"
+ ]
+}

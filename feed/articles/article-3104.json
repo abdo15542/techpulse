@@ -1,0 +1,22 @@
+{
+ "id": 3104,
+ "slug": "article-3104",
+ "title": "🔑 A Better Auth flaw sends your account recovery code to an email that resembles yours!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r511-w511-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔑 A Better Auth flaw sends your account recovery code to an email that resembles yours!",
+  "Two flaws rated 9.1 out of 10 were disclosed on December 12 in the Better Auth authentication library: the first lets your account be stolen with a recovery code sent to an email resembling yours with a decorated letter, and the second bypasses two-step verification in desktop apps; the fix is in version 1.7.16.",
+  "The trick lies in databases that do not distinguish decorated letters from undecorated ones: the attacker owns a decorated version of the victim's email, requests a password recovery code, the database matches the two emails and hands him the victim's code, and he takes over the account with no credentials at all. The second is in the desktop integration: an authorization code issued before the second step can be exchanged for a full session, skipping two-step verification for someone who only knows the password. The risk depends on what you enabled: the email-code plugin or the desktop integration; those who enabled neither are not exposed this way. There is no published workaround beyond disabling the code-recovery and desktop-flow endpoints until upgrading, and reviewing recovery requests for decorated emails. So the verdict comes from upgrading the library and its plugin together and checking the logs, not from upgrading alone.",
+  "Simply put: one decorated letter over your email opens your account to someone else.",
+  "Have you enabled two-step verification on your important accounts?"
+ ]
+}

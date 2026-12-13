@@ -1,0 +1,22 @@
+{
+ "id": 3130,
+ "slug": "article-3130",
+ "title": "🔓 A LangBot audit reveals an open port and telemetry running by default!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 A LangBot audit reveals an open port and telemetry running by default!",
+  "An audit of LangBot's code was published on December 13; it is an open-source gateway you host yourself to connect AI agents to chat apps such as Slack, Discord and Telegram, and the audit found its default settings may expose it to the network and send operational measurements before the operator changes them.",
+  "The management interface listens by default on all network interfaces on port 5300 and allows browser requests from any origin, so the port becomes reachable from outside on a public server without a firewall or reverse proxy. Telemetry also runs by default, sending aggregated execution traces every 180 seconds, though the counters are limited to operational data such as the model name and number of calls, not raw conversation text. Local tool servers also run by default in self-hosting, and plugin isolation limits are not mandatory as in the cloud version. In return, the audit found a clear open licence, strong password encryption, digital signing for approved plugins and worker-count limits. The fix before running it: restrict the interface to the machine itself, turn off telemetry, and disable local tools unless you trust every command in them.",
+  "Simply put: self-hosting does not mean privacy if you leave the defaults as they are.",
+  "Do you review privacy settings before running any AI tool?"
+ ]
+}

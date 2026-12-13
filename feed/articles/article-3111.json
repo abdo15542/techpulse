@@ -1,0 +1,22 @@
+{
+ "id": 3111,
+ "slug": "article-3111",
+ "title": "🩻 New Lantern raises $55 million to replace all radiology screens!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🩻 New Lantern raises $55 million to replace all radiology screens!",
+  "New Lantern raised $55 million on November 30 in a Series B round led by Bessemer to build a single AI workspace that replaces the radiologist's three old systems.",
+  "Today the doctor moves between the image viewer, the exam list and the report-writing tool, and every new AI tool added a fourth screen instead of lightening the work. The company's platform combines the three in one browser: the doctor reads the image, writes and signs without switching systems, and its smart assistant starts drafting the report from what the doctor does in the viewer before he even opens the exam, then the doctor reviews and corrects it and the AI checks the report against the images. Radiology image volume grows about 10 percent a year and radiologists are few and exhausted; the company says hundreds of doctors use its platform and its contracted revenue has multiplied sevenfold since January. But no revenue or customer figures are published and no independent performance data exists, and legal responsibility for the AI report is unsettled, so the verdict will come from hospitals renewing after a full year.",
+  "Simply put: instead of adding AI to the old screens, replace all the screens.",
+  "Would you trust a radiology report drafted by AI and signed by the doctor?"
+ ]
+}

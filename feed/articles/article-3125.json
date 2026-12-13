@@ -1,0 +1,22 @@
+{
+ "id": 3125,
+ "slug": "article-3125",
+ "title": "🛡️ Aikido Security raises $370 million at a $4 billion valuation to fix flaws by itself!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Aikido Security raises $370 million at a $4 billion valuation to fix flaws by itself!",
+  "On December 3, Belgian company Aikido Security announced it had raised $370 million in a Series C round at a $4 billion valuation, led by its previous investor PSG with participation from a subsidiary of the Abu Dhabi Investment Authority, Headline, Macquarie and Teachers' Venture Growth, just ten months after a round that valued it at $1 billion.",
+  "The company says its revenue grew fivefold since January and that more than 200,000 teams use its platform, including well-known finance and technology companies. Its argument is that the time to exploit a flaw after disclosure is now hours, not months, because AI makes it easier for attackers to find weaknesses and execute them against many targets at once, so the bottleneck is no longer discovering the flaw but getting the fix into production. Its platform secures code, cloud, applications and devices in one system, verifies which findings are a real danger, then creates, tests and deploys the fix by itself. The money will go to a self-healing cloud and device and employee security, and it plans to grow from 400 employees to more than 700 in 2027. But no revenue figures are published, and the verdict rests on automated fixes that do not break production.",
+  "Simply put: detection has become cheap, and fast fixing is the product.",
+  "Would you trust an agent to fix your flaws and deploy the fix alone?"
+ ]
+}

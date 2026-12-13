@@ -1,0 +1,22 @@
+{
+ "id": 3103,
+ "slug": "article-3103",
+ "title": "🚪 Letta leaves its database with a default password everyone knows!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r511-w511-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚪 Letta leaves its database with a default password everyone knows!",
+  "Two flaws rated 9.8 out of 10 were disclosed on December 12 in the Letta AI agent platform, caused by its own default settings: its database is published on the network with a default username and password, and its API is open with no authentication at all, with no fixed release published yet.",
+  "Anyone who follows the quick-start guide literally inherits both risks together. The first is that the top-privilege database admin account runs on known default credentials, so a remote attacker with no account at all can read and modify every tenant's agents, messages and secrets, and even run system commands. The second is that the default configuration file does not enable secure mode, so the password layer is never added and every API path is open, including one that runs Python code inside the server and the admin paths. The manual remedy is clear: close the database port to the outside, change its password, enable secure mode with a server password, do not expose the port to untrusted networks, then review logs for earlier external connections. So the verdict comes from checking your setup today, because anyone who installed with the defaults has been exposed since installation day.",
+  "Simply put: the door was not broken; it was left open from the factory.",
+  "Have you changed the default passwords on your servers?"
+ ]
+}

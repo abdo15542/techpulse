@@ -1,0 +1,22 @@
+{
+ "id": 3107,
+ "slug": "article-3107",
+ "title": "👁️ The open Molmo 3 model estimates distances and draws 3D boxes!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r511-w511-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "👁️ The open Molmo 3 model estimates distances and draws 3D boxes!",
+  "The Allen Institute for AI launched the open Molmo 3 model on December 12 in 4- and 8-billion-parameter versions, with the code, weights and training data in full, specializing in understanding three-dimensional space, where ordinary vision models stumble.",
+  "Usual models describe an image but err in estimating real distance, surface orientation and tracking an object across different angles — essential questions for a robot that wants to grasp a cup, not describe it. Molmo 3 points to objects, tracks their boundaries and draws 3D boxes around them without an external helper model, and its Do Points feature draws instruction steps as arrows and icons over the image itself; its data was built by humans who drew movements and positions on images. Its technical report says the 8-billion version achieves 83 percent accuracy in estimating point distances and outperforms larger closed systems on specific spatial questions. But specialized models still lead on classic benchmarks, large commercial models lead on other pointing tasks, and long-video processing slipped slightly from its predecessor. So the verdict will come when independent researchers try it on real robots; it is available now for testing and local integration.",
+  "Simply put: a small open model that sees depth, not just the picture.",
+  "Would you trust a robot that estimates distance with an open model?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3145,
+ "slug": "article-3145",
+ "title": "🌐 Apache 2.4.72 Fixes 14 Flaws, the Worst Allowing Code Execution via the Modern Web Protocol!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌐 Apache 2.4.72 Fixes 14 Flaws, the Worst Allowing Code Execution via the Modern Web Protocol!",
+  "Version 2.4.72 of the Apache web server was released on December 9, fixing 14 security flaws: one critical, four important, four moderate, and five low, and all operators are advised to upgrade to it.",
+  "The worst is a concurrency flaw in the modern web protocol module affecting versions 2.4.17 through 2.4.71, where concurrent requests to a resource that reverse-looks-up the client's hostname corrupt server memory and may execute code remotely, affecting only servers with the protocol enabled together with a configuration that looks up hostnames. Another important flaw in the encryption module lets an unauthenticated client crash the server process or possibly execute code through an error in the encryption protocol on a modern connection during ongoing requests. The remaining flaws include certificate authentication bypass, process crashes, and local privilege escalation. Disabling the modern protocol closes some paths but not all, so the complete solution is upgrading or applying the distribution's patched package, then restarting the server.",
+  "Simply put: one update closes 14 doors in a single web server.",
+  "Is your website running a server version that still receives fixes?"
+ ]
+}

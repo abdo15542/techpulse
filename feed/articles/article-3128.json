@@ -1,0 +1,22 @@
+{
+ "id": 3128,
+ "slug": "article-3128",
+ "title": "📞 AgentPhone raises $4.5 million to give every AI agent its own phone number!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📞 AgentPhone raises $4.5 million to give every AI agent its own phone number!",
+  "On December 10, AgentPhone announced it had raised $4.5 million in a seed round backed by Y Combinator, Robinhood Ventures, Swift Ventures, Pioneer Fund and Ripple Fund, to build phone infrastructure designed for AI agents, not humans.",
+  "The service gives the agent one number for voice calls, text messages, RCS, iMessage and WhatsApp through a single programming interface and a single webhook, and the agent can register itself and get its number, while the company handles linking the number to a verified company or person and finishing telecom approvals in about 48 hours. The company says its agents made more than 50 million calls and messages in the last 30 days, that 7,500 customers have signed up since its April launch, that its revenue doubled every month for six months, and that its team is just two people. The money will go to hiring its first engineers and expanding outside the United States, Canada and Britain, and it hopes to become a telecom company itself next year. But the usage and revenue figures come from the company, and the verdict rests on successful calls without nuisance or fraud, not on traffic volume alone.",
+  "Simply put: the AI agent now has a phone number, an identity and someone responsible for it.",
+  "Would you answer a call knowing the caller is an AI agent?"
+ ]
+}

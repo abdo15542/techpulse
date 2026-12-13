@@ -1,0 +1,22 @@
+{
+ "id": 3102,
+ "slug": "article-3102",
+ "title": "🔓 Four Incus flaws escape project limits to host control!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r511-w511-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 Four Incus flaws escape project limits to host control!",
+  "Four serious flaws were published on December 12 in Incus, the container and virtual machine manager, allowing a restricted project user or restricted certificate holder to bypass their limits and gain full control of the host machine; the fix is in version 7.7.0.",
+  "Limits are everything here: Incus is multi-tenant infrastructure, so a restricted project is supposed to see nothing else and not touch the host. The first flaw is a rename race in file updates that stores forbidden configuration keys enabling root commands. The second treats a client certificate missing from the certificate cache as unrestricted. The third, the most dangerous at 9.9 out of 10, lets a restricted certificate holder impersonate other users, including a local admin, via forwarded request headers inside the cluster. The fourth bypasses project restrictions for trusted certificate clients. There is no confirmed real-world exploitation yet, and no published workaround for those who cannot upgrade immediately beyond restricting certificate issuance and project membership to trusted people and reviewing forwarded-request logs. So the verdict will come when every cluster member is upgraded to 7.7.0 and the service restarted, not when a single machine is upgraded.",
+  "Simply put: the wall between tenants has four hidden doors.",
+  "Have you updated your container infrastructure this week?"
+ ]
+}

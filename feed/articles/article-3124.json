@@ -1,0 +1,22 @@
+{
+ "id": 3124,
+ "slug": "article-3124",
+ "title": "🔓 A 9.1-rated Vite flaw is actively exploited to steal AI and cloud keys!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 A 9.1-rated Vite flaw is actively exploited to steal AI and cloud keys!",
+  "A serious flaw in the Vite web-interface building tool and its development server, rated 9.1, is being exploited to read files and execute commands with a single request to the development server, and on December 11 it was added to the list of actively exploited vulnerabilities, with a remediation deadline of December 14 for US federal agencies.",
+  "The flaw is that Vite places part of the request URL inside code it generates without escaping, so an attacker injects a crafted module identifier that turns into code running with the server's permissions. Exploitation began on December 1, less than a day after the vulnerability number was issued, a full backdoor appeared on December 2 and wide scanning on December 5, from more than 700 source addresses, targeting AI-service keys and cloud and GitHub credentials, planting an access key and attempting privilege escalation. The danger is only to development servers explicitly exposed to the network, and the fix was released in November in updated versions for every branch. Anyone who exposed their server should update, treat the machine as compromised and rotate every key.",
+  "Simply put: one exposed development server could hand over all your cloud keys.",
+  "Is your development server exposed on the network right now?"
+ ]
+}

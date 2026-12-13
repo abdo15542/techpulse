@@ -1,0 +1,22 @@
+{
+ "id": 3117,
+ "slug": "article-3117",
+ "title": "🔐 An Elixir Mint flaw cancels site-name checking when pinning a certificate!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 An Elixir Mint flaw cancels site-name checking when pinning a certificate!",
+  "A flaw rated 9.1 out of 10 was disclosed on December 12 in the Mint communications library for the Elixir language, allowing a network attacker to impersonate any site to a client that trusts one pinned server certificate, and read and modify its traffic; the fix is in version 1.12.0.",
+  "The library treats any certificate in the server's chain matching a certificate in the client's trust store as a trusted anchor. If that certificate is the server's own certificate, as happens when pinning a single server certificate to raise security, site-name checking is cancelled entirely, so the client accepts that server for any name it asks to connect to, and the holder of its key can even sign a new certificate for any name. The paradox is that certificate pinning is usually chosen to increase protection, yet it silently removes name verification — a common pattern in internal interfaces and payment and identity endpoints. The default setup trusting certificate authorities is unaffected, there is no confirmed exploitation yet, and the temporary remedy is removing single server certificates from the trust store and trusting their issuing authority until upgrading. So the verdict comes from upgrading the library and testing that a wrong name is actually rejected.",
+  "Simply put: an extra lock on the door cancelled checking the homeowner's name.",
+  "Do you pin your internal server certificates in your apps?"
+ ]
+}

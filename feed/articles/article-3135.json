@@ -1,0 +1,22 @@
+{
+ "id": 3135,
+ "slug": "article-3135",
+ "title": "📡 Three flaws rated 10 in an old D-Link router, and no fix coming!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📡 Three flaws rated 10 in an old D-Link router, and no fix coming!",
+  "On December 10, three dangerous command-injection flaws were published in the D-Link DIR-868L router, each rated 10 out of 10 and triggerable remotely, while the device is out of support with no dedicated fix.",
+  "The flaws are in three different paths: the email-settings handler, the network device-discovery component, and the device-address filtering function in the management interface. Command injection means an input supposed to be an ordinary value turns into a command the router's operating system executes, which could give the attacker control of the device, change its settings, intercept network traffic or use the router as an entry point to connected devices. Public exploit models exist, but no wide active exploitation has been confirmed so far. Because firmware development and security updates have stopped for this model, the basic solution is replacing it with a supported router, and isolating it from the internet and restricting its management until replacement, not waiting for an update that will not come.",
+  "Simply put: an out-of-support router with a maximum flaw belongs in replacement, not patching.",
+  "Do you know whether your home router still receives security updates?"
+ ]
+}

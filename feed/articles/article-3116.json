@@ -1,0 +1,22 @@
+{
+ "id": 3116,
+ "slug": "article-3116",
+ "title": "🔓 Five OpenShift flaws rated 9.9 give the tenant the cluster keys!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 Five OpenShift flaws rated 9.9 give the tenant the cluster keys!",
+  "Five privilege-escalation flaws were published on December 12 in Red Hat's OpenShift operators, each rated 9.9 out of 10, allowing a limited user in a single project to reach full cluster-admin control, with no fixed release announced yet.",
+  "The pattern is one: an ordinary user submits a resource, and a trusted operator with high privileges turns it into authority over the cluster. The virtualization operator binds a service account to a privileged role binding, the certificates operator directs privileges and secrets outside the tenant's scope, the monitoring operator reads other projects' secrets and sends them outside, a migration tool runs containers with its privileges, and the external-secrets operator may send its internal account token to a destination the attacker controls. The root is old role aggregation that lets tenant labels and resources end up inside privileged roles. There is no confirmed real-world exploitation yet, and the immediate remedy is manually disabling role aggregation in the cluster settings even after any upgrade, and reviewing aggregated roles and suspicious resources. So the verdict comes from applying the mitigation on every cluster, not waiting for a fixed release.",
+  "Simply put: the tenant of one room inherits the keys to the whole building.",
+  "Will you review your cluster operators' privileges this week?"
+ ]
+}

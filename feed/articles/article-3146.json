@@ -1,0 +1,22 @@
+{
+ "id": 3146,
+ "slug": "article-3146",
+ "title": "🦾 FMC3 Wins a Two-Armed Robot Competition After 156 Real Successes!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🦾 FMC3 Wins a Two-Armed Robot Competition After 156 Real Successes!",
+  "It was announced on December 12 that the team from German company FMC3 won first place in both stages of the RoboScene Challenge at the NeurIPS 2026 conference, which tests robots learning two-armed handling tasks from few demonstrations and simulation data.",
+  "The team started with sixty real demonstrations per task, tuned its simulator to the physical setup, then generated about 16,000 synthetic trajectories for the real-robot stage, focusing on failed attempts to discover missing experience and create targeted training examples, even generating trajectories where the robot makes a mistake and then corrects its position so it learns from the correction. In the official evaluation it completed 808 of a thousand simulation attempts and 156 of 200 attempts on a real robot, across ten tasks including handing over objects, opening and loading a drawer, and assembling parts, and it published its code and model weights publicly. But the result came under competition conditions, and factories must verify accuracy, cycle time, and each process's requirements themselves before relying on it.",
+  "Simply put: sixty demonstrations and smart simulation taught two arms to work together.",
+  "Does your factory robot learn from its mistakes or only from its successes?"
+ ]
+}

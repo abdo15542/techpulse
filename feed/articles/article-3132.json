@@ -1,0 +1,22 @@
+{
+ "id": 3132,
+ "slug": "article-3132",
+ "title": "🏥 Canadian and Indian students build Suraksha to control blood sugar with AI in hospitals!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🏥 Canadian and Indian students build Suraksha to control blood sugar with AI in hospitals!",
+  "A health AI competition concluded in Toronto on December 11, bringing together students from Canada and India in mixed teams for two days to build prototypes for two hospital problems: managing patients' blood sugar, and spotting early warning signs of heart attacks.",
+  "The students worked with doctors, researchers and mentors, and solutions were judged on quality, feasibility and potential usefulness to hospital teams. A team of four students received recognition for the Suraksha diabetes-management system, which uses medical history, laboratory results and medication data to automate drug prescribing and improve blood-sugar control. But all the models are prototypes, have not been clinically validated, and are not intended for patient care now, so they must not prescribe real medicine before safety and accuracy tests and medical approval. Their current value is testing cooperation between two countries different in size and resources on shared clinical problems, and the verdict rests on controlled trials and patient outcomes, not on the competition presentation.",
+  "Simply put: a promising competition prototype is not yet an approved treatment.",
+  "Would you accept AI helping your doctor adjust diabetes medication?"
+ ]
+}

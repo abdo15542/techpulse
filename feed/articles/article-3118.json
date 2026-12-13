@@ -1,0 +1,22 @@
+{
+ "id": 3118,
+ "slug": "article-3118",
+ "title": "🎙️ Egyptian-founded Tuner raises $1.5 million to test voice agents!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎙️ Egyptian-founded Tuner raises $1.5 million to test voice agents!",
+  "On December 6, Tuner, founded by Egyptian entrepreneurs, announced it had raised $1.5 million in a pre-seed round led by Alchemist, with participation from Maza, Plus and M Empire, to build a reliability layer for voice agents, and it will join the Alchemist accelerator in the United States in 2027.",
+  "The idea was born after the team built a voice agent and two children got it to do their maths homework, bypassing its guardrails, and they saw agents giving free consultations and singing poems. Tuner's platform monitors the live call: response time, interruptions, tool calls and whether the agent actually completed its task, compares the conversation against business rules and alerts instantly on failure, then turns the failed call into a test, as automated callers ring the agent through scenarios that are hard to cover manually. The company also launched tests that run inside the software production pipeline with every merge request, so no change that breaks the agent gets through. But no customer or revenue figures are published, and the verdict rests with companies trusting the agent on regulated, sensitive calls, not with the tests alone.",
+  "Simply put: every failed call becomes a test that prevents it from happening again.",
+  "Would you trust a voice agent to answer your customers without prior testing?"
+ ]
+}

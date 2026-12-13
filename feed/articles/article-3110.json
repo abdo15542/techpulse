@@ -1,0 +1,22 @@
+{
+ "id": 3110,
+ "slug": "article-3110",
+ "title": "❄️ ZutaCore raises its round to $125 million to cool AI chips without water!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "❄️ ZutaCore raises its round to $125 million to cool AI chips without water!",
+  "Data-center cooling company ZutaCore raised its Series C round on December 9 to $125 million by adding $25 million, from new investors including Mitsubishi Chemical, Taikisha and NTT Finance, who joined Mitsubishi Electric, Carrier and Samsung.",
+  "The problem is that AI chip power has tripled in three generations and reached kilowatts, so cooling has become a limit deciding how much compute a center can house and how much electricity remains for the compute itself. The company's solution is a non-conductive liquid that touches the chip directly and boils as it absorbs its heat, turning into vapor that carries the heat away, with no water and no cooling towers. Its new design is a single loop from chip to heat rejection, and it says the cooling burden is only about 3 percent of compute power, but that figure is a simulation model, not a measurement from an operating center. Its cold plates are 11.6 millimeters thick, and it says its technology operates in more than 80 facilities. No new valuation or purchase contracts tied to the investment are announced, so the verdict will come with partners' solutions in 2027 and real operating numbers.",
+  "Simply put: a liquid boiling on the chip replaces all the cooling water.",
+  "Will water become more expensive than electricity in data centers?"
+ ]
+}

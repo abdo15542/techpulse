@@ -1,0 +1,22 @@
+{
+ "id": 3143,
+ "slug": "article-3143",
+ "title": "🔑 Wizarr Flaw Scoring 9.2 Makes the Password Alone Enough Despite a Passkey!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔑 Wizarr Flaw Scoring 9.2 Makes the Password Alone Enough Despite a Passkey!",
+  "An authentication bypass flaw scoring 9.2 in the Wizarr invite management tool before version 2026.12.0 was published on December 12, allowing anyone who knows the admin password to skip the second passkey step and log in directly.",
+  "The flaw was that the step finishing two-stage login created the admin session as soon as the password was accepted, without verifying that the passkey had actually been confirmed, so the passkey added no protection. Versions supporting passkeys up to 2026.10.1 are affected, and an admin session controls invitations and users on connected media servers, along with their credentials and settings, so a weak, reused, or leaked password serves an attacker well. The fix is in version 2026.12.0, where an admin with a passkey only gets in after it is verified, and there is no workaround other than a strong, unique password until updating. Actual exploitation has not been confirmed so far.",
+  "Simply put: a second step that is never verified is not second protection.",
+  "Have you tested whether your login really asks for its second step?"
+ ]
+}

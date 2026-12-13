@@ -1,0 +1,22 @@
+{
+ "id": 3140,
+ "slug": "article-3140",
+ "title": "📧 Cisco Email Gateway Flaw Is Being Exploited and Gives Attackers Root Access!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📧 Cisco Email Gateway Flaw Is Being Exploited and Gives Attackers Root Access!",
+  "A code injection flaw in the anti-spam engine of Cisco's secure email gateway was disclosed on December 9, and added the same day to the list of actively exploited vulnerabilities, with a remediation deadline that ended on December 12.",
+  "An attacker sends a crafted message hiding code in specific email headers, and the gateway processes it with no login and no interaction from any user, then a chain of small weaknesses combined reaches root privileges on the device's operating system. Physical and virtual gateways are affected whatever their configuration if the anti-spam engine is older than version 3.13.3-118, and the fix is an update to the engine itself that needs no system upgrade and no restart, with no workaround. The danger is that updating the system alone does not prove safety, since the decisive version is the engine's; anyone who finds signs of a breach should preserve evidence, rebuild the device, and change its keys rather than just updating, because root access can erase the traces.",
+  "Simply put: a single email could take over the gateway that inspects email.",
+  "Do you know the anti-spam engine version in your gateway?"
+ ]
+}

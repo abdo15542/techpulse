@@ -1,0 +1,22 @@
+{
+ "id": 3141,
+ "slug": "article-3141",
+ "title": "🔋 Comau Tests AI That Welds Battery Cells and Teaches Robots!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔋 Comau Tests AI That Welds Battery Cells and Teaches Robots!",
+  "Comau announced on December 12 its participation in two European research projects testing generative AI and robotics in real industrial operating conditions: one for battery manufacturing and the other for internal logistics.",
+  "In the first project, the company is working on a prototype model that analyzes and improves laser welding of battery cell busbars, using industrial process data to train and validate autonomous AI agents, while tracking workflow, recycling, and the supply chain. In the second, it is contributing to a general European foundation model for robotics, focusing on flexible internal logistics, autonomous kitting, and robot handling, with tests for picking up objects never seen before and navigating safely in changing environments. But both projects are research efforts, and no figures have been published for cycle time, weld quality improvement, or an actual deployment date, so the test is measured results on a production line, not the announcement of participation.",
+  "Simply put: AI is entering the factory through welding and robot handling at once.",
+  "Would you trust an AI agent to improve the welding of your car battery?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3137,
+ "slug": "article-3137",
+ "title": "🔐 A Wavlink flaw rated 10 bypasses sign-in, and the company has not responded!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A Wavlink flaw rated 10 bypasses sign-in, and the company has not responded!",
+  "On December 12, a missing-authentication flaw was published in the Wavlink WL-WN570HA1B and WL-WN570HA2 wireless devices with specific firmware, rated up to 10 out of 10, and its exploitation is publicly posted.",
+  "The flaw is in the sign-in handler via a specific management path, so crafted requests can bypass the identity-verification step without login credentials and without user interaction, if the attacker reaches the device's management interface over the network. The company was notified early before publication and did not respond, no fixed version is announced so far, and wide active exploitation has not yet been confirmed. Missing authentication in a network device is dangerous because whoever enters management may change settings, disrupt connectivity or make the device a transit point to the rest of the network. Until a fix appears, do not expose the management interface to the internet, restrict access to it to a trusted network, and consider replacement if the device sits at your network's edge.",
+  "Simply put: a management door with no lock and a silent company means immediate isolation.",
+  "Is your wireless devices' management interface exposed on the internet?"
+ ]
+}

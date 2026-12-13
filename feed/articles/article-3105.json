@@ -1,0 +1,22 @@
+{
+ "id": 3105,
+ "slug": "article-3105",
+ "title": "🌕 NASA adds an extra boost to Orion to meet the lander near the Moon!",
+ "date": "2026-12-13",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r511-w511-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🌕 NASA adds an extra boost to Orion to meet the lander near the Moon!",
+  "NASA announced on December 12 that it is working with Northrop Grumman on an additional solid-fuel propulsion stage for the Orion spacecraft, placing it in a low lunar orbit close to the surface and simplifying its rendezvous with the commercial lander, in support of a crewed return to the lunar surface in 2028.",
+  "The problem is engineering: Orion's European service module does not carry enough fuel to enter a low circular orbit, wait there, and then return safely, so the plan was a rendezvous in a distant elongated orbit that approaches 7,000 kilometers from the surface and recedes to 70,000, with a period of six and a half days, forcing the lander to travel a long distance at a cost in fuel, time and complexity. The new stage is a version of the Castor 30B motor proven on cargo rockets, mounted on the service module to perform the big burn alone, so the rendezvous orbits close to the Moon roughly every two hours and fuel margins and flexibility improve. The plan is phased: long-lead materials and restarting the motor production line in Utah, then up to ten motors by 2028 for testing, certification and flight, with static-fire tests in air and vacuum. But no contract value or first mission is named, and a solid motor once ignited cannot be shut off or throttled, so its thrust must be calculated precisely. The verdict will come from the firing tests and crew-safety certification.",
+  "Simply put: one extra boost brings the rendezvous close to the lunar surface.",
+  "Do you support changing the Moon plan two years before landing?"
+ ]
+}

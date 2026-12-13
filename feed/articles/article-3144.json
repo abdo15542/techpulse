@@ -1,0 +1,22 @@
+{
+ "id": 3144,
+ "slug": "article-3144",
+ "title": "📦 GoHFS Flaw Scoring 8.7 Downloads Your Protected Files in One Archive!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📦 GoHFS Flaw Scoring 8.7 Downloads Your Protected Files in One Archive!",
+  "A permissions bypass flaw scoring 8.7 in the GoHFS file server, from version 2.1.1 through 2.1.9, was published on December 12, allowing an attacker with no login to download entire files and folders that access rules were supposed to protect.",
+  "The flaw is in the bulk download handler, which ignores the full-deny rule that comes back with an error reading the access rules file, so it allows access when the file is unreadable or malformed instead of closing the door when in doubt. A single bulk download request then returns the protected files inside a compressed archive, while the same direct request is refused. The attack requires the folder's rules to be unreadable or malformed and the server to run without public login credentials, and the impact is disclosure of files only, without modifying them. The fix is in version 2.2.0, and until updating, make sure the rules files are readable and intact and restrict access to the server. Actual exploitation has not been confirmed.",
+  "Simply put: a malformed protection rule should close the door, not open it.",
+  "Does your file server fail closed or fail open when something goes wrong?"
+ ]
+}

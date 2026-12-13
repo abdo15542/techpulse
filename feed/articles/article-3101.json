@@ -1,0 +1,22 @@
+{
+ "id": 3101,
+ "slug": "article-3101",
+ "title": "🛒 UAE's RetailHub watches grocery shelves with AI and raises $1.2 million!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r511-w511-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛒 UAE's RetailHub watches grocery shelves with AI and raises $1.2 million!",
+  "UAE startup RetailHub raised $1.2 million in a seed round led by 21 Ventures with participation from two returning investors, among Arab deals announced in the week of December 12, to expand across the Gulf states.",
+  "The product is software that analyzes photos of grocery shelves to spot products running out before the customer notices: a worker photographs the shelf with his phone, and the AI compares the photo with what the shelf should look like and flags gaps and missing products. The company says it processes more than 400,000 images a day and works with Talabat in the UAE, Oman and Qatar — a real operating figure, not a future promise. The problem it solves is silent and costly: a product sitting in storage but absent from the shelf means a lost sale that appears in no report, and manually auditing shelves is slow and intermittent. But the image and customer figures come from the company, with no independent measurement of detection accuracy or how much stockouts actually fall, and Gulf expansion needs local sales teams in each market. So the verdict will come from stores renewing their subscription after a full season, not from the number of images processed.",
+  "Simply put: a phone camera sees the empty shelf before the customer does.",
+  "Have you noticed your favorite product missing from the shelf despite being in storage?"
+ ]
+}
