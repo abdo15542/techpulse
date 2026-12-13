@@ -1,0 +1,22 @@
+{
+ "id": 2994,
+ "slug": "article-2994",
+ "title": "🎙️ $1.5 million for an Egyptian company that tests voice agents!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ $1.5 million for an Egyptian company that tests voice agents!",
+  "Toner, a startup founded by Egyptian engineers, raised $1.5 million in a seed funding round announced on December 7, to build a platform that tests and monitors AI voice agents that talk to companies' customers over the phone.",
+  "The company is building what it calls the reliability layer for voice agents: software that answers customers, books appointments, and handles complaints. The platform monitors response time, speaker interruption, and tool execution inside the call, evaluates the conversation against the business rules the company set, and sends instant alerts when something goes wrong. The practical idea is that a failed call becomes a permanent test: it is saved as a scenario replayed with every agent update, with automated callers pushing it into situations that are hard to test manually, plus a command-line tool and integration that make the tests run automatically with every code change, with passing them a condition for merging the change. The origin story is telling: the team built a voice agent, and two months later two children managed to get it to do their homework, bypassing the safeguards — a possibility the team had not thought to test. But the announcement does not reveal the number of customers, revenue, or valuation, the round is small, and judgment needs figures from institutions actually using the platform, not the funding size alone.",
+  "Simply put: every failed call becomes a permanent exam for the agent.",
+  "Would you trust a voice agent answering you from your bank or your clinic?"
+ ]
+}

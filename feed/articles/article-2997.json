@@ -1,0 +1,22 @@
+{
+ "id": 2997,
+ "slug": "article-2997",
+ "title": "🏆 €15 million from Europe for AI that fixes vulnerabilities!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏆 €15 million from Europe for AI that fixes vulnerabilities!",
+  "On December 11, the European Commission launched the European \"Grand Challenge\" to scale up AI-powered cybersecurity solutions, with a budget of €15 million to support the competition, aiming for a breakthrough in AI-assisted vulnerability fixing.",
+  "The competition brings together companies, researchers, and organizations to develop advanced AI solutions for cybersecurity, and the strongest solutions showing a credible path toward real operation, manufacturing, and market adoption will be rewarded — not laboratory demos alone. The challenge is organized around technical specifications set by the Commission with support from the European Cybersecurity Competence Centre, the European Union Agency for Cybersecurity, and the Joint Research Centre, and is run by a European consortium including the AI company Mistral, an Austrian institute of technology, and a Swedish royal institute, providing a platform with difficult, realistic technical exercises. The problem it tackles is clear: AI now discovers vulnerabilities faster than security teams can fix them, so what is needed is tools that analyze the weakness and carry out the fix, not extra alerts piling up in the queue. But the €15 million is a support budget for the whole competition, not a single prize, and the announcement does not yet specify registration dates, individual prize amounts, or team conditions, so judgment will come when solutions working in real environments appear.",
+  "Simply put: Europe is paying whoever fixes the vulnerability, not just whoever discovers it.",
+  "Would you let an AI automatically fix vulnerabilities in your company's systems?"
+ ]
+}

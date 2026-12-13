@@ -1,0 +1,22 @@
+{
+ "id": 3024,
+ "slug": "article-3024",
+ "title": "🗄️ $100 Million for a Data Refinery That Builds Your Company's Model!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🗄️ $100 Million for a Data Refinery That Builds Your Company's Model!",
+  "On December 7, DatologyAI announced it had raised $100 million in a second round at a $1 billion valuation to refine companies' data and turn it into high-quality training data they can use to build their own models.",
+  "Its argument is that companies are moving from renting AI to owning it: relying on a handful of providers means rising costs, volatile prices, and limited control, while every organization holds years of data and specialized expertise that general models were never trained on — yet still uses the same model its competitors use. Its platform runs entirely inside the customer's private cloud or premises, removing poor and duplicate data, identifying what best fits the task, generating synthetic examples built on trusted documents, and improving the data mix across training stages, claiming savings in training compute of up to a hundredfold. It cites a legal model built on a customer's legal and news resources whose inference cost was a hundred times lower, which experts preferred two-to-one over a leading model in blind evaluations, and whose final training run cost just $450,000 in compute. It says its revenue grew tenfold in a year to the mid-tens of millions and it doubled its team. The money will go to research, engineering, and global expansion. But the figures come from the company, and the verdict rests on a private model actually beating the general one at your work.",
+  "Simply put: your company's data may be worth more than the model itself.",
+  "Does your company use its own data to build AI tools?"
+ ]
+}

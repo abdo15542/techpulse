@@ -1,0 +1,22 @@
+{
+ "id": 2985,
+ "slug": "article-2985",
+ "title": "🛡️ AI agents defend your company, and humans decide!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ AI agents defend your company, and humans decide!",
+  "Pomeroy launched a managed security service called Smart Cyber on December 12, in which AI agents carry out approved tasks from alert triage and investigation to containment and remediation, while specialists oversee critical decisions.",
+  "The service combines four offerings: a security operations center with round-the-clock monitoring and threat hunting, extended protection across devices, networks, cloud, and identity, identity and access management, and vulnerability management ranked by risk — taken individually or as a single bundle. The agents work within policies and approval limits set in advance, so an agent does not isolate a device or change a permission except within what the organization approved. This is the direction of the whole market: from a service that recommends the action to one that executes it, because alerts are many, staff are few, and manual response is slow. But before any contract, ask: which actions are allowed automatically, who sets the approval limits, how is every automated decision logged for review, and who bears responsibility if automated containment disrupts an operational service?",
+  "Simply put: the agent acts fast, and the human sets the limits and holds it to account.",
+  "Would you let an AI agent isolate a device in your company without your approval?"
+ ]
+}

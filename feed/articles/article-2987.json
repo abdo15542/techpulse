@@ -1,0 +1,22 @@
+{
+ "id": 2987,
+ "slug": "article-2987",
+ "title": "🤖 Always-on agents for your company, without building the infrastructure!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 Always-on agents for your company, without building the infrastructure!",
+  "LangChain launched its LangSmith Managed Agents service on December 9 for building always-on agents that work in the background; it is in a trial phase, free for new Plus plan subscribers until the end of 2026, with usage fees still applying.",
+  "An always-on agent is not a chatbot that replies and forgets: it works toward a goal, stays running through failures and waits for approvals, learns from its previous work and your feedback, and interacts with several users in the channels where the team works, such as chats and email. The service combines an agent engine for long tasks with a runtime server, memory, scheduling, authentication, sandboxes, and governance guardrails: approval pauses, a kill switch, allowed-egress lists, and audit logs. You describe the agent in plain language in the studio, then extend it with Python or TypeScript code, and it runs on the company's cloud, your private cloud, or your servers, with any model provider. But it is a trial: no independent performance figures are published on response time or cost per task, and the managed layer is closed, so test it on a limited task before handing it sensitive work.",
+  "Simply put: an agent that never sleeps, with its limits and kill switch in your hand.",
+  "Would you hand an always-on agent a task in your company without daily supervision?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3007,
+ "slug": "article-3007",
+ "title": "💳 $4 billion in bank payments without a single fraud loss!",
+ "date": "2026-12-13",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Business"
+ ],
+ "body": [
+  "💳 $4 billion in bank payments without a single fraud loss!",
+  "US company Straddle emerged from stealth on December 9, announcing that it processes more than $4 billion a year in bank payments for thousands of US companies and that it has raised more than $10.5 million in seed funding.",
+  "Its argument is that the US bank payments network was built in the 1970s and moves tens of trillions a year, yet companies send their payments with just routing and account numbers and wait days to learn whether the account is valid and the money is there, while attempted fraud on the network rose 52 percent in 2025. Straddle flips the equation, card-style: it verifies the customer, confirms account ownership and binds them together with a reusable token, then checks that the funds exist before any amount moves, and it says its transaction success rate is 99 percent with zero fraud losses. All of this in a single API instead of assembling providers for identity, account linking, risk and money movement, with next-day funding by default, a complete record of every step, launch for startups within one day with the help of coding agents, and a program waiving fees for approved startups on their first $1 million in payments over six months. But the volume and zero-fraud figures come from the company's own announcement with no published independent audit, so the verdict will come as it holds up while volume grows.",
+  "Simply put: verify the person and the money before the dollar moves.",
+  "Do you prefer paying directly from your bank account or by card?"
+ ]
+}

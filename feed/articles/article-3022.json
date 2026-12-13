@@ -1,0 +1,22 @@
+{
+ "id": 3022,
+ "slug": "article-3022",
+ "title": "🚪 $24.7 Million for One Gateway to Every AI Model!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🚪 $24.7 Million for One Gateway to Every AI Model!",
+  "On December 8, LiteLLM announced it had raised $24.7 million for its open-source gateway, which sits between a company's applications and every AI model they use.",
+  "As a company expands its AI use, its purchasing gets scattered: one provider paid by the token, another on a negotiated contract, a third through a cloud marketplace, and models running on its own chips — so it no longer knows clearly how much it spends, where the money goes, or who is allowed to use which model, while a major provider outage lasting hours can break the applications built on it. The gateway gives developers access to more than 140 providers through a single interface, tracks every dollar spent broken down by team, user, application, and model, sets budgets and controls who uses what, routes each request by rules such as cheapest or fastest, switches automatically to a backup provider when the first goes down, and runs inside the company's cloud, on its servers, or with no external connection at all. The company says its recurring revenue passed $25 million and grew sixfold in a year, that its open-source project passed 60,000 stars and 500 million installs, and that the cost of some coding tasks at a large customer fell by up to 56 percent. The money will go to engineering, leadership, and infrastructure, and to moving from tracking spending to cutting it through automatic routing and model evaluation. But the figures come from the company, and the verdict rests on verified customer bills.",
+  "Simply put: one gateway that sees all your models and all your bills.",
+  "Do you know how much your company spends on AI tools each month?"
+ ]
+}

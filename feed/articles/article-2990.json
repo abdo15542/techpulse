@@ -1,0 +1,22 @@
+{
+ "id": 2990,
+ "slug": "article-2990",
+ "title": "⚛️ Egypt publishes its first national quantum technology strategy!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "⚛️ Egypt publishes its first national quantum technology strategy!",
+  "In December, Egypt published its first national quantum technology strategy for 2027–2030, built on five pillars and 13 initiatives, aiming to train at least 300 students, researchers, and specialists and to create a national quantum software platform.",
+  "The five pillars are governance, standards, and international partnerships; developing talent and scientific research; developing quantum applications in priority sectors; infrastructure covering computing, laboratories, shared platforms, and quantum communications; and digital security and readiness for post-quantum encryption. The goals are measurable: one national quantum software platform, at least two simulation and benchmarking environments, two experimental quantum communications environments with three proof-of-concept projects, at least three international partnerships, a hybrid computing environment combining high-performance computing and quantum computing, and at least 20 awareness activities. The document warns of the \"harvest now, decrypt later\" threat: hostile parties collect encrypted information today and store it to decrypt it in the future with quantum computers, and switching to resistant encryption takes years. But the strategy sets no implementation budget and no detailed timetable for each initiative, so the real judgment will rest on what is actually built and who is actually trained, not on the document alone.",
+  "Simply put: a complete quantum plan on paper, and the budget is the first test.",
+  "Can Egypt become a regional hub for quantum technology?"
+ ]
+}

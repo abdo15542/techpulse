@@ -1,0 +1,22 @@
+{
+ "id": 2982,
+ "slug": "article-2982",
+ "title": "🤖 Gemini's little Minis: an agent for every team, with email and account!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 Gemini's little Minis: an agent for every team, with email and account!",
+  "Google launched small specialized agents called Minis inside its work apps on December 9, as part of the global expansion of its Gemini agent for companies; they are in a preview phase rolling out gradually.",
+  "There are two types: a personal agent that works with its owner's identity and permissions and interacts with them alone, splitting large projects into parallel tracks and handling fixed tasks across your connected tools. And a team agent that works as a shared colleague: it has its own account, email, and storage space; you mention it in conversations and comments and email it, and it prepares lists, reviews files, and suggests edits to documents. The company describes it for tasks such as onboarding new employees, weekly reports, and launch preparation, with no code. The risk is clear: an agent with an identity, email, and permissions could make mistakes in the team's name, which is why the team agent starts with no access to any private data and sees only what you share with it. Prices are not yet announced, and a preview is not a finished product.",
+  "Simply put: every recurring task gets a little agent with its own email and office.",
+  "Would you accept an agent colleague with an email and account on your team?"
+ ]
+}

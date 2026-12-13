@@ -1,0 +1,22 @@
+{
+ "id": 3001,
+ "slug": "article-3001",
+ "title": "🔐 Egyptian sovereign AI for banks that works even without the internet!",
+ "date": "2026-12-13",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Business"
+ ],
+ "body": [
+  "🔐 Egyptian sovereign AI for banks that works even without the internet!",
+  "Cubic and Link Data Center launched the Works AI 720 platform on December 7, describing it as Egypt's first integrated sovereign AI system for the banking, financial services and insurance sector.",
+  "The platform combines Cubic's financial applications and governance framework with the second partner's sovereign Orai Box platform, bringing AI into lending, account opening, claims processing and customer service while keeping control over sensitive data. There are three kinds of applications: smart screening that reads documents, verifies them and cross-checks their data; virtual assistance for employees and customers in Arabic and English; and agents that suggest the next step for an employee to review and approve. Underneath sits enterprise GPU computing, models, orchestration software and connectors to existing systems, with applications tuned to each institution's workflows, policies and approvals. The essential point is sovereignty: it runs inside the institution's own data center or on dedicated infrastructure hosted in Egypt, even in configurations that work without an internet connection, while logging the model, prompt version, rules and data behind every answer and the employee's subsequent decision, so the final decision stays human and auditable. But no prices, customer names or computing capacity have been announced, so the verdict will come when the first bank runs it on real operations.",
+  "Simply put: the bank's AI inside the bank's walls, not in a distant cloud.",
+  "Do you prefer your banking data to be processed exclusively inside your own country?"
+ ]
+}

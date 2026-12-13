@@ -1,0 +1,22 @@
+{
+ "id": 3020,
+ "slug": "article-3020",
+ "title": "⭕ $60 Million for a White Circle That Stops Dangerous Agents!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⭕ $60 Million for a White Circle That Stops Dangerous Agents!",
+  "On December 8, Paris-based White Circle closed a $60 million round at a $500 million valuation to build a real-time oversight layer that watches AI agents and stops their dangerous actions before they are carried out.",
+  "The customer writes rules for what an agent must not do, and specialized models apply them to prompts, responses, files, images, and the agent's entire chain of steps — not just a single message. The rules can be tailored to each market, so agents in Europe, for example, respect data protection rules there. The platform also blocks malicious incoming prompts and surfaces threats on monitoring dashboards that alert managers to new risks, such as a sudden spike in malicious prompts aimed at a support agent. The company also offers an open-source tool for managing the post-training stage of models, which it says completes some training tasks four times faster than a competing open-source tool, and another tool that hunts for vulnerabilities in image-generation models by simulating malicious prompts. The funding will buy GPU computing capacity and develop models that control the risk of an agent's actions within fractions of a second. But the speed figures come from the company, which has disclosed neither revenue nor customer numbers, so the verdict rests on agents actually working under its oversight without slowing the job down.",
+  "Simply put: an agent without a real-time watchdog may carry out the mistake before you notice it.",
+  "Do you prefer a fast agent, or one that reviews every step before acting?"
+ ]
+}

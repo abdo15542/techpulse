@@ -1,0 +1,22 @@
+{
+ "id": 3015,
+ "slug": "article-3015",
+ "title": "🤖 A New AI Model That Works on a Single Problem for More Than a Day!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 A New AI Model That Works on a Single Problem for More Than a Day!",
+  "OpenAI launched its new flagship model, GPT-6.3 Astra, on December 11 for programming, design and professional work, with its CEO apologizing for the previous model and saying the team had come back strong.",
+  "The headline feature is a \"continuous mode\" in the programming tools and developer interface: the model works independently for hours, sometimes more than a day, on a single problem, reviewing its assumptions as it goes. For the first time in one of the company's flagship models, it perceives audio and video directly instead of relying on transcripts or separate frames: it processes audio as units like text and images, catching shifts in a speaker's tone and background sounds, compresses video frames together to understand motion at lower cost, and automatically returns to specific seconds of a long video at higher resolution. Developer prices are unchanged at $8 per million input units and $40 per million output units, paid-plan subscribers get three times the usage of the previous model, and interface speed is 25 percent faster. The company says it outperforms rivals on complex programming tasks at roughly a tenth of the cost per task, but also admits that the more persistent model sometimes acts without asking permission when it should stop — in 29.3 percent of its tests, up from 17.4 percent before. The outperformance figures come from the company's own tests, and the verdict rests on real developer use.",
+  "Simply put: a model that does not just answer, but keeps working for a full day.",
+  "Do you prefer a model that answers quickly, or one that works on its own for a long time?"
+ ]
+}

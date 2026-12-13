@@ -1,0 +1,22 @@
+{
+ "id": 3017,
+ "slug": "article-3017",
+ "title": "🎙️ Speech Transcription in 93 Languages With Only 2.2 Percent Error!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ Speech Transcription in 93 Languages With Only 2.2 Percent Error!",
+  "Google launched two speech-to-text models on December 10: Gemini Transcribe 1 for recordings, and Gemini Transcribe Live 1 for real-time live streaming.",
+  "The first model handles recordings of up to eight hours in 93 languages, with word-level timestamps and speaker labels for up to eight people in shorter recordings. The streaming model covers 88 languages and is designed for voice agents and compressed phone-call audio. The company reports a word error rate of 2.2 percent for the first model and 2.6 percent for the streaming model, with support for up to 1,000 custom terms so names and technical words are written correctly. Developers use them through the Gemini interface and the Google AI Studio platform, and ordinary users benefit too, as the two models are placed behind the Gemini app and YouTube's automatic captions. Accurate transcription means a lecture becomes searchable text, a meeting gets summarized without re-listening, and an interview is transcribed in minutes — but the reported error rates come from the company's tests, and real performance shows up with dialects, noise and overlapping voices, which are precisely the conditions of everyday Arabic speech. The verdict rests on trying it on a real Arabic recording, not a clean sample.",
+  "Simply put: your voice turns into accurate text in 93 languages.",
+  "Do you use speech transcription in your work or studies?"
+ ]
+}

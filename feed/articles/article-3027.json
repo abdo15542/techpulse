@@ -1,0 +1,22 @@
+{
+ "id": 3027,
+ "slug": "article-3027",
+ "title": "🐝 $40 Million for a Hive of Agents Inventing Better Algorithms!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🐝 $40 Million for a Hive of Agents Inventing Better Algorithms!",
+  "On December 3, Cambridge-based Hiverge raised $40 million to build a discovery engine that automatically improves algorithms for complex problems in science and industry, with participation from a major chip company that is also a customer.",
+  "The world runs on algorithms: they determine the efficiency of AI models, data center computing, logistics networks, and how fast scientists search for new molecules and materials. A better algorithm means a faster, cheaper system and capabilities that were out of reach, yet discovering one depends on a small number of specialist researchers. Its platform, \"the Hive,\" coordinates research agents that propose, test, and evolve algorithms in parallel. They do not carry out a fixed task like ordinary coding agents; they search for new approaches, generate competing solutions, and improve the strongest generation after generation. The customer defines what success looks like and the performance environment, solutions are tested against real measures such as speed, time, throughput, and cost, the customer keeps its intellectual property, and the agents work in isolated environments with readable outputs that are easy to integrate. The company helped a European aerospace firm improve algorithms for Earth-observation satellites that plan which images to capture while reducing costly satellite movements, and it works with companies in high-performance computing, logistics, finance, quantum computing, and space. It was founded by former researchers at a major AI lab and a professor of applied mathematics. The funding will go to expanding the team and commercial capabilities and developing the platform and research. But the satellite gains come with no published figures, so the verdict rests on an algorithm running in a customer's production and saving proven money.",
+  "Simply put: agents competing to invent a faster way to solve your problem.",
+  "Did you know a better algorithm can save energy and money with no new hardware?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2998,
+ "slug": "article-2998",
+ "title": "🏭 $12.5 million for AI that connects scattered factory data!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏭 $12.5 million for AI that connects scattered factory data!",
+  "US company Rive emerged from stealth on December 12 with $12.5 million in seed funding to build an intelligence layer that connects scattered factory data, with Microsoft as its first customer in data centers and energy.",
+  "Founded in 2025 by two former SAP employees, the company's idea is that industrial AI's problem is not the model but the data: engineering documents in one place, manufacturing systems in another, and supply chains and maintenance elsewhere, so the AI cannot reach what it needs. Its platform brings together four sources — engineering documents, manufacturing systems, supply chain platforms and maintenance applications — and runs applications on top of them, such as maintenance readiness, supply allocation and production line launches, inside the systems a company already uses rather than replacing them. It says the first applications enter production within weeks, and it targets industrial production from oil and gas and semiconductors to machinery and life sciences, plus critical facilities such as data centers, in the US, Europe and the Middle East. But \"within weeks\" is the company's claim, not a measured result, the scope and timeline of its work with Microsoft are undisclosed, and the question of tracing data provenance and audit trails as data crosses systems still has no detailed answer.",
+  "Simply put: the AI is ready, and the data is what is scattered.",
+  "Can a single layer connect an entire factory's data without changing its systems?"
+ ]
+}

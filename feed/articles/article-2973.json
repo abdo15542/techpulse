@@ -1,0 +1,22 @@
+{
+ "id": 2973,
+ "slug": "article-2973",
+ "title": "⚡ The Vite flaw is being actively exploited: exposed dev servers are at risk!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚡ The Vite flaw is being actively exploited: exposed dev servers are at risk!",
+  "A critical flaw in the Vite development server was added on December 11 to the catalog of actively exploited vulnerabilities, with a severity score of 9.1 and a fix deadline for federal agencies of December 14, and the fix has been available since November 9.",
+  "The flaw is that a crafted request places code inside a virtual module that Vite generates and trusts, allowing an unauthenticated attacker to read files outside the project and run code in the development server process, with no login and no user interaction. But the risk is conditional: an affected version from 4.0.0 to 8.3.6 depending on the branch, and a development server exposed to the network via the host option, its settings, or a proxy in front of it; a static production build is not affected, and a local-only server is safe from remote attack. The fixes are 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 depending on the branch, and versions 4 and 5 have no patch, so a major upgrade is required. A campaign exploiting it to drop command-and-control malware has been observed, and the scale of the attacks is uncertain. Update and restart the server, remove network exposure if you cannot update, and treat any server that was exposed as compromised until proven otherwise and rotate its secrets.",
+  "Simply put: an exposed development tool became a door to the developer's machine.",
+  "Is your development server exposed on the network right now?"
+ ]
+}

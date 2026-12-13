@@ -1,0 +1,22 @@
+{
+ "id": 3005,
+ "slug": "article-3005",
+ "title": "🛰️ A severity-10 flaw in NASA software... but it is for the lab!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛰️ A severity-10 flaw in NASA software... but it is for the lab!",
+  "A flaw in NASA's core flight system was published on December 12 with a maximum severity score of 10 out of 10, allowing a remote attack without logging in, with its proof-of-concept exploit publicly available and no patched version yet.",
+  "The flaw is in a laboratory application that processes ground commands, and its cause is a failure to validate command length, so a short, carefully crafted network packet could rewrite the software bus subscription table and redirect telemetry data; the published exploit works on the standard test build whenever the attacker can reach the command port. But here is the most important warning against exaggeration: this application and its tools are laboratory tools and a test platform documented as not for flight, not a hardened uplink for a real mission, so the risk is laboratory network hygiene, not an emergency threatening a spacecraft. Even so, it should not be dismissed: lab tools get copied into many mission trees, an exposed lab network could be a door to more dangerous systems, and the vendor was notified early and did not respond, according to the flaw's record. The remedy until a fix is issued: restrict access to the command port to trusted networks and disable the feature if you do not need it.",
+  "Simply put: the score is maximum, and the stage is a lab, not a spacecraft.",
+  "Do maximum-severity flaw headlines scare you before you read the details?"
+ ]
+}

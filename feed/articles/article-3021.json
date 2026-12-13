@@ -1,0 +1,22 @@
+{
+ "id": 3021,
+ "slug": "article-3021",
+ "title": "⚡ $45 Million for Agents That Speed Up Model Inference!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚡ $45 Million for Agents That Speed Up Model Inference!",
+  "On December 8, Inco AI came out of stealth with a $45 million seed round at around six months old, to run its customers' models on its own servers and tune how they run with AI agents, moment by moment.",
+  "The problem is that running a model to generate answers is not one-size-fits-all: efficiency depends on the model's design, the chips, and the available memory. Its technology builds on open research that speeds up generation by having a small, fast model guess the next words while the large model checks them in one batch. Its agents then continuously analyze the workload to find the bottleneck between the chip and the words the customer sees, tuning every layer from the software kernel to memory. The company says it serves about four trillion tokens a day, that its revenue run rate has roughly doubled every month since August, and that a robotics customer jumped from hundreds of hours of video a week to more than a thousand hours a day — without disclosing its revenue or customer count. The challenge is costly: servers and chips, idle chips are a loss, and renting compute at peak times eats the margin. Most of the funding will go to expanding compute and hiring engineers, while keeping the company asset-light by renting compute or running on customers' hardware. The verdict will come from the proven cost of each answer at a real customer.",
+  "Simply put: the same AI can cost less if it is run smartly.",
+  "Have you noticed AI tools slowing down when tasks get long?"
+ ]
+}

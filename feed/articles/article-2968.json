@@ -1,0 +1,22 @@
+{
+ "id": 2968,
+ "slug": "article-2968",
+ "title": "🔍 $500 million for a search engine humans don't even use!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔍 $500 million for a search engine humans don't even use!",
+  "Exa Labs raised $500 million on December 9 in a fourth funding round led by Menlo Ventures, valuing the company at $7 billion, just seven months after a $250 million round at a $2.2 billion valuation.",
+  "Exa does not build a search engine for people, but for AI agents: it crawls and organizes the web so models can find and read the information they need. The company says its expected annual revenue has passed $100 million, that it has grown more than tenfold in each of the past three years, and that it has one million developers and 8,000 companies using its service. With the new round, its mission has expanded from the web to organizing all the world's information, now offering agents data via APIs such as flight status, financial documents, transport data, and business directories. But the growth and revenue figures come from the company and its investors, with no published independent audit, and the valuation has jumped more than threefold in seven months, so the bet that agent search is a huge market is not yet proven at this scale of money.",
+  "Simply put: a search engine whose customer is an AI, not a human.",
+  "Would you trust an answer from an agent searching an index you cannot see?"
+ ]
+}

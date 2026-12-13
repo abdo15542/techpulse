@@ -1,0 +1,22 @@
+{
+ "id": 2969,
+ "slug": "article-2969",
+ "title": "🚨 A US state declares an emergency over AI attacks!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 A US state declares an emergency over AI attacks!",
+  "Maryland became the first US state on December 11 to declare a state of emergency after cyberattacks suspected of using artificial intelligence, which shut down unemployment benefit websites in several states.",
+  "Maryland's unemployment benefits system remains temporarily offline to protect citizens' data and the system during the investigation and the rollout of additional protection, and the governor has deployed National Guard members specializing in cybersecurity. Around 90 percent of current beneficiaries submitted their materials before the shutdown and will receive their checks this week, and when the system returns, staff will work on granting retroactive benefits and accepting new and backdated claims. At least 17 states were targeted in one week, and the attack was noticed through many changes in mail and bank records and claims in the names of dead people, so it looks like automated fraud faster and broader than humans alone could manage. In New Jersey, information on 112 people was exposed, without banking data, and in South Carolina documents containing names, wages, and the last four digits of Social Security numbers for around 2,400 workers were downloaded. But there is no published evidence yet on the AI tools used or that a single campaign is behind all the states.",
+  "Simply put: fraud at machine speed, and people's benefits stopped.",
+  "Are our government systems ready for an attack this fast?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3010,
+ "slug": "article-3010",
+ "title": "🦾 $40 Million for Robots That Train in a Virtual Copy of the Factory!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 $40 Million for Robots That Train in a Virtual Copy of the Factory!",
+  "Slovenian company Sunrise Robotics has raised $40 million in a first funding round announced on December 1, to expand smart robotic cells working shift after shift in European factories.",
+  "The problem it tackles: traditional industrial robots are reliable but programmed task by task, so every product change becomes a new installation project, while general-purpose AI robots are flexible but mostly confined to labs and demos. Its answer is a standardized two-armed cell that every company receives, which trains in simulation on a virtual copy of the customer's workstation before arriving at the factory, turning a new product into a software change rather than a new project; installation is said to be up to ten times faster than traditional automation. The cell works a full shift untouched, recovers from errors on its own, updates remotely, and keeps working on a weak connection or with no internet at all. Its cells have been running in customer production for 18 months, with a single cell processing more than 1,000 parts a day and more than 250,000 parts a year in electronics manufacturing, and customers are expanding from one cell to several at a single site, alongside entry into machinery, automotive and defense. But the speed and output figures come from the company and its investors, and it has not published the cell's cost or payback period, so the verdict rests on factories buying the tenth cell, not the first.",
+  "Simply put: the robot trains in a virtual factory before it ever touches a real part.",
+  "Can flexible robots succeed in competing with traditional production lines?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3023,
+ "slug": "article-3023",
+ "title": "🔍 $50 Million for a Detector That Tells Human Writing from AI!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔍 $50 Million for a Detector That Tells Human Writing from AI!",
+  "On December 3, Pangram announced it had raised $50 million in a first funding round to speed up training of more advanced models that detect AI-generated content in text, images, and video.",
+  "Its value lies in a simple question that has become hard: who wrote this? It helps organizations enforce their policies on acceptable AI use, is used by a publishing platform to show the transparency of its users' content and by a news-rating body to catch AI content farms in real time, and is expanding into peer-reviewed journals, book publishers, and hiring teams evaluating what is submitted to them. Most importantly, it distinguishes between work generated entirely by AI and writing a human wrote and then polished with AI, because many people now write with AI's help, and a fair judgment needs that distinction rather than one verdict on the whole text. The company says its systems are used by thousands of companies, universities, content moderators, journalists, and consumers. But detecting generated content is a contested field: research and institutional decisions have warned of inconsistent results and false positives, especially when a score becomes the basis for punishment or a public accusation, so the funding is a bet on the market, not proof the reliability problem is solved. The verdict will come from independently proven accuracy on real Arabic texts, not on clean samples.",
+  "Simply put: detecting AI takes precision, because a mistake accuses an innocent person.",
+  "Can you tell a text written by AI from one written by a human?"
+ ]
+}

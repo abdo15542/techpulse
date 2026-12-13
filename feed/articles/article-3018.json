@@ -1,0 +1,22 @@
+{
+ "id": 3018,
+ "slug": "article-3018",
+ "title": "💊 $48 Million to Put AI to the Test in Drug Discovery!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💊 $48 Million to Put AI to the Test in Drug Discovery!",
+  "On December 10, Tacit Labs raised $48 million in a first funding round to build training and testing environments where AI models learn the tasks of discovering and developing drugs. The company did not disclose its valuation or the names of its customers.",
+  "It makes neither a drug nor an AI model of its own. Instead, it turns scientific questions into tasks a model can train on and be tested on, drawing on earlier drug programs: experimental measurements, assay data, lab notebooks, and researcher discussions, so the context behind a decision stays present rather than reducing everything to an isolated question. Last June, with a major partner, it published a scientific test of 750 tasks across seven workflows and seven areas of biology, written by 173 scientists and reviewed by 453 independent experts, covering how models handle evidence, design experiments, and reason scientifically. Its long-term goal is a \"pharma company with no people,\" where AI takes on a larger share of development — but that is a stated ambition, not a proven result, and the company has published no independent measurements showing its environments actually improved a model's ability to discover a drug. The funding will go toward meeting partner demand and expanding research, infrastructure, and hiring. The real verdict will come from repeatable gains that outside labs keep paying for, year after year.",
+  "Simply put: before AI can make a drug, it has to pass the scientists' exam.",
+  "Would you trust an AI model to help discover a new drug?"
+ ]
+}

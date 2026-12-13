@@ -1,0 +1,22 @@
+{
+ "id": 2999,
+ "slug": "article-2999",
+ "title": "🌐 $3 million for an agent that browses the web without a browser!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌐 $3 million for an agent that browses the web without a browser!",
+  "British startup Indices has raised $3 million, or £2.3 million, in pre-seed funding announced on December 11 to develop Brownie, a web agent that carries out internet tasks for AI assistants without driving a conventional browser.",
+  "The company comes from the University of Edinburgh, was founded by two of its graduates and supported by the university's incubator, and its team brings experience from major financial and technology institutions. Its argument is that the web was not designed for AI: everyday browsing is easy for humans, but most current approaches force the agent to scroll and click like a person, which slows it down, raises its cost and exposes it to anti-bot systems. Brownie rebuilds this layer from scratch so agents become first-class citizens on the web, and the company says it completes complex tasks much faster and at lower cost than current approaches, while reducing the impact of anti-bot measures. The research behind it has been accepted for presentation at a workshop alongside a leading global AI conference, and the funding will develop the technology with users and developers. But the speed and cost figures come from the company's own tests, and no independent comparisons have been published yet, so the verdict will come when it is used for real tasks by people outside its team.",
+  "Simply put: do not click like a human, connect to the web like a machine.",
+  "Would you trust an AI agent to carry out your tasks on websites on your behalf?"
+ ]
+}

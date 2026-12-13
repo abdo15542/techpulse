@@ -1,0 +1,22 @@
+{
+ "id": 2971,
+ "slug": "article-2971",
+ "title": "🔥 Two critical no-login flaws in Fortinet devices: update now!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔥 Two critical no-login flaws in Fortinet devices: update now!",
+  "Fortinet published two critical fixes on December 9 for flaws that can be exploited without logging in: one in the FortiWeb web application firewall with a severity score of 9.8, and another in the FortiAuthenticator authentication server scoring 9.1.",
+  "The FortiWeb flaw in the management interface lets a remote, unauthenticated attacker bypass authentication and execute any request as an administrator, and the product sits in front of web applications and is often reachable from the internet. The FortiAuthenticator flaw is a weakness in forgotten-password recovery that could allow access to user accounts, and the product often manages VPN and Wi-Fi access, so a hijacked account could open a door into the network. The company does not list them as exploited as of December 12 and offers no temporary workaround, so updating is the only fix: FortiWeb to 8.0.6, 7.6.10, 7.4.14, or 7.2.13 depending on the branch, and FortiAuthenticator to 8.0.5, 6.6.12, or newer. Do not expose the management interface to the internet, and review administrator accounts and strange password-reset requests. And remember that a similar flaw in the same product was actually exploited in November 2025, so do not wait for an exploitation report.",
+  "Simply put: the guard's own door is open, so fix it before the thief.",
+  "Have you updated your network security devices this week?"
+ ]
+}

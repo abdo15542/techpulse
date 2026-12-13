@@ -1,0 +1,22 @@
+{
+ "id": 3016,
+ "slug": "article-3016",
+ "title": "📊 A Tough Test: The Best Personal Agent Succeeds Only 27.6 Percent of the Time!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📊 A Tough Test: The Best Personal Agent Succeeds Only 27.6 Percent of the Time!",
+  "Meta's Superintelligence Labs presented the PSI-Val test on December 11, which runs personal AI agents through 37 simulated scenarios spanning weeks and months of real-life chaos: changing plans, relatives and contractors needing coordination, budgets to manage, and private information to protect.",
+  "The result is modest: the strongest model the company tested succeeded in only 27.6 percent of individual attempts, and succeeded in all five attempts in just 5.4 percent of scenarios. The failures were rarely about facts or arithmetic, but about judgment: acting before someone approved, or dropping a necessary follow-up. The test is internal, with no public leaderboard, and only the company's own models were evaluated, so it is not a ranking against competitors — but it is a rare realistic check of how far personal agents are from being trusted to run an entire life. The lesson for the ordinary user is clear: an agent that writes an excellent message may fail to remember that an appointment changed, that the budget is limited, and that a piece of information must not reach a particular relative — all at the same time, over weeks. Before handing a smart agent the keys to your life, ask: does it succeed five times in a row, or once by luck?",
+  "Simply put: AI is good at answering, and stumbles at managing life.",
+  "Would you trust a smart agent to manage your appointments, budget and relationships?"
+ ]
+}
