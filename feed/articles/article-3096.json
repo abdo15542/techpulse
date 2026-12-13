@@ -1,0 +1,22 @@
+{
+ "id": 3096,
+ "slug": "article-3096",
+ "title": "🌐 Two WordPress plugin attacks: WP Rocket and Kubio threaten your site!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🌐 Two WordPress plugin attacks: WP Rocket and Kubio threaten your site!",
+  "Attackers are now exploiting two flaws in WordPress plugins: a critical flaw rated 9.8 out of 10 in the WP Rocket speed plugin that lets someone with no account run code on your server, and poisoned notices in the dashboard of the Kubio page-builder plugin and seven sister plugins that planted hidden admin accounts on real sites.",
+  "The first works only in versions before 3.24.2 and with one of two options common on speed-tuned sites enabled, its first attempts were spotted on November 25 with tens of thousands of blocked attempts in a single day after that, and the latest fix, 3.24.4, was released on December 10. The second did not touch the plugin's code: the company fetches promotional notices from its servers and displays them in the dashboard without sanitizing them, so when attackers took over the notices feed, their code ran in the browser of any admin who opened the dashboard, creating one visible admin and another hidden one with a support-like name, plus a fake plugin that hides it from the user list. The eight plugins' listings were closed on December 6 and their fixes released. Updating stops new attacks but does not remove what a previous attacker planted, so anyone who opened their dashboard between December 5 and 7 while the old Kubio was active should treat their site as compromised: check the admins in the database, not the dashboard alone, look for planted files, change passwords, and end sessions. The verdict rests on checking your site today, not on updating alone.",
+  "Simply put: two plugins trusted what comes from outside, so the attacker entered through that trust.",
+  "When was the last time you updated your site's plugins?"
+ ]
+}

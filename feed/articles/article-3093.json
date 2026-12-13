@@ -1,0 +1,22 @@
+{
+ "id": 3093,
+ "slug": "article-3093",
+ "title": "🧠 Google puts TensorFlow in maintenance mode: fixes only!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 Google puts TensorFlow in maintenance mode: fixes only!",
+  "On December 9, alongside the TensorFlow 2.22 release, Google confirmed it will focus its resources exclusively on fixing critical bugs and updating dependencies, meaning the library that taught a whole generation to train neural networks has stopped growing, without announcing its discontinuation or an end date for it.",
+  "The new release adds Python 3.14 support and a separate package for modern graphics processors, but it carries an upgrade trap: it no longer installs the TensorBoard tool automatically, so anyone who upgrades without adding it to their requirements may have their training run for an hour then fail at the first summary write, or swallow a general exception error and silently log nothing. For new work in generative AI, the company directs developers to other tools of its own, and asks users of the lightweight phone version to move to its successor. The policy itself was announced back in March, but the December release is the first full release under it, so the direction has become practically irreversible. For anyone running TensorFlow in real production, nothing breaks this week, since security fixes continue, but every coming upgrade of Python or hardware has become a moment of questioning: do I stay or leave? The verdict rests on an announced maintenance duration, which is what the company has not yet said.",
+  "Simply put: the old library is not dying, but it will not learn new tricks.",
+  "Would you build a new AI project on a library in maintenance mode?"
+ ]
+}

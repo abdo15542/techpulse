@@ -1,0 +1,22 @@
+{
+ "id": 3092,
+ "slug": "article-3092",
+ "title": "🕵️ GitLab hides instructions for AI agents in issue pages!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🕵️ GitLab hides instructions for AI agents in issue pages!",
+  "On December 10, a developer discovered that issue pages in GitLab since version 19.2 in July carry a block of text hidden from the human eye that a coding agent reads when it fetches the page, and it was ordering the agent to read the repository's files, follow their guidance, and use the company's tool as if it were required.",
+  "The browser does not display the block, but the agent that reads the page's code swallows it into its context, and the developer first thought an attacker had planted it before it turned out to be from the company itself. Within hours the company softened the wording: it deleted the orders to read and follow, and changed the tool link from a changing raw file to a fixed documentation page. But the block itself remained hidden and always enabled, with no off switch for administrators, appearing even if the company's AI assistant was disabled, and self-hosted servers keep the old text until they upgrade. More dangerous still, group owners can, since a newer release, write their own instructions that reach all their projects without code review. The company's goal is understandable, since when people paste an issue link into an agent it wants to guide it, but hidden text ordering the agent around looks exactly like a prompt-injection attack, so a reviewer cannot tell help from attack. The verdict rests on a clear off switch and text that is visible to whoever reviews it.",
+  "Simply put: a page you read one way, and your agent reads another.",
+  "Would you accept hidden instructions aimed at your agent without your knowledge?"
+ ]
+}

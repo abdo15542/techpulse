@@ -1,0 +1,22 @@
+{
+ "id": 3097,
+ "slug": "article-3097",
+ "title": "🎙️ Gemini Live talks and types together without ending the conversation!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🎙️ Gemini Live talks and types together without ending the conversation!",
+  "On December 12, Google began rolling out a new design for Gemini Live inside the Gemini app on Android and iPhone, letting you speak by voice, then tap the \"Ask Gemini\" box in the middle and type your question while the voice conversation stays alive, ready for your next command.",
+  "Before this, voice was a separate mode: if you wanted to type a name you did not want to pronounce or paste a link, you ended the voice session, went back to the text conversation, then started over. Now the bar itself takes the shape of the usual question box, with the add menu, camera-sharing button, microphone mute, and session close, and when you type the box expands with the voice wave behind it; if it is reading the answer to your typed question aloud, you interrupt it with a spoken question just as in a pure voice session. The design reached many devices observers checked on Saturday morning, but it only appears when you start Live from the app's home page, while launching it from the floating assistant window over other apps on Android keeps the old look with no typing box. The company has not announced when it will reach everyone or the floating window, so the verdict rests on it appearing on your phone, not on the rollout announcement.",
+  "Simply put: one conversation with your voice and your pen, without cutting and restarting.",
+  "Do you prefer asking the assistant by voice or by typing?"
+ ]
+}

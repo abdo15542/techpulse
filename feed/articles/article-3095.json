@@ -1,0 +1,22 @@
+{
+ "id": 3095,
+ "slug": "article-3095",
+ "title": "📡 MediaTek flaws walk into your Wi-Fi router without a password!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📡 MediaTek flaws walk into your Wi-Fi router without a password!",
+  "On December 12, a security researcher published flaws in MediaTek's closed Wi-Fi driver that runs inside routers from many well-known companies, and demonstrated in practice on his own router that he entered two password-protected networks, one with the newest standard and one with the older, from a device that did not know the password at all.",
+  "The driver manages sign-in and key negotiation inside the router's operating system kernel instead of an open program researchers have examined for twenty years, so errors piled up in it: a quick-setup element in the connection request makes it skip checking the security settings even if quick setup is disabled, an all-zeros master key lets the rest of the negotiation be guessed in dozens of attempts, an old sign-in from a device that left the network is accepted again without any verification, a weak random number generator allows recovering a recorded session key in about ten seconds without the password, and two or three frames reboot the router. The researcher found 47 additional problems, said the firmware images he examined do not fix the most dangerous of them, and published without prior coordination with the companies, so no ready patch exists yet. But the demonstration was on one model with one firmware, so it does not mean every router with the company's chip is infected to the same degree, and the verdict rests on the companies' updates and checking your specific model and firmware; whoever can move to open firmware with an open driver, that is their shortest path.",
+  "Simply put: the lock on the Wi-Fi door itself has a hole, not your password.",
+  "Have you updated your router's firmware this year?"
+ ]
+}
