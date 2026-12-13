@@ -1,0 +1,22 @@
+{
+ "id": 3305,
+ "slug": "article-3305",
+ "title": "🚗 Claude Duet reaches your car screen and keeps working after you close it!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🚗 Claude Duet reaches your car screen and keeps working after you close it!",
+  "The work-agent app Claude Duet now runs inside the CarPlay system in cars as of December 12, giving Anthropic two AI apps on the car screen after its original app arrived in September.",
+  "The difference is that the original app is for voice conversation while driving, whereas Duet is an agent that checks your email and calendar for tasks and keeps working on them in the cloud even after the app is closed, so you assign it a task by voice while driving and it completes it on its own. The company removed the waiting list this week for paid-plan subscribers in more than 150 countries and also launched the app on Mac computers. There is no wake word to activate it; it is opened from the car screen instead, and CarPlay support likely also means it reaches smart home displays from the same company. The real test will be tasks genuinely completed without distracting the driver, not the app's arrival alone.",
+  "Simply put: a car assistant that does not just talk, but takes the task and finishes it after you get out.",
+  "Would you assign an AI agent your work tasks while driving your car?"
+ ]
+}

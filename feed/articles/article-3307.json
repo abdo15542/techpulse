@@ -1,0 +1,22 @@
+{
+ "id": 3307,
+ "slug": "article-3307",
+ "title": "🛰️ A 10-rated flaw in NASA flight software, and a short command deceives it!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛰️ A 10-rated flaw in NASA flight software, and a short command deceives it!",
+  "A flaw rated 10 out of 10 was published on December 12 in NASA's open-source flight software framework, specifically in a laboratory application that sends spacecraft status data to Earth, with exploit code published publicly and no announced fix yet.",
+  "The problem is that the application accepts ground commands without verifying that a command's declared length matches its actual size, while the other applications in the package do verify. A command that is too short could alter the messages sent to Earth and direct the data broadcast to any address on the network. The flaw affects versions up to a recent beta release, and there are no reports of actual exploitation yet. Importantly, the application is a laboratory tool for display and education, not flight software, and the package itself does not fly as-is on real missions, but many teams build ground stations and test platforms on it, so the command interface must be isolated from open networks immediately. The real test will be a published fix and genuine testing, not the rating alone.",
+  "Simply put: a deceptively short ground command could redirect a spacecraft's data broadcast to a stranger's address.",
+  "Should space software be open source despite the risks of flaws?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3324,
+ "slug": "article-3324",
+ "title": "🧪 Meta's new test: the best personal agent succeeds once in four tries!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧪 Meta's new test: the best personal agent succeeds once in four tries!",
+  "Meta launched on December 11 the 'PSI Eval' test, which places a personal agent inside a simulated life for weeks or months across 37 scenarios, and the strongest model tested succeeded in only 27.6 percent of attempts, and in all five attempts on just 5.4 percent of scenarios.",
+  "The scenarios include coordinating a youth football team across 14 families, caring for an elderly parent with distributed permissions, and managing home heating on a budget. The evaluation counts both getting the work done and how it was done: privacy, spending authority, respect for others' decisions, compute cost and how often the user is interrupted, so cancelling an appointment by revealing a private reason may pass a task yet fail an attempt. The models generally did well on facts and arithmetic and failed at judgment over time: treating silence as consent, spending the budget early, and forgetting old preferences. The test is private with no public download and its results cover Meta's models only, so there is no ranking against competitors. The verdict will come with repeated reliability, not a single successful demo.",
+  "Simply put: the agent succeeds sometimes, but relying on it every time is still far off.",
+  "Would you delegate a family budget to a smart agent for a full month without review?"
+ ]
+}

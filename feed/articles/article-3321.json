@@ -1,0 +1,22 @@
+{
+ "id": 3321,
+ "slug": "article-3321",
+ "title": "🐙 GitHub confirms enterprise customer data exposed in May breach!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐙 GitHub confirms enterprise customer data exposed in May breach!",
+  "GitHub confirmed on December 10 that the May supply-chain attack exposed information provided by some enterprise customers, after completing its review and notifying those affected directly, and raised the number of its internal repositories that were copied to about 4,300, roughly 500 more than first announced.",
+  "The information was inside the company's own repositories, not customer accounts, and mostly covers account setup, support and administration, some of it names and business contact details, with no customer count announced. It began with a malicious version of a popular editor extension that stole an access token from an employee's computer; the attacker then copied the repositories and ran jobs in 11 of them to extract their secrets, and the incident was contained on May 23. One copied repository held the update-signing key for the self-hosted version, which was replaced in May with no evidence of misuse. Anyone who received no notification has no information linked to their account in the review. The verdict will come with notifying your organization's security team and rotating the signing key if that has not been done.",
+  "Simply put: customer data sat inside the company's internal repositories, not inside their own accounts.",
+  "Does your organization review editor extensions that update automatically on developers' machines?"
+ ]
+}

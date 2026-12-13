@@ -1,0 +1,22 @@
+{
+ "id": 3308,
+ "slug": "article-3308",
+ "title": "🥛 Ransomware gang lists Morocco's Copag cooperative, owner of Jaouda!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🥛 Ransomware gang lists Morocco's Copag cooperative, owner of Jaouda!",
+  "On December 12, the ransomware gang \"The Gentlemen\" listed the Moroccan agricultural cooperative Copag, owner of the well-known Jaouda dairy and juice brand, on its leak site, without publishing any sample of stolen data or announcing how much it claims to have taken.",
+  "The cooperative is based in Taroudant and brings together about 24,000 farmers, linking farmers with suppliers, distributors and payment operations in one wide network. Copag has not confirmed any breach, and there is no published evidence of entry into its internal network, data theft or encryption of its systems, so the listing alone is a claim by the gang that could be pressure with no real material behind it. The practical risk if the claim is true is invoice fraud and changing payment instructions for suppliers and farmers, so it is wise to verify any banking change through a known channel before acting on it. Judgment should wait for a statement from the cooperative or the appearance of real samples, not the listing alone.",
+  "Simply put: The name of a major Moroccan cooperative on a leak site, and the evidence has not appeared yet.",
+  "Do you verify a change to payment instructions by phone before transferring any amount?"
+ ]
+}

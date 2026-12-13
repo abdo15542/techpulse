@@ -1,0 +1,22 @@
+{
+ "id": 3302,
+ "slug": "article-3302",
+ "title": "🩺 The Bear gang lists a U.S. medical institution on its leak site!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🩺 The Bear gang lists a U.S. medical institution on its leak site!",
+  "The Bear ransomware gang listed the name of a U.S. healthcare provider, the Southern Medical Institution, on its leak site on December 13, in the usual sign of stolen data and a threat to publish it unless payment is made.",
+  "The gang has 163 recorded victims in attack-tracking databases and usually operates through double extortion: it steals data first and then encrypts systems, leaving the victim facing two demands at once, payment to restore access and payment to prevent publication. What was actually stolen from this institution has not been independently verified, and the listing date may differ from the date of the original breach. Healthcare institutions are a favored target because patient data is highly sensitive and work stoppages threaten people's safety, raising the pressure to pay. If you are a patient of an organization hit by a similar incident, monitor your accounts and beware of phishing messages exploiting your data. The real test will be the institution's confirmation and the scale of what actually appears, not the gang's listing alone.",
+  "Simply put: a new name on a leak site, with health data as the pressure card.",
+  "Should healthcare institutions pay ransom to protect their patients' data?"
+ ]
+}

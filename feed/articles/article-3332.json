@@ -1,0 +1,22 @@
+{
+ "id": 3332,
+ "slug": "article-3332",
+ "title": "✈️ Stolen vendor passwords open a Polish airline's data!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "✈️ Stolen vendor passwords open a Polish airline's data!",
+  "The Polish Aviation Group confirmed on December 12 that attackers accessed part of Polish airline LOT's data using passwords stolen from an external vendor that manages the company's complaints systems, and downloaded information before access was cut off.",
+  "The group's security systems detected the breach and cut access immediately, which limited the scale of the incident according to the company, but closing the account does not undo what was actually downloaded. The company did not name the vendor, nor disclose the types of data downloaded, the number of people affected, or the date of first entry, and its experts are still determining exactly what was taken, working with government cybersecurity bodies. The incident is separate from breaches at other European airlines announced in the same week. If you filed a complaint with an airline named in a similar report, beware of surprise refund messages asking you to click, and go to the company's website directly. The verdict rests on disclosing the types of data and the number affected, not on cutting access alone.",
+  "Simply put: the weakest door in a company may be its external vendor's password.",
+  "Do you worry about your data with companies' vendors as much as with the company itself?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3343,
+ "slug": "article-3343",
+ "title": "📱 An AI agent operates your phone apps and stops at your password!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📱 An AI agent operates your phone apps and stops at your password!",
+  "On Sunday, December 13, UpBridge unveiled an AI agent called Agentras Mobile that operates phone apps on its owner's behalf: AI on the server plans the task, and a small model on the device itself, called Moma, opens apps, searches, taps and enters text.",
+  "The company says this division of labour cut processing costs by about 90 percent in its own evaluation compared with server AI alone, a figure from the company with no published independent assessment. The safety limits are declared: the agent asks for the user's approval before logging in, paying, sending messages and deleting, never reads or enters passwords, and offers voice features for people with special needs. The announcement does not mention when it will reach the public, which phones are supported, or its price. If an agent like this reaches your phone, start with small tasks and review every approval before granting it. The verdict comes when tasks are completed without errors and privacy is preserved, not from the saving percentage alone.",
+  "Simply put: an agent taps and types for you, and stops at payment and your password.",
+  "Would you hand an AI agent control of your phone apps, or do you fear for your privacy?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3346,
+ "slug": "article-3346",
+ "title": "✈️ A ransomware gang lists an Indian aviation supplier with a deadline of December 24!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "✈️ A ransomware gang lists an Indian aviation supplier with a deadline of December 24!",
+  "On Sunday, December 13, the Aurova ransomware gang listed Indian company Dynamatic Technologies, a maker of aircraft structures and hydraulic systems, on its leak site with a countdown ending on December 24, implicitly claiming to hold its data without showing a file list or any sample of it.",
+  "Four days earlier, the company confirmed in two disclosures to India's stock exchanges that a ransomware attack had hit some of its systems on December 9 and that it had isolated them, that its business was operating without disruption, and that it had notified India's Computer Emergency Response Team, but it did not name the attacker, did not say whether data was taken, and did not comment on the listing. Another tracker records an alleged volume of about 1.4 terabytes, a claim with no published evidence. The company is a supplier to major aircraft makers, and such a supplier's files may carry its customers' drawings and specifications. If you are a customer or employee of an organisation named in a similar story, beware of surprise salary and invoice messages and verify through a known number. The verdict comes with real samples and a company statement, not from the gang's countdown.",
+  "Simply put: a confirmed attack and a later extortion listing, with the alleged data shown in no sample.",
+  "Do you worry about your files with your company's suppliers as much as with the company itself?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3315,
+ "slug": "article-3315",
+ "title": "🔨 'CMD' gang sells its victims' data at public auction!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔨 'CMD' gang sells its victims' data at public auction!",
+  "An analysis published today, Sunday, December 13, found that the ransomware gang \"CMD Organization\", active since last May, claims to have breached 48 organizations in 14 countries, and that it does not demand a fixed ransom like others but offers the stolen data at public auction for the victim and other buyers to compete over.",
+  "The gang presents itself publicly as a tech security company while running extortion in secret, and its alleged victims are mid-sized organizations, not giants: a Canadian university, a Norwegian municipality, a Colombian school, a US charity, factories and stores. It usually enters through vulnerabilities in internet-facing applications, then steals data, encrypts systems and disables backups to make recovery harder. The auction model breaks the usual extortion deal, because even if the organization refuses to negotiate, its data may be sold to the highest bidder, changing cyber insurance calculations. The claims are not independently confirmed, and judgment should wait for victims' confirmation, not the gang's list alone.",
+  "Simply put: Your stolen data as a commodity at auction, not a secret negotiating card.",
+  "Does selling data at auction change the ransom-payment decision fundamentally?"
+ ]
+}

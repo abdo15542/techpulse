@@ -1,0 +1,22 @@
+{
+ "id": 3330,
+ "slug": "article-3330",
+ "title": "♻️ Pear gang lists US firm West Coast Solutions with no sample!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "♻️ Pear gang lists US firm West Coast Solutions with no sample!",
+  "The Pear ransomware gang listed the US company West Coast Solutions on its leak site today, Sunday, December 13, without disclosing the size or type of the data or showing any file from it.",
+  "The company has not confirmed the incident, and there is no independent verification of the claim, so the listing alone may exaggerate or lie. The gang uses double extortion: stealing files before encrypting them, then threatening to publish them, so the victim faces two demands at once. The gang listed three other US organizations on the same day, including a state roads administration and two healthcare companies, and it has 163 tracked listings since tracking began. Today's date is the listing date, not the date of the alleged breach. The lesson for any small company: isolated backups with tested restoration, and two-step verification on remote access. The verdict rests on the company's statement and what actually surfaces, not on the gang's threat.",
+  "Simply put: a fourth listing by the gang in one day, with no published evidence yet.",
+  "Does your company have an isolated backup it has actually tested restoring?"
+ ]
+}

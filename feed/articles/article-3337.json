@@ -1,0 +1,22 @@
+{
+ "id": 3337,
+ "slug": "article-3337",
+ "title": "🔐 $19 million for an independent company that opens doors with your face!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔐 $19 million for an independent company that opens doors with your face!",
+  "RealSense ID launched on December 2 as an independent company after spinning off from its parent company, with funding of up to $19 million led by the global access and security solutions group dormakaba, to develop facial authentication and smart biometric access systems.",
+  "Its technology runs on the device itself and combines an active depth sensor with a specialized neural network, to work from complete darkness to strong sunlight, with spoof detection, tailgating tracking, and barcode reading. The company says its correct-acceptance accuracy is 99.77 percent in an evaluation by a US standards institute, that false acceptance is one in a million, and that it passed a Level 2 presentation-attack detection test. It starts with a commercial deal pipeline approaching $100 million, tenfold growth in design wins over 18 months, and a team of 27 employees, figures from the company. On-device processing reduces sending biometric data. The verdict rests on doors that are truly secure and privacy preserved, not on lab numbers alone.",
+  "Simply put: your face is a door key processed locally, without sending your biometric far away.",
+  "Do you prefer opening your workplace door with your face or a traditional card?"
+ ]
+}

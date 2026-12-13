@@ -1,0 +1,22 @@
+{
+ "id": 3304,
+ "slug": "article-3304",
+ "title": "💊 Britain proposes updating smart medical devices without approval every time!",
+ "date": "2026-12-13",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DigitalHealth"
+ ],
+ "body": [
+  "💊 Britain proposes updating smart medical devices without approval every time!",
+  "Britain's medicines and healthcare products regulator published draft guidance on December 11 allowing AI-powered diagnostic and treatment tools to be updated within limits agreed in advance, without requesting new regulatory approval for every change.",
+  "Today, each software update is reviewed individually as if the device were a fixed product, while AI models improve continuously. The draft proposes that the regulator approve in advance a change plan with defined limits, covering expansion of user categories, localization, automatic updates and continuous learning, while obliging the manufacturer to report within ten working days, monitor real-world performance, assess bias and data representation, and have a plan to stop or roll back a problematic update. Major changes such as altering the device's classification or fixing a fault remain subject to traditional review. Consultation is open until February 12, 2027, implementation requires a parliamentary amendment, and the real test will be devices genuinely evolving safely, not the draft alone.",
+  "Simply put: one approval for the limits of change, then fast updates within them under continuous oversight.",
+  "Do you trust a medical device whose intelligence changes after you buy it, or prefer a fixed approved version?"
+ ]
+}

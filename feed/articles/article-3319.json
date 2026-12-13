@@ -1,0 +1,22 @@
+{
+ "id": 3319,
+ "slug": "article-3319",
+ "title": "🖥️ 'Nemesis' flaw hits 3,395 servers as ransomware reaches unpatchable servers!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖥️ 'Nemesis' flaw hits 3,395 servers as ransomware reaches unpatchable servers!",
+  "Attackers breached at least 3,395 web servers through the critical 'Nemesis' flaw in an older Microsoft framework within five days of the patch being released on December 8, and ransomware then appeared in a limited number of incidents on Windows Server 2012 R2 servers, for which no patch exists or is coming.",
+  "The infected servers belong to about 3,066 organizations, with infections peaking at roughly 145 servers per hour on the evening of December 9 before falling by about 98 percent. The ransomware stops databases and encrypts them first, then documents and drives, leaving files with a new extension and a note asking victims to make contact. On about a third of the servers, attackers went beyond the initial breach to establish persistence and steal keys and credentials. A patch alone does not evict someone who is already in, a server does not count as patched before it is restarted, and for end-of-support systems the answer is migration, not cleanup. The verdict will come with inspected servers and rotated keys, not merely installing the update.",
+  "Simply put: thousands of servers were breached after the patch came out, and old systems have no way out except migration.",
+  "Is an old, unsupported server still running on the internet at your organization?"
+ ]
+}

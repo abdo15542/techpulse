@@ -1,0 +1,22 @@
+{
+ "id": 3325,
+ "slug": "article-3325",
+ "title": "🩺 'Inception' gang claims 731 gigabytes from medical device maker!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/techpulse/assets/logo.png",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🩺 'Inception' gang claims 731 gigabytes from medical device maker!",
+  "The extortion gang 'Inception' listed today, Sunday December 13, Arthrex, the global medical device company specializing in minimally invasive surgery technologies since 1981, on its leak site, claiming it holds 731 gigabytes in more than 1.1 million files, and set December 15 as the publication date.",
+  "The alleged list includes patient-linked records, financial data, API tokens, password hashes, private keys and credentials, all unverified. The company has issued no statement confirming the incident, there is no independent coverage confirming it, and no published evidence of an entry route or operational disruption. A separate unconfirmed claim appeared in November and should not be merged with this listing as one confirmed event. The sensitivity of patient records and technical secrets together calls for auditing access logs and rotating tokens and keys as a precaution. The verdict will come with the company's confirmation and what actually appears, not the gang's listing alone.",
+  "Simply put: alleged patient files and technical secrets, no confirmation, and a two-day publication deadline.",
+  "Do you worry about your data at medical device makers as much as at hospitals?"
+ ]
+}

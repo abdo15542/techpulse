@@ -1,0 +1,22 @@
+{
+ "id": 3313,
+ "slug": "article-3313",
+ "title": "🏔️ 'Everest' gang bundles 11 companies in one 5.6-terabyte leak!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏔️ 'Everest' gang bundles 11 companies in one 5.6-terabyte leak!",
+  "Today, Sunday, December 13, the ransomware gang \"Everest\" published a single post bundling 11 organizations it had previously listed individually on its leak site, claiming the total it holds from them exceeds 5.6 terabytes in about 3.5 million files, with links it presents as the data itself.",
+  "Among the names on the list are a major US insurance company, a Japanese carmaker, a business software company and a Kenyan airline, with the largest alleged share belonging to the carmaker at about 1.8 terabytes. The files' authenticity and source have not been verified, and the gang's numbers do not always match its previous listings for the same company, so they are claims, not confirmed facts. Bundling old victims in one post adds no pressure on any particular company, but it makes the alleged data easier to access and reuse for anyone looking for it. If you work for one of these entities, expect phishing mentioning its name and never download anything from leak links. Judgment should wait for the companies' confirmation, not the size of the post alone.",
+  "Simply put: Eleven old names in one huge bundle on a leak site.",
+  "Does bundling old leaks increase their risk to customers and employees?"
+ ]
+}

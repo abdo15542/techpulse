@@ -1,0 +1,22 @@
+{
+ "id": 3328,
+ "slug": "article-3328",
+ "title": "🩺 Pear gang lists a US medical company and 102 leaked passwords!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🩺 Pear gang lists a US medical company and 102 leaked passwords!",
+  "The Pear ransomware gang listed the US company Southern Medical on its leak site today, Sunday, December 13, claiming to hold data linked to portable cardiovascular ultrasound systems, without disclosing the size of the data or showing a sample of it.",
+  "The company has not confirmed the incident, and the listing is a claim by the gang alone. One exposure signal found 102 leaked passwords linked to the company, one of them classified as critical, and the company uses Microsoft 365 cloud services, making leaked passwords a possible entry route that deserves to be closed immediately, not proof that they were actually the way in. The estimated attack date of December 10 is an estimate by leak trackers, not a confirmed fact. If you are a patient or employee of an organization named in a similar report, beware of messages asking for your details, change reused passwords, and turn on two-step verification. The verdict rests on the company's statement and what actually surfaces, not on the listing alone.",
+  "Simply put: a medical company's name on a leak site and leaked passwords, with confirmation missing.",
+  "Do you check your leaked passwords regularly, or wait for a breach report?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3320,
+ "slug": "article-3320",
+ "title": "🧱 Exposed server reveals 238 hacked firewalls in 27 countries!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🧱 Exposed server reveals 238 hacked firewalls in 27 countries!",
+  "A staging server left open without a password by a ransomware operator revealed admin sessions for 238 FortiGate firewalls in 27 countries, 60 complete exported configurations, a backdoor that recreates a hidden admin account every day, and encryption software rebuilt from the code of a known gang.",
+  "About 87 percent of the firewalls are in Asia and belong to 65 organizations, and nine intrusions deeper than the firewall itself were confirmed. From the exported configurations, the operator cracked VPN passwords and the user directory, then logged in as an employee and targeted virtualization and backup systems. How admin access was first obtained is unknown, as there were no exploitation or guessing tools on the server. Updating the firmware does not remove an account or automation rule planted earlier, so admins and automation rules must be checked against a clean copy and every secret carried by the configuration rotated. The verdict will come with an inspected firewall, rebuilt when in doubt, not a recent version number alone.",
+  "Simply put: the firewall itself became the entry point, and a hidden account returns every day if deleted.",
+  "Does your organization regularly check firewall admin accounts and automation rules?"
+ ]
+}

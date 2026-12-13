@@ -1,0 +1,22 @@
+{
+ "id": 3316,
+ "slug": "article-3316",
+ "title": "🤖 Latent Worlds raises 31 million for robot learning data!",
+ "date": "2026-12-13",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Latent Worlds raises 31 million for robot learning data!",
+  "European company Latent Worlds, based in Zurich and Delft, raised on December 9 a $31 million seed funding round that was oversubscribed, to build data infrastructure for physical AI that helps robotics teams learn from real-world data and speed up development of their models.",
+  "Robots, self-driving cars and drones do not learn from text like language models, but from video, 3D point clouds and sensor signals, and the size and complexity of this data explode as companies move from a few trials to full fleets. The company's platform covers continuously collecting data, building training sets, training and evaluation, in a format that stores faster and a protocol that collects from any machine or sensor with strong encryption. The company was founded in 2025 and has more than 20 employees, and will expand its presence and open an office in San Francisco in 2027. It announced no paying customers or company valuation, and judgment should wait for robotics teams actually building on it, not the size of the round alone.",
+  "Simply put: Before a robot can learn, it needs someone to organize its real-world memory for it.",
+  "Is data the real bottleneck to the spread of robots?"
+ ]
+}

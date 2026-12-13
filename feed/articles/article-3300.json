@@ -1,0 +1,22 @@
+{
+ "id": 3300,
+ "slug": "article-3300",
+ "title": "📻 Team Engage Mesh connects devices with no phone network and no Wi-Fi!",
+ "date": "2026-12-13",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📻 Team Engage Mesh connects devices with no phone network and no Wi-Fi!",
+  "Danish company RTX launched a software solution called Team Engage Mesh on December 11 that lets workers communicate wirelessly over longer distances without a mobile phone network, Wi-Fi or fixed base stations.",
+  "The idea is that each device relays the signal to the next, forming a mesh network that adapts automatically when team members move or split into small groups and then come back together. In open areas, communication range can extend to two kilometers, connections are established in about ten seconds, conversations are encrypted, and the solution combines the company's own radio modules with its proprietary software. It targets the defense, emergency response, industrial and critical infrastructure sectors, where reliable communication can be a matter of safety, and makers of headsets and professional communication equipment can integrate the complete network into their products instead of developing a solution from scratch. No prices or customers have been announced yet, and the real test will be consistent field performance at sites genuinely lacking communication infrastructure, not the launch alone.",
+  "Simply put: each device passes the signal to its teammate, so the network stays alive even without a phone tower.",
+  "Do emergency and factory teams need communication that works without any external network?"
+ ]
+}

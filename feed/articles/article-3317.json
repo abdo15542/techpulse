@@ -1,0 +1,22 @@
+{
+ "id": 3317,
+ "slug": "article-3317",
+ "title": "📱 GrapheneOS finally reaches Pixel 11 in a beta version!",
+ "date": "2026-12-13",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Smartphones"
+ ],
+ "body": [
+  "📱 GrapheneOS finally reaches Pixel 11 in a beta version!",
+  "On December 9, the GrapheneOS project, the open operating system focused on privacy and security, released the first beta version for the full Pixel 11 phone family with its four models, after months in which it seemed these phones might never get the system.",
+  "The obstacle was the absence of usable support for the memory tagging feature in the hardware, a protection that helps block dangerous memory vulnerabilities and that the project considers a non-negotiable requirement, so the team considered in August skipping this whole family. December's update for Pixel phones fixed the problem, so support was nearly completed. The beta version is available only through the project's testing channels, and the team warns that anyone who tries it may need to reinstall the system afterward, so it is not yet suitable for your main phone, and there is no announced date for a stable version. Judgment should wait for a stable version safe for everyone, not the beta alone.",
+  "Simply put: The strict privacy system has finally found its way to the latest Pixel phones.",
+  "Would you try a beta system on your main phone for privacy?"
+ ]
+}
