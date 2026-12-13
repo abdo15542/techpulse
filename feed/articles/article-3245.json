@@ -1,0 +1,22 @@
+{
+ "id": 3245,
+ "slug": "article-3245",
+ "title": "🧬 A Model Designs Antibodies for Hard Targets on the First Try!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧬 A Model Designs Antibodies for Hard Targets on the First Try!",
+  "On December 10, Latent Labs launched its LatentX 3 model for designing antibodies from scratch, saying it hit the target on 24 hard targets out of 24 on the first attempt, with no rounds of lab refinement, and signed a partnership with a major drug company the same day.",
+  "The partner's scientists will get access to the models and agents, and custom versions will be built for its exclusive use in immunology, neurology and oncology, after the partner tested designs from older models in its own labs before signing. The company also revealed $25 million in previously undisclosed funding, taking its total to $75 million. But all the performance figures come from the company itself, no molecule from the new model has been tested in a living organism, and it may need further engineering before it works as a drug; the verdict lies in independent lab results, not in the hundred-percent figure alone.",
+  "Simply put: the design succeeded on the computer; the body's test remains.",
+  "Would you trust a drug designed by a model before it is tested in a living organism?"
+ ]
+}

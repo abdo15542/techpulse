@@ -1,0 +1,22 @@
+{
+ "id": 3205,
+ "slug": "article-3205",
+ "title": "🗂️ A Snipe-IT flaw silently deletes another company's asset acceptance!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🗂️ A Snipe-IT flaw silently deletes another company's asset acceptance!",
+  "A high-severity flaw was published on December 9 in Snipe-IT, an asset and license management system, from version 8.7.0 to before 8.8.0, in strict multi-company deployment when the absence of a company is not treated as a floater member.",
+  "A registered user with no company membership at all, and with ordinary report permissions, can pass the access check for another company's resources, soft-delete a pending asset acceptance there, and send reminder messages to its users, while lists remain restricted by company so the act does not appear in the usual interface. The flaw was fixed in version 8.8.0, and the verdict comes with updating and reviewing deletion and reminder logs.",
+  "Simply put: with no company at all, yet acting in other people's companies.",
+  "Do you review accounts with no membership in your systems?"
+ ]
+}

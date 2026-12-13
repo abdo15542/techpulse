@@ -1,0 +1,22 @@
+{
+ "id": 3233,
+ "slug": "article-3233",
+ "title": "🦊 Fennec keeps coding agents working after you close your computer!",
+ "date": "2026-12-13",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🦊 Fennec keeps coding agents working after you close your computer!",
+  "The open-source Fennec app has launched an always-on home for coding agents, running agents such as Codex, Claude Code, and Antigravity on a cloud computer that never sleeps, so you can close your laptop or lose your network and the work continues, then you return to the same session and its context from the terminal, or follow along and answer the agent's questions from your phone.",
+  "The app keeps your existing tools and accounts without migration, and connects the agents to your computer's files and tools with three permission modes: ask before every action, approve on my behalf, or full access. A spare idle computer can also be turned into a working machine that handles heavy builds, including building phone and computer apps, or the whole system can be hosted on your own server without an account with the company. But steps that need your computer's files wait for it to reconnect, and cloud costs and model usage are separate, and the judgment lies in long sessions finishing without permission surprises, not in the launch alone.",
+  "Simply put: the agent lives in a cloud that never sleeps, and its hands reach your computer with your permission.",
+  "Would you leave a coding agent working all night on your files?"
+ ]
+}

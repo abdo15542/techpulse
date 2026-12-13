@@ -1,0 +1,22 @@
+{
+ "id": 3215,
+ "slug": "article-3215",
+ "title": "🩺 .NET diagnostic tools are leaking password hashes!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🩺 .NET diagnostic tools are leaking password hashes!",
+  "A medium-severity flaw rated 4.7 was published on December 12 in .NET diagnostic tools on Windows, as the affected tools can initiate outbound connections to attacker-controlled servers and expose NTLMv2 password hashes.",
+  "The flaw affects memory-dump and debugging tools and their extensions before specific releases in the 10.0.745 series, and requires local access and user interaction when examining untrusted paths or dump files, but incident-response engineers open production dumps on domain-joined workstations where hash-relay attacks succeed. Teams should update the global tools, reinstall the native extensions with the install command anew, and abandon old unsupported debugging environments, and the verdict will rest on reinstalling, not on updating alone.",
+  "Simply put: the inspection tool itself connects to the attacker.",
+  "Do you open unfamiliar dump files on your workstation?"
+ ]
+}

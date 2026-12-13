@@ -1,0 +1,22 @@
+{
+ "id": 3202,
+ "slug": "article-3202",
+ "title": "📚 An 8.8-rated Wiki.js flaw writes inside the hidden Git folder!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📚 An 8.8-rated Wiki.js flaw writes inside the hidden Git folder!",
+  "A high-severity flaw rated 8.8 was published on December 12 in the Wiki.js knowledge platform, from version 3.0.0 to before 3.3.1, in the Git storage module when sync and pull are enabled.",
+  "Someone with write access to the repository can commit a symbolic link pointing to the hidden folder, then trigger a file write that overwrites the repository configuration and plants a command executed with the privileges of the platform process whenever it runs. The flaw was fixed in version 3.3.1, and the verdict comes with updating to it and reviewing who has write access to content repositories.",
+  "Simply put: a deceptive shortcut leads the writing into the engine room.",
+  "Do you know who writes in your team's wiki repository?"
+ ]
+}

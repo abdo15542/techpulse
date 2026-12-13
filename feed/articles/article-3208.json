@@ -1,0 +1,22 @@
+{
+ "id": 3208,
+ "slug": "article-3208",
+ "title": "🛑 Anthropic's first backer says: stop training stronger models!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛑 Anthropic's first backer says: stop training stronger models!",
+  "Jaan Tallinn, co-founder of Skype and leader of the first major funding round in Anthropic, worth $124 million in May 2021, said AI labs should simply stop training more capable models, because proposals to slow the pace do not give safety research enough time.",
+  "Tallinn likened slowing down to walking toward the edge of a cliff instead of running toward it, and said trillions of dollars are pushing labs to the edge and that balancing things is now far too late. His call comes in the same week Anthropic raised its internal assessment of the risk of an AI that automates AI research itself, and his stake in the company is estimated at billions of dollars but he is barred from selling under lock-up rules, and the verdict will rest on any lab announcing an actual halt, not on statements alone.",
+  "Simply put: the man who funded the safety lab believes slowing down is no longer enough.",
+  "Do you support halting training of stronger models until safety safeguards are complete?"
+ ]
+}

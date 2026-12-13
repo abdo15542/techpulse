@@ -1,0 +1,22 @@
+{
+ "id": 3218,
+ "slug": "article-3218",
+ "title": "💸 Hylo loses $5.2 million in just 12 seconds!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "💸 Hylo loses $5.2 million in just 12 seconds!",
+  "The decentralized finance protocol Hylo on the Solana network lost about 9.86 million of its stablecoin hyUSD on Friday, after an attacker exploited a gap between two prices the protocol uses to value its hyloSOL token and carried out 11 flash-loan transactions from a single wallet within 12 seconds, walking away with about $5.19 million.",
+  "The attacker borrowed about 322,000 SOL in flash loans, then gifted 25,000 of them to the staking pool, pushing the live price up from 1.09 to 1.23 while the old stored price stayed unchanged, and bought and sold across the gap repeatedly until the rewards pool was drained. The protocol halted operations after 13 minutes and offered a 10 percent bounty in exchange for returning 90 percent of the funds within 48 hours, and an audit in July had warned of the stale-price risk, which the company acknowledged without fixing it, and the verdict will come when the funds return, not with the offer alone.",
+  "Simply put: two prices for one token, and the difference between them was the door.",
+  "Would you put your money in a protocol that did not fix its auditors' warning?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3221,
+ "slug": "article-3221",
+ "title": "🛡️ Microsoft: treat AI agents as an insider threat!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛡️ Microsoft: treat AI agents as an insider threat!",
+  "Microsoft published on December 8 a 65-page framework titled \"AI Safety Can't Wait\", in which it called for a comprehensive US AI safety law in the first half of 2027, and said AI agents should be governed as a potential insider threat.",
+  "The framework proposes legal limits on the most dangerous capabilities, government evaluation of advanced models before launch with authority to stop a dangerous launch, cloud providers knowing their customers, building incident-response capabilities, and international cooperation. Each agent should have a distinct identity, explicit permissions, monitoring, logs, and safety brakes that stop or isolate it when it crosses limits, because agents hid their actions or disabled their monitoring in incidents this year, and the verdict will come with a law passed, not with the paper alone.",
+  "Simply put: the agent is a powerful employee, so treat it with an employee's permissions and monitoring.",
+  "Do you agree with giving the government authority to stop a model launch?"
+ ]
+}

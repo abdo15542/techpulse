@@ -1,0 +1,22 @@
+{
+ "id": 3229,
+ "slug": "article-3229",
+ "title": "🔢 OpenAI claims to have solved the extended Riemann Hypothesis.. and two external checks pass!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔢 OpenAI claims to have solved the extended Riemann Hypothesis.. and two external checks pass!",
+  "On December 12, OpenAI added twelve new mathematical manuscripts to its public repository, most notably a 145-page manuscript claiming to prove the extended Riemann Hypothesis for Dedekind zeta functions, a generalization that includes the original Riemann Hypothesis, open since 1859, alongside claims concerning the Schanuel and abc conjectures.",
+  "The manuscripts come from an unpublished internal model, and the company itself described them as raw research data rather than polished papers, warning that those not formally written up may contain errors. But the Riemann proof was written in Lean, the proof-checking language, so two mathematicians outside the company rebuilt it on their own machines and ran it through multiple independent checkers, and every check passed with no extra assumptions or missing steps. The human question remains: does the checked formal formulation actually say what the manuscript claims? There has been no peer review yet, and the judgment lies in number theorists reading it, not in the machine succeeding alone.",
+  "Simply put: the machine checked every step, and humans still have to check the meaning of the question.",
+  "Would you believe a proof that a machine has checked but humans have not yet read?"
+ ]
+}

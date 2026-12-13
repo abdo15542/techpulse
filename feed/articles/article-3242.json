@@ -1,0 +1,22 @@
+{
+ "id": 3242,
+ "slug": "article-3242",
+ "title": "🛡️ Runlayer Raises $90 Million for a Guard for Corporate Agents!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ Runlayer Raises $90 Million for a Guard for Corporate Agents!",
+  "On December 10, Runlayer raised $90 million in its third round within a single year, taking its total funding to $132 million, at a valuation estimated at around $850 million, with individual investors from major tech leadership taking part.",
+  "The company sits between AI agents and company systems via the MCP protocol, giving each agent an identity and permission limits, logging its actions, stopping behavior that breaks policy as well as prompt injection and data leakage, and detecting the hidden agents employees bring in without IT approval. It offers a governed catalog of more than 18,000 approved connectors. But its revenue is undisclosed, so the valuation rests on the market's promise rather than audited figures, and the verdict lies in preventing a real incident at a client company, not in how fast the round closed alone.",
+  "Simply put: the agent works, but with an ID card, a log and limits.",
+  "Would you let an AI agent work without a permissions guard?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3199,
+ "slug": "article-3199",
+ "title": "🔐 A 9.9-rated OpenAM flaw escapes the sandbox before it even starts!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A 9.9-rated OpenAM flaw escapes the sandbox before it even starts!",
+  "A critical flaw rated 9.9 was published on December 11 in OpenAM, an access management platform, in versions before 16.1.2, because compiling Groovy scripts on the server allows compile-time transformations to run before the runtime sandbox controls take effect.",
+  "A registered user who has the right to validate or create scripts in any realm, even a delegated realm admin, can execute operating system commands with the privileges of the platform process and take over the entire instance and all hosted realms, and merely validating a script is enough to trigger compilation without saving or running it. The flaw was fixed in version 16.1.2, and the verdict comes with updating to it and reviewing who holds script rights in every realm.",
+  "Simply put: the check itself opens the door before the guarding begins.",
+  "Do you regularly review script-writing rights in your identity platforms?"
+ ]
+}

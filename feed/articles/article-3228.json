@@ -1,0 +1,22 @@
+{
+ "id": 3228,
+ "slug": "article-3228",
+ "title": "⌨️ Claude Code stops at the decision and leaves you to write the important lines!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⌨️ Claude Code stops at the decision and leaves you to write the important lines!",
+  "On December 12, Anthropic showcased a new output style in Claude Code called \"Learning by Doing\" that does the opposite of what coding agents have competed on all year: instead of completing the project on its own, it stops at every real design decision and waits for you to write the code yourself, and it is enabled with a single command in version 2.1.269 or later.",
+  "Routine implementation stays with the agent, but when it comes to error handling, choosing a data structure, or business logic with several valid forms, it leaves a \"human task\" marker in the file and sends a small three-part card: what has actually been built, what you need to write, and what you should weigh before deciding, then stops completely. When you finish and tell it, it first comments on a note in your code and then continues, while keeping the explanation blocks that justify its choices in its own parts. The style is deliberately slow, so it does not suit a pressing delivery deadline, but it helps when inheriting an unfamiliar codebase or training a new member, and the judgment lies in understanding that remains after shipping, not in speed of completion alone.",
+  "Simply put: the agent writes the boring parts, and you write the decision.",
+  "Would you prefer an agent that finishes everything, or one that leaves you the lines that teach you?"
+ ]
+}

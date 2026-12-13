@@ -1,0 +1,22 @@
+{
+ "id": 3206,
+ "slug": "article-3206",
+ "title": "🔔 An ntfy flaw opens reserved notification topics to everyone!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔔 An ntfy flaw opens reserved notification topics to everyone!",
+  "A high-severity flaw was published on December 13 in the ntfy push notification server before version 2.38.2, because the permission check errs in general access patterns containing an underscore, such as notification topics.",
+  "A registered user can reserve topics covered by the general pattern and grant everyone read and write access to them, so cached messages are exposed and anyone can publish in them without registering. The flaw was fixed in version 2.38.2, and the verdict comes with updating and reviewing topic reservations and their permissions.",
+  "Simply put: a single underscore broke the lock of the whole topic.",
+  "Are your private notification topics really private?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3203,
+ "slug": "article-3203",
+ "title": "🖥️ An 8.8-rated Cockpit flaw uploads an executable disguised as an image!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖥️ An 8.8-rated Cockpit flaw uploads an executable disguised as an image!",
+  "A high-severity flaw rated 8.8 was published on December 12 in the Cockpit content management system before version 2.14.2, because the assets module allowed those with upload permission to store executable PHP files with alternative extensions that were not blocked.",
+  "An attacker can upload a web shell beginning with an animated image header and an extension such as php5 or php7, then request the file from the browser so it executes with the privileges of the web server user. The flaw was fixed in version 2.14.2, and the verdict comes with updating and checking the upload folder for earlier strange files.",
+  "Simply put: blocking the famous extension and leaving its alternative doors open.",
+  "Do you regularly check the upload folders on your sites?"
+ ]
+}

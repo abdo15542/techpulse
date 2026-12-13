@@ -1,0 +1,22 @@
+{
+ "id": 3207,
+ "slug": "article-3207",
+ "title": "🎙️ A 7.2-rated SpeexDSP flaw crashes with crafted sample rates!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎙️ A 7.2-rated SpeexDSP flaw crashes with crafted sample rates!",
+  "A high-severity flaw rated 7.2 was published on December 13 in the SpeexDSP audio processing library up to version 1.2.1, because an integer overflows in the filter update function during resampling.",
+  "Someone who controls the sample rates can craft values that make the rounded filter length wrap around to zero, so processing writes before the start of the buffer in memory and applications using the library crash. A code fix is ready awaiting an announced fixed release, and the verdict comes when the fix is adopted in the applications that include the library, not when it is merely published.",
+  "Simply put: a number wraps around itself and writes outside its bounds.",
+  "Do you know which audio libraries live in your apps?"
+ ]
+}

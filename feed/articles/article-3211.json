@@ -1,0 +1,22 @@
+{
+ "id": 3211,
+ "slug": "article-3211",
+ "title": "🤝 Scale AI is building Gemini agents for Google Cloud customers!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🤝 Scale AI is building Gemini agents for Google Cloud customers!",
+  "Scale AI announced on December 10 a partnership with Google Cloud under which it will build AI agents for Gemini enterprise customers, deploy them and evaluate them, while training its field engineers to become certified specialists in the Gemini platform.",
+  "The engineers embed inside companies and build the agents to evaluation standards written by the company's own experts, so the agent is measured by what the company counts as correct, not by a generic test, and it works inside the existing Google Cloud environment alongside the data and systems. The partnership starts with retail, healthcare and financial-services accounts, with expansion expected through 2027, and Scale is now available in the Google Cloud marketplace among agent tools. The verdict will rest on agents working in production, not on the announcement alone.",
+  "Simply put: selling an agent has become selling a team that builds and tests it.",
+  "Do you trust an AI agent evaluated by its own makers?"
+ ]
+}

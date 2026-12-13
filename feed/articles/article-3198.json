@@ -1,0 +1,22 @@
+{
+ "id": 3198,
+ "slug": "article-3198",
+ "title": "🤖 A 9.9-rated Postiz flaw makes any server admin master of billing!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🤖 A 9.9-rated Postiz flaw makes any server admin master of billing!",
+  "A critical flaw rated 9.9 was published on December 12 in the support bot of Postiz, a social media post scheduling platform, because the bot only checked that the person issuing a command was an admin in the server the command came from, not that it was the Postiz server itself.",
+  "The bot registered its commands in every server it joined, kept a single global set of settings, and did not leave unfamiliar servers, so an admin of any other server could change integrations and settings, add themselves to those allowed into the billing dashboard, refund payments, and cancel or change customer subscriptions. The platform discovered the flaw and published its fix the same day, and operators should update, set the correct server ID, rotate secrets, and review who is allowed into billing. The verdict comes when rotation and review are complete, not with the update alone.",
+  "Simply put: a guard who obeys any admin, even one in another building.",
+  "Do you know which servers your support bot lives in today?"
+ ]
+}

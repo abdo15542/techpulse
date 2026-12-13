@@ -1,0 +1,22 @@
+{
+ "id": 3222,
+ "slug": "article-3222",
+ "title": "🚧 Entra blocks the dangerous change before it happens!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🚧 Entra blocks the dangerous change before it happens!",
+  "Microsoft launched on December 9 a preview of Entra resource policies, which turn enterprise standards into enforceable rules, evaluating change requests and blocking non-compliant ones before they are applied, instead of discovering the problem after it happens.",
+  "Coverage includes users, groups, devices, app registrations, permission grants, directory roles, conditional access policies, and agent identities, and you can start with ready-made policies from the admin center or write custom policies in the Rego language and manage them as code. The company advises starting in report-only mode and analyzing audit logs before enabling blocking, and the verdict will come when it blocks the mistaken deletion of an active access policy, not with the coverage list alone.",
+  "Simply put: the guard is now at the door, not after the exit.",
+  "Do you prefer blocking a change in advance or being alerted after it?"
+ ]
+}

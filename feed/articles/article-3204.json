@@ -1,0 +1,22 @@
+{
+ "id": 3204,
+ "slug": "article-3204",
+ "title": "🚪 An 8.6-rated nginx-sso flaw cancels the deny rule by group ordering!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚪 An 8.6-rated nginx-sso flaw cancels the deny rule by group ordering!",
+  "A high-severity flaw rated 8.6 was published on December 12 in the nginx-sso single sign-on tool before version 0.27.8, because access control list checking stops at the first group matching the user.",
+  "Someone who belongs to both an allowed group and a denied group at the same time may bypass the deny rule depending on the ordering of the groups, reaching backend services that should have remained blocked from them. The flaw was fixed in version 0.27.8, and the verdict comes with updating and reviewing conflicting group memberships in your configuration.",
+  "Simply put: the first \"yes\" answer cancels every \"no\" after it.",
+  "Are your deny rules stronger than your allow rules?"
+ ]
+}

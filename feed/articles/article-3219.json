@@ -1,0 +1,22 @@
+{
+ "id": 3219,
+ "slug": "article-3219",
+ "title": "🌀 Agenta flaw steers the AI gateway to internal addresses!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🌀 Agenta flaw steers the AI gateway to internal addresses!",
+  "A medium-severity flaw rated 5.0 was published on December 13 in the Agenta model gateway, as the gateway checks the Vertex AI token address only once, so a redirect or a DNS rebinding could send its requests to internal addresses or cloud metadata addresses.",
+  "The flaw affects versions 0.119.0 through 0.133.2 and requires a registered workspace user, and there is no evidence it was exploited, and the fix is in version 0.133.3, which connects token requests to the same checked address. Model gateways hold provider keys and often run with cloud privileges, so metadata addresses should be blocked from them whatever the rating, and the verdict will come with both the upgrade and the blocking, not with either one alone.",
+  "Simply put: one check of the address, then the route changes.",
+  "Do you block your model gateway from internal cloud addresses?"
+ ]
+}

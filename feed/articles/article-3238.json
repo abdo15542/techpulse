@@ -1,0 +1,22 @@
+{
+ "id": 3238,
+ "slug": "article-3238",
+ "title": "🪤 Two Million Fake Keys in AI Prompts Expose a Silent Theft!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🪤 Two Million Fake Keys in AI Prompts Expose a Silent Theft!",
+  "Between July and November, researchers planted around two million prompts sent to AI services, each containing a unique secret found nowhere else: a cloud key, a password or a one-off link. If that secret was used, they knew the prompt itself had been stolen.",
+  "The result was harsh: three model-hosting providers were already compromised and did not know until they were notified, and in the biggest incident a few hundred keys were stolen in late October and tested within hours. Even requests the provider had rejected before the model ran were stolen. Some sellers on inference marketplaces were reading customers' prompts simply by turning on request logging, with no breach at all, and one secret link turned up 24 days later in a conversation at a distant company, even though the request was marked as zero-retention. The three providers were removed from a major routing platform, 125 endpoints lost their zero-retention eligibility, and the verdict lies in testing the whole provider chain, not in the privacy promise alone.",
+  "Simply put: the fake secret does not trick the model — it exposes whoever read your prompt.",
+  "Would you put your work secrets in an AI prompt whose path you do not know?"
+ ]
+}

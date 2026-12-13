@@ -1,0 +1,22 @@
+{
+ "id": 3225,
+ "slug": "article-3225",
+ "title": "🧪 Meta's new test: the best agent succeeds once in four!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧪 Meta's new test: the best agent succeeds once in four!",
+  "Meta Superintelligence Labs launched on December 11 the PsiVal test, which places a personal agent inside a simulated life extending over weeks or months, with relatives, doctors' offices, insurance companies, and contractors, each with their own schedule, across 37 scenarios.",
+  "The company's strongest setup achieved a success rate of only 27.6 percent at a cost of about $23 per run, and runs extend to hundreds of calls and compress memory up to 38 times in the longest scenarios. Failure is usually in judgment, not calculation: a decision on someone else's behalf, early spending, or a forgotten old detail. The test is held-back research and does not prove real safety, and the verdict will come with repeated success in actual life, not with simulation alone.",
+  "Simply put: long life tasks are harder than short test questions.",
+  "Would you hand an agent management of your affairs for three months?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3226,
+ "slug": "article-3226",
+ "title": "📧 Amazon email replies to your customers with an AI agent!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📧 Amazon email replies to your customers with an AI agent!",
+  "The Amazon SES email service announced on December 10 an autonomous replies feature that turns order confirmations, appointment reminders, and newsletters into smart two-way conversations, so the recipient asks, requests, and completes tasks without leaving their inbox.",
+  "Companies connect agents running on the Bedrock AgentCore platform or their own logic via Lambda, and the service manages email receiving, message threading, conversation history, and reply delivery, with guided setup in the console or via APIs. The feature is available in all service regions, and the verdict will come with correct replies that do not invent promises in the company's name, not with the launch alone.",
+  "Simply put: a \"do not reply\" message may become a full conversation.",
+  "Would you reply to your order confirmation with a question for an AI agent?"
+ ]
+}

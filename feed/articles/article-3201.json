@@ -1,0 +1,22 @@
+{
+ "id": 3201,
+ "slug": "article-3201",
+ "title": "🔑 A Convex Auth flaw opens your account by guessing the verification code!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔑 A Convex Auth flaw opens your account by guessing the verification code!",
+  "A serious weakness was announced on December 12 in the Convex Auth sign-in library, from version 0.0.25 through 0.0.96, in verification codes sent by email or phone, allowing, in certain configurations, an unregistered attacker to guess the code repeatedly until they sign in to another user's account.",
+  "The risk covers one-time-code sign-in, email confirmation, and password reset, and the takeover is complete: reading and changing everything the user sees, though it is limited to accounts of the attacked application itself. There is no knowledge of actual exploitation so far, and guessing leaves a clear trace in failed sign-in attempt logs. The fix is in version 0.0.98 or newer with a redeployment, because 0.0.97 was released incomplete and cannot be installed, and the verdict comes with updating and checking the logs for waves of guessing.",
+  "Simply put: a lock whose code can be guessed with no limit on attempts.",
+  "Do you monitor failed sign-in attempts in your app?"
+ ]
+}

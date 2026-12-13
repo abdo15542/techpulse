@@ -1,0 +1,22 @@
+{
+ "id": 3231,
+ "slug": "article-3231",
+ "title": "⚖️ Solon 1.0 decides at roughly half the leaders' cost!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚖️ Solon 1.0 decides at roughly half the leaders' cost!",
+  "The Solon 1.0 decision model from Saiforium scored 74 points on an independent decision index in its version 2.1, behind the leaders at 77 and 76 points, but at an estimated cost of about $74 per million tasks, roughly 44 to 46 percent less than their costs of $133 and $137.",
+  "A decision model does not chat or write free text; it receives a situation and questions with defined options: multiple choice, yes or no, or a rating from zero to five, and returns the probability of each option in a single pass, which suits ticket routing, resume screening, content moderation, and deciding whether an agent should call a tool. The model is text-only, with 31 billion parameters, a context of 262 thousand tokens, and a price of $0.021 per million input tokens, and its training data is private, so outsiders cannot audit it, while the cost is an estimate on benchmark tasks rather than a fixed price for every use, and the judgment lies in accuracy on your own data, not in the benchmark ranking alone.",
+  "Simply put: it does not write an essay; it chooses between defined doors with clear probabilities.",
+  "Would you prefer a model that only decides, or a model that chats and decides?"
+ ]
+}

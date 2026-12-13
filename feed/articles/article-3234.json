@@ -1,0 +1,22 @@
+{
+ "id": 3234,
+ "slug": "article-3234",
+ "title": "🦆 The first Microduck robot ducks ship at a price of $399!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🦆 The first Microduck robot ducks ship at a price of $399!",
+  "Shipping of the first units of Hugging Face's Microduck robot began this week, 15 weeks after it was announced on August 27, and the company said it is now making a thousand robots a week and aims to ship five thousand in December and fifty thousand by June, with an apology to those whose duck will not reach them before Christmas.",
+  "The two-legged robot is 25 centimeters tall, weighs under 800 grams, and has fifteen motors, a camera, a depth sensor, and a beak that picks up objects; it walks, sits, and gets up after most falls, and it does not talk but makes sounds unique to each unit. Its software is open source, so the owner trains new movements in simulation and then sends them to the real robot. But the target is steep: five thousand in December equals five weeks of production at the current rate, and the first version will come with flaws and few apps, by the company's own admission, and the judgment lies in the units arriving and working, not in shipping starting alone.",
+  "Simply put: a small robot duck testing a software company's ability to manufacture.",
+  "Would you buy an open-source robot for $399?"
+ ]
+}

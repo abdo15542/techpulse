@@ -1,0 +1,22 @@
+{
+ "id": 3220,
+ "slug": "article-3220",
+ "title": "🏆 GitHub pays $967,000 to bug hunters this year!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏆 GitHub pays $967,000 to bug hunters this year!",
+  "GitHub paid $967,280 in bug-bounty rewards between January and November 2026, surpassing the 2025 total of $756,278, and received more than 4,100 reports, up 119 percent, driven partly by AI-assisted research.",
+  "The largest single reward in the program's history was $100,000, to a team that discovered on March 4 a remote code execution flaw in the code-push processing pipeline, which the company fixed in less than two hours and found no evidence of exploitation. But the company also saw a surge in unverified or theoretical reports that consume triage time, so it raised quality standards and restructured its premium program, and the verdict will come with reproducible reports, not with their number alone.",
+  "Simply put: AI multiplies reports, and quality becomes the currency.",
+  "Would you try hunting bugs with AI assistance?"
+ ]
+}

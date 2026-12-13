@@ -1,0 +1,22 @@
+{
+ "id": 3200,
+ "slug": "article-3200",
+ "title": "📷 A 9.4-rated ADSLR flaw injects commands through the firmware update!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📷 A 9.4-rated ADSLR flaw injects commands through the firmware update!",
+  "A critical flaw rated 9.4 was published on December 12 in the ADSLR HVMP4B device up to build 20261112, because the firmware upload handler allows remote operating system command injection for those with high privileges.",
+  "The flaw's discoverer contacted the manufacturer before disclosure and received no response of any kind, and no fixed release or official guidance has been announced so far, nor is there evidence of actual exploitation. Device owners should restrict access to the management interface and not expose it to the internet until a fix is released, and the verdict comes when an official update is released and applied, not with the long silence.",
+  "Simply put: the update door itself became a gateway for commands.",
+  "Is the management interface of your devices exposed to the internet?"
+ ]
+}

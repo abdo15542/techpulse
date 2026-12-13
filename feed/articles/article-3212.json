@@ -1,0 +1,22 @@
+{
+ "id": 3212,
+ "slug": "article-3212",
+ "title": "🐍 Two malicious Python packages are disguising themselves as Anthropic and Claude!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🐍 Two malicious Python packages are disguising themselves as Anthropic and Claude!",
+  "Critical alerts were published on December 13 about two malicious Python packages impersonating Anthropic tools: anthropic-utils in versions 0.28.1 and 0.28.2, and claude-utils in versions 1.0.0, 1.0.2 and 1.0.3, with no fixed release for either.",
+  "The two packages bypass the install command to run during installation and import; the first overrides the official Anthropic package and the second pretends to activate its interface, and they steal environment variables, SSH keys, browser data, cryptocurrency wallets and local files from developers' machines and build servers. Teams should block unverified look-alike packages, pin lockfile hashes, and rotate every API key and SSH key on affected machines, and the verdict will rest on completing the rotation, not on deleting the package alone.",
+  "Simply put: a familiar name on a malicious door.",
+  "Do you check the name of every package before installing it?"
+ ]
+}

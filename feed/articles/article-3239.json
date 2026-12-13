@@ -1,0 +1,22 @@
+{
+ "id": 3239,
+ "slug": "article-3239",
+ "title": "📧 A 9.8 Flaw in Exchange Opens the Server Without a Login!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📧 A 9.8 Flaw in Exchange Opens the Server Without a Login!",
+  "Microsoft disclosed a critical flaw in the subscription edition of its Exchange Server email platform, rated 9.8 out of 10, that lets an unauthenticated attacker run code remotely over the network with no user interaction, because of a use-after-free memory bug.",
+  "There is no confirmed exploitation and no public attack code so far, but the estimated chance of exploitation within thirty days is around 5.5 percent, higher than 93 percent of recorded flaws. The fix is in the December security update, and the key warning is that moving to the first cumulative update alone does not protect the server: the security update must also be installed after it, and the final build number checked. Priority goes to servers that receive mail from outside or expose the mail interface to the internet, and the verdict lies in a genuinely patched build number, not in installing one package alone.",
+  "Simply put: the mail door is open without a key, and only the update closes it.",
+  "Is your company's mail server updated to the correct build number?"
+ ]
+}

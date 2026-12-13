@@ -1,0 +1,22 @@
+{
+ "id": 3223,
+ "slug": "article-3223",
+ "title": "🔗 One symbolic link grants root access in Amazon's research environment!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔗 One symbolic link grants root access in Amazon's research environment!",
+  "Amazon published on December 9 an advisory about a flaw in the SSH key generation module of the Research and Engineering Studio (RES) gateway before version 2026.09, as the module follows symbolic links when changing ownership of the user's key folder.",
+  "A registered non-admin user can plant a crafted symbolic link and gain root access on the Linux virtual desktop host, and there is no alternative workaround. The fix is in version 2026.09, and the company advises checking home directories for a key folder that became a link, unknown access keys, or changes to shell startup files, and reviewing cloud activity logs, and the verdict will come when the check is complete, not with the upgrade alone.",
+  "Simply put: a small shortcut in the path opened the root door.",
+  "Do you check symbolic links in your shared environments?"
+ ]
+}

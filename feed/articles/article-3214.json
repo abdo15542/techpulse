@@ -1,0 +1,22 @@
+{
+ "id": 3214,
+ "slug": "article-3214",
+ "title": "⚡ An MsQuic flaw rated 8.1 executes code over the network with no login!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "⚡ An MsQuic flaw rated 8.1 executes code over the network with no login!",
+  "A high-severity flaw rated 8.1 was published on December 12 in the MsQuic library for the QUIC protocol, as the receive path mishandles memory during path updates and compression, using memory after it has been freed.",
+  "The flaw lets an unauthenticated attacker execute code remotely or crash the process with system privileges over the network, and affects .NET 10 environments from 10.0.0 to 10.0.15 and .NET 11 version 11.0.0 on Windows across its three architectures. The fix is in .NET 10.0.16 and 11.0.1 and the standalone MsQuic packages 2.5.14 and 2.6.5, and self-contained applications carry their runtime with them, so updating the machine alone does not protect them; they must be rebuilt, and the verdict will rest on rebuilding those applications too.",
+  "Simply put: memory was freed, then used as if it were alive.",
+  "Do you know which of your applications carry their runtime inside them?"
+ ]
+}

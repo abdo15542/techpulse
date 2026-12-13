@@ -1,0 +1,22 @@
+{
+ "id": 3216,
+ "slug": "article-3216",
+ "title": "🎬 28 flaws in FFmpeg 9.1 filters all at once!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🎬 28 flaws in FFmpeg 9.1 filters all at once!",
+  "A wave of 28 flaws was published on December 13 in the filter library of the FFmpeg media engine up to version 9.1, the most dangerous rated 7.3, out-of-bounds memory writes in the denoising, headphone, waveform, text-drawing and logo-removal filters.",
+  "Anyone who supplies a carefully crafted video or audio file can corrupt the process's memory or crash it, and perhaps execute code in some filters, because FFmpeg lives inside many players, converters and streaming services that the user never sees. Software fixes are ready awaiting an announced patched release, and the verdict will rest on the fix being adopted in the applications that embed the engine, not on its publication alone; until then, do not process unfamiliar media files in sensitive environments.",
+  "Simply put: a single video file attacks its filters.",
+  "Do you know how many of your applications embed this engine?"
+ ]
+}
