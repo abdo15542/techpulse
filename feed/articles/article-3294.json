@@ -1,0 +1,22 @@
+{
+ "id": 3294,
+ "slug": "article-3294",
+ "title": "🔐 9.8 flaw in a research projects system opens the database with no account!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔐 9.8 flaw in a research projects system opens the database with no account!",
+  "A database injection flaw rated 9.8 was published on December 10 in Turkey's EBAP system for managing scientific research projects, allowing an attacker with no account to read and modify data through crafted requests to the guest project display page.",
+  "The problem is that search filter values are pasted directly into database commands without sanitization, so an attacker can change the logic of the query itself. The flaw affects versions before build 49555, the fix is updating to that build or newer, and there are no confirmed reports of actual exploitation yet, but unverified proof-of-concept code has appeared. University research systems carry project, funding and researcher data, and many are exposed on the internet with slow updates, so universities using the system should update immediately and review server logs for strange requests, with the verdict coming from actually closing the flaw, not publishing the alert alone.",
+  "Simply put: an unsanitized search filter opens the entire database to strangers.",
+  "Does your university update its internet-exposed systems quickly?"
+ ]
+}

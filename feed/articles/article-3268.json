@@ -1,0 +1,22 @@
+{
+ "id": 3268,
+ "slug": "article-3268",
+ "title": "✈️ Japan's largest airline suspends its mileage club after a hacking attempt!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "✈️ Japan's largest airline suspends its mileage club after a hacking attempt!",
+  "All Nippon Airways, Japan's largest airline, suspended its online mileage club services on the morning of Sunday, December 13, after detecting an unauthorized access attempt on its members' website on Saturday morning.",
+  "The club has about 47 million members as of the end of March, and members can no longer log in, book or change tickets, redeem miles for tickets, request upgrades, or earn miles when boarding. Booking as a guest without membership details still works, and check-in is possible with a name and reservation number or at airport kiosks. The domestic air cargo system also stopped, and mail and parcel companies warned of delays to letters and shipments. The company says there is no evidence so far of personal data leaking, the investigation is ongoing, and the flights themselves were not affected and were not cancelled or delayed as of Sunday morning; the verdict rests on the investigation's outcome, not on the precautionary suspension alone.",
+  "Simply put: the company closed the mileage door before anyone knew whether the thief had actually got in.",
+  "Do you prefer suspending a service immediately or waiting until a hack is confirmed?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3289,
+ "slug": "article-3289",
+ "title": "💊 Gang claims theft of 800 gigabytes from a drug distributor in Luxembourg!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "💊 Gang claims theft of 800 gigabytes from a drug distributor in Luxembourg!",
+  "A ransomware gang claimed on December 13 that it had hacked Prophac, a distributor of medicines, diagnostic products and veterinary products in Luxembourg, stealing 800 gigabytes containing more than 1.4 million files, and posted its name on its leak site.",
+  "The company serves hospitals, laboratories, pharmacies and veterinary clinics, so the stolen data, if the claim is true, could include customer records and sensitive commercial information. So far the claim comes from the gang alone, has not been confirmed by the company and has not been independently verified, and one indication of leaked login credentials linked to it has appeared. This type of attack targets health supply chains because disrupting them quickly puts pressure on hospitals, and the verdict will come with the company's confirmation and how much actually appears, not the gang's figure alone. If you are a customer of a health organization hit by a similar incident, monitor your accounts and beware phishing messages.",
+  "Simply put: a huge theft claim not yet confirmed, but it hits a sensitive drug supply chain.",
+  "Do you trust that your health data is protected with drug distributors?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3260,
+ "slug": "article-3260",
+ "title": "💻 A small computer with 192GB of memory runs a 300 billion model!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "💻 A small computer with 192GB of memory runs a 300 billion model!",
+  "MINIX launched on December 10 a small workstation called the ER949 with 192GB of unified memory, of which 160GB can be allocated to the graphics processor, to run large AI models locally without the cloud.",
+  "The processor has 16 cores and 32 threads and a maximum speed of 5.2GHz, and a dedicated AI unit reaching 55 trillion operations per second on its own and 131 trillion together with the processor and graphics. The idea is that the bottleneck in local running is not computation but memory capacity for the model's weights and context, and the company says the platform supports models of up to 300 billion parameters with four-bit compression. On the front is a small monitoring screen showing temperature, load and performance mode, and storage starts at two terabytes and expands to up to 24 terabytes, with two fast ports and dual wired networking at ten gigabits. But the maximum model figures come from the platform's documents, and the verdict lies with real generation speed on your desk, not with memory size alone.",
+  "Simply put: huge memory is the ticket, not the processor alone.",
+  "Would you prefer a large model on your desk or a faster cloud?"
+ ]
+}

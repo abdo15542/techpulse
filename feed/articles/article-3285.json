@@ -1,0 +1,22 @@
+{
+ "id": 3285,
+ "slug": "article-3285",
+ "title": "🐍 A Django flaw tampers with database queries!",
+ "date": "2026-12-13",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🐍 A Django flaw tampers with database queries!",
+  "An injection flaw in the Django web framework for Python, whose details were published on December 13, could let an attacker tamper with database queries and access or modify application data under specific conditions.",
+  "The flaw appears when using certain range and containment filters where a column alias or key transform contains a percent sign, and it affects versions before 6.1.4, 6.0.11, and 5.2.20, with fixes available in those releases. No active exploitation has been observed yet, but Django powers many websites, so updating quickly and testing queries that use ranges and transforms is the right move. The risk is conditional rather than universal across every site, and the real test is updating your application and checking its queries, not the flaw's headline alone.",
+  "Simply put: a small character in a query could open the door to the whole database.",
+  "Do you update your site's framework as soon as a security fix is released?"
+ ]
+}

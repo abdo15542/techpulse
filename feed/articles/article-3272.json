@@ -1,0 +1,22 @@
+{
+ "id": 3272,
+ "slug": "article-3272",
+ "title": "🍸 The famous Gin framework accepts data with no validation at all!",
+ "date": "2026-12-13",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🍸 The famous Gin framework accepts data with no validation at all!",
+  "A vulnerability published on December 12, rated 6.9, in the Gin web framework in the Go language makes binding data in BSON format skip the validation step entirely; the affected version is 1.12.0 and no fix release is published yet.",
+  "The developer writes rules on data fields such as \"required\" or a maximum length, and expects the framework to reject anything that violates them, but the binary BSON path never calls the validation function at all, so a remote attacker with no account sends a body in this format to any handler using the usual binding and the application accepts values that violate the rules. Two proposed fixes are in the project and distributed Linux packages have no fix yet; the temporary solution is validating inputs in this format manually or restricting its acceptance until the fix is released, and the verdict rests on a corrected release closing the door, not on discovering the vulnerability alone.",
+  "Simply put: the rules are written, but one guard forgot to read them.",
+  "Do you validate your app's inputs yourself or trust the framework alone?"
+ ]
+}

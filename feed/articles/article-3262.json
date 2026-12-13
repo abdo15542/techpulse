@@ -1,0 +1,22 @@
+{
+ "id": 3262,
+ "slug": "article-3262",
+ "title": "🤖 AMD's agents moved 127 projects from its rival's camp!",
+ "date": "2026-12-13",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🤖 AMD's agents moved 127 projects from its rival's camp!",
+  "AMD announced on December 11 that a coding-agent pipeline of its own had completed moving 127 open-source projects from its rival's CUDA platform to its own platform, with every project passing its own tests on its real cards, and 38 of those moves merged officially into the original projects.",
+  "The pipeline began in late May, examined 587 candidate projects and adopted 179, and works in five roles: an examiner that checks the licence, a planner, a porter that writes the code, a reviewer, and a verifier that runs the tests on three card families and the Windows system, while a human approves every merge request before it reaches the maintainers. The cost was about 111 million agent tokens and 1,992 failed builds, and the surprise is that the porting uncovered 70 latent defects in the projects themselves, 45 problems in the company's libraries and eight defects in the compiler. But 77 merge requests are still waiting for maintainers, and the figures measure effort, not speed, and the verdict lies with projects running at competitive speed, not with the number ported alone.",
+  "Simply put: agents move the code, and tests on the hardware decide.",
+  "Will agents break one software platform's monopoly over AI cards?"
+ ]
+}

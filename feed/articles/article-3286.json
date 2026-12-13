@@ -1,0 +1,22 @@
+{
+ "id": 3286,
+ "slug": "article-3286",
+ "title": "🌧️ A flood lure breaches more than 200 organizations with spyware!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌧️ A flood lure breaches more than 200 organizations with spyware!",
+  "Researchers spotted on December 13 a phishing campaign exploiting news of floods in Nepal and Tibet to breach more than 200 organizations, most of them Tibetan groups, with spyware called Sliver.",
+  "The attackers sent messages from a compromised government account in Nepal's Bagmati Province, hosted malicious files on two compromised Indian government websites, and attached a Word file disguised as a resume carrying a malicious loader that downloads the spyware and hides it by loading legitimate-looking libraries. The goal is most likely espionage and stealing communications rather than quick ransom. The lesson is that humanitarian disaster lures exploit sympathy and urgency, so do not open unexpected attachments even if they appear to come from an official body, and the real test is checking the message's source, not its subject line alone.",
+  "Simply put: a message about a flood and a fake resume could open the door to espionage.",
+  "Do you open attachments in relief messages without verifying the sender?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3295,
+ "slug": "article-3295",
+ "title": "🛡️ Ransomware hits unpatched servers after 3,395 servers breached!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ Ransomware hits unpatched servers after 3,395 servers breached!",
+  "The number of web servers breached through the 9.8-rated Nimes IIS flaw reached at least 3,395 servers in about 3,066 organizations by noon on December 12, then ransomware attacks appeared immediately after the breach, all on Windows Server 2012 R2, which has no patch.",
+  "The flaw in the old .NET framework was fixed by Microsoft on December 8, but mass exploitation began hours later, and about 8% of affected servers run a system whose support has ended and whose last security update was issued in October, leaving owners no option but isolation, retirement or accepting the risk. Attackers planted web shells and currency miners and stole session keys that keep them in after patching, so updating alone is not enough; a full restart, key rotation and search for strange files are required. The verdict will come with actually clean, isolated servers, not installing the patch alone.",
+  "Simply put: an end-of-support system with no patch, and ransomware has reached it.",
+  "Is your organization still running end-of-support systems?"
+ ]
+}

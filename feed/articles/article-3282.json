@@ -1,0 +1,22 @@
+{
+ "id": 3282,
+ "slug": "article-3282",
+ "title": "🤖 Mecka raises 126 million for motion data that teaches robots!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Mecka raises 126 million for motion data that teaches robots!",
+  "Mecka, operating from New York and Toronto, raised 126 million dollars in a third round announced on December 12, taking its valuation to 1.4 billion dollars, just two months after a second round of 60 million.",
+  "The company collects real human motion data and sells it to robot makers so their arms and bodies can learn how people move, grip objects, and complete tasks. A major investment firm led the round, and the accelerating pace of rounds reflects robot makers racing for good training data, since models alone are not enough without many real-world examples. Questions remain about how the data is collected, the consent of the people behind it, and its quality when environments change, and the real test is robots working confidently in factories and homes, not the volume of data alone.",
+  "Simply put: before a robot learns to move, it needs someone to show it how humans move.",
+  "Would you sell your motion data to train robots in exchange for pay?"
+ ]
+}

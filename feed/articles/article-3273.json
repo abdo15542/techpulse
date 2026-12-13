@@ -1,0 +1,22 @@
+{
+ "id": 3273,
+ "slug": "article-3273",
+ "title": "🔬 A single lab measurement file runs code on the researcher's computer!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔬 A single lab measurement file runs code on the researcher's computer!",
+  "A vulnerability rated 8.5 in the PyMoDAQ framework for controlling laboratory instruments and collecting data makes opening a measurement file in HDF5 format run the attacker's code with the researcher's own privileges; it was published on December 12 and the fix is in version 4.4.13.",
+  "The cause is that the data converter passes text fields stored inside the file to Python's eval function, which executes what is in them as code, so the attacker plants a programming expression in a node attribute inside a crafted file, and it runs as soon as the file is opened or browsed. Affected versions are before 4.4.13 and its companion libraries before their three fix releases, and the risk is practical because researchers exchange measurement files between laboratories in trust, so the malicious file arrives as if it were a colleague's data. Update to the corrected version and do not open measurement files from unknown sources; the verdict rests on updating your whole laboratory, not one device.",
+  "Simply put: the data file became a program disguised as numbers.",
+  "Do you open your colleagues' files without checking their source?"
+ ]
+}

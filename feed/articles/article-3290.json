@@ -1,0 +1,22 @@
+{
+ "id": 3290,
+ "slug": "article-3290",
+ "title": "🩺 Fertility patient data actually published after ransom deadline expired!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🩺 Fertility patient data actually published after ransom deadline expired!",
+  "Australian fertility treatment company Monash IVF announced on December 13 that data stolen from it had been published online after a deadline set by an extortion gang expired at 9 a.m. that day, and it is still assessing what appeared and who was affected.",
+  "The breach began with unauthorized access detected on December 1 and 2 through social engineering targeting clinical audit files and a flaw in an inquiries website, and the company previously confirmed financial data of 53 patients was affected, while the gang claimed to hold more than 18,000 customer IDs and 2,076 donor records including pregnancy results and family links. The company obtained a temporary court order preventing republication of the data, but it cannot retrieve files already copied. Treatment continues and stored reproductive materials were not affected, and the biggest risk now is privacy violation, identity theft and targeted fraud, with the verdict coming from the company's direct notifications to those affected, not the gang's figures alone.",
+  "Simply put: the deadline ended and the data was published, and a court order cannot bring it back.",
+  "Should hospitals pay ransom to protect their patients' data?"
+ ]
+}

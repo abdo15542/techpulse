@@ -1,0 +1,22 @@
+{
+ "id": 3269,
+ "slug": "article-3269",
+ "title": "🛫 Hackers stole passenger data with a contractor's password!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛫 Hackers stole passenger data with a contractor's password!",
+  "The Polish Aviation Group revealed on December 12 that hackers accessed data of passengers of Poland's LOT airline using valid login credentials stolen from the external company that processes passenger claims and complaints, not from the company's own network.",
+  "The sessions initially looked like normal vendor activity, then automated systems spotted them and cut off access immediately, but the hackers had already downloaded a set of files before being blocked, and the spokesperson confirmed the leak occurred. The company notified Poland's Personal Data Protection Office, the forensic analysis of the leak's scale is still ongoing, and the number of affected passengers and the type of data have not been announced, nor is it known whether identity documents or banking data were among them; no ransomware group has claimed responsibility and no ransom has been demanded. The lesson is that the weakest door may be at a small contractor, not at the big company, and the verdict rests on announcing the size of the stolen data, not on the phrase \"a set of files\" alone.",
+  "Simply put: they did not break the company's lock; they stole its contractor's key.",
+  "Do you trust a company that keeps your data with contractors you do not know?"
+ ]
+}

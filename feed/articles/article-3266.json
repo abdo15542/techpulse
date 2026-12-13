@@ -1,0 +1,22 @@
+{
+ "id": 3266,
+ "slug": "article-3266",
+ "title": "🏦 An outage locks Australia's biggest bank app on Saturday evening!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏦 An outage locks Australia's biggest bank app on Saturday evening!",
+  "The Commonwealth Bank app and its web banking service went down on Saturday evening, December 12, for some customers, with reports beginning around five in the evening and reaching about four thousand reports within an hour, before the bank announced the fix at seven forty-five.",
+  "The bank said the cause was a technical fault unrelated to a cyber incident, and repeated that on Sunday morning, while card payments, online payments and ATMs kept working the whole time, so the viewing layer was down and the payment layer was intact. Anyone still locked out of their account needs to re-register their device inside the app itself with their customer number, password and a text-message code, and anyone who logged in successfully needs to do nothing. The real danger after the outage is fraud: fake messages sending a re-registration link, and the bank says it never sends login links and never asks for codes to be shared. But the bank has not revealed what the fault was or how many were affected, and the verdict lies with a full explanation, not with the service's return alone.",
+  "Simply put: the app went down, and the card kept paying.",
+  "Would you re-register your device from a link sent to you in a message?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3249,
+ "slug": "article-3249",
+ "title": "🛑 California prepares an emergency stop button for dangerous AI!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛑 California prepares an emergency stop button for dangerous AI!",
+  "On December 11, California's governor issued an executive order directing state agencies to prepare guidelines for emergency shutdowns of dangerous AI models and set metrics for AI that improves itself, while lawmakers consider giving the state actual shutdown authority.",
+  "The order itself does not create shutdown authority or set a cap on self-improvement, but prepares the state to implement proposed safeguards: risk containment protocols, broader reporting of safety incidents, and documented shutdown protocols that companies must follow. It also includes a 72-hour deadline to address weak encryption and replace old algorithms with ones that can withstand AI and quantum computer attacks, and changes to hiring roles and salaries to strengthen the state's expertise. But shutting down a model that has launched tasks across interconnected systems is far harder than switching off a single server, and the real test is an enforceable law and a tested protocol, not preparation alone.",
+  "Simply put: the state is drawing the stop button before it has the right to press it.",
+  "Should governments have a stop button for dangerous models?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3255,
+ "slug": "article-3255",
+ "title": "🔐 A login failure disrupts Microsoft 365 for eight hours!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A login failure disrupts Microsoft 365 for eight hours!",
+  "Login from desktop apps in Microsoft 365 was disrupted on December 12 for about eight hours, from dawn until after noon Toronto time, leaving some users locked out of their accounts or stuck in a repeated prompt loop, while the login page itself failed to load because of errors in its scripts.",
+  "The outage covered apps such as Word, Excel and Outlook, with no reported impact on mail flow, and the company announced the incident was resolved in its final statement that same afternoon. The initially announced cause was a problem in the office discovery service that connects apps to accounts, not a cyberattack, and the company promised a preliminary post-incident report within two business days. No action is required from users, and anyone still stuck in the loop can restart the app to force a fresh login. The lesson is that identity is the single point of failure: documents and mail were fine, but the entry door alone stopped work, and the real test is the root-cause report, not just the service returning.",
+  "Simply put: the files were fine, but the door would not open.",
+  "Does your company rely on a single entry door for everything?"
+ ]
+}

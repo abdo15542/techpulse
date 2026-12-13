@@ -1,0 +1,22 @@
+{
+ "id": 3280,
+ "slug": "article-3280",
+ "title": "📶 A Wi-Fi driver flaw opens your network to anyone without the password!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📶 A Wi-Fi driver flaw opens your network to anyone without the password!",
+  "A researcher published a report on December 12 saying he joined his home network without the password by exploiting flaws in MediaTek's closed mt_wifi driver, testing it on a specific router with a particular firmware version.",
+  "The report describes bypassing authentication on WPA2 and even WPA3-only networks, so that an unfamiliar device completes parts of the joining process inside the system kernel and obtains a network address despite lacking the required proof, with proof-of-concept code published and other memory-safety flaws that could allow code execution or router restarts. The findings were published without prior coordination with the company, no fix is available yet, and having a chip from the company does not necessarily mean your router is affected, since what matters is the model, driver, and firmware version. Monitor the devices connected to your network and ask your router maker about an update, and the real test is an official fix being released, not the report's headline alone.",
+  "Simply put: the network lock is there, but the gatekeeper may open up for someone who never presented the key.",
+  "Do you regularly review the list of devices connected to your home network?"
+ ]
+}

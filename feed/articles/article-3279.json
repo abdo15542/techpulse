@@ -1,0 +1,22 @@
+{
+ "id": 3279,
+ "slug": "article-3279",
+ "title": "🩺 AI that reads surgery video raises 5 million euros in Strasbourg!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Health"
+ ],
+ "body": [
+  "🩺 AI that reads surgery video raises 5 million euros in Strasbourg!",
+  "Scialytics, a spin-off in the French city of Strasbourg, raised about 5 million euros in an early round announced on December 12 to develop artificial intelligence software that reads video from laparoscopic and robotic surgery.",
+  "A specialist investment firm led the round, with funds and individual investors taking part. The idea is that recordings of operations are full of information about surgical steps and complications, but reviewing them manually is slow, so the software analyzes the video and extracts indicators that help hospitals with training and improving safety. Proving accuracy across varied real operations and protecting patient data remain essential conditions before wide adoption, and the real test is published clinical results, not the size of the round alone.",
+  "Simply put: the surgery camera records everything, and AI learns to read the recording.",
+  "Would you accept AI analyzing video of your operation to improve safety?"
+ ]
+}

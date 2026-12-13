@@ -1,0 +1,22 @@
+{
+ "id": 3287,
+ "slug": "article-3287",
+ "title": "🚀 A 9.8 flaw in a WordPress speed plugin is being actively exploited!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚀 A 9.8 flaw in a WordPress speed plugin is being actively exploited!",
+  "Attackers are exploiting a critical flaw rated 9.8 in the popular WP Rocket plugin for speeding up WordPress sites, letting a visitor with no account run code on the server under specific conditions, with the first attacks recorded on November 25.",
+  "The flaw affects sites that enabled the lazy-loading option for design backgrounds or hosting fonts locally, both of which are off by default, and the fix is in version 3.24.2. Updating stops new attacks but does not delete files attackers planted earlier, so you must look for strange files with names starting with a WordPress media prefix and unknown administrator accounts. Many site owners update the plugin and forget to check what was planted before the update, and the real test is inspecting your whole site, not the version number alone.",
+  "Simply put: the update closes the door, but it does not throw out whoever got in before it.",
+  "Do you inspect your site after updating or settle for the version number?"
+ ]
+}

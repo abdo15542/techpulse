@@ -1,0 +1,22 @@
+{
+ "id": 3271,
+ "slug": "article-3271",
+ "title": "🍪 A WordPress cookie consent plugin reads your secret config file!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🍪 A WordPress cookie consent plugin reads your secret config file!",
+  "A vulnerability rated 8.1 in the Complianz cookie consent plugin for WordPress lets a visitor with no account read sensitive files from the server; affected versions are up to 7.5.8 and the fix is in 7.5.9, released in December.",
+  "The trick starts with a comment that puts a link between two pipe characters in its author's name, which the plugin accepts as a quotation mark, then any link containing a Google Maps address anywhere is treated as a trusted map image. The server downloads the attacker's bytes without checking their type and hands them to the image editor, and on ImageMagick 6 servers with a vector image driver enabled, it draws the text of a local file such as the WordPress config file inside a public image that the attacker downloads and reads database passwords from. The complexity is high because the vulnerability depends on the server's image library, and the remedy is updating to 7.5.9, disabling vector image drivers, and reviewing comments; the verdict rests on updating your site today, not on the vulnerability's rating alone.",
+  "Simply put: a plugin that protects visitors' privacy ended up reading the site owner's secrets.",
+  "Do you update your site's plugins as soon as fixes are released?"
+ ]
+}

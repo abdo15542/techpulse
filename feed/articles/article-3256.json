@@ -1,0 +1,22 @@
+{
+ "id": 3256,
+ "slug": "article-3256",
+ "title": "✏️ A small draft speeds up the North Mini Code model!",
+ "date": "2026-12-13",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "✏️ A small draft speeds up the North Mini Code model!",
+  "On December 10, Cohere Labs published a speculative draft model with 0.4 billion parameters that works alongside its North Mini Code coding model, under an open license, guessing upcoming words while the larger model verifies them.",
+  "The draft has five layers, each looking at a window of 4,096 words, guesses a block of seven words at a time, reuses the larger model's dictionary and encoding, and its weights file is about 831 million bytes. The published example runs both models together on the well-known inference server with a maximum of 12,288 words. The idea is that cheap guessing cuts waiting time without changing output quality, but the model card does not announce a measured speedup ratio and no inference provider runs it yet, and the real test is measuring speed on real code, not publishing the weights alone.",
+  "Simply put: a small model guesses, and the big one signs off.",
+  "Do you prefer the speed of guessing or the accuracy of waiting?"
+ ]
+}
