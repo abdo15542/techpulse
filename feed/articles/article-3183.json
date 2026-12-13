@@ -1,0 +1,22 @@
+{
+ "id": 3183,
+ "slug": "article-3183",
+ "title": "🎬 Vidu S3 edits live video in high definition during the stream itself!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎬 Vidu S3 edits live video in high definition during the stream itself!",
+  "On December 7, the weights and code for the Vidu S3 family of real-time video models were published, outputting high-definition video during a stream instead of waiting for a whole clip to render, with two available models: an interactive character that speaks and moves on voice and text commands, and an editor that swaps clothes, backgrounds and style in a live stream.",
+  "The third model, for games, is described in the paper only, with no published weights as of December 11, and the license is a custom community one rather than fully open: it excludes named regions and requires written permission above an annual revenue threshold of one million dollars. Running it is heavy, as the published setups need several graphics cards and large disk space for each model, and the superiority figures come from parties connected to the developer. The verdict comes when you run it on your hardware and measure the latency yourself.",
+  "Simply put: live editing while you speak, not after.",
+  "Would you edit your stream with a real-time model or traditional editing?"
+ ]
+}

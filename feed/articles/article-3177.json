@@ -1,0 +1,22 @@
+{
+ "id": 3177,
+ "slug": "article-3177",
+ "title": "🔓 A Magnolia flaw rated 9.8 gets in through a public form!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 A Magnolia flaw rated 9.8 gets in through a public form!",
+  "A record of a critical flaw rated 9.8 was published on December 11 in the Magnolia content management system, in both its commercial and free editions, in branches 6.2, 6.3 and 6.4 before the named fix packs for each branch.",
+  "The problem is template injection in mail rendering: crafted input sent through a public form or public user registration reaches the template engine and executes as code on the server, with no account and no user interaction. A European vulnerability database records it as exploited since December 11, while it does not yet appear on an American list of confirmed exploited vulnerabilities. The fix is a pack for each branch, and until it is installed, public forms and public registration should be disabled on exposed sites. The verdict will come from installing the pack and reviewing form submissions since December 11.",
+  "Simply put: an ordinary contact form turns into a code-execution door.",
+  "Are your site's public forms updated and checked this week?"
+ ]
+}

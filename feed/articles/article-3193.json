@@ -1,0 +1,22 @@
+{
+ "id": 3193,
+ "slug": "article-3193",
+ "title": "🧟 Zombify flaw rated 9.8 opens file uploads in WordPress!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🧟 Zombify flaw rated 9.8 opens file uploads in WordPress!",
+  "A critical flaw rated 9.8 was published on December 12 in the Zombify plugin for WordPress, affecting version 1.7.5 and everything before it, and allowing arbitrary file uploads due to missing file-type verification.",
+  "Uploading a malicious file to a site could open the door to code execution and server takeover depending on hosting settings, and the fix is upgrading to a version newer than 1.7.5. At publication, the flaw was not on the list of known actively exploited vulnerabilities, but its severity does not wait for exploitation. The verdict comes with upgrading immediately, checking upload folders for strange files, and deleting the plugin if you no longer need it.",
+  "Simply put: an upload door with no guard checking file type.",
+  "Do you know every plugin running on your site today?"
+ ]
+}

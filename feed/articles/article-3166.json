@@ -1,0 +1,22 @@
+{
+ "id": 3166,
+ "slug": "article-3166",
+ "title": "📅 A JetAppointment flaw rated 9.8 gets in through the booking form!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📅 A JetAppointment flaw rated 9.8 gets in through the booking form!",
+  "A record of a critical flaw rated 9.8 was published on December 10 in the JetAppointment appointment-booking plugin for WordPress, in all versions up to 2.5.3, allowing a visitor with no account to inject a software object through the public booking form.",
+  "The problem is that submitted booking data is unpacked without sanitizing the ID and metadata fields, so if it carries a non-empty ID, attacker-controlled values reach a dangerous unserialization function. But the impact is conditional: there is no known gadget chain inside the plugin itself, so another plugin or theme must provide one, and the impact could then reach file deletion, data exposure or code execution, while the companion plugin must also be active and a valid booking with an available slot completed. The fix is to update to 2.5.4 or newer immediately. The verdict will come from updating the plugin and reviewing the site's other plugins, not from the rating alone.",
+  "Simply put: a public booking form can carry a payload into the heart of the site.",
+  "Do you update your site's plugins the day a fix is released?"
+ ]
+}

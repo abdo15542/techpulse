@@ -1,0 +1,22 @@
+{
+ "id": 3176,
+ "slug": "article-3176",
+ "title": "🎬 StreamDLM understands live video in 97 milliseconds!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎬 StreamDLM understands live video in 97 milliseconds!",
+  "StreamDLM was launched for understanding streaming video in real time, in sizes of 4 and 8 billion parameters, predicting several tokens in parallel instead of token by token, and separating the viewing log from the answering log so looking does not block speaking and speaking does not block looking.",
+  "In the team's tests on a single card with no compression, the smaller size began replying in 97.5 milliseconds at 194.4 tokens per second with peak memory of 19 gigabytes, and the larger scored 65.60 percent on a test of reply timing and correctness, ahead by 16.40 points of the strongest previous model in the comparison. The method was initially adapted to nine chip platforms, but all the figures come from the team with no independent re-measurement, and there is no published price. The verdict will come from a long live stream with changing lighting, not from a short test.",
+  "Simply put: a model that watches and answers while the video arrives.",
+  "Do you need real-time video understanding, or is analyzing it after it ends enough?"
+ ]
+}

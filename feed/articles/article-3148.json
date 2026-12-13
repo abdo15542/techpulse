@@ -1,0 +1,22 @@
+{
+ "id": 3148,
+ "slug": "article-3148",
+ "title": "🏢 Perimeter Compute Raises $41 Million to Plant AI Chips in Building Basements!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏢 Perimeter Compute Raises $41 Million to Plant AI Chips in Building Basements!",
+  "It was announced on December 9 that Perimeter Compute raised $41 million in a seed round just six months after its founding, to install clusters of graphics chips inside existing commercial buildings instead of waiting for new data centers to be built.",
+  "The idea exploits surplus electricity buildings no longer need after years of energy-efficiency improvements, turning basements, equipment rooms, and empty floors into small inference centers within weeks, with the chips connected into a single network whose capacity is bought by cloud companies, AI labs, and institutions, while the building owner shares in the revenue. The company is working on four sites entering service in the first quarter of 2027 with a team of just six people, and says it can add tens of megawatts next year while giant facilities do not operate before 2028 and 2029. But the actual capacity, customers, and real-estate partner names are undisclosed, and the test is operating the four sites and measuring response time and cost, not the size of the round.",
+  "Simply put: a building's spare electricity could become an AI center faster than building a new one.",
+  "Do you see an office building basement as a suitable place for AI chips?"
+ ]
+}

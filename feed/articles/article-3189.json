@@ -1,0 +1,22 @@
+{
+ "id": 3189,
+ "slug": "article-3189",
+ "title": "🔐 External Secrets flaw rated 9.9 leaks cluster admin key!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔐 External Secrets flaw rated 9.9 leaks cluster admin key!",
+  "A critical flaw rated 9.9 was published on December 12 in the External Secrets operator for the OpenShift platform, allowing a registered user with permission to manage secret resources to escalate privileges to full control of the cluster.",
+  "The attacker configures the secrets provider so the controller sends its internal service-account token to a destination they control, then intercepts the token and uses it to access sensitive cluster data with full admin privileges. No patched release has been announced yet, and current mitigation is restricting secret-management permissions and carefully reviewing provider settings until the update arrives. The verdict comes when the fix is released and applied, not when permissions are merely narrowed.",
+  "Simply put: the secrets guard itself hands its key to whoever configures it.",
+  "Do you know who can manage your cluster's secrets today?"
+ ]
+}

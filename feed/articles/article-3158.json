@@ -1,0 +1,22 @@
+{
+ "id": 3158,
+ "slug": "article-3158",
+ "title": "🎨 Qwen SVG writes image, video and sound into a single file!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎨 Qwen SVG writes image, video and sound into a single file!",
+  "Qwen SVG was announced on December 10, a research system that generates image, motion, text and sound not as pixels and waveforms, but as a single piece of readable, editable code inside one graphics file that the browser displays.",
+  "The code splits the work into four layers: shapes and paths for the image, temporal transforms for the motion, text elements for captions and font, and mathematical parameters for the sound, which a small decoder rebuilds in the browser. In one published example, 107 lines rebuilt more than 73,000 audio samples, about 4.6 seconds of speech, and the system shows nine tasks from text to image to video with its own sound. But so far the publication is only a technical report and examples: no model weights, no running code, no license and no comparative benchmark results, and its authors admit the format's limits do not yet capture the full complexity of the world. The verdict will come when a runnable model is released and its quality measured, not from the beauty of the idea.",
+  "Simply put: one file you can see, hear and edit part by part with a line of code.",
+  "Would you rather have an image you edit line by line, or one you regenerate every time?"
+ ]
+}

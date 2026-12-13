@@ -1,0 +1,22 @@
+{
+ "id": 3182,
+ "slug": "article-3182",
+ "title": "🚗 Halos reviews simulation crashes and judges: who caused it, and who left the road?",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SelfDrivingCars"
+ ],
+ "body": [
+  "🚗 Halos reviews simulation crashes and judges: who caused it, and who left the road?",
+  "On December 7, the Halos model for reviewing recorded driving simulations was published, at 9.4 billion parameters under a license allowing commercial use, answering only two questions: did your car cause the collision, and did it leave the road?",
+  "The model gives a three-level verdict with an explanation and numbered evidence a reviewer can check, and it works after the simulation ends rather than during driving, to triage the runs worth engineers' attention and expose mismatches between simulator flags and visual evidence. The developer tested it on powerful graphics cards, and warns that its verdicts can be wrong and that real-road safety is outside the scope of its evaluation. The verdict comes when you measure its accuracy on labeled runs from your own team.",
+  "Simply put: a judge for simulation, not a driver for the car.",
+  "Would you trust a model to triage your simulation crashes before your engineers?"
+ ]
+}

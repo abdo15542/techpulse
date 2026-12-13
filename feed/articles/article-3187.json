@@ -1,0 +1,22 @@
+{
+ "id": 3187,
+ "slug": "article-3187",
+ "title": "⚖️ AIX Decision judges a coding agent's decisions with 92.5 percent accuracy!",
+ "date": "2026-12-13",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "⚖️ AIX Decision judges a coding agent's decisions with 92.5 percent accuracy!",
+  "On December 11, the code and weights of a four-billion-parameter decision model were opened under an open license; it does not write code, but settles the recurring decisions during a coding agent's work: which tool to call, when to compact context, which model to choose, and whether a change violates engineering rules.",
+  "The model takes code, logs and test results together with a decision question, and returns an answer with a probability in three forms: yes or no, a choice among candidates, and a graded score, and it runs on a single powerful graphics card so company code stays inside its network. The developer says it scored 92.5 percent on its own test of four thousand questions, and 81.32 percent on a general decision test of more than twenty thousand questions, with all results its own measurements and no independent replication yet. The verdict comes when you try it on your team's labeled decisions.",
+  "Simply put: a small judge for small, recurring decisions.",
+  "Do you send every small decision to a big, expensive model?"
+ ]
+}

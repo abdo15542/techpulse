@@ -1,0 +1,22 @@
+{
+ "id": 3174,
+ "slug": "article-3174",
+ "title": "📹 HikCentral Pro flaws rated 9.1 grant administrator privileges!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📹 HikCentral Pro flaws rated 9.1 grant administrator privileges!",
+  "A security bulletin was published on December 9 with four flaws in the HikCentral Pro central platform for managing cameras, recorders and access systems, three of them rated 9.0 or higher, in versions 2.0 to 3.1.1 depending on the flaw.",
+  "The most dangerous entry point is an access-control flaw rated 9.1 that lets a stranger with no account reach protected resources and gain administrator privileges, a command-injection flaw rated 9.1 in the control interface that already needs high privileges, and a third rated 9.0 in the backup function that allows command execution with no account. The chaining between gaining administrator access and command injection is an analyst inference, not a detail published by the company, and there was no recorded actual exploitation as of December 11. There is no named workaround: the patch comes from the official software page or regional support, and until then the management interface should be isolated from the public internet. The verdict will come from installing the patch and reviewing administrator accounts and backup logs.",
+  "Simply put: a platform guarding the building may hand a stranger its administrator's key.",
+  "Is your camera management interface exposed to the public internet?"
+ ]
+}

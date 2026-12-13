@@ -1,0 +1,22 @@
+{
+ "id": 3171,
+ "slug": "article-3171",
+ "title": "🐝 Bienen-Elfe Mini activates only 0.65 billion and rivals the big models!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🐝 Bienen-Elfe Mini activates only 0.65 billion and rivals the big models!",
+  "Bienen-Elfe Mini was launched on December 12, an English and German reasoning model of 11.9 billion parameters of which only 0.65 billion activate per token, with open weights and compressed versions that run even on a CPU.",
+  "The developer published a checkpoint after every training stage, from the base through fine-tuning to reinforcement learning, so researchers can study how the model changes during training. The model runs on a single graphics card with about 12 gigabytes in its compressed version, and the developer says it has the highest overall score among the compared open models, but all the measurement is its own with no external evaluation yet, and it states plainly that it is for research, not production, directing production users to its bigger brother. The verdict will come from independent measurement and a real research trial.",
+  "Simply put: a model with small activation whose every stage of making you can see.",
+  "Would you rather have a model whose training stages you can see, or a stronger closed one?"
+ ]
+}

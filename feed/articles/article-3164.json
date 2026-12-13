@@ -1,0 +1,22 @@
+{
+ "id": 3164,
+ "slug": "article-3164",
+ "title": "🔓 An Eclipse Hono flaw rated 9.5 opens the device registry with no login!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 An Eclipse Hono flaw rated 9.5 opens the device registry with no login!",
+  "A record of a serious flaw rated 9.5 was published on December 10 in the Eclipse Hono platform for managing Internet of Things devices, in versions 2.0.0 to 2.7.0, allowing device-registry management operations to be carried out with no credentials at all.",
+  "The problem is that the database-backed device registry does not enforce authentication on its web management interface even when the settings require it, because it never installs an authentication handler for the management endpoint in the first place. An attacker with network access to the interface can read tenant, device-registration and credential data, or modify or delete it and disrupt device connections, with no account and no user interaction. The published record does not yet name a fixed version, and there is no evidence of actual exploitation so far, so the practical protection is to block the management interface from untrusted networks until a fix is released. The verdict will come when the fixed version is released and installed, not from a setting that merely looks secure.",
+  "Simply put: the management door has no lock, even if the settings say it is locked.",
+  "Are your device management interfaces exposed to a wider network than you think?"
+ ]
+}

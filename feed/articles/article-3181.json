@@ -1,0 +1,22 @@
+{
+ "id": 3181,
+ "slug": "article-3181",
+ "title": "🎙️ Transcribe 2 understands Arabic and its dialects and timestamps every word!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎙️ Transcribe 2 understands Arabic and its dialects and timestamps every word!",
+  "On December 7, two open-weight speech transcription models were released under a license allowing commercial use: a large one with two billion parameters and a Nano at about a quarter of its size, supporting 14 languages including Arabic, with automatic language detection and a timestamp for every word.",
+  "The developer says the English word error rate is 4.39 percent, the lowest among open models in its comparison, and that the small model scored 5.22 percent, outperforming named paid services. In Arabic, the large model scored 19.96 percent and the small one 22.29 percent across Modern Standard Arabic and dialects including Maghrebi — roughly an error in one word in five — so it does not remove the need for human review of sensitive texts. The numbers come from the developer's tables and comparisons. The verdict comes when you try it on your recordings and your dialect.",
+  "Simply put: open Arabic transcription that runs on your device.",
+  "Do you transcribe your meetings with a local model or a cloud service?"
+ ]
+}

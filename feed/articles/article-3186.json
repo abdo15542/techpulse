@@ -1,0 +1,22 @@
+{
+ "id": 3186,
+ "slug": "article-3186",
+ "title": "🦾 Robot Skills: an open skills library that teaches a robot with an instruction file, not training!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 Robot Skills: an open skills library that teaches a robot with an instruction file, not training!",
+  "On December 11, the official Robot Skills library was opened under an open license, containing 18 skills across 15 task types for three robots, from navigation, drawing and playing chess to folding shirts and tidying a desk.",
+  "Each skill is a written instruction file with code tools for perception and movement, read by an AI agent of the kind that writes code, which then operates the robot step by step, without collecting demonstration data or training a new model, and adding a task means writing a new skill. But six household skills have not yet been verified end to end on real hardware according to the library's own documentation, the demo clips are sped up with model and network waiting times removed, and a moving robot can injure and damage, so an emergency stop button must be within reach. The verdict comes when you try one skill in an empty space under your supervision.",
+  "Simply put: write the instructions, and let the agent move the robot.",
+  "Would you teach your robot with an instruction file or with training data?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3184,
+ "slug": "article-3184",
+ "title": "📨 An Apache CXF flaw sneaks in through a message before the security guards!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📨 An Apache CXF flaw sneaks in through a message before the security guards!",
+  "On December 11, a security advisory was published for an important flaw in message transport in the Apache CXF framework, affecting versions before 4.2.5, before 4.1.10 and before 3.6.14, depending on the branch.",
+  "The framework rejects incoming object messages unless explicitly enabled, but it always read another type of message in a way that deserializes Java objects with certain providers, so anyone able to publish to a destination your application consumes could trigger deserialization even with the option off, before security interceptors run, potentially ending in remote code execution if a suitable gadget chain exists. Providers that restrict messages to simple types are not affected. There is no named workaround: upgrade to the fixed versions. The verdict comes when you upgrade and review who can publish to your destinations.",
+  "Simply put: a lock on the door, and an open message window.",
+  "Does your team know who can publish to your message queues?"
+ ]
+}

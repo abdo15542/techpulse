@@ -1,0 +1,22 @@
+{
+ "id": 3175,
+ "slug": "article-3175",
+ "title": "⚡ SoloSpec makes the model guess, then review itself!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚡ SoloSpec makes the model guess, then review itself!",
+  "SoloSpec was released on December 12, a small adapter that mounts on a language model of 30 billion parameters, 3 billion of which activate per token, proposing several text tokens at once, which the original model itself then verifies, correcting the first rejected token.",
+  "The adapter itself is about 293 million parameters, with a small scorer that ranks the proposals, and the acceptance rule preserves the original model's distribution, so what it says does not change, only the speed of saying it. In the method's paper, the average speedup reached 1.31 times on one piece of hardware and 1.88 times on more powerful hardware, but the adapter published for download is a different checkpoint from the one the paper's figures were measured with, and running it needs a powerful server and about 30 gigabytes for the files. The verdict will come from measuring the published version itself on your work.",
+  "Simply put: a fast guess and an immediate review by the model itself.",
+  "Does reply speed or accuracy matter more to you in your daily work?"
+ ]
+}

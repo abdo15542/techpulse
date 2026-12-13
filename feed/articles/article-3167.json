@@ -1,0 +1,22 @@
+{
+ "id": 3167,
+ "slug": "article-3167",
+ "title": "🗄️ A Tedious flaw rated 9.3 hides in a column-name bracket!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🗄️ A Tedious flaw rated 9.3 hides in a column-name bracket!",
+  "A record of a critical flaw rated 9.3 was published on December 11 in the Tedious library, which connects Node applications to SQL Server databases, in all versions from 1.3.0 to 20.4.1.",
+  "The library builds bulk-insert commands by placing the column name between square brackets, but it did not escape a closing bracket inside the name itself, so if the column name comes from attacker input, such as an imported file header or a tenant-defined field, the bracket closes the name early and the rest of the name turns into database commands executed with the application's privileges. The fix was released in 20.4.2 on November 22, before the record was published, but companion packages may keep an old version in the lock file, there is no fix for older branches, and the table name and ordering options still pass through raw, so do not build them from untrusted input. There is no published evidence of actual exploitation. The verdict will come from checking the version actually resolved, not from updating the parent package.",
+  "Simply put: one bracket in a column name opens the database door.",
+  "Do you review column names coming from imported files?"
+ ]
+}

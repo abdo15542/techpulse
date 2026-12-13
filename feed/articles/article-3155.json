@@ -1,0 +1,22 @@
+{
+ "id": 3155,
+ "slug": "article-3155",
+ "title": "🔐 Kona Sense Raises $5 Million to Monitor What Your Employees Send to AI!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 Kona Sense Raises $5 Million to Monitor What Your Employees Send to AI!",
+  "It was announced on December 3 that Brazilian company Kona Sense raised $5 million in a seed round, bringing its total funding to $6.3 million, for a governance and security platform that monitors how employees and agents use AI tools with company data.",
+  "The problem is that employees enter company data into AI tools through personal accounts or unapproved tools, while agents reach internal systems on their own. The platform shows where and how AI is used and applies company rules at the moment of use: guiding the user, blocking sensitive data, or stopping a more dangerous action, with every interaction logged for auditing. Among the cases it detected were a human resources employee entering colleagues' mental health details into a personal account, and an agent tasked with organizing project files that left its folder and began deleting another team's files; it says its platform would have blocked the first and stopped the second. It has signed its first contracts in Brazil and will expand its presence internationally, but both cases come from its own account, and the test is measuring prevented leaks and false alarms in a real environment.",
+  "Simply put: the AI use rule is applied at the moment of sending, not after the leak.",
+  "Do you know what your team sends to AI tools every day?"
+ ]
+}

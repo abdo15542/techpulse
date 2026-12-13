@@ -1,0 +1,22 @@
+{
+ "id": 3157,
+ "slug": "article-3157",
+ "title": "🖨️ PaperCut Flaws Scoring 9.3 Grant an Access Token With No Password!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖨️ PaperCut Flaws Scoring 9.3 Grant an Access Token With No Password!",
+  "A security bulletin for PaperCut print management software was published on December 10 addressing eight flaws, the most serious scoring 9.3 out of 10, and the company said fixes are available and it is not aware of actual exploitation of any of them.",
+  "The most serious flaw allows, in certain conditions, an unauthenticated attacker with network access to the application server to obtain a valid token for the release station interface, enumerate users and read their details, reset their card numbers, create internal users, control print jobs, and try to guess login credentials, affecting even those who do not use release stations if the allowed addresses setting remains at its default. A second flaw scoring 9.2 allows impersonating a site server in multi-server deployments and accessing database synchronization data, and a third scoring 9.0 makes an update client check a package fingerprint without verifying its source, so an attacker on the local network executes code with elevated privileges on a Windows station. The fix is upgrading to version 26.0.7 or later along with two configuration changes for the release station, even for those who do not use it, and the latest branch 25 release is not enough to fix the Linux and Mac problems.",
+  "Simply put: an exposed print server could open a door to all your users' data.",
+  "Do you know the version of the print management software in your organization?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3168,
+ "slug": "article-3168",
+ "title": "⚖️ GitHub Copilot answers 32 questions at once, with no conversation!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚖️ GitHub Copilot answers 32 questions at once, with no conversation!",
+  "Decision models were launched inside GitHub Copilot on December 12 in public preview for all plans, answering yes-or-no, multiple-choice and rating questions and returning the probability of each answer in a single pass instead of a full conversational reply that needs parsing.",
+  "One request can carry 32 structured questions over a shared context, such as examining a single case: does it need escalation, is it a duplicate, does it touch payments, and what is its grade. The models are for programmatic and automated use only and do not appear in the interactive model picker, and two named models were available at launch. But there is no published price, response time or rate limit yet, and a probability is the model's estimate, not a guarantee of accuracy, so sensitive routing should not be built on it before measuring it on labeled examples from your own work. The verdict will come when pricing is published and accuracy is measured in a real production pipeline.",
+  "Simply put: a fast judgment as a number instead of a long paragraph for your code to parse.",
+  "Would you trust a probability figure to route your team's cases automatically?"
+ ]
+}

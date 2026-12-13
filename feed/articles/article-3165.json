@@ -1,0 +1,22 @@
+{
+ "id": 3165,
+ "slug": "article-3165",
+ "title": "📡 An InHand flaw rated 8.6 turns a link into root commands!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📡 An InHand flaw rated 8.6 turns a link into root commands!",
+  "A record of a high-severity flaw rated 8.6 was published on December 10 in InHand industrial routers, models IR302, IR305 and IR315, allowing someone with configuration privileges to run commands with full root privileges.",
+  "The flaw is in the captive-portal configuration function: the start-page link value passes a text check and is then written without quotation marks into a configuration file that runs with root privileges when the portal service restarts, so if the link carries a command-substitution pattern, it executes at that point. The affected versions are before 3.5.120 for the first model and before 1.0.130 for the other two, and the fix is to update to these versions or newer. Exploitation needs an account with configuration privileges, so it is not a door open to the whole internet, but it turns a limited account into full control, and there is no published evidence of actual exploitation. The verdict will come from updating every router and reviewing who holds configuration privileges.",
+  "Simply put: a link written with a trick runs as a command on restart.",
+  "Do you update your facility's routers the way you update your phone?"
+ ]
+}

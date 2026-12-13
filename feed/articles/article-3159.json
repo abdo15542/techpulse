@@ -1,0 +1,22 @@
+{
+ "id": 3159,
+ "slug": "article-3159",
+ "title": "🧠 Neptune Memory is an open memory shared by coding agents!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧠 Neptune Memory is an open memory shared by coding agents!",
+  "Neptune Memory was announced on December 10, an open-source memory system that stores what AI agents learn in a graph inside your own cloud account, so decisions and rules survive between sessions, teams and projects instead of vanishing when the conversation closes.",
+  "The system works as a server speaking a unified protocol that connects several coding tools to the same memory, storing conversations, decision context, work procedures and tasks along with the source of every rule, and scanning content for secrets before writing it. The developer says graph retrieval in its internal test used up to eighty times fewer context tokens than loading text files, a figure not yet independently verified. The cost is not zero: the smallest always-on graph runs about 48 cents an hour while it is running, on top of storage and model services, and setup needs a cloud account and technical skill. The verdict will come from measuring the saving on a real project and reviewing what the system actually captures.",
+  "Simply put: one memory for the whole agent team instead of explaining the rules from scratch every time.",
+  "Would you trust an agent that remembers your project decisions between sessions?"
+ ]
+}

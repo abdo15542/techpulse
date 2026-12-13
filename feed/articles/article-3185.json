@@ -1,0 +1,22 @@
+{
+ "id": 3185,
+ "slug": "article-3185",
+ "title": "🎫 A SolarWinds flaw rated 9.9 turns an ordinary account into code execution!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎫 A SolarWinds flaw rated 9.9 turns an ordinary account into code execution!",
+  "On December 10, a security advisory was published for a remote code execution flaw rated 9.9 in the SolarWinds help desk platform, affecting version 2026.2.1 and everything before it, and requiring a logged-in user with low privileges.",
+  "When the platform processes a crafted malicious payload, it executes the attacker's code, with impact extending beyond the application itself according to the rating vector, and a fixed release issued the same day addresses four flaws, including another rated 9.8 that could grant administrator privileges, with a discrepancy between the company's description and its vector on the privileges required. No active exploitation was recorded as of December 11, and there is no named workaround and no published indicators of compromise. The verdict comes when you upgrade to the fixed release and review help desk accounts.",
+  "Simply put: an ordinary account could become the server key.",
+  "Is your help desk platform exposed on the public internet?"
+ ]
+}

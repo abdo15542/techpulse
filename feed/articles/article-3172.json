@@ -1,0 +1,22 @@
+{
+ "id": 3172,
+ "slug": "article-3172",
+ "title": "📊 Datadog writes your feature's measurement plan before you launch it!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📊 Datadog writes your feature's measurement plan before you launch it!",
+  "Agentic Tracking Plans have become generally available to product analytics customers, reading the feature requirements document and the application code, predicting the questions you will want answered after launch, linking them to the events and properties needed, and showing what you already collect and what you are missing.",
+  "When you approve the plan, a coding agent writes the missing measurement code and opens a merge request for review without merging it itself, then a dashboard is built that answers your original questions, and the plan items turn live when the data arrives. The idea is to close a gap such as the product's original price before discount, which is usually discovered on launch review day. But the feature is for the service's own customers, and there is no published price for whether it carries an extra charge. The verdict will come from a real launch where the dashboard answers without a new engineering ticket.",
+  "Simply put: launch questions turn into ready measurement before shipping.",
+  "Have you ever discovered after launching a feature that you never measured the most important number?"
+ ]
+}

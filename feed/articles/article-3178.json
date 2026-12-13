@@ -1,0 +1,22 @@
+{
+ "id": 3178,
+ "slug": "article-3178",
+ "title": "⚙️ Infer, an open inference engine 44 percent faster — but its makers warn against production!",
+ "date": "2026-12-13",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "⚙️ Infer, an open inference engine 44 percent faster — but its makers warn against production!",
+  "On December 11, the code for Infer was opened up: an inference engine written in Rust, built by its team to run AI models on fewer graphics cards without sacrificing response time, under an open license that allows commercial use.",
+  "In internal benchmarks on a large coding model running on eight powerful cards, the engine achieved about 44 percent faster initial processing and about 14 percent faster generation than a named competing engine, and it splits the prompt-reading and reply-generation stages across separate servers that transfer context memory directly between them. But its makers say it is a generation behind in supporting new models and features, that it is a research reference rather than production-ready, that they do not plan to use it in new launches, and that there is no authentication in its disaggregated mode, so a private network is required. The verdict comes when you read its code and borrow its ideas, not when you build your product on it.",
+  "Simply put: an open lesson in speed, not a ready-to-run engine.",
+  "Would you build your own engine or build on an open community engine?"
+ ]
+}

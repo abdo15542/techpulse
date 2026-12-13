@@ -1,0 +1,22 @@
+{
+ "id": 3156,
+ "slug": "article-3156",
+ "title": "🏛️ GovAI Raises $10 Million for Agents That Write Municipality Reports!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏛️ GovAI Raises $10 Million for Agents That Write Municipality Reports!",
+  "GovAI announced on December 2 a first round of $10 million, bringing its total funding to $18 million, and launched three agents for routine local government work: staff reports, records requests, and accessibility fixes.",
+  "Instead of helping an employee with part of a task, the agent connects to the municipality's systems, completes the work in full in its local format, and delivers a draft ready for approval. The reports agent gathers council agenda item materials from departments, organizes them, and flags what is missing; the records agent searches every place a request covers and proposes each redaction while the employee decides on release; and the accessibility agent fixes publication files so screen readers can read them, with a log of every fix. The company says more than 200 local governments in the United States and Canada use its platform, serving more than 149 million residents, that a client city saved the equivalent of 70 workdays a year, and that customer data does not train the models. But the figures come from the company and its customers, and the test is the accuracy of the drafts and employees' approval of them, not the number of municipalities alone.",
+  "Simply put: an agent prepares the draft and the employee decides and approves before publication.",
+  "Would you trust a municipality draft prepared by an agent and reviewed by an employee?"
+ ]
+}

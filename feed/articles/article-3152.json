@@ -1,0 +1,22 @@
+{
+ "id": 3152,
+ "slug": "article-3152",
+ "title": "📱 M-Vision Raises More Than a Billion Yuan for AI Chips That Run Inside Your Phone!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📱 M-Vision Raises More Than a Billion Yuan for AI Chips That Run Inside Your Phone!",
+  "Chinese company M-Vision revealed on November 29 a third round exceeding one billion yuan, about $140 to $150 million, to design chips that run AI models on the device itself rather than on distant servers.",
+  "The company sells the chip together with the models and software that run it, with lines for vision chips, low-power chips for wearables, large-model chips, and an inference platform, targeting phones, cameras, smart glasses, and robots, and says it ships more than 10 million chips a year. It raised more than two billion yuan in six months and more than three billion since its founding in 2024, began as an AI chip unit and then a joint venture, and its first chips entered camera and phone products. But it has not named its current customers or how it will spend the round, and there is no announced company valuation, so the test is the chip's performance and power consumption in devices actually sold, not the size of the funding.",
+  "Simply put: AI inside the device means a faster reply and less data leaving your phone.",
+  "Do you prefer your phone's AI to run inside it or on a distant server?"
+ ]
+}

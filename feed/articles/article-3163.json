@@ -1,0 +1,22 @@
+{
+ "id": 3163,
+ "slug": "article-3163",
+ "title": "🗺️ OpenTech draws a live map of storage units and locks!",
+ "date": "2026-12-13",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "InternetOfThings"
+ ],
+ "body": [
+  "🗺️ OpenTech draws a live map of storage units and locks!",
+  "OpenTech Alliance launched on December 11 a Facility View feature for its access-control system for self-storage facilities, showing live entry activity and unit availability on a single map of the facility.",
+  "The display can be left running all day on an office screen, cycling between rental status, unit alarms and the health of motion devices and smart locks, with a live event log always visible, and it adapts to landscape and portrait screens and the operator's logo. The idea is that a report says what happened, while the map lights up the unit itself so the manager sees its location and surroundings. The feature is available globally to system customers, but it requires an interactive map from a specific partner, and the same map can be used in kiosks and on the website at no extra cost. There are no published figures on reduced response time, and the verdict will come from trying it in a busy facility, not from the beauty of the map.",
+  "Simply put: an event on the map in its place instead of a line in a long list.",
+  "Do you find a live map clearer than event reports?"
+ ]
+}

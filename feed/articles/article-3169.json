@@ -1,0 +1,22 @@
+{
+ "id": 3169,
+ "slug": "article-3169",
+ "title": "🎯 Clef 2 reads 32 images and judges them in 100 milliseconds!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎯 Clef 2 reads 32 images and judges them in 100 milliseconds!",
+  "Clef 2 was launched on December 11, the second generation of an open-weights decision model that reads text, structured data and images and answers all your questions about them in a single pass, under an open license that allows commercial use.",
+  "The model accepts up to 32 images per request instead of four in the first generation, replies in about 100 milliseconds for a typical request, and is up to 2.7 times faster on long inputs, at the same price: 24 cents per million input tokens and no charge for output. The developer says it beat a named competitor in every test on its shortlist, but the measurement is its own on public test sets, and the model accepts neither audio nor video. The verdict will come from independent re-measurement on your data, not from the developer's table.",
+  "Simply put: ask about a whole set of images at once instead of image by image.",
+  "Would you judge your store's products with a decision model or a conversation model?"
+ ]
+}
