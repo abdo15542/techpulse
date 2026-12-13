@@ -1,0 +1,22 @@
+{
+ "id": 3075,
+ "slug": "article-3075",
+ "title": "🛰️ Sovereign satellite networks learn to talk to each other!",
+ "date": "2026-12-13",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ Sovereign satellite networks learn to talk to each other!",
+  "Meridian Space and SES signed a memorandum of understanding on December 10 to explore the compatibility of their space networks, so that satellites, user terminals and ground gateways work across different orbits with unified open standards.",
+  "Meridian is building infrastructure that lets governments and organizations own and operate their own low-Earth-orbit satellite networks, designed to support 5G standards for non-terrestrial networks without special waveform conversion. SES operates services across medium and geostationary orbits for government customers, telecom operators and companies around the world. The idea is that a country owns and controls its network, but it does not operate in isolation; instead it connects to a wider global system for sensitive communications that cannot tolerate interruption. The agreement came after the first company's first communications payload was launched and activated on October 1, 2026. But a memorandum of understanding is only an evaluation framework: no signed customer, no commercial service date and no disclosed financial value, so the verdict comes with a real sovereign network exchanging traffic with another network without obstacles.",
+  "Simply put: every country wants its own satellite, but the satellites must understand each other.",
+  "Would your country prefer a satellite network it owns alone, or rely on others?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3056,
+ "slug": "article-3056",
+ "title": "🌐 A 10-gigabit campus network guarded by three layers!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r506-w506-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🌐 A 10-gigabit campus network guarded by three layers!",
+  "On December 12, during a forum at the GITEX Global 2026 exhibition in Dubai, Huawei, the UAE section of the Institute of Electrical and Electronics Engineers, and leading companies issued the second edition of a technical white paper for secure AI-powered enterprise campus networks at 10 gigabits per second, for the Middle East and Central Asia regions.",
+  "The paper proposes a reference architecture for the security of government, finance, education, and healthcare campus networks, with six security capabilities across three layers: endpoint devices that continuously detect and respond to threats, a network that encrypts Wi-Fi, jams its signals, and encrypts wired communications on every link, and management and control with access policies based on user roles and unified security operations that correlate, analyze, and automatically respond to threats. Huawei also unveiled its upgraded smart campus network solution: smart scheduling that coordinates access points, cutting interference between them by 84%, it says, delivering performance equal to double the industry average and packet loss below 0.1% even when channel utilization exceeds 50%, to raise office work efficiency by 30%. In protection, network switches infer locally with lightweight AI models to block threats within 10 seconds, with end-to-end post-quantum encryption in wired networks and non-human identity management that detects and audits AI agent risks across 100 network hops. In operations, the Wi-Fi optimization agent automatically handles 80% of wireless network faults and cuts the average repair time by 90% to less than five minutes. But all these figures come from the company in an exhibition announcement, with no independent measurement, prices, or named clients, so the verdict rests with a real campus running on it for months without interruption.",
+  "Simply put: the campus network now guards itself and fixes its own faults.",
+  "Would you trust a network that repairs itself without an engineer intervening?"
+ ]
+}

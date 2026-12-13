@@ -1,0 +1,22 @@
+{
+ "id": 3084,
+ "slug": "article-3084",
+ "title": "🔋 Volt Carbon's Anode-Free Battery Reaches 2,000 Cycles!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🔋 Volt Carbon's Anode-Free Battery Reaches 2,000 Cycles!",
+  "Canadian company Volt Carbon announced on December 11 that its Solid Ultra Battery division made a 1.15 amp-hour battery cell with no traditional anode, and that a lithium-metal cell in its tests completed 2,000 charge and discharge cycles while retaining about 79 percent of its capacity.",
+  "In an ordinary battery, the anode made of graphite or silicon holds the lithium and takes up space and weight. In an 'anode-free' design, the lithium-metal anode forms directly on the current collector during charging, so the cell shrinks and its energy density rises, which is what aircraft, robots, and defense want before cars. The company also made ten-layer cells that retained 82 percent of their capacity after 55 cycles in early tests, and a semi-solid hybrid design that retained 95 percent after 240 cycles, and is preparing to test a pack of six anode-free cells. But all of this is early engineering in the lab: the long cycle figures come from a single-layer cell, not a full pack, and there is no car product or sale date, so the verdict rests on a full pack working in a real device with proven safety.",
+  "Simply put: removing a part from the battery may make it lighter and stronger.",
+  "Does a lighter battery for your phone matter more to you, or a longer life?"
+ ]
+}

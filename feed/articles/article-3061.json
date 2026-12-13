@@ -1,0 +1,22 @@
+{
+ "id": 3061,
+ "slug": "article-3061",
+ "title": "🛡️ An AI Model Fixes Code Vulnerabilities at One Twenty-Fifth the Cost of Its Rivals!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ An AI Model Fixes Code Vulnerabilities at One Twenty-Fifth the Cost of Its Rivals!",
+  "On December 10, Fireworks announced a specialized model called Forge Cyber 1 whose job is to fix security vulnerabilities in software code, trained with reinforcement learning on real fixing tasks drawn from actual security alerts inside an isolated environment with no internet.",
+  "The idea is that general models are powerful but expensive and slow at narrow, repetitive tasks, while a small specialized model trains on one type of work until it masters it. In the company's own measurements, the model succeeded in fixing 70.1 percent of the tasks in a public vulnerability test on the first attempt, compared with 58.25 percent for the model it was built on and 67.3 percent for a large rival model, at an estimated cost of $0.073 per attempt versus $1.83, roughly one twenty-fifth of the cost. It also helped find previously unknown vulnerabilities in an internal test, and refused 99.42 percent of 520 harmful requests in a safety test, because a model that understands vulnerabilities could be misused to create them. That is why the company will not release it to the public: no open weights and no public interface, only a private preview for those who pass strict verification. All the figures come from the company's own measurement, so the verdict will come from independent security teams trying real fixes in their own code.",
+  "Simply put: a small specialist fixes vulnerabilities more cheaply than an expensive general genius.",
+  "Would you trust an AI model to fix your software's vulnerabilities without human review?"
+ ]
+}

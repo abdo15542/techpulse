@@ -1,0 +1,22 @@
+{
+ "id": 3079,
+ "slug": "article-3079",
+ "title": "🚗 UAE's Musaddad Automates 60 Percent of Insurance Claims!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🚗 UAE's Musaddad Automates 60 Percent of Insurance Claims!",
+  "UAE company Musaddad unveiled on December 11 its FastTrack AI solution, which automates motor insurance recovery claims between insurers, after an initial trial in which 17 insurance companies took part and exchanged more than 400 test claims.",
+  "The problem the solution tackles is dull but costly: when an insurer pays accident compensation and then claims the amount from the other party's insurer, coordination between companies still relies on email and manual matching between separate records, so the settlement cycle drags on and money piles up. The platform connects insurers, traffic authorities, regulators, and workshops in a single interface, and the new solution reads claim documents, checks them, and verifies them automatically, letting a claims employee send many eligible claims in a single workflow, while the final decision remains in human hands. The company says the solution could automate up to 60 percent of recovery-claim processing at high-volume companies. But that figure is the company's estimate, not a published result from the trial, and settlement times before and after the trial have not been announced, so the verdict rests on actual figures from the insurers themselves.",
+  "Simply put: AI reads the accident paperwork, and a human signs the final decision.",
+  "Would you accept AI handling your car insurance claim?"
+ ]
+}

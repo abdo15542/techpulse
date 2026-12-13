@@ -1,0 +1,22 @@
+{
+ "id": 3043,
+ "slug": "article-3043",
+ "title": "🏦 A Dutch Bank Launches an Assistant That Makes Your Payments by Voice!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Business"
+ ],
+ "body": [
+  "🏦 A Dutch Bank Launches an Assistant That Makes Your Payments by Voice!",
+  "ING Bank is preparing to launch an AI assistant in its home market, the Netherlands, in the first quarter of next year that carries out transactions such as payments on behalf of customers, its head of retail and markets said in a report published on December 11.",
+  "The idea is a conversational bank that executes your transactions: you say I want to make a payment, I want to do this, and it goes and does it for you, by voice or text, instead of merely answering questions about your account. This moves the bank's agentic AI from back offices directly into customers' accounts. In June the bank announced expanding an agentic assistant that speeds up mortgage application processing by analyzing applications, explaining likely outcomes, and suggesting steps, while an employee remains responsible for the assessment and the final decision. The difference is that the payments feature delegates the execution step itself to the agent. Customer readiness is partly there: research found that 72 percent of retail bank customers who use AI would let a banking agent perform one financial task, but they would cap automatic approvals at $500. The announcement did not disclose payment limits, how identity is verified, the initial customer scope, or how errors and liability are handled if the assistant misunderstands an instruction, and developing AI also raises cybersecurity risks, as the head of retail herself warned. So the verdict will come with a real launch where the assistant pays the right amount to the right person every time.",
+  "Simply put: tell the bank to pay and it pays; the question is who bears the error.",
+  "Would you let a banking assistant make a payment from your account by voice?"
+ ]
+}

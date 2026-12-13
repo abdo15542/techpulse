@@ -1,0 +1,22 @@
+{
+ "id": 3073,
+ "slug": "article-3073",
+ "title": "🔐 Google pauses work with a training-data supplier!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 Google pauses work with a training-data supplier!",
+  "Google has temporarily paused its work with AI data company Mercor, one of its biggest customers, according to reports published on December 11 citing two people familiar with the matter, while Mercor works to wind down its business in China.",
+  "One source said the pause has nothing to do with the company's business in China; Google declined to comment and Mercor said it does not comment on customer relationships, and neither the scope nor duration of the pause was disclosed nor confirmed by either company. This came after an anonymous accusation that the company sold reasoning traces from leading American models to Chinese labs, helping them copy those models through distillation, an accusation the company denies, saying its sales to China are less than 1 percent of its revenue, with no public evidence published for it. The company is large nonetheless: it was recently valued at around $20 billion, with annual revenue of around $3 billion. There is currently no American law banning the sale of AI training data to Chinese companies, while chips are subject to export controls. The confirmed facts are narrower than the noise: a major customer pause according to reports and a withdrawal from China under political pressure, and the verdict comes with official confirmation or published evidence.",
+  "Simply put: AI training data has become a strategic commodity that stirs up storms.",
+  "Should selling training data to competitors be banned the way chips are?"
+ ]
+}

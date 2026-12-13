@@ -1,0 +1,22 @@
+{
+ "id": 3036,
+ "slug": "article-3036",
+ "title": "💡 $65 million for a chip that computes with light, not electricity!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r504-w504-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💡 $65 million for a chip that computes with light, not electricity!",
+  "Seris emerged from stealth on December 8 with $65 million in funding to build silicon photonic computing chips manufacturable on standard chip lines, targeting AI model inference with energy efficiency it claims is a hundred times that of traditional electronic accelerators.",
+  "Running models relies on matrix multiplication, and pushing electrons through metal wires creates resistance that turns into heat, until data centers hit the ceilings of the power grid and land. Its 256-by-256 photonic matrix processor is, it says, the largest of its kind so far, and computes with photodetectors — the same technology as phone camera sensors — using a few modulators that encode data onto light and then distribute it across an array of photodiodes that compute in parallel, so computations grow far faster than the number of modulators. It will demo a large language model running live on its silicon at an optical communications conference in March 2027. The money will go toward expanding the engineering, research, and marketing teams. But the hundredfold figure is a claim from a company that has not yet sold a product, so the real test is a real model running on its chip with measured efficiency in a data center rack.",
+  "Simply put: light computes without the heat of copper wires.",
+  "Do you believe a photonic chip could cut AI's electricity bill a hundredfold?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3033,
+ "slug": "article-3033",
+ "title": "🌐 $31 million for data infrastructure that teaches robots from the real world!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r504-w504-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌐 $31 million for data infrastructure that teaches robots from the real world!",
+  "Latent Worlds raised $31 million on December 9 in a seed round to build the data infrastructure for physical AI that lets robotics teams learn from more real-world data and speed up model development.",
+  "Five million robots work in the world's factories and installations rose 11 percent in a year, and the market is moving from trials to full commercial deployment, so fleet data is growing in volume and complexity. Language models learned from text and tables, but physical AI learns from video, point clouds, and sensor signals, its available data is a small fraction of what language models have, and most of its infrastructure does not exist yet. Its platform covers continuous collection, dataset creation, model training, and evaluation, with a format that speeds access and saves storage and a protocol that collects from any machine and sensor with strong encryption that preserves data integrity. Founded in 2025 with a team of more than twenty employees, it will put the money toward expanding deployment globally, the product, the team, and a new office in 2027. But it named no paying customer and no valuation, so the real test is robotics teams relying on it in production.",
+  "Simply put: a robot needs organized memory before it needs a bigger model.",
+  "Have you noticed robots working in a factory or warehouse near you?"
+ ]
+}

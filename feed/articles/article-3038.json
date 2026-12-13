@@ -1,0 +1,22 @@
+{
+ "id": 3038,
+ "slug": "article-3038",
+ "title": "🦊 AI Found 146 Firefox Flaws in Three Weeks!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🦊 AI Found 146 Firefox Flaws in Three Weeks!",
+  "Mozilla found 146 flaws in the current Firefox codebase in about three weeks using an agentic workflow built on the GPT-6 Cyber security model, 17 of them high-severity, according to a customer story published on December 11 citing a distinguished engineer at Mozilla.",
+  "The browser has been hardened for decades, yet the model still found that many. The workflow was built around testing tools Mozilla's security researchers already use, with a thin orchestration layer, and its targets come from scanning selected code, scanning new commits, and hunting for known vulnerability patterns, guided by Mozilla's technical documentation, its threat model, and risk factors such as memory safety and exposure to web content. Each target goes to an agent in its own virtual machine with the Firefox code and fuzzing tools, where it forms theories and tests them, and no discovery reaches a human before passing two gates: a deterministic check, such as a test case that actually crashes Firefox, and a second agent that verifies the finding is real and that the first agent did not modify the code to manufacture the crash, then rates severity against the threat model. From 198 targets derived from high-severity flaws fixed in 2023 came 14 new flaws, 3 of them high-severity, and Mozilla's broader security program found and fixed about eight times as much in 2026 as it did in 2025. Before a major hacking contest, the model team reported flaws that Mozilla fixed and shipped, and not a single contestant managed to hack Firefox. But the 146 figure comes from a customer story with no independent audit, and it does not say whether every flaw has been fixed or when fixes will ship, so the real verdict will come with updates that actually reach users.",
+  "Simply put: one agent finds the flaw, and a second verifies it before a human ever sees it.",
+  "Do you update your browser as soon as security fixes are released?"
+ ]
+}

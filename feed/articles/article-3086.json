@@ -1,0 +1,22 @@
+{
+ "id": 3086,
+ "slug": "article-3086",
+ "title": "📡 du and HCLTech Switch Off Idle Network Cells with AI!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📡 du and HCLTech Switch Off Idle Network Cells with AI!",
+  "UAE telecom company du signed a memorandum of understanding with HCLTech, announced on December 12, to explore reducing energy consumption in its mobile network with AI, by automatically switching off little-used network cells and restarting them when demand rises.",
+  "Mobile networks consume huge amounts of electricity even at night when hardly anyone is calling, because cells stay fully powered just in case. HCLTech's AIDES solution analyzes network traffic and performance data, identifies unused capacity, and moves selected carriers into power-saving modes, then brings them back when traffic returns, with the solution integrating into du's multi-vendor network without affecting coverage or service quality. The stated goal is to cut electricity, operating costs, and emissions, and to measure results at each site while execution stays under du's control. But it is an exploration memorandum, not actual operation, and no expected savings figures or trial results have been published, so the verdict rests on measured electricity figures from real sites, not on signing the memorandum.",
+  "Simply put: the network sleeps partly when its users sleep, and wakes before them.",
+  "Would you accept your network cells being switched off at night to save energy?"
+ ]
+}

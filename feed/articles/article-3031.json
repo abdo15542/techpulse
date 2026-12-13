@@ -1,0 +1,22 @@
+{
+ "id": 3031,
+ "slug": "article-3031",
+ "title": "🎛️ $90 million for a control layer that watches every AI agent!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r504-w504-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎛️ $90 million for a control layer that watches every AI agent!",
+  "Runlayer raised $90 million on December 10 in a second funding round — its third in 12 months, bringing its total funding to $132 million — to build a control layer that securely connects AI agents to a company's tools and data.",
+  "The problem is that companies want more agents than employees, working around the clock, but cannot give them broad autonomy without losing control. The platform plugs into whatever the enterprise already runs, regardless of model or cloud, and gives it three things: control that makes every agent, tool, and model call visible, governed, and protected; context from the company's knowledge, tools, and memory that travels with the employee across models and apps; and self-improvement that makes every run better than the last. It says employees at one customer built 750 agents in two months without waiting on engineering or long security reviews for each agent, that more than a trillion AI events have been governed through its platform, and that its customers include named large companies and AI startups. But it disclosed neither revenue nor a valuation in its announcement, so the real test is agents actually working under its governance inside large enterprises.",
+  "Simply put: the more control you have over agents, the faster you can put them to work.",
+  "Would you let an AI agent access your company's tools and data?"
+ ]
+}

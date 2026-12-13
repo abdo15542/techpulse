@@ -1,0 +1,22 @@
+{
+ "id": 3068,
+ "slug": "article-3068",
+ "title": "🐦 South Korea's \"Bird\" agent shops, books and pays for you!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🐦 South Korea's \"Bird\" agent shops, books and pays for you!",
+  "South Korea's Naver is preparing to launch its personal AI agent \"Bird\" within days, possibly starting next Wednesday, in a standalone app that carries out tasks on the user's behalf, even on websites outside the company's own ecosystem.",
+  "\"Bird\" runs on the company's HyperCLOVA X model and bets on what Naver already owns: shopping, bookings and payments. Instead of searching themselves, users ask the agent to find a restaurant, review parking ratings, check available tables and book directly. The motive is clear in the numbers: the share of people who consider Naver their main search service fell from 49.1 percent last March to 38.8 percent in July, while ChatGPT and Gemini together jumped from 4.2 to 17.8 percent. Even so, the company still leads in everyday search at 67.1 percent, and the value of transactions through its shopping agent roughly quadrupled between March and September. But the launch has not happened yet, the agent will browse external sites through a browser at first, and the company itself rejects requests from outside agents citing authorization checks, so the verdict comes with an actual launch proving the rules are fair for everyone.",
+  "Simply put: South Korea's search giant answers with an agent that knows your stores, bookings and wallet.",
+  "Would you let a single agent shop, book and pay for you?"
+ ]
+}

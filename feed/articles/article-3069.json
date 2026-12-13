@@ -1,0 +1,22 @@
+{
+ "id": 3069,
+ "slug": "article-3069",
+ "title": "🧠 A small Indian chip for AI that sees and moves!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 A small Indian chip for AI that sees and moves!",
+  "India's Path in AI launched its work on December 12 designing low-power AI chips dedicated to so-called physical AI, meaning systems that see and move in the real world outside data centers.",
+  "Its first project, \"Clean Future CF-1\", aims to accelerate computer vision, multi-camera perception, sensor fusion and on-device intelligence, with a design that starts from real workloads and aligns hardware and software together for lower power, faster response times and predictable performance. Its founder and CEO, Kanishk Agarwal, brings more than 21 years of technology leadership and was chief technology officer of a solutions company from 2017 to 2026. The company has been accepted into the Arm Flexible Access program, which gives it access to Arm's intellectual property and design tools, and has joined several Indian industry bodies. But the announcement revealed no funding, customer or date for manufacturing the first chip, and chip companies are judged on customers and manufacturing dates, not launch statements, so the verdict comes with the first chip working in a real device.",
+  "Simply put: India wants a small, power-efficient chip for the eyes of robots and cameras.",
+  "Can a startup succeed against the chip giants from its very first design?"
+ ]
+}

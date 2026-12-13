@@ -1,0 +1,22 @@
+{
+ "id": 3088,
+ "slug": "article-3088",
+ "title": "🇶🇦 Qatar's Refinar platform edits your app without waiting for developers!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🇶🇦 Qatar's Refinar platform edits your app without waiting for developers!",
+  "On December 13, Qatari startup Refinar launched an AI platform that lets non-developers on your team propose routine updates to an app that is already live, preview them, and publish them, without standing in the engineering queue for days over a text edit or a screen rearrangement.",
+  "The idea is separating the risky from the safe: the platform runs an isolated copy of your app straight from its code repository, connected only to the external services the team chooses, so you describe the change in plain words or click the element itself in the interface and see the result in a live preview of the real app, not a static drawing. Safe changes such as text and layout are published the same day with a full version history and one-click rollback, while any change touching sign-in, payments, or customer data is automatically routed to a developer who approves it before publishing. The platform supports 22 frameworks, eight runtime environments, and 79 integrations with external services, gives 15 free credits when you create an account, and its plan starts at $25 a month for around 50 change requests across unlimited projects and a team of up to 20 members. But it is a bootstrapped startup founded this year, with no independent figures yet on how many customers it has or how often its edits cause errors in real apps, so the verdict rests with teams that use it for months and publish their results.",
+  "Simply put: a text edit goes out today, but a payment edit only passes with a developer.",
+  "Would you trust an AI to edit your company's app without a developer?"
+ ]
+}

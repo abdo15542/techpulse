@@ -1,0 +1,22 @@
+{
+ "id": 3089,
+ "slug": "article-3089",
+ "title": "🛡️ General Compute's Abliterated platform lifts AI refusals for defenders!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ General Compute's Abliterated platform lifts AI refusals for defenders!",
+  "On December 11, General Compute launched the Abliterated platform for vetted cybersecurity teams: open-weight models whose weights have been edited to dampen their refusal signals, so they answer defense questions instead of apologizing for them, at speeds of up to 545 tokens per second.",
+  "The problem it targets is real: many leading models refuse legitimate defensive requests because they resemble attack requests, leaving the defender without help in the moment of a breach while the attacker waits for no one's permission. The platform combines the edited models with investigation tools that run locally on the team's machine, so texts and evidence stay on the client's disk or in temporary memory, and it helps detect intrusions, map attack paths, and build fixes. And the door is not open to everyone: every organization must pass strict identity verification before gaining access, to prevent misuse of a model that does not refuse. But the refusal figure the company relies on comes from a study it cites, not an independent measurement published with its details, and editing weights to remove refusals is a double-edged sword if the model leaks or identity controls weaken, so the verdict rests with defense teams that use it in real breaches and publish its results and limits.",
+  "Simply put: a model that does not say \"sorry\" to the defender, but only opens its door after identity verification.",
+  "Do you support refusal-free models for security teams only?"
+ ]
+}

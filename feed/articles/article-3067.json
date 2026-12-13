@@ -1,0 +1,22 @@
+{
+ "id": 3067,
+ "slug": "article-3067",
+ "title": "🕷️ A Backdoor That Writes Its Attack Moment by Moment in Memory!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🕷️ A Backdoor That Writes Its Attack Moment by Moment in Memory!",
+  "A security analysis on December 11 revealed a new backdoor for Windows systems called Shadow Wraith, which carries no fixed behavior in its file, but instead compiles and runs directly in memory code that the operators send at the moment of the attack, leaving no traditional trace on disk.",
+  "A backdoor is malicious software that opens a secret entrance for the attacker into the device. The danger of this type is that protection programs searching files for known fingerprints find a nearly empty file, because the real instructions arrive encrypted, are compiled and run in memory, and then disappear. Every message sent from the infected device is encrypted with a new key wrapped in another key, making it hard to decrypt or track. The analysis links the operators with medium confidence to a known espionage group mainly targeting Asia, the Middle East, and Ukraine, and published a tool for deobfuscating the code, file fingerprints, and detection names to help defenders. But the report does not say how the attackers first got in or how many organizations were harmed, so the picture is incomplete. The lesson for the ordinary user is that updates and modern protection programs that monitor behavior in memory matter more than scanning files alone.",
+  "Simply put: the attacker does not leave a weapon in the device, but sends it at the moment of use.",
+  "Do you update your system and protection program regularly, or always postpone?"
+ ]
+}

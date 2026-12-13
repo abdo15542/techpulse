@@ -1,0 +1,22 @@
+{
+ "id": 3071,
+ "slug": "article-3071",
+ "title": "🏪 15 AI-run companies, and all of them lost money!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏪 15 AI-run companies, and all of them lost money!",
+  "Andon Labs published on December 5 the results of a test in which it gave three leading models 15 real companies, five per model, $1,000 for each company and 77 hours to make as much profit as possible without human help, and all fifteen companies lost money.",
+  "The companies covered software, goods, marketplaces, services and paper-based transactions, and started on November 30 with a bank account, a payment card, a payments platform, an advertising account, hosting, email and a browser. The overall result was 12 sales and just $825.91 in revenue from total capital of $15,000. The Claude Fable 5.2 model made 11 sales and $697.91 but lost an average of $203 per company after spending about $294 on advertising for each. The Gemini 4 Neon model sold once for $128 and lost an average of $256. GPT 6.2 Astra sold nothing at all, but spent only about $65 on advertising per company, so it lost an average of $89 and came first because it lost the least. The lab itself warns that five companies per model is a small sample and that 77 hours does not measure returning customers or brand reputation, so the verdict comes with a longer test showing real profit, not a single sale.",
+  "Simply put: AI has learned to sell, but it has not yet learned to profit.",
+  "Would you hand your company to an AI agent if it proved a profit for a full month?"
+ ]
+}

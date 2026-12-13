@@ -1,0 +1,22 @@
+{
+ "id": 3053,
+ "slug": "article-3053",
+ "title": "🗣️ A voice assistant for an Egyptian government service that understands the local dialect!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r506-w506-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🗣️ A voice assistant for an Egyptian government service that understands the local dialect!",
+  "On December 12, on the sidelines of the GITEX exhibition, the global company Salesforce honored the Egyptian company e-Finance for launching the first AI-powered voice smart assistant for government services, inside Egypt's real estate tax app.",
+  "The service provides access to real estate tax information and services through natural voice conversations in the language the citizen prefers, including the Egyptian colloquial dialect, to simplify procedures for more than 55 million citizens, the company says. The service was built with Salesforce's Agentforce and MuleSoft technologies, providing instant answers through an interactive interface securely connected to the relevant government systems. The app is considered the first government app in Egypt to combine generative AI and voice interaction to serve citizens. The deputy chief executive for technology, operations, and AI at e-Finance said the achievement goes beyond applying a new technology to reshaping citizens' experience with government and non-government services, and Salesforce's director in the Middle East said the real measure of AI success in the government sector is its simplicity in helping individuals reach what they need, in the natural way they speak. But the announcement publishes no user numbers, no transaction completion rates, no accuracy figures for the assistant's answers, and no limits on what it can actually execute versus merely answering questions, so the honor is a technology partner's testimonial, not an independent measurement. The verdict rests with a citizen who finishes their transaction by voice without visiting an office.",
+  "Simply put: speak to the government service in your dialect, and it answers you in its own voice.",
+  "Would you complete a government transaction through a voice conversation with a smart assistant?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3049,
+ "slug": "article-3049",
+ "title": "🔐 A phone that verifies its own integrity with post-quantum encryption!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r506-w506-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 A phone that verifies its own integrity with post-quantum encryption!",
+  "On December 10, Google presented its progress in moving Android to post-quantum encryption, meaning encryption designed to withstand future quantum computers, from the phone's chip all the way to app signing.",
+  "The idea is that software is updated remotely, while chips and fixed boot memory need decisions made years before the phone ships. The Pixel 11, with its Tensor G6 processor and Titan M3 security chip, is among the first chips supporting post-quantum secure boot starting from read-only memory, so the phone verifies its integrity from the moment it powers on. In March 2026, Android 17 introduced the first phase of a quantum-resistant chain of trust: ML-DSA signatures in system boot verification, keys of the same type stored in secure hardware inside the Android Keystore, and hybrid signing for Google Play apps that combines the traditional signature with a post-quantum one, enabled by default for new apps and rotatable for old ones without breaking existing installs. The company is working with device and chip makers to bring the hardware protection to upcoming devices, and is working on quantum-resistant certificates and secure communications with no announced date. A near deadline is also coming for developers: on March 15, 2027, the Chrome browser will stop trusting a specific older type of certificate key, so they must migrate their servers before then. There is no immediate crisis today, as the company says, and its goal is to complete its transition by 2029, but your current phone will not get this hardware layer through an update, so the verdict rests with upcoming devices that carry it from the factory.",
+  "Simply put: a new lock built into the chip before the thief of the future arrives.",
+  "Does it matter to you that your phone's encryption withstands quantum computers that do not exist yet?"
+ ]
+}

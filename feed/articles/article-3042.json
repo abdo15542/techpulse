@@ -1,0 +1,22 @@
+{
+ "id": 3042,
+ "slug": "article-3042",
+ "title": "🔐 $35 Million for a Gate Controlling What the Agent Touches!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 $35 Million for a Gate Controlling What the Agent Touches!",
+  "Formal announced on December 8 that it had raised $35 million in a first round, bringing its total funding to about $40 million, to enforce least-privilege access at the network layer on AI agents running thousands of operations in sensitive systems without human supervision.",
+  "The problem is that agents need access to sensitive systems to do real work, but giving them broad permissions is a major security risk, especially as they inherit excessive human permissions and act thousands of times faster. Its platform is a programmable proxy that sits between agents, humans, and the systems they reach, applying security policies to every request without relying on the agent itself: the company controls which systems are connected, which actions are performed, and where data goes, even if applications were granted broader permissions, down to specific operations, records, and fields. It keeps credentials out of the hands of humans and agents by presenting them through the proxy, masks sensitive information and blocks unauthorized data transfers, records sessions and stops requests that break the rules, controls agents' tools, and detects use of unmanaged AI. It says it secures billions of requests a day for customers including well-known AI and software companies, and that one coding customer runs about 600,000 sessions a week through it to govern model weights, training data, and infrastructure. The money will go to growing the engineering and sales teams, accelerating the product, expanding its headquarters, and opening a new office. But the request and customer figures come from the company itself and no revenue was announced, so the verdict will come when agents work in critical systems without a single leak.",
+  "Simply put: do not hand the agent the keys to everything; route every request through a gate.",
+  "Would you trust an agent working in your company's systems if a network gate governed it?"
+ ]
+}

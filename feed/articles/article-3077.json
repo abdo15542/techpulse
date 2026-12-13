@@ -1,0 +1,22 @@
+{
+ "id": 3077,
+ "slug": "article-3077",
+ "title": "📺 Netflix separates its recommendation brain from its app!",
+ "date": "2026-12-13",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📺 Netflix separates its recommendation brain from its app!",
+  "Netflix announced in December it is moving the serving stage of trained AI models, which sit behind recommendations and payment-fraud detection, out of the service's applications into a dedicated inference service with a unified path.",
+  "The company's platform supports hundreds of model types and versions and processes about a million requests per second. The old approach ran the model inside the application itself, so models competed for the same processing threads and memory, serving could not be scaled alone without scaling the whole application, and some modern serving tools have no version in the application's language. Then came a separate intermediary service that eased the problem but made coordinating deployment order and rollback harder with its own interface and two paths. The new design uses a single open standard protocol, gradually eliminates in-application serving, and produces from each training run two outputs with the same name and version, one for the workflow and the other for the inference engine, deployed by a single control system as one bundle, with a compatible interface for large language models. But this is an engineering description from the company itself with no published performance figures for comparison, so the verdict comes with faster or more accurate recommendations that viewers actually feel.",
+  "Simply put: Netflix's brain now lives in its own house, not a room inside the app.",
+  "Do you notice viewing recommendations actually understanding your taste?"
+ ]
+}

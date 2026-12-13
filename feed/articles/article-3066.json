@@ -1,0 +1,22 @@
+{
+ "id": 3066,
+ "slug": "article-3066",
+ "title": "🐦 An Open AI Model That Runs on a Single Card!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🐦 An Open AI Model That Runs on a Single Card!",
+  "On December 12, the German company Aleph Alpha launched an open-weights reasoning model in English and German, with a total size of 11.9 billion parameters but only 0.65 billion of them active per word, so it runs on a single graphics card with about 12 gigabytes of memory.",
+  "The secret of its lightness is the mixture-of-experts technique: the model is divided into 384 specialized experts, and for each word it activates only six experts plus one shared expert, greatly reducing running costs while keeping its broad knowledge. Its trained context is 262,000 tokens and extends by extrapolation to more than a million tokens, meaning it can theoretically read whole books at once. The weights are available under an open license, with versions after each training stage and compressed versions for local running, and it can even be retrained with reinforcement learning on a single node of eight cards. The company's own results show strong performance in mathematics and programming relative to its size, but the company is explicit that the model is not intended for production use and recommends its larger version for production. It is therefore an open research and experimentation tool more than a ready product, and the verdict will come from independent researchers re-measuring it.",
+  "Simply put: a big mind with a small running bill, open to anyone who wants to experiment.",
+  "Would you try an AI model that runs on your device without internet?"
+ ]
+}

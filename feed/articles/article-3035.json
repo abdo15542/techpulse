@@ -1,0 +1,22 @@
+{
+ "id": 3035,
+ "slug": "article-3035",
+ "title": "🦾 $126 million for data that teaches robots human tasks!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r504-w504-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🦾 $126 million for data that teaches robots human tasks!",
+  "Meka raised $126 million on December 8 in a third funding round at a $1.4 billion valuation, just about two months after a $60 million second round, to supply data that trains robot operating models.",
+  "It does not build robots; it collects countless hours of first-person video — recordings of physical tasks performed by people that machines might imitate — then processes and sells them to major AI labs. The distant goal is a robot trained at scale that can perform almost any task, from humanoid robots to industrial machines. Founded in April 2025, it says its projected annual revenue has passed $100 million and it is on track for $300 million by the end of the year. The speed of the two rounds is striking even by AI standards, and reflects robotics labs' demand for real data that does not exist on the internet. But the revenue figures come from the company and its customers are undisclosed, and selling data to a handful of large labs is a concentration risk, so the real test is robots actually learning from its data and working in homes and factories.",
+  "Simply put: a robot needs to watch real tasks before it can perform them.",
+  "Would you accept recording your daily tasks to train a robot?"
+ ]
+}

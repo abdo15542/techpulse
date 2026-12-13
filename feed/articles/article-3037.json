@@ -1,0 +1,22 @@
+{
+ "id": 3037,
+ "slug": "article-3037",
+ "title": "🔦 $44 million for optics that move AI data at the speed of light!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r504-w504-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔦 $44 million for optics that move AI data at the speed of light!",
+  "Lucidian announced on December 10 that it had raised $44 million in a first funding round, bringing its total funding to more than $60 million, for optics that restore optical signal strength at 400 gigabits per lane without changing the electronics or network around them.",
+  "The largest AI models run on hundreds of thousands of GPUs communicating with laser pulses through optical fiber, and every generation needs link speeds to double, but at 400-gigabit lanes the dominant optics technology hits a wall: the signal fades before it arrives. Alternatives demand changing the electronics and the network, and some raise power and cost. Its technology restores signal strength at the same speed and opens a path to higher speeds while the infrastructure stays as it is, because AI moves only as fast as the links between its processors. The money will go toward taking the technology from a demo to a product, growing the team, and expanding data center partnerships. But the announcement names no commercial customer, no availability date, and no independent power or cost measurements, so the real test is links working in a real data center.",
+  "Simply put: fast processors with slow links mean AI that waits.",
+  "Did you know data centers talk in laser pulses through fiber?"
+ ]
+}

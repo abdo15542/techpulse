@@ -1,0 +1,22 @@
+{
+ "id": 3057,
+ "slug": "article-3057",
+ "title": "🖨️ $4.6 million for AI that spots defects in metal printing!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r506-w506-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🖨️ $4.6 million for AI that spots defects in metal printing!",
+  "On December 9, the British company Nexus Additive closed a $4.6 million seed round to commercialize an AI quality assurance platform for metal additive manufacturing, meaning 3D printing in metal, which analyzes sensor data in real time while the part is being printed and alerts to defects as they form.",
+  "Founded in 2024 as a spinout from Imperial College London, the company is trialing its platform with major British aerospace and defense contractors and expects to launch it in production in 2027. The problem is that metal printing has become essential for complex, high-performance parts, but its use in safety-critical applications has been hindered by weak inspection techniques and concerns over quality variation, so producers rely on costly, slow, labor-intensive inspection after the build, and the company says the cost of quality assurance for critical parts reaches 30% to 50% of the final part's cost. Its platform is physics-informed analytics on in-process sensor data, assessing part quality regardless of size and complexity, it says, reducing scrap and improving equipment utilization. The round was led by Empirical Ventures, with participation from the government-backed National Security Strategic Investment Fund, other funds, and angels, and the money will be used to develop and validate the technology and hire engineers, AI experts, and commercial staff to support industrial deployment in Britain, Europe, the United States, and Asia. But it is still in trials, aerospace and defense qualification rules change slowly, and there are no published figures on defect detection accuracy or actual cost reduction. So the verdict rests with critical parts accepted in production on evidence from inspection during the build, not after it.",
+  "Simply put: the defect is caught as it is born, not after the part is complete.",
+  "Would you trust an aircraft part inspected by AI while it was being printed?"
+ ]
+}

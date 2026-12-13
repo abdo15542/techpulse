@@ -1,0 +1,22 @@
+{
+ "id": 3082,
+ "slug": "article-3082",
+ "title": "🔌 Loombotic Raises $5 Million to Automate Wire Harnesses!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🔌 Loombotic Raises $5 Million to Automate Wire Harnesses!",
+  "Loombotic raised five million dollars on December 12 in a seed round to manufacture custom wire harnesses automatically, the organized bundles of wires that carry power and data inside cars, robots, and data centers, bringing its total funding to $6.2 million.",
+  "The problem the company solves is known to every hardware engineer: metal parts and circuit boards arrive quickly, while a wire harness designed for a specific device can take weeks to price and months to manufacture, stalling the whole project over wires. The company, founded in Toronto and operating from Austin with a team of 25 people, makes harnesses by hand today while developing AI software and hardware to automate pricing, back-office work, and assembly itself, and says it delivers the finished harness in one week. Its customers use its harnesses in data center components, its biggest sales, and in humanoid robots, construction and maintenance robots, medical devices, and self-driving cars. But full automation has not been achieved yet, manufacturers abroad are cheaper than it today, and it has not announced its valuation, so the verdict rests on a factory that works automatically at prices competitive with cheap labor.",
+  "Simply put: the slowest part in your device may be mere wires, and it wants to speed them up.",
+  "Did you know wires could stall an entire project?"
+ ]
+}

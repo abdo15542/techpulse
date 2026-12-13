@@ -1,0 +1,22 @@
+{
+ "id": 3047,
+ "slug": "article-3047",
+ "title": "⚖️ Decision Models That Answer Yes or No With a Confidence Score!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚖️ Decision Models That Answer Yes or No With a Confidence Score!",
+  "GitHub launched decision models in its coding assistant on December 12 as a public preview, giving developers fast programmatic classifications and evaluations through a development kit and a command-line interface, without a full chat turn.",
+  "Workflows and agents constantly make small evaluations: whether to escalate an issue, which tool or path to choose, how to rate an outcome. Decision models evaluate structured yes-or-no, multiple-choice, and scoring questions in a single pass, and every answer includes a probability showing the model's confidence. Through the development kit, developers can submit up to 32 structured questions over shared context in a single request, and the list of available models includes two named models. Outside the kit, the models run headlessly through a decision flag in the command-line interface that accepts multiple-choice or yes-or-no questions, with piped input providing the shared context, producing concise text or structured data lines for skills, scripts, and workflows. All plans for the assistant include decision models in the public preview, restricted to headless programmatic use, and interactive model pickers hide them. But it is a public preview, not a finished product, and no accuracy figures or separate pricing were announced, so the verdict will come when routing decisions prove correct in real workflows.",
+  "Simply put: sometimes you do not need a conversation, just a fast answer with a confidence score.",
+  "Would you trust an automated decision if it showed its confidence with every answer?"
+ ]
+}

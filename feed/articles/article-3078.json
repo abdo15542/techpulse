@@ -1,0 +1,22 @@
+{
+ "id": 3078,
+ "slug": "article-3078",
+ "title": "🤖 Huawei's AgentArts Platform Runs Government Agents!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 Huawei's AgentArts Platform Runs Government Agents!",
+  "Huawei Cloud launched the AgentArts platform in the Middle East and Central Asia on December 11, a single platform for building, running, and monitoring AI agents inside governments and companies, not merely trying them out in short demos.",
+  "An agent here is a program that carries out multi-step tasks by itself, such as completing a request or checking a transaction. The platform lets you build one in three ways, from a lightweight ready-made skill to full programming or a low-code workflow, with more than 5,000 general assets and 1,000 sector-specific assets that can be reused. In operation, agents work around the clock on tasks lasting hours or days and recover automatically from failures, while the platform manages each agent's identity, credentials, and limits on its access to tools and data, runs the code it writes inside an isolated sandbox, and logs every step so a supervisor knows what the agent did and why. But all of this is the company's promise on launch day, with no independent figures yet on operating costs or agent errors in real transactions, so the verdict rests with the first government body that publishes its results in verifiable numbers.",
+  "Simply put: Huawei is not selling a single agent, but a control room for all agents.",
+  "Would you trust an AI agent to complete your government transaction on its own?"
+ ]
+}

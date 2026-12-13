@@ -1,0 +1,22 @@
+{
+ "id": 3074,
+ "slug": "article-3074",
+ "title": "🔌 The chip's hidden base enters mass production!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🔌 The chip's hidden base enters mass production!",
+  "South Korea's LG Innotek confirmed on December 9 that it began mass production of computer processor chip substrates in the third quarter of 2026, and aims to start producing AI server substrates in 2027.",
+  "The substrate in question is an intermediate piece connecting the chip to the circuit board, carrying thousands of tiny connection points, and it is a hidden bottleneck in chip manufacturing. The company has invested in this field since February 2022, about four and a half years ago, and is expanding production mainly at its plant in the city of Gumi; industry reports say it now supplies a major North American technology company whose name has not been officially revealed, and other reports suggest it is Intel, with no confirmation from either side. The company previously supplied simpler substrates for auxiliary computer chips, so moving to processor substrates themselves is a higher-value step, while server processor substrates are the most profitable and the focus of the big competitors. At the same time, delivery times for some equipment used to manufacture these substrates have stretched from about 6 months to 30 months, so the verdict comes with AI server production on schedule in 2027, not with today's announcement.",
+  "Simply put: a piece no one sees may decide how many AI chips reach the market.",
+  "Did you know a chip's substrate is sometimes more important than the chip itself?"
+ ]
+}
