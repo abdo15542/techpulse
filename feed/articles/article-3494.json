@@ -1,0 +1,22 @@
+{
+ "id": 3494,
+ "slug": "article-3494",
+ "title": "🎙️ Open speech transcription that supports Arabic and times every word!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SpeechRecognition"
+ ],
+ "body": [
+  "🎙️ Open speech transcription that supports Arabic and times every word!",
+  "Cohere has released two open-weight speech transcription models: Transcribe 2, at two billion parameters, and a Nano version at 450 million parameters for mobile and limited devices. Both models support 14 languages, including Arabic, with automatic language detection, start and end timing for every word, and a choice of verbatim or clean text that removes filler words and repetition.",
+  "The company says English errors fell 30% compared with the March model, and that the large model runs at more than 8,700 times real time and Nano at more than 20,000 times on optimized graphics processors. The weights are available under the Apache 2.0 license to run on your own hardware, but neither model distinguishes speakers or translates audio.",
+  "Simply put: an Arabic lecture becomes text timed word by word, even without sending it to a cloud.",
+  "Do you transcribe your audio recordings with a model on your device or a cloud service?"
+ ]
+}

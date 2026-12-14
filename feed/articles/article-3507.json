@@ -1,0 +1,22 @@
+{
+ "id": 3507,
+ "slug": "article-3507",
+ "title": "🏭 A Ransomware Gang Claims Stealing 1.4 Terabytes From an Aviation Factory!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏭 A Ransomware Gang Claims Stealing 1.4 Terabytes From an Aviation Factory!",
+  "The Aurova ransomware gang listed India's Dynamatic Technologies on its leak site on December 13, claiming to have stolen 454,830 files totaling 1,424.56 gigabytes. The company, a manufacturer of hydraulic, aviation, metal, and security products with sites in India and Europe, had confirmed on December 9 a ransomware attack affecting some of its IT assets, but did not say whether any data was stolen, and the claim is unverified with no samples published.",
+  "The company said in its disclosures to the two stock exchanges that the affected assets were isolated, its team is working with external specialists, its business continues without disruption, and it notified the national computer emergency response team. The attack occurred on December 9 at 4:30 p.m. India time, and the listing came just four days later, faster than the gang's usual pattern of about 30 days between attack and listing.",
+  "Simply put: the factory is running, but the question of leaked drawings and specifications still has no answer.",
+  "Is a \"no disruption\" announcement enough to reassure a hacked company's customers?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3500,
+ "slug": "article-3500",
+ "title": "🏭 A Digital Twin of the Factory Tests the Attack Before It Happens!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏭 A Digital Twin of the Factory Tests the Attack Before It Happens!",
+  "Japan's Hitachi plans to launch a service using digital twin technology to simulate cyberattacks on factories and test defenses against them, at a time when threats to highly automated production facilities are advancing. The service rebuilds the links between a factory's equipment and systems in a virtual space, simulating how damage spreads and how it affects operations.",
+  "Trials are currently under way at the company's facilities and those of other companies, with launch planned for fiscal year 2027 at the earliest. AI will be used to provide comprehensive support from discovering vulnerabilities to setting countermeasures, aiming to complete attack-impact analysis within two hours, with plans to expand the technology to critical infrastructure.",
+  "Simply put: instead of waiting for the real attack, the virtual factory is attacked first to strengthen the real one.",
+  "Could simulation also protect water and electricity stations?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3505,
+ "slug": "article-3505",
+ "title": "⚖️ The Clef 2 Model Decides and Does Not Write Text!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚖️ The Clef 2 Model Decides and Does Not Write Text!",
+  "Cloudflare has launched the Clef 2 model, an open-weights multimodal decision model that does not generate text, but processes texts, JSON data, and up to 32 images in a single request, then gives probabilities for answers to fixed-format questions. A request can carry up to 64 questions in yes-or-no, choice, or rating-score formats.",
+  "The model's total parameters are 57 billion, its context is 65,536 tokens, it runs on the company's cloud platform or self-hosted on a graphics card, and its weights are published under an open license. The company says it topped nine of 12 tests in its own table, including 99.8 in phishing detection, and a typical request takes about 100 milliseconds, priced at $0.24 per million input tokens with output free.",
+  "Simply put: instead of a robot that writes paragraphs, a fast judge that gives you a confidence percentage for each decision.",
+  "Do you prefer a model that decides with probabilities or explains in text?"
+ ]
+}

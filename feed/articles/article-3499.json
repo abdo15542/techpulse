@@ -1,0 +1,22 @@
+{
+ "id": 3499,
+ "slug": "article-3499",
+ "title": "📞 A Fake Support Call Opens 11,300 Court Documents!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📞 A Fake Support Call Opens 11,300 Court Documents!",
+  "A scammer impersonating a tech support employee called seven staff members at Australia's Queensland Department of Justice via Microsoft Teams on December 9. One of them believed him and shared his screen and login details, downloads began shortly after, and access was not cut off for about 90 minutes. The responsible minister announced on December 12 that the attacker reached 11,300 documents from six departments, including the courts, the public prosecution, and the Public Trustee.",
+  "Of 3,500 court documents identified so far, 1,700 have been reviewed and 12 were found to carry confidential information about victims and witnesses in closed hearings, with the files including children's court judgments and closed cases. The department described the incident as an individual scam and human error, not a comprehensive breach of its systems, and said it is contacting the people named in the 12 documents and working to notify the rest of those affected, without yet announcing their total number.",
+  "Simply put: the attacker broke no firewall; he convinced one employee to open the door for him himself.",
+  "Do you verify the identity of someone calling claiming to be tech support before sharing your screen?"
+ ]
+}

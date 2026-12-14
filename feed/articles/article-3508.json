@@ -1,0 +1,22 @@
+{
+ "id": 3508,
+ "slug": "article-3508",
+ "title": "📞 WhatsApp asks the unknown caller: why are you calling?",
+ "date": "2026-12-14",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "WhatsApp"
+ ],
+ "body": [
+  "📞 WhatsApp asks the unknown caller: why are you calling?",
+  "On December 14, WhatsApp began testing a call-screening feature with beta users on Android. Instead of answering an unknown number or ignoring it, the app can automatically ask the caller why they are calling, then show you a transcript of their reply so you can decide whether to answer. The feature works with voice calls only, and does not include video calls or group calls.",
+  "Transcription currently supports English, Spanish, French and Portuguese, with no Arabic yet, and no date has been announced for the feature to reach all users. The app already let you automatically silence calls from unknown numbers, but screening adds a smarter step: knowing the reason before you answer.",
+  "Simply put: your phone now asks a stranger why they are calling before bothering you.",
+  "Do you want this feature in Arabic on your phone?"
+ ]
+}

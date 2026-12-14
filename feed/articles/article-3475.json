@@ -1,0 +1,22 @@
+{
+ "id": 3475,
+ "slug": "article-3475",
+ "title": "💻 6 Million Euros So Coding Agents Can Ship Safely!",
+ "date": "2026-12-14",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CodingAgents"
+ ],
+ "body": [
+  "💻 6 Million Euros So Coding Agents Can Ship Safely!",
+  "Swedish company Encore has raised 6 million euros, bringing its total funding to 10 million euros, and launched open-source tools that help coding agents build, test, and deploy systems safely in the company's own cloud.",
+  "The agent defines services, databases, storage, and queues inside the application code itself, then runs the full system to verify it before deployment, while the platform manages networks, permissions, and security policies in the company's account with major cloud providers. Hundreds of companies already use it in production.",
+  "Simply put: the agent writes code fast, and the tool makes sure it does not break the cloud.",
+  "Would you let a coding agent deploy directly to your company's production?"
+ ]
+}

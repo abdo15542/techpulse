@@ -1,0 +1,22 @@
+{
+ "id": 3488,
+ "slug": "article-3488",
+ "title": "🔓 Unpatched iPhone flaw opens other apps' files!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔓 Unpatched iPhone flaw opens other apps' files!",
+  "A security researcher has published a flaw he calls \"Hotdog\" that works from iOS 15.0 through the 27.3 release candidate, and no fix has been issued yet. The flaw combines two bugs: a missing permission check in a Shortcuts service, and a file path that escapes the Photos folder into app folders, allowing a malicious app installed on the phone to read and modify other apps' data.",
+  "The researcher says he reported it to Apple on July 24 and waited five months, while a promised fix for fall 2026 disappeared, and others have since discovered the same flaw. It does not reach the Keychain, the privacy permissions database, or live health data, and it needs no jailbreak, but it does require a malicious app on the device first.",
+  "Simply put: do not install apps from outside the store that you do not trust until the fix arrives.",
+  "Do you install apps from outside the official iPhone store?"
+ ]
+}

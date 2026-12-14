@@ -1,0 +1,22 @@
+{
+ "id": 3482,
+ "slug": "article-3482",
+ "title": "🧠 TensorFlow enters maintenance mode after a full decade!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Developers"
+ ],
+ "body": [
+  "🧠 TensorFlow enters maintenance mode after a full decade!",
+  "Google has confirmed that its open-source machine learning framework TensorFlow has entered maintenance mode: upcoming releases will focus exclusively on fixing critical bugs and updating dependencies, with no new features and no announced end date for this phase.",
+  "The company is directing developers to Keras 3 for generative AI work, as it runs on multiple engines, and to LiteRT for on-device execution instead of TensorFlow Lite. This cements the dominance of the rival PyTorch framework in research and production, and major libraries had already ended support for TensorFlow earlier this year.",
+  "Simply put: your old systems will not stop working, but your new projects should be built elsewhere.",
+  "Do you still use TensorFlow in your projects?"
+ ]
+}

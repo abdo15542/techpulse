@@ -1,0 +1,22 @@
+{
+ "id": 3466,
+ "slug": "article-3466",
+ "title": "🔐 More than 100 million security certificates replaced ahead of schedule!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Encryption"
+ ],
+ "body": [
+  "🔐 More than 100 million security certificates replaced ahead of schedule!",
+  "Cloudflare has announced it will reissue the security certificates it manages for websites by January 15, 2027, ahead of the deadlines of browsers and operating systems that will reject old certificates in February and March 2027. The number of certificates it will renew exceeds one hundred million.",
+  "The urgency came after discovering a mathematical weakness in traditional encryption with AI's help, which can be exploited without a quantum computer. A certificate is a website's identity card proving you are connecting to the right site, and replacing it with longer keys is a temporary step until post-quantum certificates are ready in early 2027.",
+  "Simply put: the identity cards of one hundred million websites are being renewed because their old lock is no longer safe.",
+  "Do you know whether your website uses a modern security certificate?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3509,
+ "slug": "article-3509",
+ "title": "🛒 A second breach hits Bunnings stores and order data!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛒 A second breach hits Bunnings stores and order data!",
+  "On December 14, the Bunnings hardware chain in Australia and New Zealand announced it had discovered an additional breach while investigating last week's incident, this time affecting the order-processing platforms across its websites, apps and online marketplace. The attackers accessed names, addresses, emails, phone numbers and order information, but the company said dates of birth, credit cards and passwords were not touched.",
+  "The two breaches affected different systems but appear to share the same root cause, and the company said it knows how the attackers got in and has fixed the vulnerability. It is still investigating with partners and independent experts to determine how many people were affected, with no disruption to its services. The first incident affected around 70,000 customers and suppliers.",
+  "Simply put: one breach opened two doors, and the second reached your order data itself.",
+  "Would you trust a store hit by two breaches in a row?"
+ ]
+}

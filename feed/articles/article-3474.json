@@ -1,0 +1,22 @@
+{
+ "id": 3474,
+ "slug": "article-3474",
+ "title": "👁️ Britain Calls for Monitoring AI Even If It Hides!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AISafety"
+ ],
+ "body": [
+  "👁️ Britain Calls for Monitoring AI Even If It Hides!",
+  "Britain's AI Security Institute has published its first three technical practices for developers of frontier models: monitoring systems, reporting on automation of AI research and development, and documenting risks from high-stakes actions. The practices are voluntary and open for discussion, and do not by themselves mean a developer is safe.",
+  "Monitoring requires detecting and stopping any unauthorized activity before serious harm, even if the system tries to evade detection or tamper with the monitoring itself. Reporting requires updating governments at least every two weeks on the pace of progress and the share of research automated by AI, with monthly public summaries, and documenting every risky decision in the name of a senior official who accepts the risk.",
+  "Simply put: it is not enough for AI labs to say they are careful; they must prove it with evidence others can examine.",
+  "Should these practices become binding law rather than a voluntary option?"
+ ]
+}

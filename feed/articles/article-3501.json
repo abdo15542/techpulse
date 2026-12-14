@@ -1,0 +1,22 @@
+{
+ "id": 3501,
+ "slug": "article-3501",
+ "title": "🔑 IBM Buys Identity Protection for AI Agents!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔑 IBM Buys Identity Protection for AI Agents!",
+  "IBM has announced the acquisition of identity security company AuthMind to integrate its technology into the HashiCorp Vault platform for managing secrets and credentials. The goal is to help companies monitor how AI agents access and use company resources after obtaining credentials.",
+  "The problem this approach addresses is clear: a smart agent does not stop at logging in, but then acts within systems and data, so it is not enough for a company to know who entered; it needs to see what they did with their permissions. That is why identity security is shifting from protecting human accounts to protecting agent accounts too.",
+  "Simply put: every smart agent has a key, and companies now need someone to watch where the key was used.",
+  "Would you give a smart agent your work account permissions?"
+ ]
+}

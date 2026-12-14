@@ -1,0 +1,22 @@
+{
+ "id": 3493,
+ "slug": "article-3493",
+ "title": "🎬 Graphics, motion, sound, and captions in a single code file!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎬 Graphics, motion, sound, and captions in a single code file!",
+  "Alibaba's Qwen team has presented the Qwen-SVG model, which represents images, motion, visual captions, and sound as editable code in a single file that runs in the browser. Elements are drawn with vector paths and gradients and move with keyframes, while the CodeAudio format encodes speech and music as mathematical waveforms that a software decoder rebuilds at playback.",
+  "The report covers nine tasks, including turning an image into a vector drawing and an animated scene with sound, and a speech clip with more than 73,000 audio samples written in 107 lines of code. But there are no published model weights, no performance comparisons, and no details on the model's size or training data, so it is promising research, not a ready-to-download product.",
+  "Simply put: instead of a closed video file, a complete scene written line by line, with every element editable.",
+  "Do you prefer editing a scene with code or with the usual editing tools?"
+ ]
+}

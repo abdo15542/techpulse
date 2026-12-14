@@ -1,0 +1,22 @@
+{
+ "id": 3478,
+ "slug": "article-3478",
+ "title": "🧾 Every smart answer comes with a “receipt” for its source!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧾 Every smart answer comes with a “receipt” for its source!",
+  "Australian company Trellis Data has begun building an AI model in which every answer it produces can be traced back to the data that shaped it, whether the sources behind the reply itself or the material the model was originally trained on. It will be offered through the Agentos platform and dedicated high-security environments, with the data and models staying inside Australia.",
+  "The company makes three pledges: customer data stays private and is not used to train models, the whole system remains inside the country, and every answer carries an auditable chain. The project targets governments, defence and regulated sectors that are not satisfied with an answer merely sounding convincing, but want to inspect it and log it for later review.",
+  "Simply put: instead of the AI saying “trust me”, it will show where its words came from.",
+  "Do you ask your smart assistant to prove the source of every answer?"
+ ]
+}

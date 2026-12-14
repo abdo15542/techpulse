@@ -1,0 +1,22 @@
+{
+ "id": 3467,
+ "slug": "article-3467",
+ "title": "🏷️ Google pauses its work with a data labeling company!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Data"
+ ],
+ "body": [
+  "🏷️ Google pauses its work with a data labeling company!",
+  "Google has temporarily paused its work with Mercor, an AI training data labeling company and one of its biggest clients, according to press reports. Sources said the decision is not related to controversy over the company's work in China, and Google declined to comment.",
+  "The controversy began when competitors accused American data companies of selling the same expert data to Chinese companies, and Mercor responded that the accusations are false, that its sales to China are less than 1% of its revenue, and that it is gradually ending its work there. Data labeling is teaching models with human examples, and whoever has better examples has a smarter model.",
+  "Simply put: training data has become an arena of conflict between companies and countries.",
+  "Should selling AI training data to competing countries be banned?"
+ ]
+}

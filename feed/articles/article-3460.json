@@ -1,0 +1,22 @@
+{
+ "id": 3460,
+ "slug": "article-3460",
+ "title": "🧾 Security test reveals breach of customer billing systems!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🧾 Security test reveals breach of customer billing systems!",
+  "Australian energy company Origin Energy announced on Monday, December 14, that a security test it conducted itself revealed unauthorized access to the customer systems of its subsidiary One Bill, which specializes in managing household bills, connecting electricity and gas services and comparing their offers, and has its own app and independent systems. The company contained the incident immediately and shut down One Bill's systems as a precaution.",
+  "The investigation is still under way urgently to determine the extent of the access and the scope of the affected data, so the company has not yet announced how many customers are involved, what types of data, how entry occurred, or when it began. The Australian Cyber Security Centre was notified, and both companies apologized to customers and advised them to beware of unusual scam messages and calls, stressing there is no evidence so far of a specific threat to Origin's own systems.",
+  "Simply put: a security test by the parent company found an open door in its subsidiary's systems, so it shut them all down as a precaution.",
+  "Would you trust an app that manages your household bills and data after news like this?"
+ ]
+}

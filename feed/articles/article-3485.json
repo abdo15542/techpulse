@@ -1,0 +1,22 @@
+{
+ "id": 3485,
+ "slug": "article-3485",
+ "title": "🎮 270,000 gaming fan accounts in a single leak!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎮 270,000 gaming fan accounts in a single leak!",
+  "Esports organisation Fnatic has announced that it suffered a cyberattack it described as sophisticated and AI-powered, and that personal information belonging to some of its fans was accessed, including usernames, email addresses and encrypted passwords.",
+  "A day later, the leak-alert service Have I Been Pwned added a verified record containing 269,727 accounts, also including countries, dates of birth, linked social accounts and membership purchases. The organisation advised its users to change their password on any other account using the same password, and to enable two-step verification.",
+  "Simply put: the biggest danger is not the gaming account, but the reused password on your other accounts.",
+  "Do you use the same password on more than one account?"
+ ]
+}
