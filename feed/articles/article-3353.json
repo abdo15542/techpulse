@@ -1,0 +1,22 @@
+{
+ "id": 3353,
+ "slug": "article-3353",
+ "title": "🎲 500 scientific papers whose numbers came from a random generator, not measurement!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ResearchIntegrity"
+ ],
+ "body": [
+  "🎲 500 scientific papers whose numbers came from a random generator, not measurement!",
+  "A company specializing in scientific research integrity announced on December 10 that it had found 500 published papers in which numbers presented as experimental measurements matched exactly the outputs of random number generators with common seeds, after examining the source data of more than a million papers, and none of the five hundred had yet received an editorial notice or a retraction.",
+  "A computer random generator works by an equation starting from an initial value called the seed, and the same seed always gives the same sequence, which is what made detection possible: the examiners regenerated the common sequences and compared them with the published data. In a stark example, the oxygen consumption values of fifteen athletes in a 3,000-meter race matched a simple random equation to 14 decimal places, and the probability of that happening by chance is about one in ten to the power of two hundred. The journals appearing most often on the list are those that require publishing data in a checkable format, meaning the phenomenon is wider than what is seen, and the company estimates that more than one percent of experimental papers carry random numbers presented as data and that the proportion doubled in a year, attributing this to AI tools that lowered the cost of fabrication. A match alone does not prove every author's intent, but it warrants investigation by the journals. The verdict will rest on a documented retraction or correction, not on the list alone.",
+  "Simply put: numbers that looked like laboratory measurements were the output of a known random button.",
+  "Do you still trust a scientific paper's result before examining its raw data?"
+ ]
+}

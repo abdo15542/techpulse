@@ -1,0 +1,22 @@
+{
+ "id": 3385,
+ "slug": "article-3385",
+ "title": "🦀 Amazon rewrites its services in Rust because of the memory shortage!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🦀 Amazon rewrites its services in Rust because of the memory shortage!",
+  "Amazon is using artificial intelligence to rewrite its software from Java to Rust, because the shortage of memory chips forces it to extract more performance from the hardware it already owns instead of buying new servers.",
+  "An official at its cloud computing arm said most of the company's services could be rewritten within a year or two. Rust usually consumes less memory and does not need a garbage collector that periodically pauses work, so the same service means fewer servers and less electricity. A rewrite on this scale would have been impossible manually in this time, and artificial intelligence is what made it practical. The wider message is that the chip crisis does not only change prices; it changes the programming languages the biggest services are built in.",
+  "Simply put: when memory gets expensive, program efficiency matters more than device power.",
+  "Do you prefer a faster program using less memory, or a stronger device with a wasteful program?"
+ ]
+}

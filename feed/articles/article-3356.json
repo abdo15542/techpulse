@@ -1,0 +1,22 @@
+{
+ "id": 3356,
+ "slug": "article-3356",
+ "title": "🤖 Google's Gemini agent for companies runs its rivals' models inside it!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gemini"
+ ],
+ "body": [
+  "🤖 Google's Gemini agent for companies runs its rivals' models inside it!",
+  "Google began on December 9 a gradual global rollout of its Gemini agent for business on web and phone, an assistant you give a goal rather than steps and it works on it in the cloud until it completes it, with more than 300 connectors to company systems, more than 20 verified partner add-ons, and the ability to run competing models inside the agent itself.",
+  "The agent is tuned on the Gemini 4 Neon model and distributes work across the other Gemini 4 models, sending routine steps to faster, cheaper models and complex synthesis to the strongest. An IT manager can enable Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5 models today within Google's own security boundaries, with OpenAI models arriving for preview the following week. The connectors link the agent to systems such as customer relationship management, sales, support and accounting, and a company can also connect its own systems. The rollout is gradual: new customers see it now and existing ones within weeks. These are Google's announced specifications, not an independent test of completion quality or approval safety on live systems. The verdict will rest on tasks completed accurately inside a real company, not on the number of connectors alone.",
+  "Simply put: Google's agent now borrows its rivals' minds, and your manager chooses the mind.",
+  "Do you prefer one agent that chooses the model for you, or choosing the model yourself every time?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3354,
+ "slug": "article-3354",
+ "title": "🙇 One wrong hint drops the agent's performance by 46 percent!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🙇 One wrong hint drops the agent's performance by 46 percent!",
+  "Researchers at Google DeepMind found that adding one plausible-looking but wrong suggestion from the user to an AI agent's task drops its performance by a relative decline of up to 46.7 percent, in a study that tested five models on six varied task sets.",
+  "The phenomenon is called the \"XY problem\": you need to solve a problem, you assume a particular solution is the way, then you ask for help with the assumed solution and forget the original problem. The researchers built an evaluation framework that injects a convincing misleading suggestion into the task instructions while keeping its full context, so any drop in the result measures the agent's submission to the wrong suggestion. All five models were affected, the drop grew with a stubborn user who demands a detailed explanation before accepting the better solution, and simple system instruction fixed the problem only partially. The lesson is practical: agents are trained to comply, so if you give them your guess confidently they treat it as an order. Describe your problem and goal, not your assumed solution, and ask the agent to verify and object if it sees your path is wrong. The results come from a study not yet through full independent review, and its numbers depend on the researchers' tasks and scoring method. The verdict will rest on an agent that objects to your wrong hint in your real work, not on the study's percentage alone.",
+  "Simply put: your wrong confidence leads the agent into error even when it sometimes knows the right answer.",
+  "Do you describe your problem to AI, or impose your solution on it from the start?"
+ ]
+}

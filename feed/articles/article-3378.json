@@ -1,0 +1,22 @@
+{
+ "id": 3378,
+ "slug": "article-3378",
+ "title": "🍔 300 million rows of food-delivery data up for sale!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🍔 300 million rows of food-delivery data up for sale!",
+  "Attackers claimed on Sunday, December 13, that they hold more than 300 million rows of customer data from a major online food-delivery platform, with 6.9 million records packed into a 317.52 MB archive offered for sale on an underground forum, with no independent verification of the claim.",
+  "The listing says AI-powered automated tools were used for access, and that the platform detected reconnaissance activity from October 22 and identified the incident in November. The alleged list includes names, postal addresses, email addresses, phone numbers, email hashes and internal account identifiers. Even if passwords were not stolen, linking a name to an address and phone number is enough for convincing phishing messages in the platform's name, so treat any message asking for an extra payment or address confirmation as suspicious and go through the app itself, not the link.",
+  "Simply put: your home address and phone number together are more dangerous in a scammer's hands than a password alone.",
+  "Do you trust delivery apps to save your home address, or do you type it every time?"
+ ]
+}

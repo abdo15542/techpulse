@@ -1,0 +1,22 @@
+{
+ "id": 3363,
+ "slug": "article-3363",
+ "title": "🏠 An AI-generated room returns as it was when the camera comes back!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏠 An AI-generated room returns as it was when the camera comes back!",
+  "A small add-on of 12 million parameters for a generated-worlds model was launched today, Sunday, December 13, making the room drawn by AI return in the same form when the camera comes back to it, instead of drawing a different room in the same place.",
+  "World models generate a virtual place in which the camera moves, and their known flaw is that if you move away and then return, you may find the room has changed — a fatal failure for any game, simulation or robot training environment. The new add-on uses the camera path to find previously generated frames showing the same part of the scene and learns which of them to reuse, while the base model stays frozen unchanged. In a test that replayed 35 camera paths, then reversed their direction and compared the images at the same positions, the add-on improved on the baseline in all thirty-five paths, and the match score rose from 13.45 to 21.67 decibels, with an average improvement of 8.22. But the score compares two generated images with each other, not with the real room, so a model that confidently redraws the same wrong room records a high score, and consistency is not accuracy. In a full-rotation test, only 8 attempts out of 12 succeeded in both the motion and image checks together, and the license is for non-commercial research. The verdict rests on a world that is stable and accurate together, not on a self-match score alone.",
+  "Simply put: a visual memory for the generated world, so the room does not change behind your back.",
+  "Does the stability of the virtual world matter to you more, or its accuracy?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3364,
+ "slug": "article-3364",
+ "title": "⚛️ A quantum operating system reduces the experiment to just two commands!",
+ "date": "2026-12-13",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "⚛️ A quantum operating system reduces the experiment to just two commands!",
+  "A Chinese company announced today, Sunday, December 13, an operating system for quantum computers that reduces a basic experiment, such as flipping a quantum unit and then measuring it, to just two commands, after it previously required analyzing instructions, matching hardware channels, retrieving calibration parameters, generating control waveforms and synchronizing multiple devices.",
+  "The system is an integrated environment covering automatic calibration, real-time feedback control, experimental measurement, task scheduling and electronics control, and it is also designed to coordinate resources and distribute work across several complete quantum computers, suiting larger, higher-performance operation with multiple users and machines. Its technology is taken from a Chinese university of science and technology, and the company has worked in quantum computing since 2015 and was the only company participating in the experimental work for a well-known series of superconducting quantum computers. Earlier internal test versions were used by bodies including a quantum communications group and a university. Clear limits: the announcement publishes no performance figures, no execution time and no comparison with other systems, and reducing the commands makes use easier without making the quantum computer itself stronger or less error-prone. The verdict rests on researchers actually completing experiments faster, not on the number of commands alone.",
+  "Simply put: a simple interface over a complex machine, with two commands instead of a chain of steps.",
+  "Is simplifying use what quantum computing lacks, or the power of the machine itself?"
+ ]
+}

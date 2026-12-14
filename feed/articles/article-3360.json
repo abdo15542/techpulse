@@ -1,0 +1,22 @@
+{
+ "id": 3360,
+ "slug": "article-3360",
+ "title": "🚕 A robotic capsule charges and cleans self-driving taxis!",
+ "date": "2026-12-13",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🚕 A robotic capsule charges and cleans self-driving taxis!",
+  "A startup's plan was revealed on December 12 to build robotic service capsules for fleets of self-driving taxis, handling charging, cleaning and routine inspection, with the first units set to enter service in 2027 near areas of dense demand rather than in distant depots.",
+  "Every minute a self-driving taxi spends going to a depot for charging, cleaning or inspection is a minute in which it carries no passenger, so the company wants to place the capsules inside demand neighborhoods so the car can be serviced between one trip and the next. Inside the capsule is a robotic arm with interchangeable tools that uses vision and force sensing to locate the charging port on different models. The difficulty is that a single fleet mixes different brands and years of manufacture, with differing charging-door mechanisms, heights and sensor positions, so the arm must judge proper contact by force rather than pushing until it scratches the paint. The company's two founders previously deployed 5,000 charging sites in 40 cities, and their company raised $10 million in June 2026. Clear limits: there is a working trial capsule in a laboratory only, the gain in car availability is the company's own estimate with no independent commercial operating results, and the capsules complement depots rather than eliminating them, since overnight parking and repairs remain there. The verdict rests on how many cars one capsule actually serves in a day, not on the 2027 plan alone.",
+  "Simply put: a robotic maintenance station near passengers, instead of a long trip to the depot.",
+  "Do you prefer a self-driving taxi serviced near you or a traditional distant depot?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3355,
+ "slug": "article-3355",
+ "title": "📅 A written note guides sales and demand forecasts!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "TimeSeriesForecasting"
+ ],
+ "body": [
+  "📅 A written note guides sales and demand forecasts!",
+  "Amazon launched on December 4 the third generation of its open time-series forecasting models, Chronos 3, in five sizes from 25 million parameters to 1.5 billion with a free license, and its novelty is that a note written in ordinary language about an upcoming event, such as a holiday or a store opening, can steer the forecast.",
+  "A time-series model predicts sequential numbers, such as daily sales, electricity demand or server usage, from their history without special training on your data. The new one reads up to 32,768 previous steps and adds your text note to its calculation instead of you building complex correction factors yourself. The company says the note cut forecast error by about 30 percent on average on a test its own team built, and that the largest size topped three comprehensive test sets and even the smallest beat the previous generation, figures from the company with no independent replication yet. The limits are clear: fine-tuning on your data is not yet available in this generation, its training data stops at January 15, 2025, and the text-note path relies on a paid cloud translation service that you send your series statistics to. The weights are free and run on your device from an ordinary processor to a graphics card. The verdict will rest on a more accurate forecast on your company's data in practice, not on the company's test table alone.",
+  "Simply put: write \"Monday is a holiday\" and the model understands and adjusts its forecast.",
+  "Do you trust a forecast steered by a written explanation, or the history numbers alone?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3351,
+ "slug": "article-3351",
+ "title": "🎙️ Voice transcription in 25 languages that works on your phone without internet!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SpeechRecognition"
+ ],
+ "body": [
+  "🎙️ Voice transcription in 25 languages that works on your phone without internet!",
+  "Tether launched on December 10 the second generation of its open-weight models for transcribing speech to text. The larger model transcribes a full 25 European languages offline on ordinary phones and laptops, with a download size starting at 411 megabytes, alongside a smaller version for eight languages at 180 megabytes for phones with limited memory.",
+  "Running the model on the device itself means the recording never leaves your phone, making it suitable for a medical consultation, a legal interview or a sensitive conversation, and live written captions for the hard of hearing keep working on a moving train or in a hall with no stable network. The company says its model outperformed NVIDIA's Parakeet model on all twenty-five public test sets and cut the average word error rate in English by 19 percent, figures from the company's own tests, with no independent measurement yet. The limits are clear: the languages are European only, so no Arabic yet, transcription happens after the recording is complete rather than live during speech, and the license is open but worded \"for research and education\", worth reading before any commercial use. The verdict will rest on accurate transcription on your phone in practice, not on a table of tests alone.",
+  "Simply put: your voice becomes text inside your phone, with no server and no connection.",
+  "Do you prefer transcription on your device that protects your privacy, or a more accurate cloud service?"
+ ]
+}

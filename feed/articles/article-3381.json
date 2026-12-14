@@ -1,0 +1,22 @@
+{
+ "id": 3381,
+ "slug": "article-3381",
+ "title": "🔑 A spy group shifts from hacking devices to stealing identities!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔑 A spy group shifts from hacking devices to stealing identities!",
+  "The Russian espionage group known as APT29, active since at least 2008, is changing its approach toward identity-based entry instead of hacking devices, through device-code phishing, abuse of app passwords, and hotel login-portal tricks.",
+  "In device-code phishing, the attacker persuades the victim to enter a short code on a genuine login page, giving the attacker a full authenticated session without knowing the password and without bypassing two-step verification. Hotel tricks exploit Wi-Fi networks that require login, showing a fake page that resembles the hotel portal. The golden rule: never enter a code you did not request yourself just now, and read the page address before typing your details, especially on travel networks.",
+  "Simply put: today's most dangerous hack does not break your door down; it convinces you to open it yourself.",
+  "Have you ever entered a login code that arrived without you requesting it?"
+ ]
+}

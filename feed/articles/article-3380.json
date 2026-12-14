@@ -1,0 +1,22 @@
+{
+ "id": 3380,
+ "slug": "article-3380",
+ "title": "🐀 The 'Qanaki' trojan steals what you type, copy and screenshot!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐀 The 'Qanaki' trojan steals what you type, copy and screenshot!",
+  "A new remote-access malware called 'Qanaki' appeared this week, giving its operator practical control over the infected device. It records keystrokes, captures clipboard contents and screenshots, and steals login data saved in the browser.",
+  "The malware installs itself through scheduled tasks and run keys in the system registry, meaning it comes back at every boot even if the device is shut down. The biggest danger is that keylogging captures a password the moment it is typed, so changing it from the infected device itself does no good. If you suspect infection, disconnect the device from the network, change your passwords from another clean device, enable two-step verification, then scan the device with an updated protection tool or reinstall its system.",
+  "Simply put: this malware does not steal a single file; it watches everything you do on your device.",
+  "Do you save your passwords in the browser or in a separate password manager?"
+ ]
+}

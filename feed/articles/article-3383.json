@@ -1,0 +1,22 @@
+{
+ "id": 3383,
+ "slug": "article-3383",
+ "title": "💧 Attackers rewrite the safety logic of water and power plants!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💧 Attackers rewrite the safety logic of water and power plants!",
+  "A group called 'CyberAv3ngers' has escalated its attacks on water, wastewater and energy facilities in the United States and Britain, moving from defacing websites, as in 2023, to rewriting control and safety logic and disabling alarms in internet-exposed industrial devices from multiple companies.",
+  "The difference is dangerous: defacing a website embarrasses its owner, but changing safety logic hides the danger from the operator, who sees no alarm and does not know the values in front of them are fake. At that point the problem becomes physical safety, not a website problem. The basic solution is that industrial control devices should not be exposed to the internet at all, operations networks should be separated from office networks, and alarms should be independent of the system itself.",
+  "Simply put: the most dangerous attack is the one that disables the alarm bell before the fire starts.",
+  "Do you trust that water and electricity plants in your country are isolated from the internet?"
+ ]
+}

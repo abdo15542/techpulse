@@ -1,0 +1,22 @@
+{
+ "id": 3358,
+ "slug": "article-3358",
+ "title": "📱 Malware hidden inside 220,000 new phones!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📱 Malware hidden inside 220,000 new phones!",
+  "It was revealed today, Sunday, December 13, that more than 220,000 Android devices infected with malware called Keenadu were detected during the first ten months of 2026. It is hidden inside the operating system itself before the device reaches its owner, and it may stay dormant for months before becoming active.",
+  "The number of devices detected each month with malware planted in the system or its core apps has become more than two and a half times what it was a year ago, and Keenadu and another piece of malware called Triada together account for 88 percent of the cases detected between January and October. The danger is concentrated in phones imitating famous brands sold through online stores, and in cheap no-name devices whose software was compromised in the manufacturing supply chain. Infection of genuine devices from major brands has not been confirmed, and there is no complete list of affected models. In most attacks, the malware was used for fraudulent ad clicking, but it can compromise other apps and receive additional malware remotely, and its servers wait about two and a half months after activation before sending the add-ons — that is, after you have put your email and bank account on the device. A factory reset does not remove it because it sits in the system partition, and antivirus software cannot delete it from there; the solution is a clean update from the manufacturer or replacing the device. The verdict rests on buying from a trusted seller and checking a new device before putting your accounts on it, not on its tempting price alone.",
+  "Simply put: a new phone may reach you infected from the factory, and a factory reset will not clean it.",
+  "Do you check your new phone before putting your accounts on it, or do you trust it because it is new?"
+ ]
+}

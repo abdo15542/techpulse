@@ -1,0 +1,22 @@
+{
+ "id": 3368,
+ "slug": "article-3368",
+ "title": "🎟️ Gang threatens to publish data of 944,000 festival payment wristbands!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎟️ Gang threatens to publish data of 944,000 festival payment wristbands!",
+  "An extortion gang on Sunday, December 13 listed a Swiss company that runs cashless payment wristbands at festivals, sports events and ski resorts on its leak site, setting December 19 as the final deadline before publishing the data in full, while the company has not confirmed the breach.",
+  "The gang claims to hold data on 944,594 wristband holders, including 110,690 with full names, 62,931 email addresses, 33,345 phone numbers, 41,553 international bank account numbers and 53,657 minors, as well as the platform's complete code in 17 repositories, secret deployment keys, top-level administrator passwords and unspent balances worth 5.75 million Swiss francs. These are the gang's figures alone and have not been independently verified, and a listing on a leak site does not prove how much was actually stolen. The real danger, if the stolen keys are genuine, is that the attacker could reach the payment systems themselves, not just the data, so every key and password must be rotated immediately, even before the leak is proven. The verdict will come when the company confirms it and a verified sample is published, not from the gang's threat alone.",
+  "Simply put: the festival wristband you pay with may carry your name, account and balance in a single database.",
+  "Would you trust a payment wristband at a festival, or do you prefer your bank card directly?"
+ ]
+}

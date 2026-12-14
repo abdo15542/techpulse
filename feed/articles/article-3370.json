@@ -1,0 +1,22 @@
+{
+ "id": 3370,
+ "slug": "article-3370",
+ "title": "🎮 Esports organization hack exposes 270,000 fan emails!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎮 Esports organization hack exposes 270,000 fan emails!",
+  "On December 12, a hack of a major British esports organization was added to the verified breach database, with 269,727 accounts, after the organization had confirmed on December 11 that it was hit by an attack it described as sophisticated and AI-assisted.",
+  "The exposed data includes about 270,000 unique email addresses, usernames, countries, dates of birth, linked social accounts, membership purchases, and hashed passwords for some accounts. The organization itself has not published the number of those affected, the date of the attack or how entry was gained, the description 'AI-assisted' does not explain what the AI actually did, and there is no evidence that payment card data was stolen. A hashed password is not plain text, but it can be cracked if it is weak or reused, so change your password on every account where you used it and enable two-step verification wherever available. The verdict lies in changing your reused passwords today, not in waiting for a clearer statement from the organization.",
+  "Simply put: the fan account you forgot could open your email if you reused the password.",
+  "Do you use the same password for gaming accounts and your main email?"
+ ]
+}

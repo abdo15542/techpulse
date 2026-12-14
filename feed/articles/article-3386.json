@@ -1,0 +1,22 @@
+{
+ "id": 3386,
+ "slug": "article-3386",
+ "title": "🎧 The 'Arcus' model beats the giants at following customer-service rules!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎧 The 'Arcus' model beats the giants at following customer-service rules!",
+  "Decagon trained its own model, 'Arcus', with more than 500 billion parameters, to run customer-service agents across chat, email and voice. It scored 75.6 percent on a procedure-following test, ahead of two models from the largest AI labs, with a response time roughly half of one and a third of the other.",
+  "The test includes 100 tasks in five fictional companies that do not appear in the training data, and measures following procedures step by step: respecting consent and permissions and the order of execution despite changes in the customer's request or tool failures. Training its own model means that when the company discovers a new failure mode in real work, it builds a training environment targeting it directly instead of merely adjusting instructions. The final verdict will come from real customers' experience, not the company's numbers alone.",
+  "Simply put: in customer service, following the rule matters more than the cleverness of the reply.",
+  "Do you prefer a smart, fast agent or one that follows the procedure to the letter?"
+ ]
+}

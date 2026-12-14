@@ -1,0 +1,22 @@
+{
+ "id": 3382,
+ "slug": "article-3382",
+ "title": "🎪 The 'Blackout' ransomware deletes backups and publishes 50 gigabytes!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎪 The 'Blackout' ransomware deletes backups and publishes 50 gigabytes!",
+  "A ransomware gang called 'Blackout' hit a Japanese events and theatre company in the city of Nagoya, encrypting its servers, deleting its backups and publishing about 50 gigabytes of its files, including employees' personal data, collaborators' contracts, banking details and internal documents.",
+  "Deleting backups alongside public publication narrows the victim's options to rebuilding from scratch and notifying those affected; there is no point paying a ransom for files that are already published. The lesson for any small company is that a backup connected to the same network is not a safe backup. There must be a separate or undeletable copy, with its restoration actually tested rather than assumed to work.",
+  "Simply put: a backup the attacker can reach is not a backup.",
+  "Do you test restoring your backup, or do you assume it works?"
+ ]
+}

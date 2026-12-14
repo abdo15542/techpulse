@@ -1,0 +1,22 @@
+{
+ "id": 3357,
+ "slug": "article-3357",
+ "title": "💧 A hidden watermark in AI text melts away with editing!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "OpenAI"
+ ],
+ "body": [
+  "💧 A hidden watermark in AI text melts away with editing!",
+  "OpenAI published on December 9 an expanded study of its text watermark \"Text Grain\", a hidden statistical signal in word choice that it applies to eligible ChatGPT and Codex texts in the European Union and offers as an option to its API customers worldwide, and the study showed that detecting it collapses quickly when the text is edited.",
+  "The watermark does not add hidden characters, but tilts word choices by a calculated bias using a secret key, so copy-and-paste does not remove it. Yet replacing about 6 percent of words with synonyms cut detection from about 90 percent to about 80 percent, deleting 20 percent of words at random dropped it to about 47 percent, and substantial rewriting or translation may make it undetectable. The company itself says watermark detection does not identify the writer, measure the human contribution, or prove ownership or content accuracy, that its absence does not prove a human wrote the text, and that the detection tool is restricted to approved researchers, not the public. These are figures from the company's authors in their study, not an independent test, and random deletion is not like human editing for brevity. The verdict will rest on detection that withstands real editing, not on a percentage in a study alone.",
+  "Simply put: a hidden fingerprint in word choice that a simple edit to the text erases.",
+  "Do you support a watermark in every AI text, or see it as an illusion that is easy to erase?"
+ ]
+}

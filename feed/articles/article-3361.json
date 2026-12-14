@@ -1,0 +1,22 @@
+{
+ "id": 3361,
+ "slug": "article-3361",
+ "title": "🔍 A fact-checker that says \"partially supported\" instead of yes or no!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔍 A fact-checker that says \"partially supported\" instead of yes or no!",
+  "An open project for AI fact-checking was published today, Sunday, December 13, distinguishing three states instead of two: a claim fully supported, partially supported, or unsupported, because a source may confirm that an event occurred without proving its date or the number of its victims.",
+  "Traditional checkers force every claim into yes or no, so a relevant source counts as full confirmation even if it is missing one element. The new system brings together seven specially trained open models that vote on the verdict, and a claim is only considered supported with the agreement of at least five of them, identifying the sentences used as evidence. In a test of 358 claims with full web pages, its accuracy reached 78.3 percent, statistically close to larger leading models, while a model seven times larger without special training did not exceed much lower accuracy, so specialized training matters more than size alone. But the danger remains: 13.4 percent of partially supported or unsupported claims were counted by the system as fully supported, a rate worse than a competing leading model that recorded 3.6 percent, and the hardest cases are claims missing just one element such as a date or a number, where the system erred in 23.5 percent of them. Raising the voting threshold to seven out of seven lowers the error to 5.7 percent but rejects more correct claims. The verdict rests on a check that distinguishes the incomplete from the complete in your real work, not on the test percentage alone.",
+  "Simply put: a source confirming half the news is not confirmation of the whole news.",
+  "Do you prefer a cautious checker that sometimes rejects what is correct, or a fast one that errs on the incomplete?"
+ ]
+}

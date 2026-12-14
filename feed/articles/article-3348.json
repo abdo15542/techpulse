@@ -1,0 +1,22 @@
+{
+ "id": 3348,
+ "slug": "article-3348",
+ "title": "🩻 Turkish AI guides the ultrasound probe in 40 countries!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MedicalAI"
+ ],
+ "body": [
+  "🩻 Turkish AI guides the ultrasound probe in 40 countries!",
+  "A Turkish artificial intelligence program that guides health workers moment by moment during ultrasound examinations was unveiled today, Sunday, December 13. It has received approvals for use and marketing in 40 countries, including the United States and European countries, and the company now has thousands of customers around the world.",
+  "The accuracy of an ultrasound image depends on placing the probe in the right spot at the right angle and pressure, a precise hand-eye coordination that takes time to learn. The program, which took about five years to develop, analyzes the image on screen as the probe moves and gives instant guidance on position, angle and pressure according to internationally approved examination protocols. It is currently designed for imaging muscles, tendons and joints and for guiding local anesthetic needles, so a non-specialist can perform the examination accurately, after which the doctor evaluates the final images and makes the diagnosis. The company says it is the first Turkish AI company to meet the standards of the US Food and Drug Administration, and that it has been working for about a year on a version that diagnoses from the images itself, expecting to launch it within a year, starting with athlete injuries, knee and joint problems, and nerve compression. The guidance does not replace the doctor, and self-diagnosis is a promise that has not yet arrived. The verdict will rest on genuinely faster examinations and shorter waiting lists, not on the number of countries alone.",
+  "Simply put: AI shows the examiner's hand the right spot, and the doctor remains the one who diagnoses.",
+  "Would you trust an examination guided by AI and diagnosed by a doctor, or do you prefer a specialist from the start?"
+ ]
+}

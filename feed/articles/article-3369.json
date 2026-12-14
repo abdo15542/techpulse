@@ -1,0 +1,22 @@
+{
+ "id": 3369,
+ "slug": "article-3369",
+ "title": "🧩 Your custom models have retired: your instructions move, your actions do not!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧩 Your custom models have retired: your instructions move, your actions do not!",
+  "Custom models on a major AI chat platform retired on December 11 for standard plans, so their pages and public links stopped working and old conversations remained in the user's history, while deferred government and institutional spaces were granted until February 28, 2027.",
+  "The escape route was migration to a plugin: instructions become a skill, knowledge files become reference files, and connected apps move with you, but the custom actions that called external systems such as your database or booking system never move, and neither do the model you chose or the conversation starters. Rebuilding an action requires a ready-made app or a dedicated tool server with technical setup, a big leap for someone who built their model by pasting only a schema and a key. Since December 11, the migration button is no longer available except to those deferred, so anyone who missed the deadline must rebuild from a backup or from their old conversations. The verdict lies in having a portable copy of your instructions and files with you, not in a platform's promise to continue.",
+  "Simply put: what you wrote moves, and what you connected to your systems is rebuilt from scratch.",
+  "Do you keep a copy of your smart assistant's instructions outside the platform it runs on?"
+ ]
+}

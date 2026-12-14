@@ -1,0 +1,22 @@
+{
+ "id": 3373,
+ "slug": "article-3373",
+ "title": "🖼️ Decision model reads 32 images at once and answers with probabilities!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🖼️ Decision model reads 32 images at once and answers with probabilities!",
+  "On December 11, the second generation of an open-weights decision model was launched that reads texts, structured data and images and answers all your questions about them in a single pass, raising the image limit per request from 4 to 32 images, at the same previous price.",
+  "A decision model does not write articles; instead, you give it a situation such as a support ticket or a set of product images and questions with defined answers, and it returns the probability of each possible answer — exactly what systems that route requests and classify content automatically need. A typical response takes about 100 milliseconds, it is up to 2.7 times faster than its predecessor on long inputs, its price is $0.24 per million input tokens with no charge for output, and the weights are available under a license that allows commercial use. Clear limits: if you want a separate answer for each image, the limit is 12 images, it does not accept audio or video, and its superiority scores in tests come from the company's own measurement, with no independent evaluation yet. The verdict lies in its decisions on your real data, not in the company's test table alone.",
+  "Simply put: an AI that does not write, but decides: do the images match the title? And with what probability?",
+  "Do you prefer a model that answers with a precise probability, or a long text that explains?"
+ ]
+}

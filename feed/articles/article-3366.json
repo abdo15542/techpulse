@@ -1,0 +1,22 @@
+{
+ "id": 3366,
+ "slug": "article-3366",
+ "title": "🌐 A one-page file opens live inside your cloud storage!",
+ "date": "2026-12-13",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🌐 A one-page file opens live inside your cloud storage!",
+  "On December 8, Google began rolling out a feature that opens interactive page files inside the Drive cloud storage service on the web as they are, with their buttons and menus working, instead of a wall of raw code, and announced it officially on December 10 with the ability to convert the file with one click into a private website draft that can be edited and published.",
+  "The reason for the feature is that AI tools have started building dashboards, reports and interactive prototypes in a single file combining data, presentation and logic, and opening it in storage showed only the code, forcing its owner to download it or use external tools to see the result. Now the page is displayed inside a safe, isolated preview, can be shared and commented on within the same storage permissions, and converting it into a website does not change the original file. Clear limits: everything the page needs in styles, code and images must be inside the single file, so neighboring files and externally hosted resources will not load; the rollout is gradual and may take 15 days; and the announcement concerns the web and does not mention phone apps. The feature reaches workspace customers and personal accounts alike, and there is no setting to turn it off. The verdict rests on an AI page you share with your team that actually works, not on the rollout announcement alone.",
+  "Simply put: a dashboard AI built in one file, opening and working where you stored it.",
+  "Do you build your small tools in a single file or prefer a full app?"
+ ]
+}

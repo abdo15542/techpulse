@@ -1,0 +1,22 @@
+{
+ "id": 3374,
+ "slug": "article-3374",
+ "title": "🔋 Battery enclosure withstands 60 hours of vibration without coolant leaking!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Batteries"
+ ],
+ "body": [
+  "🔋 Battery enclosure withstands 60 hours of vibration without coolant leaking!",
+  "Two Chinese and Indian companies announced today, Sunday, December 13, the completion of validation of a battery enclosure model for commercial electric vehicles, designed to keep the cooling circuit working under mechanical stress, not just to protect the pack from impacts, and it is now heading toward commercial application.",
+  "The enclosure underwent a 60-hour random vibration test on three axes at frequencies between 10 and 2000 hertz, a mechanical shock of 50 times gravity, and water and dust protection to the IP67 standard, emerging with no cracks and no coolant leak, its welded joints intact, and the cooling circuit's pressure change within the specified limits. Pressure measurement is the real evidence, because it reveals deformation of any internal part even if the shell looks sound from outside. Heat-transfer interfaces are placed in the base, sides or top depending on the battery layout, and an insulating coating repels outside heat in summer and traps battery heat in winter. Clear limits: this is validation of a prototype using the two companies' data, not type approval for a vehicle, and there are no results from operating on real roads yet. The verdict will come when enclosures work in actual trucks for years, not from a single lab test.",
+  "Simply put: an intact shell is not enough; the cooling circuit inside it must survive too.",
+  "Would you trust a commercial vehicle battery that has passed only lab tests?"
+ ]
+}

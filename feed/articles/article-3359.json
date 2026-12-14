@@ -1,0 +1,22 @@
+{
+ "id": 3359,
+ "slug": "article-3359",
+ "title": "🩺 The Pear gang lists a new US medical company today!",
+ "date": "2026-12-13",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🩺 The Pear gang lists a new US medical company today!",
+  "The Pear ransomware gang today, Sunday, December 13, listed the US medical company Southern Medical on its leak site, making it the latest of its victims on a list of 163 organizations, without the company confirming the breach or announcing the size of the alleged data.",
+  "Being listed on a leak site does not mean the breach happened today, but that the gang published the victim's name today; the initial entry may be much older, and no one has independently verified the stolen data in this case. The gang's known method is double extortion: it steals the data first and then encrypts the files, so the victim faces two demands at once — payment to restore access and payment to prevent the data from being published — and the leak site is the pressure tool for the second demand. Health organizations are a preferred target because patient data is highly sensitive, work stoppages can threaten patient safety, and regulatory penalties are harsh, all of which increases the pressure to pay. Last year alone, ransomware gangs listed 1,162 health organizations around the world, 27 of them by Pear. The verdict rests on the company confirming it and a verified sample being published, not on the gang's listing alone.",
+  "Simply put: a new name on a leak site, and the stolen data has not yet been proven.",
+  "Do you trust a gang's announcement about its victim before the company itself confirms it?"
+ ]
+}

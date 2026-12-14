@@ -1,0 +1,22 @@
+{
+ "id": 3350,
+ "slug": "article-3350",
+ "title": "⚠️ An internal model raises the AI risk rating from low to uncertain!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AISafety"
+ ],
+ "body": [
+  "⚠️ An internal model raises the AI risk rating from low to uncertain!",
+  "Anthropic announced on December 10 that an internal model not released to the public, which it calls \"Model 7\", had crossed a warning threshold in its own safety policy, so it raised its rating of the risk of automating AI research from \"low\" to \"uncertain\", while keeping the risk of models deviating from their developers' intentions at \"low\", acknowledging that it had increased since August.",
+  "The threshold means one of two things: that models replace the entire research team at a competitive cost, which the company says has not happened, or that AI capabilities accelerate at twice their historical pace because research itself is automated, which it says has happened, estimating the acceleration of the capability curve at about 2.17 times since October 2025 by its internal measure. The company attributes the raised rating mainly to security: no developer of leading models can confidently prevent highly capable attackers, such as states, from stealing a model's weights or training methods. The model works only inside the company and the public cannot access it, and the rating is a judgment call that the company admits informed researchers disagree about, with no one outside it able to verify its partly withheld evidence. The verdict will rest on safeguards that genuinely prevent weight theft, not on changing a word in a report alone.",
+  "Simply put: AI is speeding up AI research itself at twice the pace, and the company no longer says the risk is low.",
+  "Does the company announcing the raised risk itself reassure you, or worry you more?"
+ ]
+}

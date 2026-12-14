@@ -1,0 +1,22 @@
+{
+ "id": 3352,
+ "slug": "article-3352",
+ "title": "🧠 A raw model with no safety training opens to researchers!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "OpenSourceAI"
+ ],
+ "body": [
+  "🧠 A raw model with no safety training opens to researchers!",
+  "Thinking Machines lab released on December 11 the raw version of its Inkling 2 Mini model with open weights and a free license, the point the model had reached before assistant and safety training, with a download size of about 20 gigabytes, for researchers to use as a clean starting point for their experiments.",
+  "The base model learned only to complete texts and images, so it has no chat template, no built-in refusal and no safety tuning, and if you ask it a question it may complete the text as if it were a page or a test instead of answering, which is why the company explicitly warns against offering it directly to users as an assistant. Its size is 26.4 billion parameters, of which 5.4 billion operate at any one time, its context window is 512,000 tokens, and it takes in text and images and outputs text. The team cut two-thirds of its internal experts and then recovered the capability through distillation from a larger internal model. The stated purpose is for researchers to study model personality and alignment and tune it for their tasks without inheriting a ready-made assistant personality, and the company estimates that releasing it adds no substantial risk beyond existing open models, which is its own assessment. There are no published performance tests for the raw version, and anyone serving users with it bears the safety work themselves. The verdict will rest on alignment research actually published using this version, not on the launch alone.",
+  "Simply put: a mind before upbringing, opened to researchers rather than directly to the public.",
+  "Do you support publishing raw models for research, or do you see them as a risk without guardrails?"
+ ]
+}

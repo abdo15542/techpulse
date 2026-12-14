@@ -1,0 +1,22 @@
+{
+ "id": 3349,
+ "slug": "article-3349",
+ "title": "🪪 An ID card before downloading a Chinese AI model!",
+ "date": "2026-12-13",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r536-w536-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIRegulation"
+ ],
+ "body": [
+  "🪪 An ID card before downloading a Chinese AI model!",
+  "A bipartisan US bill introduced on December 9 would require AI model hosting platforms to register the identity of everyone who uploads or downloads models linked to countries Washington considers adversaries, such as China, Russia, Iran and North Korea, with the Department of Commerce to issue the rules within a year of its passage, if it passes.",
+  "Anyone downloading a covered model would provide their name, country, employer, and a verified email and phone number, anyone uploading a model would provide a government ID card, companies would prove their true owners, and the platform would record the date and time of every download, the connection address and the model's name. Coverage extends to modified versions of the original model made through fine-tuning, distillation, merging or compression, not just the original, and a violating platform faces a fine of up to $50,000 per violation, while anyone knowingly providing false information faces up to $10,000. In return, the bill bans selling the data or using it for advertising or model training, requires deleting it two years after the account's last use, and does not require government approval before uploading any model. The bill is still a proposal in a congressional committee, not a law, but if it passes its effect will reach developers outside America who use American platforms. The verdict will rest on a final text that actually passes, not on the bill's introduction alone.",
+  "Simply put: downloading an open model from an adversary country could soon require an ID card and a verified phone.",
+  "Would you accept registering your identity to download an open model, or do you see that as strangling research?"
+ ]
+}
