@@ -1,0 +1,22 @@
+{
+ "id": 3442,
+ "slug": "article-3442",
+ "title": "📧 A calm email app that learns what matters to you and drafts your replies!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📧 A calm email app that learns what matters to you and drafts your replies!",
+  "The Sunflower AI email app opened its doors to the public after more than two years of development, with a main tab that learns what matters to you and an assistant named Sunny that drafts replies with a Magic Reply feature. It currently works with Gmail only.",
+  "Much of the processing happens on your device itself, while a Gemini model handles the heavier work. The startup raised $4.2 million in seed funding. The whole idea: a calm inbox that shows what matters first instead of an equal flood of messages.",
+  "Simply put: your email organizes itself around your priorities, not around the order of arrival.",
+  "Would you hand drafting your email replies to an AI assistant that learns your style?"
+ ]
+}

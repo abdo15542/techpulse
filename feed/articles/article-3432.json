@@ -1,0 +1,22 @@
+{
+ "id": 3432,
+ "slug": "article-3432",
+ "title": "🖼️ An image model that breaks your picture into editable layers!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🖼️ An image model that breaks your picture into editable layers!",
+  "The Nano Banana 3 model for generating and editing images was launched on December 8. It isolates any element in an image with a click or a description, then edits it alone without touching the rest of the scene.",
+  "It can split a flat image into separate layers for the background, elements, and text, filling in what was hidden behind each part, and produce transparent backgrounds for stickers and logos, files with editable text, and upscaled images up to 8K resolution. Every image carries an invisible watermark and data proving its source and edit history.",
+  "Simply put: a generated image is no longer a single block — it is now a layered file that a designer can edit however they like.",
+  "Would you use generated image layers in your work, or do you prefer fully manual editing?"
+ ]
+}

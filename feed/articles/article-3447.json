@@ -1,0 +1,22 @@
+{
+ "id": 3447,
+ "slug": "article-3447",
+ "title": "📰 A news reader that sorts your articles on your phone without sending them to the web!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📰 A news reader that sorts your articles on your phone without sending them to the web!",
+  "An independent developer launched Quiver, a news feed reader for iPhone and iPad, where a small AI model runs on the device itself and sorts articles by topic without sending anything to the web. The paid version costs roughly two dollars a month, or $39.99 once.",
+  "The example shows how a single developer can compete with big companies through real privacy: AI that understands your interests and never leaves your phone. No servers know what you read, and no accounts track your habits.",
+  "Simply put: small AI on your device spares you from sending your data to the cloud.",
+  "Do you prefer on-device AI that protects your privacy or a more powerful cloud?"
+ ]
+}

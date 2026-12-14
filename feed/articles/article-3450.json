@@ -1,0 +1,22 @@
+{
+ "id": 3450,
+ "slug": "article-3450",
+ "title": "🧠 Major Chinese models run on Huawei chips!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧠 Major Chinese models run on Huawei chips!",
+  "Huawei said at the open Ascend software conference in Beijing on December 12 that its work with DeepSeek now covers the full process of adapting the company's models to Ascend hardware. Kimi and MiniMax are also working with Ascend, although Huawei described MiniMax's adaptation as still ongoing.",
+  "The engineering work extends from adapting individual operations in the model to running training and inference on clusters of interconnected processors called supernodes. The company said developers from outside it contributed more than half of the code contributions in its open-source effort.",
+  "Simply put: major Chinese models are being built to run on Chinese chips from the first step to the last.",
+  "Can China build a complete AI ecosystem with its chips alone?"
+ ]
+}

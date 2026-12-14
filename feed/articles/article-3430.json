@@ -1,0 +1,22 @@
+{
+ "id": 3430,
+ "slug": "article-3430",
+ "title": "🧠 An AI model that works on a single task for 24 hours!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧠 An AI model that works on a single task for 24 hours!",
+  "The GPT-6.3 Astra model was launched on December 11 with the ability to understand audio and video directly, not just through transcripts, so it picks up tone of voice and overlapping sounds and links movement to what appears on screen.",
+  "Most notable is its \"Persistence\" mode, in which it keeps working on a single task for many hours and may go beyond a full day, reviewing its assumptions and improving its attempts. In the company's internal tests, its score on difficult research-level math problems jumped from 67.3% to 78.5% when given 24 hours, but these results are not independent, and the model is classified at the highest threshold for cyber-capability risk.",
+  "Simply put: AI no longer just answers quickly — it can now patiently work on a problem for a full day.",
+  "Would you trust a model to work alone for 24 hours without reviewing its steps?"
+ ]
+}

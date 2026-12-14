@@ -1,0 +1,22 @@
+{
+ "id": 3446,
+ "slug": "article-3446",
+ "title": "🤖 Little Gemini agents, each with its own email and account!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🤖 Little Gemini agents, each with its own email and account!",
+  "Google launched Gemini Minis sub-agents as part of a refresh of its business products; each works across Workspace apps, and every little agent has its own email address and its own storage account. The Gemini agent now also works with external apps such as Slack.",
+  "Alongside them comes an orchestration feature that lets you choose the AI model for each task or leave the choice to Gemini itself. That way, every task gets a small digital employee with an independent identity and accounts whose work can be tracked.",
+  "Simply put: a team of little agents, each with its own email, files, and tasks.",
+  "Do you prefer one big agent or a team of small specialized agents?"
+ ]
+}
