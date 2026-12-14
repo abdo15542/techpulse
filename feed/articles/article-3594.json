@@ -1,0 +1,22 @@
+{
+ "id": 3594,
+ "slug": "article-3594",
+ "title": "💾 Edge AI Chip Completes Its Design and Targets 2027 Production!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💾 Edge AI Chip Completes Its Design and Targets 2027 Production!",
+  "Nanoveu announced on December 14 that its subsidiary EMASS has completed the production design of its ECS-DOT-22 edge AI chip and begun final verification before design approval and full tape-out for manufacturing in the first quarter of 2027. The company targets the start of commercial production in the first half of 2027.",
+  "The company says it has 33 customer opportunities that could advance toward using the chip in production, including eight at the internal design stage as of September, but none of them represents a binding order or revenue commitment. Edge AI means processing data on the device itself instead of sending it to a distant cloud, reducing latency and improving privacy.",
+  "Simply put: the chip has passed the drawing stage, and the real test is for it to be manufactured and sold.",
+  "Do you prefer AI that runs directly on your device, or more powerful cloud AI?"
+ ]
+}

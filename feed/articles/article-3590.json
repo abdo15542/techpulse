@@ -1,0 +1,22 @@
+{
+ "id": 3590,
+ "slug": "article-3590",
+ "title": "🧬 $12.5 Million to Train AI on Science and Medicine Decisions!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HealthTech"
+ ],
+ "body": [
+  "🧬 $12.5 Million to Train AI on Science and Medicine Decisions!",
+  "San Francisco-based Delightful AI has raised $12.5 million in a seed funding round, according to an announcement on December 14, with investors including Nava Ventures, a16z Speedrun and more than 20 angel investors from organizations working in artificial intelligence. The company is building data and verification infrastructure to train models on scientific and clinical decisions.",
+  "The idea is to turn unpublished research and clinical records into simulated laboratory and clinic environments where the model trains and its reasoning is tested, with automated auditing and a paid network of scientists and doctors evaluating its decisions. The company will use the funding to expand its training and verification infrastructure and expert network, and to build broader simulation environments.",
+  "Simply put: before AI helps a real doctor, it trains and is examined in a virtual clinic.",
+  "Would you accept AI helping with a medical decision if it passed expert tests first?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3595,
+ "slug": "article-3595",
+ "title": "⚡ $10.5 Million for Chips That Cut AI Processor Power Waste!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "⚡ $10.5 Million for Chips That Cut AI Processor Power Waste!",
+  "Irish semiconductor company Polbo Semi has raised $10.5 million in a round led by Arc Turn Ventures, according to an announcement on December 14, to develop small chips that regulate power inside AI processor packages. The company says its technology could cut power delivery losses by more than 50 percent, a claim not yet verified on customer hardware.",
+  "The idea is to place voltage regulators beneath the main processor inside the package itself, bringing power conversion closer to where electricity is consumed and reducing waste along the way. The funding will go toward chip development, pilot manufacturing, qualification with manufacturing partners, expanding the engineering team, and working with AI chip companies.",
+  "Simply put: every watt lost on the way to the processor is money and heat with no computation.",
+  "Will saving power become more important than processor speed in AI data centers?"
+ ]
+}

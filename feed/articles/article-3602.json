@@ -1,0 +1,22 @@
+{
+ "id": 3602,
+ "slug": "article-3602",
+ "title": "🔬 AI simulation cuts chip design from days to hours!",
+ "date": "2026-12-14",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r561-w561-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🔬 AI simulation cuts chip design from days to hours!",
+  "On December 14, Synopsys launched its Sentaurus 2 platform for simulating semiconductor manufacturing, combining its tools with multiphysics analysis, AI-agent workflows and GPU acceleration. The company says the platform expands design-space exploration by up to 100 times and cuts simulation time from days to hours.",
+  "The simulation links device behaviour at the nanometre scale to full-package performance, where electrical, thermal, mechanical and optical effects interact, so engineers spot problems early before costly manufacturing trials on real chips. AI models trained on validated simulations deliver physical accuracy without a full simulation for every attempt.",
+  "Simply put: before the chip is made, the platform tests it virtually thousands of times, fast.",
+  "Will chip design become faster than factories' ability to build them?"
+ ]
+}

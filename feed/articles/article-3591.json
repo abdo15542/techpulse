@@ -1,0 +1,22 @@
+{
+ "id": 3591,
+ "slug": "article-3591",
+ "title": "🧰 Millions of Dollars for a Platform Gathering 2,000 AI Models for Developers!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧰 Millions of Dollars for a Platform Gathering 2,000 AI Models for Developers!",
+  "San Francisco-based Sandbase has secured a seed funding round worth millions of dollars, according to an announcement on December 14, to expand its AI agent infrastructure platform and develop its product and commercial operations, backed by language model companies and institutions linked to developer communities.",
+  "The platform connects developers to more than 2,000 models and APIs, and provides isolated cloud sandboxes and versioned instruction packs, so every developer does not have to set up authentication and the runtime environment from scratch. Alongside the announcement, the company showcased an evaluation that tested a model across more than 1,000 parallel sandboxes within 24 hours.",
+  "Simply put: instead of preparing a new workshop for every AI agent, the platform gives the developer a ready-made, isolated workshop.",
+  "Does gathering models on a single platform make it easier to build smarter agents?"
+ ]
+}

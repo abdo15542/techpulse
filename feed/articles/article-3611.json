@@ -1,0 +1,22 @@
+{
+ "id": 3611,
+ "slug": "article-3611",
+ "title": "☎️ Corporate Communications System Flaws Exploited, No Fix Yet!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "☎️ Corporate Communications System Flaws Exploited, No Fix Yet!",
+  "Mitel has issued an updated hardening tool for its customers after announcing that flaws in its MiCollab and MiVoice enterprise communications platforms are being actively exploited in attacks, describing their overall severity as critical. Full security fixes are still in development, and the company is asking customers to apply mitigation measures immediately, especially on systems exposed to untrusted networks.",
+  "In a new development spotted on December 13, a second attacker, different from the November attacks, is trying to steal internal network login data by uploading files to the conferencing component, then reading server secrets to reach the company domain and steal backups. The practical advice: keep the conferencing component off the internet, apply the hardening and check for any strange files on the server.",
+  "Simply put: a company's phone system could become the key to its entire internal network.",
+  "Do you know which systems are exposed to the internet at your workplace?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3610,
+ "slug": "article-3610",
+ "title": "🪤 Backdoor Steals Keys to AI Coding Tools!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🪤 Backdoor Steals Keys to AI Coding Tools!",
+  "It was revealed on December 14 that attackers are exploiting a patched critical flaw in the Vite web front-end build tool, rated 9.1 in severity, to plant malware that steals login data and tokens for AI coding tools. The attack only works on development servers deliberately exposed to the network, but many of them run on machines holding cloud keys and company accounts.",
+  "The malware hides in a secret path inside the developer's own server and gathers login files for popular coding tools, environment files and cloud service keys, then tries to escalate its privileges to root and plant an access key of its own. Three variants were spotted within seven hours on December 12, with attack addresses spread across 20 countries.",
+  "Simply put: an exposed test server could open the door to all your accounts to an attacker.",
+  "Do you update your development tools right away or wait until something breaks?"
+ ]
+}

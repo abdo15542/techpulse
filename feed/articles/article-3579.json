@@ -1,0 +1,22 @@
+{
+ "id": 3579,
+ "slug": "article-3579",
+ "title": "🦾 LG Robot Brain Earns First Global Safety Certification!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 LG Robot Brain Earns First Global Safety Certification!",
+  "LG Electronics announced in Seoul on December 14 that its artificial intelligence model for industrial robots has received the UL 3115 safety certification, the first time this certification has been granted to AI software designed for industrial robots. The model sees and understands instructions, then turns them into movement, and is built on an open model from NVIDIA combined with the company's systems for perception, motion planning and navigation.",
+  "The certification does not concern the robot's metal body, but its software brain and how it is trained, operated and monitored: data management, reliability, bias, privacy, accountability and transparency. The test evidence came from a real production line at the company's factory in the US state of Tennessee, where its CLOiD robot worked and checked its steps before carrying them out, with the ability to recover safely when a task fails without disrupting the production line.",
+  "Simply put: it is no longer enough for a robot to be strong; its brain must be safe and auditable.",
+  "Would you trust an industrial robot working beside you if its brain were officially certified?"
+ ]
+}

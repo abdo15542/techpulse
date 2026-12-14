@@ -1,0 +1,22 @@
+{
+ "id": 3609,
+ "slug": "article-3609",
+ "title": "🧪 $15 Million for AI That Designs and Tests New Materials!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧪 $15 Million for AI That Designs and Tests New Materials!",
+  "On December 14, Chinese startup Materia raised about 100 million yuan, roughly $15 million, in a second funding round in less than two months, taking its total funding above 100 million yuan. The company is building a materials AI engine that links foundation models, scientific simulation, experimental validation and industrial data in a single loop.",
+  "Working with university researchers, the company developed a benchmark for materials models in which its own model scored 55.4 points, ahead of major global models tested alongside it. Over the next 18 months it plans to launch a deployable model, trial it in three to five industries and expand into semiconductor and optoelectronic materials; it has partnerships with about ten companies, one of them in pilot production for the aerospace sector.",
+  "Simply put: the AI does not just propose a new material, it tests it and learns from the result.",
+  "Can AI cut years of new-materials discovery down to months?"
+ ]
+}

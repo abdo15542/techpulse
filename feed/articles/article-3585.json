@@ -1,0 +1,22 @@
+{
+ "id": 3585,
+ "slug": "article-3585",
+ "title": "⏱️ A One-Millisecond Test Exposes Smuggled NVIDIA Chips!",
+ "date": "2026-12-14",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "⏱️ A One-Millisecond Test Exposes Smuggled NVIDIA Chips!",
+  "US lawmakers from both parties are pushing to require advanced AI chips to carry location-tracking technology, to prevent NVIDIA's most powerful chips from being smuggled to China, according to reports published on December 13 and 14. The standout idea comes from Representative Bill Foster, the only member of Congress with a PhD in physics: a central server sends a signal to the chip and measures its response time, and if it replies within one millisecond, it is no more than 93 miles away, because nothing travels faster than light.",
+  "The Chip Security Act was folded into the 2027 defense bill introduced on December 8, but on December 10 the House rejected a procedural measure needed to bring it to a vote, stalling its progress. The law does not specifically require the millisecond test, but calls for safeguards that detect chips being diverted to unauthorized destinations. NVIDIA chief Jensen Huang first rejected the idea, calling it impossible, then the company softened its opposition and welcomed diversion-prevention tools, alongside a separate plan to retain ownership of Vera Rubin systems when providing them to regional cloud providers, with physical inspection and software monitoring.",
+  "Simply put: the speed of light itself becomes a witness to where the chip is.",
+  "Do you support tracking the location of every powerful AI chip wherever it goes?"
+ ]
+}

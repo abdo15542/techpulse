@@ -1,0 +1,22 @@
+{
+ "id": 3606,
+ "slug": "article-3606",
+ "title": "🛰️ Satellite memory resists radiation and fixes its own errors!",
+ "date": "2026-12-14",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r561-w561-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ Satellite memory resists radiation and fixes its own errors!",
+  "Infineon has expanded its family of radiation-resistant memories for satellites, led by a 512-megabit chip that stores configuration data for programmable processors in satellites and space and defence applications. It won the best memory solution award for 2026 and a stringent US government approval, even in a lighter, smaller plastic package.",
+  "Radiation in space can flip memory cells, so the chip includes double-error detection and correction and page scrubbing that rewrites corrected data, and it withstands a total radiation dose of up to 300 kilorads, three times the usual requirement for a geostationary orbit. Its development and government qualification took four years.",
+  "Simply put: a satellite's memory must remember its settings precisely, however hard radiation hits it.",
+  "Do you think about radiation when you hear about new internet satellites?"
+ ]
+}
