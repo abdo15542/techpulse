@@ -1,0 +1,22 @@
+{
+ "id": 3639,
+ "slug": "article-3639",
+ "title": "🏥 Data of half a million patients stolen from rented servers!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏥 Data of half a million patients stolen from rented servers!",
+  "US hospital software company MedCom Solutions has revealed that a breach of its servers, hosted by an external provider, affects 503,779 people, after the US health breach portal updated the figure in recent days. Files were taken from the compromised servers between 18 and 22 September 2025, but the review of the stolen files was only completed in August 2026, and notifications to care providers began in mid-September.",
+  "The company says its internal network was not breached, and that the stolen data may include names, dates of birth, Social Security numbers, health insurance details, medical record numbers and the medical information itself. Two hospitals in the states of Iowa and Georgia have confirmed that their patients are among those affected, and no known gang has claimed responsibility for the attack so far.",
+  "Simply put: your health data may live on a server the hospital does not own and you never see.",
+  "Do you trust that your medical data is protected with every intermediary that processes it?"
+ ]
+}

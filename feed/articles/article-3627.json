@@ -1,0 +1,22 @@
+{
+ "id": 3627,
+ "slug": "article-3627",
+ "title": "🎬 A 45-Second AI Video With Sound and Dialogue in One Go!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎬 A 45-Second AI Video With Sound and Dialogue in One Go!",
+  "On December 8, Alibaba launched its HappyOne video generation model, saying it is the first model to generate 45-second clips in a single continuous run, 50 percent longer than its predecessor, which stopped at 30 seconds. The model is the result of merging two of the company's earlier video product teams, and it plans scenes and cuts itself within the single generation instead of stitching together short clips that can change characters' features and scenes.",
+  "The model accepts up to 70 references in a single request: 50 images, 10 video clips and 10 audio files, compared with only 20 references in the previous generation, helping production teams keep products, places and voices consistent across scenes. It also generates dialogue, music and readable on-screen text synchronized with the picture in dozens of languages and dialects, and its API pricing starts at 5 cents per second at low resolution and 20 cents at 1080p — that is, $9 for a full high-definition clip.",
+  "Simply put: a complete ad clip with its sound and dialogue is now generated in one go, not piece by piece.",
+  "Will long AI clips replace traditional ad filming?"
+ ]
+}

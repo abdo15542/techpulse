@@ -1,0 +1,22 @@
+{
+ "id": 3620,
+ "slug": "article-3620",
+ "title": "🧩 Coding Agents Build Your Business Apps in Natural Language!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧩 Coding Agents Build Your Business Apps in Natural Language!",
+  "On December 2, Apple subsidiary Claris opened early access to an agentic development kit for its FileMaker platform, letting users connect AI coding tools such as Claude Code, Codex and Cursor to FileMaker Pro to build and modify custom business applications. FileMaker is a low-code development platform companies use to build their own apps, databases and internal management tools.",
+  "In natural language, users can create and modify everything in their project, from database structures and scripts to user interfaces — adding interactive task boards and live status dashboards to existing apps, for example, or reviving feature ideas that used to take a long time. The tools also help users understand legacy projects by mapping their files and analyzing their scripts and complex business logic. The developer beta installs alongside the current version and ends in February 2027, with general availability in early 2027.",
+  "Simply put: describe the app you want, an agent builds it inside your platform, and you review the result.",
+  "Would you trust an AI agent to modify your core business app?"
+ ]
+}

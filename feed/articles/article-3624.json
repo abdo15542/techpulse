@@ -1,0 +1,22 @@
+{
+ "id": 3624,
+ "slug": "article-3624",
+ "title": "🃏 The Network Card Itself Lets Attackers Escape the Virtual Machine!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🃏 The Network Card Itself Lets Attackers Escape the Virtual Machine!",
+  "On December 10, Intel revealed an attack technique it calls EtherEscape that lets a malicious tenant in a public cloud take over the physical server from an ordinary, unprivileged virtual machine, through flaws in network card drivers. The attack targets a technology that splits a single network card into virtual functions assigned directly to different virtual machines to boost performance.",
+  "The machines reach the hardware directly, but software on the host manages their requests, so the researchers sent specially crafted commands through a virtual network interface to exploit weaknesses in that software, bypassed protection mechanisms and ran code with host kernel privileges, which could open up other customers' data on the same server. A follow-up search for similar flaws uncovered more than 25 high- or critical-severity vulnerabilities, and the company says it coordinated fixes with partners before public disclosure and will release an open-source scanning tool to help other manufacturers.",
+  "Simply put: the isolation wall between cloud customers can collapse through the network card, not the door.",
+  "Do you trust that your data is truly isolated on shared servers?"
+ ]
+}

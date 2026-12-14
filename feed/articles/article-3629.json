@@ -1,0 +1,22 @@
+{
+ "id": 3629,
+ "slug": "article-3629",
+ "title": "🛑 California prepares an emergency stop button for dangerous AI!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛑 California prepares an emergency stop button for dangerous AI!",
+  "California Governor Gavin Newsom issued an executive order directing state agencies to prepare for new AI safety laws, including guidance for shutting down dangerous models in emergencies and metrics for so-called recursive self-improvement, where an AI model designs a stronger successor without human involvement.",
+  "The order itself does not yet give the state authority to switch off any model, as that requires a new law for lawmakers to debate, but it asks for the protocols and expertise to be prepared now, for state systems' encryption to be strengthened against AI and quantum-computer attacks, and for the roles and pay of AI risk-assessment experts to be updated.",
+  "Simply put: California is writing the manual for switching off dangerous AI before it legally gets the off button.",
+  "Should governments have an instant stop button for AI models?"
+ ]
+}

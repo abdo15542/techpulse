@@ -1,0 +1,22 @@
+{
+ "id": 3621,
+ "slug": "article-3621",
+ "title": "📧 Malware Sneaked Into Official Email Installers!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📧 Malware Sneaked Into Official Email Installers!",
+  "Over the weekend, Mailbird warned that some official Windows installers and updates for its new email app, Mailbird Next, had been altered to include malware that opens a door for a potential attacker into the infected computer. The tainted packages were from the 64-bit build of version 4.38.2, released on November 19, and clean and tainted packages carried the same version number, so having that version alone does not mean a machine is infected.",
+  "The company says a limited number of users were affected, none on Mac or mobile, and that it cannot confirm whether this access was used on any computer. Updating to version 4.39.1 or later detects the known malware, shows a security alert and removes it. Anyone who sees the alert should change their email and sensitive account passwords from another trusted device, enable two-step verification, and even reinstall Windows from trusted media.",
+  "Simply put: even an official update can carry danger, so update from the source and watch for alerts.",
+  "Do you check your software updates, or install them without paying attention?"
+ ]
+}

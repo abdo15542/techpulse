@@ -1,0 +1,22 @@
+{
+ "id": 3615,
+ "slug": "article-3615",
+ "title": "🦾 Wheeled Robot With Two Hands That Carry 30 Kilograms!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 Wheeled Robot With Two Hands That Carry 30 Kilograms!",
+  "On December 14, Korean company WI Robotics announced it will unveil its ALEX-02 robot at the Consumer Electronics Show next January. The robot has wheels rather than legs, stands about 180 centimeters tall, weighs about 120 kilograms, reaches from the floor to more than two meters, and has 52 degrees of freedom, thirty of them in its hands alone.",
+  "Each hand has fifteen degrees of freedom, grips more than 30 kilograms with a hook grip and senses very small forces without separate touch sensors, while the arms carry up to 3 kilograms. The robot moves at 1.5 meters per second and climbs gentle slopes and small thresholds. Orders begin in Korea from 2027 with research platforms first, and the production model is planned for 2028 with no price announced yet.",
+  "Simply put: the bet here is on hands and force sensing, not on walking on two legs.",
+  "Do you prefer a stable wheeled robot or one that walks on legs like a human?"
+ ]
+}

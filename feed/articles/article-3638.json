@@ -1,0 +1,22 @@
+{
+ "id": 3638,
+ "slug": "article-3638",
+ "title": "🔬 Ordinary water lines up semiconductor crystals with near-perfect precision!",
+ "date": "2026-12-14",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Semiconductors"
+ ],
+ "body": [
+  "🔬 Ordinary water lines up semiconductor crystals with near-perfect precision!",
+  "Scientists at an Australian university have developed a simple way to control the orientation of crystals in advanced semiconductor materials, using water-based chemistry instead of costly vacuum and high-temperature techniques. The team found that halide ions regulate how layers of two-dimensional crystals interact, and by adjusting their concentration as the film formed, they achieved near-perfect crystal alignment over large areas, demonstrating it with bismuth oxyiodide films on wafers 10 centimetres in diameter.",
+  "The researchers tested the aligned films in photodetectors and found them more stable, with fewer electronic defects: the gap between the light and dark signals reached a ratio approaching 100,000 to one, with low background noise and a fast response. The team hopes the method could open the door to materials that make hydrogen from water and convert carbon dioxide into chemicals and sustainable fuel, but the results are still at the laboratory stage and have not reached products yet.",
+  "Simply put: lining the tiny crystals up in one direction makes the whole material work more efficiently.",
+  "Do you expect simple chemistry to bring down the cost of future chips?"
+ ]
+}

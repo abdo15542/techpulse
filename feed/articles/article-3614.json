@@ -1,0 +1,22 @@
+{
+ "id": 3614,
+ "slug": "article-3614",
+ "title": "🇸🇦 Saudi Sovereign AI Keeps Data Inside the Kingdom!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🇸🇦 Saudi Sovereign AI Keeps Data Inside the Kingdom!",
+  "On December 14, Saudi company OmniOps signed a cooperation agreement with Magna AI to link the Bunyan sovereign inference platform to the partner's computing network, so AI workloads run on capacity managed inside Saudi Arabia and data stays within the Kingdom. OmniOps will handle local integration, deployment and compliance with data residency requirements, while the partner leads the AI factory architecture, governance and security.",
+  "The agreement comes in a year Saudi Arabia describes as the Year of AI: 90 percent of its public bodies have an AI strategy and 97 percent are building or deploying its tools, and its local data center capacity jumped by 115.8 percent between 2023 and 2025. Inference is the stage where the model answers your request, and it is the stage that consumes capacity every day.",
+  "Simply put: instead of sending your data to distant servers, the AI answers you from inside your country.",
+  "Does keeping your data inside your country matter to you when using AI services?"
+ ]
+}

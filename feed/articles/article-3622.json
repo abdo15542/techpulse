@@ -1,0 +1,22 @@
+{
+ "id": 3622,
+ "slug": "article-3622",
+ "title": "🏨 Booking System Breach Exposes Hotel Guest Data!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏨 Booking System Breach Exposes Hotel Guest Data!",
+  "On December 14, British hotel chain Travelodge warned its customers of a security incident in which an unauthorized party accessed its booking system, and personal data may have been viewed, including names, phone numbers, addresses, email addresses and booking details such as location and stay dates. The company says there is no indication so far that payment card data or financial information was accessed.",
+  "The chain temporarily suspended online booking changes and cancellations as a precaution, asked customers to contact customer service by email, notified the British data protection authority and brought in independent security experts. It warned of fraudulent messages or calls impersonating it and citing real booking details to seem convincing, stressing that it does not contact guests via WhatsApp and never asks for booking confirmation or payment by email or phone.",
+  "Simply put: your booking details alone are enough to craft a convincing scam message, so do not trust whoever cites them.",
+  "Do you verify the identity of anyone messaging you about your booking before replying?"
+ ]
+}

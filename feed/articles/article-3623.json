@@ -1,0 +1,22 @@
+{
+ "id": 3623,
+ "slug": "article-3623",
+ "title": "⚛️ Cyberattack Disrupts Email at Britain's Nuclear Fusion Agency!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "⚛️ Cyberattack Disrupts Email at Britain's Nuclear Fusion Agency!",
+  "The UK Atomic Energy Authority, which leads the country's nuclear fusion research, is still dealing with a cyberattack last week that forced it to shut down some Microsoft services as a precaution. Staff were left without email and Teams until Saturday, and were warned that the disruption will continue this week and may affect their productive and sensitive work.",
+  "In an update on Saturday, the authority confirmed the breach had been contained and that recovery is under way with a carefully phased return to normal operations, in cooperation with the National Cyber Security Centre and external experts, with no announced date for all services to return. It has not revealed how the attackers got in or whether data that could include sensitive scientific research was stolen, saying there is no evidence of a hostile state or a criminal network being involved, and that its operational sites are safe and their safety unaffected.",
+  "Simply put: the most dangerous part of an attack is not the email outage, but what may have slipped out silently.",
+  "Are your country's scientific institutions protected well enough against cyberattacks?"
+ ]
+}

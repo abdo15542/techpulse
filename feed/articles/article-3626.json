@@ -1,0 +1,22 @@
+{
+ "id": 3626,
+ "slug": "article-3626",
+ "title": "🦾 An Open Skills Library Lets Agents Operate Robots!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 An Open Skills Library Lets Agents Operate Robots!",
+  "On December 11, Chinese company Unitree published an open-source skills library connecting AI agents to three of its robots, with 18 skills across 15 task types, from drawing, Chinese chess, making sandwiches and folding shirts to opening curtains, arranging cushions and toasting bread. Each skill is a package containing an instruction file and its own code tools, which an agent such as AI coding tools reads to operate the robot step by step.",
+  "The company says the library enables robots to perform tasks without data collection or model training, and it is released under an open license, but full hardware verification is still pending for six home skills, and the demo videos are sped up with some model-thinking and network waiting time removed. The company also warns that a moving robot can injure people or damage equipment, and asks users to review each skill's safety file.",
+  "Simply put: a robot skill has become an instruction file an agent reads, not long training from scratch.",
+  "Would you trust an AI agent to operate a robot in your home?"
+ ]
+}

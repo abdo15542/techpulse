@@ -1,0 +1,22 @@
+{
+ "id": 3630,
+ "slug": "article-3630",
+ "title": "🔢 AI claims to have solved three centuries-old math problems!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🔢 AI claims to have solved three centuries-old math problems!",
+  "On December 12, OpenAI published twelve mathematical manuscripts from an unpublished internal model, claiming proofs of three of the most famous open problems in number theory: the extended Riemann hypothesis, the abc conjecture, and Schanuel's conjecture. The manuscripts total 1,249 pages, and the company attached formal proofs in the Lean language whose steps a computer can check.",
+  "Early external checks found that 14 of 15 formal challenges passed verification, but that does not settle the matter: computer checking proves the correctness of the statement as written in Lean, and mathematicians still need to confirm that this formulation really means the famous conjectures themselves, and to read the hundreds of pages that have no formal counterpart.",
+  "Simply put: the claim is huge and the proof can be checked, but the final verdict has not been issued yet.",
+  "Do you believe an AI really solved the Riemann hypothesis?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3625,
+ "slug": "article-3625",
+ "title": "🐦 A Small Open AI Model That Runs on a Single Card!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🐦 A Small Open AI Model That Runs on a Single Card!",
+  "On December 12, German company Aleph Alpha launched Bienenelfe Mini, the smallest member of its family: an English- and German-language reasoning model with a mixture-of-experts architecture, 11.9 billion parameters in total with only 0.65 billion activated per token. The model is meant for research, not production, and was an internal tool for testing training recipes before running them on the large models.",
+  "The model runs on a single graphics card with about 12 gigabytes in its compressed version, and the company published a version after each training stage so researchers can start from any stage or compare them, with the weights available under an open license. The company says it achieved the highest overall score among the open models it compared it with despite its small size, and retained most of its bigger sibling's performance with roughly a fifth of its active parameters — results from its own tests.",
+  "Simply put: a small model that is cheap to run can teach researchers how the big models are built.",
+  "Do you prefer a small open model on your own device or a giant cloud model?"
+ ]
+}

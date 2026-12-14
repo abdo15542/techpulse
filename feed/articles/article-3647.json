@@ -1,0 +1,22 @@
+{
+ "id": 3647,
+ "slug": "article-3647",
+ "title": "⚛️ Cat qubits cut quantum computing hardware 39-fold!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Quantum"
+ ],
+ "body": [
+  "⚛️ Cat qubits cut quantum computing hardware 39-fold!",
+  "French-American company Alice & Bob published research on December 14 estimating that a quantum computer with a cat-qubit architecture and 6,808 physical qubits could calculate the energy of the FeMo-co molecule in 23.6 hours, while the latest estimates for the conventional approach need around 200,000 qubits for the same speed. Across all the configurations studied, cat qubits need between 15 and 39 times fewer qubits.",
+  "The FeMo-co molecule is the heart of an enzyme that converts nitrogen from the air into ammonia, the main ingredient of fertilizers, at room temperature, while today's fertilizer industry consumes between 1 and 2 percent of the world's energy. But the figures are theoretical estimates for a single run under specific error-rate assumptions, not a computer built today, and the company plans a 40,000-qubit system in 2032.",
+  "Simply put: protecting against errors inside the hardware itself could shorten the road to a useful quantum computer.",
+  "Do you expect quantum computers to change the fertilizer and medicine industries?"
+ ]
+}
