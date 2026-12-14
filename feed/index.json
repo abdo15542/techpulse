@@ -1,7 +1,107 @@
 {
- "count": 3387,
- "generated": "2026-12-13T22:30:00.100318Z",
+ "count": 3397,
+ "generated": "2026-12-14T00:30:43.692158Z",
  "articles": [
+  {
+   "id": 3397,
+   "slug": "article-3397",
+   "title": "📱 A Qatari government app adds 10 services and speaks 11 languages!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3396,
+   "slug": "article-3396",
+   "title": "🔑 329 artificial intelligence keys stolen from exposed text logs!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3395,
+   "slug": "article-3395",
+   "title": "🧠 A company sells its subscription with its rival's model and cuts cost by 72%!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3394,
+   "slug": "article-3394",
+   "title": "💻 AI agents rebuild programs with 59% less code!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3393,
+   "slug": "article-3393",
+   "title": "🚖 Seoul runs level-four driverless taxis!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3392,
+   "slug": "article-3392",
+   "title": "🤖 An AI agent plugin runs commands on your device without asking you!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3391,
+   "slug": "article-3391",
+   "title": "🎮 A game server manager lets you edit others' tasks and delete their verification!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3390,
+   "slug": "article-3390",
+   "title": "🛡️ The privacy protection app itself raises an attacker's privileges!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3389,
+   "slug": "article-3389",
+   "title": "🧩 A WordPress plugin opens your site's door without a login!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3388,
+   "slug": "article-3388",
+   "title": "📞 An ordinary customer account can run commands on the call server!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3387,
    "slug": "article-3387",
