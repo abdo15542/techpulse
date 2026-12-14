@@ -1,0 +1,22 @@
+{
+ "id": 3552,
+ "slug": "article-3552",
+ "title": "🛠️ Microsoft Leaves the AI Agent Working With Only One Tool!",
+ "date": "2026-12-14",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🛠️ Microsoft Leaves the AI Agent Working With Only One Tool!",
+  "Microsoft open-sourced in December the code of its Freehand tool for running coding AI agents, and its idea is the opposite of the usual: instead of dozens of ready-made tools and rules, the model gets an operating description of about 200 words, a single terminal tool, memory it manages itself, and a counter showing context size, cost and time, then makes the rest of the decisions alone.",
+  "The company says the tool achieved the highest score and lowest cost in all eleven configurations it tested across five benchmarks and three model families, outperforming the models' official tools by 5.1 points at 45 percent lower cost, but weaker models benefit more from traditional tools. The company warns that Freehand has no sandbox: the model's commands run with your permissions and without asking first.",
+  "Simply put: the stronger the model, the fewer restrictions it needs, not more.",
+  "Would you leave an AI agent working on your device without asking you?"
+ ]
+}

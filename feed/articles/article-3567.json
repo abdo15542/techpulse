@@ -1,0 +1,22 @@
+{
+ "id": 3567,
+ "slug": "article-3567",
+ "title": "🔐 India fortifies the identity of a billion people against quantum computers!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔐 India fortifies the identity of a billion people against quantum computers!",
+  "India's Unique Identification Authority ordered Aadhaar authentication agencies to apply post-quantum encryption by January 15, 2027, under a circular issued on December 9 making the ML-KEM mechanism over the TLS 1.3 protocol mandatory on the relevant communication channels. Aadhaar is the digital identity system that banks, telecom companies, government bodies and benefit delivery in India rely on, and the agencies are the bridge between the party requesting authentication and the central identity database.",
+  "The order includes reviewing every point where encryption ends and restarts, such as firewalls, portals and servers, adding encrypted tunnels over existing private networks, appointing a technical officer, and submitting a readiness assessment and implementation plan within seven days. The fear is not a quantum computer that exists today, but an adversary collecting encrypted data now to decrypt it later when quantum computers grow stronger, and ML-KEM is a standard adopted in August 2024 to resist this risk.",
+  "Simply put: today's encryption must withstand tomorrow's computers.",
+  "Is your government thinking about protecting your data from quantum computers?"
+ ]
+}

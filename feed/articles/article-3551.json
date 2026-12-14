@@ -1,0 +1,22 @@
+{
+ "id": 3551,
+ "slug": "article-3551",
+ "title": "🤖 Six AI Models Leave Copilot in a Single Day!",
+ "date": "2026-12-14",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🤖 Six AI Models Leave Copilot in a Single Day!",
+  "GitHub retired six models in its Copilot coding assistant at once on December 14, after a notice it published on November 13. The departing models are Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3, and the retirement includes chat, inline edits, ask and agent modes, and code completion.",
+  "The company named a proposed replacement for five of them, such as Claude Fable 5.2, Claude Haiku 5.5 and Grok 4.7, while the replacement for Kimi K3 remained unannounced. Individual subscribers on annual plans who keep Claude Haiku 4.5 are exempt from the retirement, and replacements are activated automatically for business organizations unless the administrator disables them.",
+  "Simply put: anyone who pinned a model name in their tools may find them suddenly stopped.",
+  "Do you rely in your work on one specific AI model?"
+ ]
+}

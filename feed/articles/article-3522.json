@@ -1,0 +1,22 @@
+{
+ "id": 3522,
+ "slug": "article-3522",
+ "title": "🎵 Pixel's song-recognition feature gets a deep-dive page!",
+ "date": "2026-12-14",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🎵 Pixel's song-recognition feature gets a deep-dive page!",
+  "Google is working on a major upgrade to the \"Now Playing\" feature on Pixel phones, the feature that recognizes music playing near you and shows it on the lock screen. A recent teardown of the app file revealed a new feature called \"Deep Dive\" that gives you a full information page about any song and artist the feature recognizes, by tapping the album art from the lock screen, notifications or listening history.",
+  "The page shows the album, release year, a short description of the song and a button to search for its lyrics, plus a section about the artist with their biography, musical genres, the year they started and links to their accounts, in addition to their upcoming concert dates, albums and most famous songs, and your personal statistics such as how many times your phone has recognized their songs. But the feature is still in early development, and it may never reach the final version.",
+  "Simply put: your phone does not just know the song's name, it tells its story.",
+  "Do you use your phone to identify songs around you?"
+ ]
+}

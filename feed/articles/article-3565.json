@@ -1,0 +1,22 @@
+{
+ "id": 3565,
+ "slug": "article-3565",
+ "title": "🧠 An open AI model with no safety training at all!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧠 An open AI model with no safety training at all!",
+  "On December 11, Thinking Machines Lab launched the Inkling 2 Mini Base model with open weights under an Apache 2.0 license, the raw version on which its Inkling 2 Mini assistant was built before any later training. It has 26.4 billion parameters, understands text and images and replies in text, its training context reaches 512,000 tokens, and all its weights are in a single file of about 20 gigabytes that runs on one powerful machine or a graphics card with 32 gigabytes of memory or more.",
+  "The model does not know conversation at all: you give it text and it completes it instead of answering, and it has undergone no safety training and has no built-in refusal, so the company warns against deploying it directly to users and offers it for research, fine-tuning and building different personalities from a clean starting point. Before launch, two-thirds of its experts were removed and it was then \"healed\" by distillation from a larger internal model, so it has no published benchmark results.",
+  "Simply put: a raw engine with no brakes, for researchers, not the public.",
+  "Would you try an open AI model on your own device?"
+ ]
+}

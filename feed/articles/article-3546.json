@@ -1,0 +1,22 @@
+{
+ "id": 3546,
+ "slug": "article-3546",
+ "title": "💬 Your chats with Notion AI exposed the names and emails of thousands of people!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r555-w555-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "💬 Your chats with Notion AI exposed the names and emails of thousands of people!",
+  "Japanese HR software company SmartHR revealed on December 14 that personal information of its customers, contacts and job applicants may have been exposed through Notion AI chat logs, after an attacker accessed the systems of AI subcontractor Fireworks AI. The potentially affected information includes 1,594 names, 1,796 email addresses, 248 phone numbers and one address, from chats that took place between October 6 and 24.",
+  "The company explained that the breach did not affect its own service or its customers' employee records stored with it, but rather texts written by employees and the AI's replies inside the chats, in addition to recruitment information entered by a recruitment contractor working for it. No subsequent misuse and no card number leak have been confirmed, and the company notified Japan's Personal Information Protection Commission and began contacting those affected, while Notion cut its ties with the contractor and deleted its data from its systems in early November.",
+  "Simply put: what you write to AI at work could become leaked data.",
+  "Do you paste sensitive information into AI chats while you work?"
+ ]
+}

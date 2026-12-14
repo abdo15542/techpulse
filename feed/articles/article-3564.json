@@ -1,0 +1,22 @@
+{
+ "id": 3564,
+ "slug": "article-3564",
+ "title": "🎮 An AI agent reviewed 400,000 requests and merged 15,000 on its own!",
+ "date": "2026-12-14",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🎮 An AI agent reviewed 400,000 requests and merged 15,000 on its own!",
+  "In a research paper published on December 9, the gaming platform Roblox revealed that its code review agent has reviewed more than 400,000 merge requests covering more than 350 million lines of code, and now performs more than 30,000 reviews a week across thousands of repositories. Engineers act on its notes in 73 percent of cases, 91 percent of its clean approvals hold up, and it has merged more than 15,000 requests on its own within limits set by engineers.",
+  "The idea is that each team programs its standards and risk limits into the platform, so its engineering judgment reaches every request, with code correctness separated from the size of its impact when automatic merging is allowed. The company cut the cost of a single review by more than 86 percent and improved its median time threefold, on a platform serving 138 million daily active users and moving more than 18 trillion messages a day.",
+  "Simply put: writing code has become cheap, and trusting it is what is expensive.",
+  "Would you trust an AI agent to merge code into your project without your review?"
+ ]
+}

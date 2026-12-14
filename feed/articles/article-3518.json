@@ -1,0 +1,22 @@
+{
+ "id": 3518,
+ "slug": "article-3518",
+ "title": "🤖 The \"Click\" agent taps and swipes inside your phone apps by itself!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🤖 The \"Click\" agent taps and swipes inside your phone apps by itself!",
+  "On December 14, a South Korean startup launched the \"Click\" app on the Android app store. It is an AI agent that does not just answer questions, but taps and swipes inside the apps already installed on your phone to get the task done itself. The idea is that it works with your existing apps as they are, without every app needing to build a special new integration with it.",
+  "But this kind of agent raises important practical questions: how does it handle sign-in screens, passwords and payments? And what does it do if something goes wrong in the middle of a task? That is why experts advise trying it first on simple, low-risk tasks, such as finding a restaurant or booking an appointment, and watching the permissions it asks for so it does not make changes that cannot be undone.",
+  "Simply put: the assistant now holds your phone and presses the buttons for you.",
+  "Would you let an AI agent tap inside your apps?"
+ ]
+}

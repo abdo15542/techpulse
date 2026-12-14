@@ -1,0 +1,22 @@
+{
+ "id": 3561,
+ "slug": "article-3561",
+ "title": "🧱 One fake response can disable your firewall and private network!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🧱 One fake response can disable your firewall and private network!",
+  "On December 9, Palo Alto Networks fixed a flaw rated 8.3 in PAN-OS, the system running its firewalls, but attackers had already begun exploiting it, so on December 10 it was added to the official list of exploited vulnerabilities, with a federal remediation deadline of December 24. The bug is in verifying the signature of SAML single sign-on responses, so the attacker needs neither an account nor a password; a fake response is enough.",
+  "By repeating the attempts, the firewall restarts itself until it enters maintenance mode and stops passing traffic, including the virtual private network, and the attacker may also use it to send unauthorized requests to services inside the network. The risk applies only to devices that actually use SAML sign-in for VPN portals, management or the entry portal, and the solution is updating to the patched version or temporarily disabling SAML and restricting management to trusted addresses.",
+  "Simply put: one fake signature could switch off your entire network guard.",
+  "Do you know how sign-in works on your company's firewall?"
+ ]
+}

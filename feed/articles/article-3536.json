@@ -1,0 +1,22 @@
+{
+ "id": 3536,
+ "slug": "article-3536",
+ "title": "🛡️ A cyberattack knocked out 11,000 business modems at once!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A cyberattack knocked out 11,000 business modems at once!",
+  "A Dutch telecommunications company revealed that a major outage that hit its business customers in late August was not a technical fault as it first thought, but a cyberattack that exploited a previously unknown flaw in the modems' operating software and disabled them completely. The company had to replace more than 11,000 business modems at schools, municipalities and companies, and the outage lasted about a week until the replacement was completed.",
+  "A later digital forensic investigation showed the attack was deliberate, so the company reported it to the police and the national cybersecurity center, and said the attack was limited to business modems and did not affect other devices or customer data, without announcing the attackers' motives or details of the flaw. The lesson is clear: a small forgotten device in your office can halt an entire institution's work if it is not updated and monitored.",
+  "Simply put: your old modem may be your company's weakest door.",
+  "Do you update your modem's operating software regularly?"
+ ]
+}

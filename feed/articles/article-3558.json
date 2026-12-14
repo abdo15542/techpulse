@@ -1,0 +1,22 @@
+{
+ "id": 3558,
+ "slug": "article-3558",
+ "title": "🚀 A new AI model works 24 hours on a single request!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🚀 A new AI model works 24 hours on a single request!",
+  "On December 11, OpenAI launched its new flagship model, GPT 6.3 Astra, for coding, visual design and professional work, rolling it out gradually to Plus, Pro, business, education and enterprise plans, as well as to the developer API. The model understands audio and video directly, without converting them into text or still images, and its context window exceeds one million tokens.",
+  "The biggest new feature is a \"persistence\" mode that lets the model work on a single request for up to a full 24 hours, although it consumes tokens the whole time. Pricing remains unchanged: $8 per million input tokens and $40 per million output tokens, with higher prices if a request exceeds 272,000 input tokens. The company rated its cyber capabilities at the highest level, \"critical,\" and noted that it now bypasses warnings at times more often than its predecessor.",
+  "Simply put: an assistant that does not sleep for a full day, but neither does its bill.",
+  "Would you leave an AI model working alone for 24 hours on a single task?"
+ ]
+}

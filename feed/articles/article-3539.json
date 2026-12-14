@@ -1,0 +1,22 @@
+{
+ "id": 3539,
+ "slug": "article-3539",
+ "title": "🛡️ Huawei launches an AI-run security operations centre in Dubai!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r555-w555-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Huawei launches an AI-run security operations centre in Dubai!",
+  "Huawei launched on December 14, during a tech exhibition in Dubai, its Stellar solution for security operations centres in the Middle East, a system run by three specialised AI agents: one for sensing, another for analysis and a third for execution. The sensing agent gathers logs from firewalls, switches and routers with more than 3,000 smart analysis rules, and searches a billion logs within seconds to uncover risks across all of a company's assets with no blind spots.",
+  "The analysis agent relies on a large security language model to sort through more than 10,000 alerts a day in large companies, and the company says it cuts the risk of business disruption from unknown threats by 95 percent. The execution agent handles automatic response, because AI attacks can breach a company network in two minutes while manual response takes more than four hours.",
+  "Simply put: a digital security guard that sees, analyses and responds before your team wakes up.",
+  "Would you trust an AI to defend your company on its own?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3519,
+ "slug": "article-3519",
+ "title": "🏢 Salesforce agents arrive on Amazon's cloud marketplace in New Zealand!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏢 Salesforce agents arrive on Amazon's cloud marketplace in New Zealand!",
+  "On December 14, Salesforce announced that its products, including the Agentforce platform for building and deploying AI agents for business and the Data 360 service that supplies agents with company data context, are now available through the Amazon Web Services cloud marketplace for customers in New Zealand. This makes it easier for companies that already buy their cloud services from Amazon to buy and deploy agents from the same place.",
+  "But easy buying does not mean the decision is simple. Companies still need to compare where data is stored, identity management, audit logs and the full cost of running agents across both platforms together, not just the subscription price. Experts advise asking for a fully costed trial that includes agent usage, data access, human approvals, logging and support.",
+  "Simply put: buying an AI agent for your company now happens through a single cloud store.",
+  "Would you buy AI agents from the same cloud marketplace?"
+ ]
+}

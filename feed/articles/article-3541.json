@@ -1,0 +1,22 @@
+{
+ "id": 3541,
+ "slug": "article-3541",
+ "title": "💼 Japanese recruitment platform confirms theft of names and emails of thousands of job seekers!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r555-w555-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Jobs"
+ ],
+ "body": [
+  "💼 Japanese recruitment platform confirms theft of names and emails of thousands of job seekers!",
+  "Japanese recruitment platform Wantedly confirmed in an update dated December 14 that attackers obtained personal and professional information during a breach that forced it to suspend its services, including 5,491 email addresses, 5,472 names, 6,156 records of workplaces and job titles, and 1,033 dates of birth. They also obtained corporate contact details including 3,540 user names, 2,395 email addresses and 129 phone numbers.",
+  "The attackers entered a server through a vulnerability in one of the platform's functions and stole system credentials, then used them to access its cloud environment and data. Credit card numbers were not among what was stolen so far, and the company has begun contacting those affected, warning of messages impersonating it that ask users to reset their password or open recruitment documents.",
+  "Simply put: your CV could become a key to convincing scam messages.",
+  "Do you reuse the same password across many websites?"
+ ]
+}

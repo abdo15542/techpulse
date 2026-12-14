@@ -1,0 +1,22 @@
+{
+ "id": 3537,
+ "slug": "article-3537",
+ "title": "📚 Wikipedia's server bill triples because of AI!",
+ "date": "2026-12-14",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Wikipedia"
+ ],
+ "body": [
+  "📚 Wikipedia's server bill triples because of AI!",
+  "The Wikimedia Foundation, which runs the Wikipedia encyclopedia, announced that the cost of the hardware running its sites has tripled since December 2025 with no signs of relief soon, as hardware purchases rose from $4 to $5 million a year to $13 million this fiscal year. The reason is a global shortage of memory chips, processors and storage driven by AI data centers buying the same components in huge quantities.",
+  "The problem is worsened by bot traffic that collects Wikipedia content to train models, as it represents about a third of page views but causes most of the costliest requests on the servers, despite the foundation blocking or slowing about 30 percent of violating automated requests. The foundation runs about 2,500 servers itself and hosts Wikipedia in more than 300 languages, and plans smarter purchasing, running hardware for longer and consolidating servers to ease the bill.",
+  "Simply put: the AI race is raising the price of free knowledge itself.",
+  "Have you ever donated to support Wikipedia?"
+ ]
+}

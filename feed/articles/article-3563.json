@@ -1,0 +1,22 @@
+{
+ "id": 3563,
+ "slug": "article-3563",
+ "title": "📺 Video protection keys hidden in the monitors' own files!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📺 Video protection keys hidden in the monitors' own files!",
+  "A security researcher discovered 12 private HDCP video protection keys inside publicly released monitor firmware, after an AI agent he built on ChatGPT examined 814 firmware files covering 303 monitor models from major brands. The encryption itself was not broken; the companies simply left the keys in files anyone can download, and shared components likely reached them with the keys already included from the supply chain.",
+  "The researcher confirmed on real hardware that two monitors currently on sale use exposed keys, then built a receiver from scratch on a programmable development board and used it to decrypt protected video, saying he also decrypted a 4K stream. He reported the issue to the companies and the licensing body and did not publish the keys, but revoking them could deprive owners of the affected monitors of playing protected content at high resolution, which is why no identity has been revoked so far.",
+  "Simply put: the lock is intact, but the key was left under the mat.",
+  "Did you know your monitor carries a secret key for video protection?"
+ ]
+}

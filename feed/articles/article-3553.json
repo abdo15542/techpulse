@@ -1,0 +1,22 @@
+{
+ "id": 3553,
+ "slug": "article-3553",
+ "title": "🎙️ Google Transcribes an 8-Hour Recording and Times Every Word!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎙️ Google Transcribes an 8-Hour Recording and Times Every Word!",
+  "Google announced on December 10 two new speech-to-text models: Gemini Transcribe Live 1 for live conversations and calls, and Gemini Transcribe 1 for long recordings of up to 8 continuous hours with timing for every word. The first supports 88 languages and the second 93 languages, and the second separates up to 8 speakers in recordings shorter than 15 minutes.",
+  "The two models allow adding up to 1,000 custom terms in a single request, such as drug names or financial symbols, so they are written correctly when spoken. The word error rate reached 2.2 percent for the recorded model and 2.6 percent for the live one in external tests, and the two models arrived in the Gemini app and YouTube's automatic translation even for short clips.",
+  "Simply put: a full day's meeting turns into organized text with the timing of every word.",
+  "Do you use voice transcription in your work or studies?"
+ ]
+}

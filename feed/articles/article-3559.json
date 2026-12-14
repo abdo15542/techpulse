@@ -1,0 +1,22 @@
+{
+ "id": 3559,
+ "slug": "article-3559",
+ "title": "🔥 A password-free flaw opens the firewall management console!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔥 A password-free flaw opens the firewall management console!",
+  "On December 9, Fortinet disclosed a critical flaw rated 9.6 in the management interface of FortiManager and FortiAnalyzer, allowing an attacker with no account at all to execute commands on the device using specially crafted web requests. The company confirmed the flaw is being actively exploited against FortiManager, and on December 10 it was added to the official list of exploited vulnerabilities, with a remediation deadline for federal agencies of December 13.",
+  "The affected versions are only 7.6.8, 8.0.1 and 8.0.2, and the fix is in 7.6.9 and 8.0.3 or later, while versions 7.4 and 7.2 are safe. The company published four attack addresses and a file the attacker leaves as a marker of compromise, and warned that the absence of that file does not mean the device is safe. The danger is doubled because FortiManager manages all the firewalls in an organization, so if it falls, they fall with it.",
+  "Simply put: whoever breaches the control console breaches every wall at once.",
+  "Has your company updated its network management devices this week?"
+ ]
+}

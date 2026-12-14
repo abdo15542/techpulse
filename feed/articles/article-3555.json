@@ -1,0 +1,22 @@
+{
+ "id": 3555,
+ "slug": "article-3555",
+ "title": "🎭 A Digital Character Talks for 24 Hours and Changes Its Movement on Your Command!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎭 A Digital Character Talks for 24 Hours and Changes Its Movement on Your Command!",
+  "SenseTime launched the SenseNova Realita model for digital characters, generating synchronized video and audio from a single reference image and accepting new movement instructions during generation without restarting. The model builds the stream in small chunks of 17 frames, or about 0.71 seconds, so the character's movement can be changed every chunk while its appearance and the scene remain fixed.",
+  "The company showed samples of continuous operation lasting 24 hours, and published the inference code on December 10, then settings on December 11 allowing two modes to run on a single RTX 5090 graphics card with 32 gigabytes of memory, while real-time tests needed four cards for lower resolution and eight for 768-pixel resolution.",
+  "Simply put: one image turns into a digital presenter that never tires and never stops.",
+  "Would you trust a digital presenter in a live broadcast?"
+ ]
+}

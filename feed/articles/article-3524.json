@@ -1,0 +1,22 @@
+{
+ "id": 3524,
+ "slug": "article-3524",
+ "title": "🛡️ Etherscan servers hacked through two new Microsoft flaws!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Etherscan servers hacked through two new Microsoft flaws!",
+  "On December 14, the famous Ethereum blockchain explorer Etherscan announced that attackers had hacked some of its servers by exploiting two recent flaws in Microsoft's web infrastructure, which the company discovered during an internal review after the flaws were disclosed. The company has begun applying security patches and rotating security keys and credentials, and the investigation into the scope and impact of the breach is still ongoing.",
+  "The company has not announced how many servers were affected, when the attackers got in, or whether they accessed registered users' information, and it warned of phishing messages and links impersonating it, stressing that it never asks for your private keys or wallet recovery phrases. The two flaws had been disclosed on December 8 along with Microsoft's patches, and since then researchers have spotted attackers exploiting them to plant cryptocurrency-mining malware and ransomware on vulnerable servers. Reassuringly, Etherscan does not hold its users' coins and does not need their private keys, and no coin losses have been reported.",
+  "Simply put: a flaw in server software opened a door even to those who watch the coins.",
+  "Do you update your servers as soon as security patches are released?"
+ ]
+}

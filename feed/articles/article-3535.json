@@ -1,0 +1,22 @@
+{
+ "id": 3535,
+ "slug": "article-3535",
+ "title": "🔀 One gateway connects your company to more than 140 AI providers!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔀 One gateway connects your company to more than 140 AI providers!",
+  "LiteLLM has raised $24.7 million in funding for its open-source gateway that sits between company applications and AI models, connecting developers to more than 140 model providers through a single programming interface, and giving companies one place to control usage, permissions and spending. According to the company, its annual recurring revenue has exceeded $25 million, a sixfold increase within 12 months.",
+  "The idea is simple and important: instead of connecting each application to each model separately, requests pass through a single gateway that chooses the right model, tracks cost and prevents budgets from being exceeded. The company says major institutions in technology, space, telecommunications and pharmaceuticals rely on its gateway, reflecting how corporate AI spending is shifting from a small experiment to an item that needs management and monitoring.",
+  "Simply put: one key for all AI models, and a bill under control.",
+  "Does your company use multiple AI models together?"
+ ]
+}

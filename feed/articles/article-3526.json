@@ -1,0 +1,22 @@
+{
+ "id": 3526,
+ "slug": "article-3526",
+ "title": "☁️ Huawei Cloud launches the AgentArts platform for AI agents in Dubai!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "☁️ Huawei Cloud launches the AgentArts platform for AI agents in Dubai!",
+  "On December 14, Huawei Cloud launched its integrated AgentArts platform at the start of its participation in GITEX Global 2026 in Dubai, to bridge the gap between early AI agent experiments and their actual large-scale operation in government and private institutions across the Middle East and Central Asia. The platform brings the full agent lifecycle together in one environment, from building with ready-made skills or low-code or high-code programming, supported by more than 5,000 general resources and 1,000 specialized resources.",
+  "The platform can carry out complex tasks lasting days without interruption, with automatic fault repair and self-improvement of performance, and controls agents' identities and permissions and runs code inside an isolated environment while documenting every step. Its technology cuts execution time by 30% and saves 50% of token consumption, and provides instant access to powerful models, with a stable training infrastructure exceeding 40 days and service recovery within 10 minutes during failures. The company also launched a software development team of agents that collaborate on writing code, testing it and deploying applications.",
+  "Simply put: building an AI agent for your company is now one platform from start to finish.",
+  "Do you trust an AI agent that works for days without supervision?"
+ ]
+}
