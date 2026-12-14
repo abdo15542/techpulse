@@ -1,0 +1,22 @@
+{
+ "id": 3404,
+ "slug": "article-3404",
+ "title": "⚖️ A ransomware gang claims it stole 70,000 records from a UAE law firm!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Ransomware"
+ ],
+ "body": [
+  "⚖️ A ransomware gang claims it stole 70,000 records from a UAE law firm!",
+  "On December 13, a ransomware gang calling itself Syntax listed a commercial law firm operating in Abu Dhabi and Dubai on its leak site, claiming to have stolen more than 70,000 records, with no confirmation from the firm itself so far — gang claims are not evidence in themselves.",
+  "Law firms are a tempting target because they hold sensitive client files: contracts, disputes, and financial and personal data, and stealing them alone is a pressure card even without encrypting any device. Companies are therefore advised to review internet-exposed entry gateways, enforce two-step verification on every remote access, and prepare a response plan before an incident, not after it. And if you are a client of such a firm, watch out for strange messages that use real details about you, because leaked information makes fraud very convincing.",
+  "Simply put: client files at a lawyer's office are a treasure for the gang and a burden of trust on the firm.",
+  "Do you trust companies to keep your sensitive documents, or do you prefer your paper copies?"
+ ]
+}

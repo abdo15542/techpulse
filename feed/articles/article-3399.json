@@ -1,0 +1,22 @@
+{
+ "id": 3399,
+ "slug": "article-3399",
+ "title": "☁️ A storage outage takes down dozens of Microsoft cloud services!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CloudComputing"
+ ],
+ "body": [
+  "☁️ A storage outage takes down dozens of Microsoft cloud services!",
+  "On the evening of Sunday, December 13, a wide outage began in the Azure cloud storage service and spread to many regions around the world, taking down storage-dependent services such as databases, virtual servers, web apps, and backups in nearly every Azure location except China.",
+  "The cause was a small program that manages the servers carrying the storage; it kept crashing or failing to start because of what appears to be memory corruption, and a recent change in software or settings likely planted the flaw, so the failure rate stabilized after updates were halted. Engineers found a repair method that brings a server back without a full restart and began rolling it out, but full recovery for every customer took hours, and there was no sign of a cyberattack. The lesson is harsh: when storage fails, everything above it fails, no matter how many regions there are.",
+  "Simply put: one sick layer at the bottom brought down dozens of services above it all at once.",
+  "Do you trust the cloud alone with your important files, or do you always keep a copy with you?"
+ ]
+}

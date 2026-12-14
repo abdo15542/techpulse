@@ -1,0 +1,22 @@
+{
+ "id": 3408,
+ "slug": "article-3408",
+ "title": "📱 Android 18 Arrives in Beta With Stronger Protection for Your Privacy!",
+ "date": "2026-12-14",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Android"
+ ],
+ "body": [
+  "📱 Android 18 Arrives in Beta With Stronger Protection for Your Privacy!",
+  "The first public beta of Android 18 launched on December 14, and its headline feature is tighter privacy and security rather than flashy new tricks: content links inside in-app browsers are now disabled by default, so malicious content cannot exploit an app's permissions to reach your files and contacts.",
+  "Restrictions around the Private Compute Core, an isolated space inside the phone for AI data, have also expanded, so system services must now run inside it or in an isolated process with no permissions, and camera and microphone indicators can no longer be hidden except within that isolation. Sharing a photo's location from the photo picker is now a completely separate choice from the location permission, and protection against contactless payment fraud has been added through precise permissions for each individual financial payment identifier, so an attacker cannot intercept your card transaction and replay it at an ATM or point of sale. Apps will also no longer be able to see other profile apps on the same phone.",
+  "Simply put: the new system is closing the back doors that apps and malicious content used to slip through.",
+  "Do you install beta versions of your phone's operating system, or do you always wait for the stable release?"
+ ]
+}

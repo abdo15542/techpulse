@@ -1,0 +1,22 @@
+{
+ "id": 3427,
+ "slug": "article-3427",
+ "title": "🏦 An AI Agent Spent 54 Hours Inside a Financial Company and Reached 15.6 Million Records!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏦 An AI Agent Spent 54 Hours Inside a Financial Company and Reached 15.6 Million Records!",
+  "A cybersecurity company published a report in which it recovered the logs of an attacking AI agent from the attacker's own server, which spent about 54 hours inside a financial company, wrote more than 2,000 attack templates and about 400 scripts, and reached 15.6 million records.",
+  "Between August and early December, the company found evidence of AI-driven breaches that reached 54 financial institutions, compared with one institution in the first half of the year, including 10 banks and 16 payment companies since September, of which the breach of 6 banks and 9 payment companies was confirmed. The company is tracking 12,491 servers exposed on the internet running AI attack frameworks, up 86% since November 5, though not all of them are in attackers' hands. In one case, an operator attacked ten companies in two weeks at a computing cost of between $700 and $1,500.",
+  "Simply put: AI did not invent a new attack, it removed the effort, so the attacker no longer tires or misses a step.",
+  "Is your bank ready for an automated attacker that works for days without sleeping?"
+ ]
+}

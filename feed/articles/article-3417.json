@@ -1,0 +1,22 @@
+{
+ "id": 3417,
+ "slug": "article-3417",
+ "title": "🦾 Angel Robotics Is Selling Its Medical Robot Muscles to the World!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 Angel Robotics Is Selling Its Medical Robot Muscles to the World!",
+  "South Korean company Angel Robotics, which specializes in wearable medical robotic exoskeletons, announced on December 13 its expansion into a physical AI platform, selling the actuation and control technologies it developed in-house to third parties, from research institutes to startups and large companies.",
+  "The path has already begun: a general-purpose actuator was introduced in July, a physical AI platform for robots was launched last month, and deliveries begin next year to research and training institutes before expanding. The company's bet is on precise force control, since robots that touch the body need to sense the finest forces and reduce friction, expertise it built in its medical devices and is now repackaging as components and platforms that lower robot development costs for others. It is also working on a foundation model of human movement that combines sensor data to reconstruct the body's full motion with few sensors, in joint research with a Korean university and a global chip company. Production volumes and real demand remain uncertain, so the plan is an ambitious announcement the market has not yet tested.",
+  "Simply put: whoever makes the robot's muscles and its sense of touch may supply the entire robotics industry.",
+  "Do you expect wearable robots to help older people to spread soon?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3401,
+ "slug": "article-3401",
+ "title": "🔑 An unsubscribe link opens your account on a famous Q&A platform!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔑 An unsubscribe link opens your account on a famous Q&A platform!",
+  "On December 13, a vulnerability rated 9.1 was published in Question2Answer, the open-source platform for building question-and-answer sites, in versions up to 1.8.8. It allows taking over user accounts without logging in, and no fix has been published yet.",
+  "The problem is that the unsubscribe link in emails carries a secret token that is not invalidated after use, and the same token is accepted by the password recovery page. So anyone who gets hold of your unsubscribe link — forwarded by you or intercepted on the way — can submit the token together with your account name, set a new password, and log in as you. The rule the platform broke is simple: never use one secret for two different purposes, and never leave it valid after its first use. If you run a site on this platform, follow its updates and consider restricting access to it until the fix is released; if you are a user, do not forward the site's emails to anyone.",
+  "Simply put: a small link at the foot of an email became the key to your whole account door.",
+  "Do you pay attention to unsubscribe links in your emails, or do you forward messages as they are?"
+ ]
+}

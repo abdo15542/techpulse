@@ -1,0 +1,22 @@
+{
+ "id": 3419,
+ "slug": "article-3419",
+ "title": "📊 99% of Companies Have Faced an Error From AI Agents!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📊 99% of Companies Have Faced an Error From AI Agents!",
+  "A survey whose results were published on December 3, covering 1,754 leaders at companies and governments that use AI agents, showed that 99% of organizations faced a problem, or nearly fell into one, because of an agent within a single year, requiring intervention or a fix, even if the wrong actions were stopped before they had any effect.",
+  "At the same time, 41% of organizations allow agents to make or approve important business decisions, including starting financial transactions and signing contracts, while only 6% can monitor most of their agents, detect their errors, and recover from them. Some 65% said they can stop an agent or revoke its permissions immediately, and only 52% monitor most of their agents directly. The survey did not measure how serious the problems were, and its results are self-reported.",
+  "Simply put: companies handed agents big powers faster than they built the tools to monitor and stop them.",
+  "Would you trust an AI agent to sign a contract or move money on behalf of your company?"
+ ]
+}

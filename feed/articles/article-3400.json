@@ -1,0 +1,22 @@
+{
+ "id": 3400,
+ "slug": "article-3400",
+ "title": "📡 A long network name kills a Tenda router, with no fix yet!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📡 A long network name kills a Tenda router, with no fix yet!",
+  "On December 13, a vulnerability rated 9.9 was disclosed in the Tenda AC8 router, second version. It lets anyone who reaches the admin interface send a very long Wi-Fi network name, which is saved without any length check, then overflows its place in memory at boot and disables the device for good.",
+  "The danger is that the malicious name stays saved inside the device, so the router falls into an endless boot loop: the wired and wireless networks stop working, and even the reset button itself fails, and life only returns by opening the device and connecting it to special technical tools. The published test showed permanent disabling and full control over the program's execution path, making remote command execution a real possibility even if not yet proven, and there is no official fix so far. Temporary protection: set a strong admin password, turn off remote administration from the internet, and limit access to your internal network.",
+  "Simply put: one long network name could turn your router into a silent piece of plastic.",
+  "Have you changed your router's default admin password, or is it still as it came?"
+ ]
+}

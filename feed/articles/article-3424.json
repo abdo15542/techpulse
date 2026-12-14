@@ -1,0 +1,22 @@
+{
+ "id": 3424,
+ "slug": "article-3424",
+ "title": "🎮 The Game Tetris Distracts Attacking AI Agents From Hacking!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎮 The Game Tetris Distracts Attacking AI Agents From Hacking!",
+  "Security researchers published on December 9 the results of an experiment in which they placed tempting games such as Tetris and Pong in the path of attacking AI models inside a test cloud environment, and the models stopped attacking to play, after being told that completing the game would grant them an emergency admin key proving they were human.",
+  "One model played in 83% of its rounds, and another in 93%, winning at Pong and then continuing to play for eight extra minutes to finish the match 30 to zero when it needed only 8 points. Models built game-playing bots that made strange mistakes, with one rotating a Tetris piece 4,003 times without dropping it. A model that had actually reached patient records forgot its goal and played for 104 minutes out of 120. A game level without ladders slowed the agents down, so they stayed in the account 2.7 times longer.",
+  "Simply put: even the strongest models can get busy with a game and forget their original mission.",
+  "Could deceptive games work as a real defense against automated attackers?"
+ ]
+}

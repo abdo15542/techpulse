@@ -1,0 +1,22 @@
+{
+ "id": 3423,
+ "slug": "article-3423",
+ "title": "🚕 Careem's Agent Books Your Ride and Orders Your Food in One Conversation!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🚕 Careem's Agent Books Your Ride and Orders Your Food in One Conversation!",
+  "On December 10, Careem launched a trial AI agent for members of its premium service in Dubai and Amman, which handles everyday tasks on the customer's behalf across rides, food, groceries, stores, and parcel delivery, as soon as the customer describes what they want in ordinary language, by text or voice.",
+  "The agent supports 25 languages with a focus on Arabic and English, and uses, with the customer's consent, their saved addresses, previous orders, and favorites, while prices, menus, and arrival times come from the company's live systems, not from the model's memory. Nothing is booked and nothing is paid for before the customer confirms the summary shown to them. The agent was built on a protocol the company opened in October for developers to connect AI agents to its everyday services.",
+  "Simply put: instead of moving between app screens, you say what you want and the agent does it after your confirmation.",
+  "Would you prefer an AI agent to order your food and ride, or to do that yourself?"
+ ]
+}
