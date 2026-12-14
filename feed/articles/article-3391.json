@@ -1,0 +1,22 @@
+{
+ "id": 3391,
+ "slug": "article-3391",
+ "title": "🎮 A game server manager lets you edit others' tasks and delete their verification!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🎮 A game server manager lets you edit others' tasks and delete their verification!",
+  "A set of vulnerabilities was published on December 13 in Crafty Controller, a self-hosted manager for Minecraft game servers, the most serious rated 8.2 and allowing a registered user to edit scheduled tasks and alert links that are not theirs, and one of them makes it possible to remove two-step verification from someone else's account.",
+  "The problem is of a simple and dangerous type: the system trusts the item number the user sends without checking that they own it, so the attacker changes the number and reaches other people's settings. Another vulnerability in creating API keys, rated 7.6, could raise an ordinary user's privileges, and a login vulnerability allows flooding the service without an account. The fix is in version 4.11.1, so anyone running a server for their children or friends should update immediately and not open the control panel to the public internet, but restrict it to a private network or a list of trusted addresses.",
+  "Simply put: changing one number in a request should not give you the keys to someone else's server.",
+  "Do you run a game server at home, or do you play on ready-made servers?"
+ ]
+}

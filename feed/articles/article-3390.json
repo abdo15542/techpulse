@@ -1,0 +1,22 @@
+{
+ "id": 3390,
+ "slug": "article-3390",
+ "title": "🛡️ The privacy protection app itself raises an attacker's privileges!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ The privacy protection app itself raises an attacker's privileges!",
+  "A vulnerability rated 7.8 in the PureVPN app on Mac devices, in versions up to 7.2.1, allows a program running on the same device to use the high-privilege helper tool without any identity verification, and the exploit is publicly published with no fix so far.",
+  "Virtual private network apps need high privileges to route internet traffic, so they install a helper tool that runs with system privileges. If this tool does not check who is asking it to work, any malicious program that reached your device can command it with its full privileges, bypassing the limits of your ordinary account. The vulnerability does not open your device directly from the internet, but it turns a small infection into full control. The company is said not to have replied to the researcher's report, so the current advice is to remove the app from Mac devices until an update is released, or at least not to run unknown programs alongside it.",
+  "Simply put: a tool that protects your privacy should not be a key without a lock inside your device.",
+  "Do you use a virtual private network app on your daily device?"
+ ]
+}

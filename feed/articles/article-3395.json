@@ -1,0 +1,22 @@
+{
+ "id": 3395,
+ "slug": "article-3395",
+ "title": "🧠 A company sells its subscription with its rival's model and cuts cost by 72%!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 A company sells its subscription with its rival's model and cuts cost by 72%!",
+  "MiniMax added on December 13 the fast model of its rival DeepSeek to all its subscription tiers, running it on its own servers, after subscriber complaints that its stronger model consumes their quota very quickly.",
+  "The idea is dividing the work: the strong model plans and reviews, and the fast, cheap model carries out the repeated research, writing and tests, and the company says cost falls by 72% in usual development tasks with a result close to the strong model working alone, and that the number of completed tasks roughly triples, which are the company's own figures without publishing the test set. The step is rare because companies usually push you to use only their model, but it implicitly admits that the smartest model is not always the practical choice for every small task.",
+  "Simply put: a smart manager and a fast worker are cheaper than a manager doing everything himself.",
+  "Do you pay a monthly artificial intelligence subscription, or do you use the free versions?"
+ ]
+}

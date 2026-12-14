@@ -1,0 +1,22 @@
+{
+ "id": 3388,
+ "slug": "article-3388",
+ "title": "📞 An ordinary customer account can run commands on the call server!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📞 An ordinary customer account can run commands on the call server!",
+  "Two serious vulnerabilities rated 8.8 were disclosed on Sunday, December 13, in the open-source MagnusBilling system, a billing and customer portal system for voice-over-internet services, allowing any registered customer account to run commands on the server.",
+  "The first vulnerability hides in the customer's name itself: the system writes the name into the voicemail configuration file without removing line breaks, so a carefully crafted name can plant an extra setting that executes a command when a voicemail message is left. The second is a missing permission check in the number destinations module, so a customer writes free text that reaches the dial plan directly, and an attacker could reach database data and call records and make international calls at the company's expense. The fix was published in the project code on December 13 with no numbered release yet, so operators should update from the code, verify the fix is present, and review strange customer names and number destinations.",
+  "Simply put: one cheap customer account could open the door to the whole call server.",
+  "Do you trust voice systems at small companies, or do you prefer the big carriers?"
+ ]
+}

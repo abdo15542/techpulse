@@ -1,0 +1,22 @@
+{
+ "id": 3389,
+ "slug": "article-3389",
+ "title": "🧩 A WordPress plugin opens your site's door without a login!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🧩 A WordPress plugin opens your site's door without a login!",
+  "The King Addons plugin for the Elementor editor in WordPress, used on around ten thousand sites, received fixes for three vulnerabilities in version 51.1.91, the most serious rated 8.8 and needing a contributor account, and among them a vulnerability rated 7.1 that needs no login at all.",
+  "The highest-rated vulnerability is of the object injection type, and it could turn into code execution if the site has a suitable plugin or theme. The one that needs no login plants stored malicious text that appears to the site's visitors, and a third lets a contributor download files they have no right to see, and the first thing attackers usually look for is the site configuration file that carries the database password. In the same batch, vulnerabilities were fixed in store, automation and notification plugins used by tens of thousands of sites. The practical rule: update your plugins today and delete what you do not use, because even a disabled plugin leaves its files on the server.",
+  "Simply put: your site is only as safe as the weakest plugin you forgot in it.",
+  "When did you last update your site's plugins?"
+ ]
+}

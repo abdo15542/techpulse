@@ -1,0 +1,22 @@
+{
+ "id": 3396,
+ "slug": "article-3396",
+ "title": "🔑 329 artificial intelligence keys stolen from exposed text logs!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔑 329 artificial intelligence keys stolen from exposed text logs!",
+  "The PostHog analytics platform revealed that an attacker breached its internal systems between December 6 and 8 and stole 329 keys for artificial intelligence services, among them 250 keys for Google services, 26 for OpenAI and 25 for Anthropic, and viewed the names and email of 321 customers.",
+  "The surprise is that the keys were not stolen from a secrets vault, but were sent to the platform as exposed text: customers pasted them into a setup wizard or queries, or they appeared inside artificial intelligence conversation logs sent by their products, so the platform stored them as they arrived. The attacker entered through a chain of vulnerabilities: a flaw in the agent connection server, then a database injection in an old endpoint, then a verification flaw that raised his privileges until he reached two full weeks of logs. The keys were cancelled in cooperation with their providers, but the lesson concerns everyone: do not paste a secret key into any conversation or query, because logs remember everything.",
+  "Simply put: your secret key, once it enters a text log, is no longer secret.",
+  "Have you ever pasted a password or a key into an artificial intelligence conversation?"
+ ]
+}

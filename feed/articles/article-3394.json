@@ -1,0 +1,22 @@
+{
+ "id": 3394,
+ "slug": "article-3394",
+ "title": "💻 AI agents rebuild programs with 59% less code!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💻 AI agents rebuild programs with 59% less code!",
+  "Researchers presented a method called Nanolize that uses artificial intelligence agents to rebuild open-source projects from scratch with 45 to 59% less code on average, while keeping their functions complete, and the code is publicly available.",
+  "The clever trick in the design is that one agent writes the code and another agent, separated from it by a wall, designs the tests, so the code writer cannot cheat on tests it knows in advance or tailor them to its measure. Old programs accumulate layers of temporary solutions until modifying them becomes frightening, and rebuilding them in a cleaner, shorter version means fewer errors and easier maintenance if the tests are truthful. The practical question remains: will the method succeed on huge, tangled projects as it succeeded on selected open-source projects?",
+  "Simply put: less code with the same functions means a lighter program that is easier to fix.",
+  "Do you prefer a feature-rich program or a light, fast one?"
+ ]
+}

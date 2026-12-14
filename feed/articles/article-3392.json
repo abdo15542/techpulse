@@ -1,0 +1,22 @@
+{
+ "id": 3392,
+ "slug": "article-3392",
+ "title": "🤖 An AI agent plugin runs commands on your device without asking you!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🤖 An AI agent plugin runs commands on your device without asking you!",
+  "A vulnerability rated 7.8 was published on December 13 in the OpenIDEA platform for artificial intelligence agents, in version 0.1.57 before 0.1.58, allowing the maker of a malicious plugin to run commands with your privileges without the approval window that is supposed to protect you ever appearing.",
+  "The platform usually asks the user before a plugin runs any executable program, but language server definitions inside plugin files were bypassing this question, so as soon as the agent read or edited a file linked to the plugin, a command chosen by its maker ran on your device. The lesson is wider than one platform: every AI agent plugin is a program with full privileges, and installing it is a trust decision, not a passing click. Update to 0.1.58 or newer, review your installed plugins and their definition files, and delete what you do not know the maker of.",
+  "Simply put: consent that is never asked for does not protect you, so update and review your plugins.",
+  "Do you read plugin permissions before installing them, or do you trust their download counts?"
+ ]
+}
