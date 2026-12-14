@@ -1,7 +1,607 @@
 {
- "count": 3397,
- "generated": "2026-12-14T00:30:43.692158Z",
+ "count": 3457,
+ "generated": "2026-12-14T02:31:22.096357Z",
  "articles": [
+  {
+   "id": 3457,
+   "slug": "article-3457",
+   "title": "⚛️ A new national quantum computing center in Azerbaijan!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3456,
+   "slug": "article-3456",
+   "title": "🤖 Autonomous delivery robots arrive at Dubai Internet City!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3455,
+   "slug": "article-3455",
+   "title": "🚗 Abu Dhabi's autonomous vehicle platform expands to air and sea!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3454,
+   "slug": "article-3454",
+   "title": "🏠 57 AI agents sell Dubai real estate!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3453,
+   "slug": "article-3453",
+   "title": "🔌 50 million rupees for chip design in Pakistan!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3452,
+   "slug": "article-3452",
+   "title": "🏢 An AI investment platform moves its headquarters from France to Doha!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3451,
+   "slug": "article-3451",
+   "title": "💻 A coding agent completes its long task while you guide it as it works!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3450,
+   "slug": "article-3450",
+   "title": "🧠 Major Chinese models run on Huawei chips!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3449,
+   "slug": "article-3449",
+   "title": "📱 7832 votes decide the best phones of 2026!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3448,
+   "slug": "article-3448",
+   "title": "🌍 World leaders demand AI companies stop the attacks!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3447,
+   "slug": "article-3447",
+   "title": "📰 A news reader that sorts your articles on your phone without sending them to the web!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3446,
+   "slug": "article-3446",
+   "title": "🤖 Little Gemini agents, each with its own email and account!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3445,
+   "slug": "article-3445",
+   "title": "📞 AI agents get phone numbers of their own!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3444,
+   "slug": "article-3444",
+   "title": "🎮 Roblox builds your game from a text description, no coding needed!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3443,
+   "slug": "article-3443",
+   "title": "🎙️ Earbuds that record your meeting and transcribe it!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3442,
+   "slug": "article-3442",
+   "title": "📧 A calm email app that learns what matters to you and drafts your replies!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3441,
+   "slug": "article-3441",
+   "title": "💻 A Claude agent keeps working while the slow task runs!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3440,
+   "slug": "article-3440",
+   "title": "🎧 Yellow clip-on earbuds reach the world at the regular version's price!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3439,
+   "slug": "article-3439",
+   "title": "🏭 $465 million to build AI data centers in factories!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3438,
+   "slug": "article-3438",
+   "title": "🧠 An open model that shows researchers every stage of its training!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3437,
+   "slug": "article-3437",
+   "title": "🏭 A robot arm stacks boxes beside workers with no fence!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3436,
+   "slug": "article-3436",
+   "title": "🚚 1700 delivery robots connect to an advanced 5G network!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3435,
+   "slug": "article-3435",
+   "title": "🏭 A robot moves two tons of boxes in two hours without a single error!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3434,
+   "slug": "article-3434",
+   "title": "🤖 A robot face display that changes expressions through software!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3433,
+   "slug": "article-3433",
+   "title": "🤖 The Claude Do It agent opens in 153 countries with no waitlist!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3432,
+   "slug": "article-3432",
+   "title": "🖼️ An image model that breaks your picture into editable layers!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3431,
+   "slug": "article-3431",
+   "title": "💻 A small open model that writes code at double speed!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3430,
+   "slug": "article-3430",
+   "title": "🧠 An AI model that works on a single task for 24 hours!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3429,
+   "slug": "article-3429",
+   "title": "🚀 Satellites tracking airborne targets from orbit!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3428,
+   "slug": "article-3428",
+   "title": "📱 A phone with an 8000mAh battery launches today!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r544-w544-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3427,
+   "slug": "article-3427",
+   "title": "🏦 An AI Agent Spent 54 Hours Inside a Financial Company and Reached 15.6 Million Records!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3426,
+   "slug": "article-3426",
+   "title": "⚖️ Britain Investigates Meta for Blocking Rival Agents From WhatsApp!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3425,
+   "slug": "article-3425",
+   "title": "💻 A Coding Assistant Writes a Small Program Instead of Going Back to the Model Every Time!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3424,
+   "slug": "article-3424",
+   "title": "🎮 The Game Tetris Distracts Attacking AI Agents From Hacking!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3423,
+   "slug": "article-3423",
+   "title": "🚕 Careem's Agent Books Your Ride and Orders Your Food in One Conversation!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3422,
+   "slug": "article-3422",
+   "title": "₿ Finance Giants Fund Protecting Bitcoin From Encryption-Breaking AI!",
+   "date": "2026-12-14",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3421,
+   "slug": "article-3421",
+   "title": "🧮 The Hardest Math Course Draws 70 Students Despite the Rise of AI!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3420,
+   "slug": "article-3420",
+   "title": "🔐 More Than 100 Million Users May Be Minors!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3419,
+   "slug": "article-3419",
+   "title": "📊 99% of Companies Have Faced an Error From AI Agents!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3418,
+   "slug": "article-3418",
+   "title": "🚖 A Cat Stopped a Self-Driving Car for Two Minutes in Miami!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3417,
+   "slug": "article-3417",
+   "title": "🦾 Angel Robotics Is Selling Its Medical Robot Muscles to the World!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3416,
+   "slug": "article-3416",
+   "title": "🚁 A Drone Carries Blood Between Italy's Islands in 40 Minutes Instead of 150!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3415,
+   "slug": "article-3415",
+   "title": "🚗 Volkswagen Will Design Its Own Car Chips Under the Name Lambda 51!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3414,
+   "slug": "article-3414",
+   "title": "🇶🇦 Rubix Studio Builds Qatari Startups With Up to $750,000!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3413,
+   "slug": "article-3413",
+   "title": "🏛️ Abu Dhabi Launches Fateen and an AI Government Procurement Assistant!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3412,
+   "slug": "article-3412",
+   "title": "🏢 du Launches a Dedicated Arm for AI Data Centers in the UAE!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3411,
+   "slug": "article-3411",
+   "title": "📉 Phone Shipments in China Plunge 30.7% in a Single Month!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3410,
+   "slug": "article-3410",
+   "title": "☁️ Meizu Is Shutting Down Its Cloud Service Outside China in Early 2027!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3409,
+   "slug": "article-3409",
+   "title": "🧬 Tiny Robots Assemble Inside the Intestines and Heal Their Wounds With Electricity!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3408,
+   "slug": "article-3408",
+   "title": "📱 Android 18 Arrives in Beta With Stronger Protection for Your Privacy!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3407,
+   "slug": "article-3407",
+   "title": "📲 An AI phone for business is unveiled in Dubai!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3406,
+   "slug": "article-3406",
+   "title": "🔍 Can AI find your store? A tool checks your site for free!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3405,
+   "slug": "article-3405",
+   "title": "📱 Seven new features are coming to Android phones this month!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3404,
+   "slug": "article-3404",
+   "title": "⚖️ A ransomware gang claims it stole 70,000 records from a UAE law firm!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3403,
+   "slug": "article-3403",
+   "title": "🛰️ Your phone connects straight to a satellite: a new service in Seychelles!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3402,
+   "slug": "article-3402",
+   "title": "🤖 Your AI agent gets its own Android phone in the cloud!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3401,
+   "slug": "article-3401",
+   "title": "🔑 An unsubscribe link opens your account on a famous Q&A platform!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3400,
+   "slug": "article-3400",
+   "title": "📡 A long network name kills a Tenda router, with no fix yet!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3399,
+   "slug": "article-3399",
+   "title": "☁️ A storage outage takes down dozens of Microsoft cloud services!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3398,
+   "slug": "article-3398",
+   "title": "👓 Apple is preparing smart glasses and a home robot for 2027!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3397,
    "slug": "article-3397",
