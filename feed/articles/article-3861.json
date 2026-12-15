@@ -1,0 +1,22 @@
+{
+ "id": 3861,
+ "slug": "article-3861",
+ "title": "🇨🇳 Samples of a new Chinese AI chip reach major customers!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r587-w587-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🇨🇳 Samples of a new Chinese AI chip reach major customers!",
+  "Chinese company Hygon officially launched its fourth-generation AI accelerator, the DCU 4G, on December 14 and began delivering engineering samples to some major customers and ecosystem partners to test the hardware and software, after internal tests matched design expectations. The company warned that the product has not yet achieved large-scale sales revenue.",
+  "The chip uses a multi-chiplet design combined into a single processor and targets large-model training, high-throughput inference and cooperative agent systems, with wider memory, greater bandwidth and compatibility with mainstream AI software. The company president admitted that a single domestic chip still lags advanced global products because of manufacturing technology, and that the answer is linking many chips into giant systems; a sister company showed a cabinet linking 192 accelerator cards and a design for a 100,000-card cluster.",
+  "Simply put: China is offsetting the single-chip gap with an army of interconnected chips.",
+  "Can giant systems make up for the superiority of a single chip?"
+ ]
+}

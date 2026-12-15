@@ -1,0 +1,22 @@
+{
+ "id": 3838,
+ "slug": "article-3838",
+ "title": "🛡️ A hardware guard locks up a rogue AI agent in fractions of a second!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🛡️ A hardware guard locks up a rogue AI agent in fractions of a second!",
+  "Nvidia launched on December 14 an open security platform for AI agents combining two layers: software called OpenShell that defines what the agent can access while it works, and a hardware layer called Sentry that continuously monitors its behavior on separate data processors from the BlueField-4 series.",
+  "The idea is that the guard does not run on the same processor as the agent, so the agent cannot switch it off or deceive it, and if it tries to step outside its approved limits it is quarantined in fractions of a second. Major companies support the platform, including Anthropic, Arm, Microsoft and Oracle, but the company has not yet published comparative performance tests, so the promises remain a direction needing practical proof.",
+  "Simply put: instead of asking the agent to comply, we placed a policeman outside its body to watch it.",
+  "Would you trust an AI agent reaching your accounts without an independent guard?"
+ ]
+}

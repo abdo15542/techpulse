@@ -1,0 +1,22 @@
+{
+ "id": 3842,
+ "slug": "article-3842",
+ "title": "🪟 A fake notification plants a backdoor in your website!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🪟 A fake notification plants a backdoor in your website!",
+  "Security researchers warned on December 14 of a supply-chain compromise in the popular Popup Maker plugin for WordPress websites, whose installations exceed 600,000 sites: attackers poisoned the plugin's official notification feed with a malicious notification that runs JavaScript in the site admin's browser the moment they open the dashboard.",
+  "The malware exploits the logged-in admin's session to install a fake plugin named File Upload Manager that creates hidden admins, allows login without a password, executes code and steals data. The infected versions run from 1.17.1 to 1.24.0, and about 300,000 sites are still on them. The fix is updating to 1.25.0 from outside the dashboard itself, then scanning the site for accounts and backdoors, because updating alone does not clean the compromise.",
+  "Simply put: even an official notification inside your site can turn into an attack.",
+  "Do you update your site's plugins as soon as new versions are released?"
+ ]
+}

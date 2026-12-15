@@ -1,0 +1,22 @@
+{
+ "id": 3859,
+ "slug": "article-3859",
+ "title": "🤖 $126 million for data that teaches robots to work through human eyes!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r587-w587-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 $126 million for data that teaches robots to work through human eyes!",
+  "Startup Meka raised $126 million on December 14 in a third round led by Lightspeed at a $1.4 billion valuation, just two months after a $60 million second round, a fast pace even by today's AI funding standards. Founded in April 2025, the company has passed $100 million in annual revenue and is targeting $300 million by year-end.",
+  "Meka sells robot training data: first-person videos of people performing physical tasks, which it processes into datasets that train the models controlling robots. Its customers are major AI labs building foundation models for robots. Robots need huge amounts of real-world data to learn grasping and movement, and such data is far rarer than the text and images available online.",
+  "Simply put: the robot race has created a new gold rush, but its metal is training data.",
+  "Would you let your daily tasks be filmed to train future robots?"
+ ]
+}

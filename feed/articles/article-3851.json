@@ -1,0 +1,22 @@
+{
+ "id": 3851,
+ "slug": "article-3851",
+ "title": "✈️ One Microsoft outage canceled 287 flights and affected 51,000 passengers!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Companies"
+ ],
+ "body": [
+  "✈️ One Microsoft outage canceled 287 flights and affected 51,000 passengers!",
+  "Azure cloud services returned to operation after an outage that began on the evening of December 13 in storage infrastructure across several regions, caused by server-management software that kept stopping suddenly or failing to start with signs of memory corruption. Microsoft confirmed it was not a cyberattack. More than 99.99 percent of the affected virtual machines and primary databases recovered.",
+  "The clearest damage was at Indian airline IndiGo, where booking and check-in systems went down at dawn on December 14, canceling 287 flights out of 2,253 and affecting 51,264 passengers, of whom 31,134 were rebooked and 3,497 chose refunds. The company activated backup procedures after midnight and systems returned around six in the morning.",
+  "Simply put: an outage in distant servers can paralyze entire airports on another continent.",
+  "Do airlines depend more than they should on a single cloud?"
+ ]
+}

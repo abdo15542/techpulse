@@ -1,0 +1,22 @@
+{
+ "id": 3882,
+ "slug": "article-3882",
+ "title": "🔍 Florida subpoenas Meta over its Muse agent and message privacy!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔍 Florida subpoenas Meta over its Muse agent and message privacy!",
+  "Florida Attorney General James Uthmeier said on December 14 that his office sent a formal subpoena to Meta regarding its new AI agent Muse, joining other states investigating whether the platform improperly accessed users' personal data, following reports that the agent accessed their text messages without clear permission.",
+  "Montana's attorney general said last month he is leading a multi-state investigation into concerns that the agent collects information about its users' contacts who never signed up for it, and demanded information about creating pages for people in users' lives, minors' use of the agent and age-verification mechanisms. Meta said safety and security are a top priority, that it strengthened the agent with extensive testing, and that it looks forward to sharing more with Florida's office.",
+  "Simply put: the agent that helps you with everything may know more about you and your acquaintances than you think.",
+  "Would you let an AI agent read your messages and contacts?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3850,
+ "slug": "article-3850",
+ "title": "🔄 A new app inherits the old one's place and data without starting from zero!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phones"
+ ],
+ "body": [
+  "🔄 A new app inherits the old one's place and data without starting from zero!",
+  "Apple added in the iOS 27.2 and iPadOS 27.2 updates an App Replacement feature: a developer can move their users from an old app to a new app serving the same purpose. When the new app is first opened, a window appears to transfer data and settings, and after confirmation the new one inherits the old one's settings, icon and position on the home screen, then the old one is deleted automatically once the transfer is complete.",
+  "Both apps must be in the same developer account with the same core purpose, and the new one must obtain a special permit from Apple; the feature is not limited to browsers. The step came after European pressure, since European browsers with engines other than Apple's need a separate app, and moving users to them manually was difficult.",
+  "Simply put: switching apps has become like changing the cover while everything stays in place.",
+  "Would it bother you for an old app to disappear automatically after its data is transferred?"
+ ]
+}

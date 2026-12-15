@@ -1,0 +1,22 @@
+{
+ "id": 3873,
+ "slug": "article-3873",
+ "title": "🔐 A digital wallet shipping leak grows to 114,000 customers!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A digital wallet shipping leak grows to 114,000 customers!",
+  "Trezor, maker of hardware cryptocurrency wallets, announced on December 14 an expansion of a breach at its shipping partner, with two new datasets adding 114,133 customers to those affected: 10,169 recent orders between November 8 and December 4, and 103,964 old orders, most dating back to 2021, whose owners the partner had not anonymized as company policy requires, in addition to notifying 7,161 customers who used the anonymous pickup service. The first disclosure in November covered about 27,000 orders.",
+  "The exposed data included names, phone numbers, shipping addresses, email addresses and order details, while the company confirmed its own systems were not breached and devices, wallet backups, PINs and passphrases were unaffected. The shipping partner cut its retention of order data from 90 days after delivery to just 24 hours, and the company warned of scam calls reported by some customers exploiting real order details to sound convincing.",
+  "Simply put: your wallet is safe, but your home address and phone number at the shipping company were not.",
+  "Do you check who keeps your shipping data and for how long?"
+ ]
+}

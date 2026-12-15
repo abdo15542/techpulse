@@ -1,0 +1,22 @@
+{
+ "id": 3879,
+ "slug": "article-3879",
+ "title": "🧾 Salesforce sells AI agents by credit, not by seat!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧾 Salesforce sells AI agents by credit, not by seat!",
+  "Salesforce presented on December 10 a hybrid pricing model combining seat licenses for human users with flexible credits and special billing for AI agents, with credits costing $500 per 100,000 credits, at one cent for a simple read or write and ten cents for multi-element work or updates that trigger existing automation.",
+  "Personal agents working on behalf of a licensed employee receive pooled monthly quotas ranging from 200 actions per user in starter editions to 12,500 actions in the top editions, while independent enterprise agents will receive no free quota and their billing will begin in February 2027 with 30 days' written notice. The company will also make external agents' access to its data an independent revenue source.",
+  "Simply put: if the agent replaces the employee, the company still wants to charge for its work.",
+  "Would your company accept a bill that changes with the number of agent actions?"
+ ]
+}

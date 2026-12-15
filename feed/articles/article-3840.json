@@ -1,0 +1,22 @@
+{
+ "id": 3840,
+ "slug": "article-3840",
+ "title": "🐍 Malware that sleeps until your famous library wakes up!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐍 Malware that sleeps until your famous library wakes up!",
+  "Security researchers uncovered a campaign called Dev Gating that since late September planted eight malicious packages in the PyPI repository for Python packages, disguised as small developer tools that do not imitate famous names, so the usual typosquatting checks fail to catch them.",
+  "The trick is that the packages come in pairs: one carries an encrypted payload and the other its activation key, and the malware only runs if the famous Requests library is already loaded in the same process, so it looks clean in any isolated check. When it runs, it fetches a second stage from the internet and plants a file that runs with every Python startup even after the package itself is deleted. The advice: test new packages together with your project's full libraries, and watch for strange startup files.",
+  "Simply put: the malware only wakes when its neighbor opens the door for it.",
+  "Do you test new packages alone or with your whole project?"
+ ]
+}

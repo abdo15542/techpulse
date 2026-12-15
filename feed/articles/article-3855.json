@@ -1,0 +1,22 @@
+{
+ "id": 3855,
+ "slug": "article-3855",
+ "title": "🎯 A machine tracks the tumor as it moves and strikes it with radiation: $130 million!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Health"
+ ],
+ "body": [
+  "🎯 A machine tracks the tumor as it moves and strikes it with radiation: $130 million!",
+  "American company Reflexion raised $130 million in funding on December 14, including a large strategic investment from a global health-technology company whose name was not announced, to accelerate the rollout of its Scintix platform for autonomous, biologically guided radiotherapy: the machine uses the tumor's own signals to direct radiation at it moment by moment as it moves inside the body, instead of relying on earlier static images.",
+  "Its new X2 platform provides twenty times greater positron emission tomography imaging sensitivity and a field of view more than four times wider than the first generation. A clinical follow-up registry showed complete local control in the studied lung and bone tumors without major toxicity, and the platform is cleared for specific lung and bone tumors, while an additional tracking feature still awaits regulatory clearance.",
+  "Simply put: the tumor itself shows the machine where it is.",
+  "Will treatment guided by the body's own signals fundamentally change cancer treatment?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3876,
+ "slug": "article-3876",
+ "title": "🏦 A British investment platform breach reaches customer data!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏦 A British investment platform breach reaches customer data!",
+  "British investment platform AJ Bell confirmed on December 14 that an unauthorized party accessed information relating to a small number of its customers through its platform, in an attack believed to have occurred on Friday, December 11. It suspended some online services over the weekend while dealing with the incident, then restored them all, and began contacting affected customers to explain what happened and offer support.",
+  "The platform, whose customers numbered 796,000 and assets under management 126 billion pounds sterling at the end of September, confirmed customer assets and investments are safe and it does not believe login data was affected, but it did not announce what type of information the attacker accessed or exactly how many were affected, describing them as a very small percentage. It notified the relevant regulatory and security authorities, and the incident comes just five days after a rival British investment platform announced a breach exposing customers' names, dates of birth and balances.",
+  "Simply put: two investment platforms in one country breached in one week, and data is the loot, not money.",
+  "Have you enabled two-step verification on all your financial accounts?"
+ ]
+}

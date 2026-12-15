@@ -1,0 +1,22 @@
+{
+ "id": 3852,
+ "slug": "article-3852",
+ "title": "🚫 Nvidia halts even the permitted chips to China!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🚫 Nvidia halts even the permitted chips to China!",
+  "Nvidia told its customers in China that it is halting shipments of several AI chips that already comply with American export restrictions, according to reports on December 15, retreating from its strategy since 2022 of selling weaker permitted versions to maximize its sales there. The halt covers four products including the L20, RTX Pro 5000 and 6000D, chips mainly for running models, though Chinese companies have used them to train smaller models.",
+  "Small trial shipments scheduled in December for the new RTX Pro 5500 chip were also canceled; major Chinese companies had ordered more than three million cards of it worth over $35 billion. No reason or duration for the halt was mentioned, and the company did not comment. Nvidia's revenue from customers based in China and Hong Kong jumped to $11.05 billion in the quarter ending in late October, from $2.97 billion a year earlier.",
+  "Simply put: even the permitted door can suddenly close in the chip war.",
+  "Can China make up for Nvidia chips with its local industry?"
+ ]
+}

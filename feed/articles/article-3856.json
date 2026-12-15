@@ -1,0 +1,22 @@
+{
+ "id": 3856,
+ "slug": "article-3856",
+ "title": "🏥 A new extortion gang targets hospitals: about 100 victims in six months!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏥 A new extortion gang targets hospitals: about 100 victims in six months!",
+  "Security researchers spotted on December 14 a new extortion gang called Bupa Project, whose earliest known breaches were in May 2026 and first victims on the leak site in late June. Its attacks then accelerated in October until its list reached about 95 to 114 victims by December 9, numbers the gang claims and not all verified. About 30 percent of victims are from the health sector: medical groups, hospitals and care homes, in addition to municipalities, water utilities, schools, a university and law firms, with most victims of known location in the United States.",
+  "The gang enters with stolen login credentials through internet-exposed remote-control ports or compromised virtual networks, without needing vulnerabilities, then steals the data first and encrypts the devices afterward demanding a ransom, and there is no free decryption tool. In one medical case, the attackers reached treatment, billing and insurance records, and the victim appeared on the leak site after 53 days with a claim of stealing more than 100 gigabytes.",
+  "Simply put: one stolen password can paralyze an entire hospital.",
+  "Do hospitals protect their patients' data well enough?"
+ ]
+}

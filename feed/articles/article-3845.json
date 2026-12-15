@@ -1,0 +1,22 @@
+{
+ "id": 3845,
+ "slug": "article-3845",
+ "title": "⚡ 20 million tokens per minute for a giant Chinese computing node!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "⚡ 20 million tokens per minute for a giant Chinese computing node!",
+  "Sugon and Qingcheng Jizhi completed adapting an inference engine called Qitu to the giant ScaleX 40 computing node, and tested it on a language model with a trillion parameters and inputs about 85,000 tokens long, the hardest long-text tests for data centers.",
+  "Input processing speed reached 20.26 million tokens per minute, about 19 percent higher than the systems in the comparison, under the same first-response time condition for everyone. The figure concerns processing long inputs in a complete system, not the speed of generating replies, and it is a sign of China's race to build local AI infrastructure rivaling American systems.",
+  "Simply put: whoever processes longer texts faster serves more users at lower cost.",
+  "Will hardware speed decide the AI race, or will the models?"
+ ]
+}

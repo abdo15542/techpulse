@@ -1,0 +1,22 @@
+{
+ "id": 3880,
+ "slug": "article-3880",
+ "title": "🛑 An instant stop button halts a rogue AI agent while it works!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛑 An instant stop button halts a rogue AI agent while it works!",
+  "CrowdStrike announced an expansion of its collaboration with Nvidia to bring the AI Kill Switch feature from its security platform to a secure runtime environment for autonomous agents, so it detects malicious instructions and dangerous behavior and then terminates the rogue agent while it performs its task inside that environment, not after it finishes.",
+  "The company is also evaluating a new Nvidia acceleration technology to speed processing of its security models that detect prompt injection and malicious messages directed at AI systems, with tests showing processing up to 20 times faster. Security officials at major global banks endorsed the collaboration, with plans to integrate sensors monitoring processes, files and network traffic inside agent isolation sandboxes.",
+  "Simply put: the autonomous agent now has an off switch the security team presses the moment it deviates.",
+  "Should every AI agent have an instant stop button?"
+ ]
+}

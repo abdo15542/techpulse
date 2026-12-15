@@ -1,0 +1,22 @@
+{
+ "id": 3877,
+ "slug": "article-3877",
+ "title": "☁️ A new outage hits Teams and Microsoft 365 services in Europe!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Microsoft"
+ ],
+ "body": [
+  "☁️ A new outage hits Teams and Microsoft 365 services in Europe!",
+  "Microsoft investigated on December 14 a new problem that took down multiple Microsoft 365 services including Teams and Office on the web, just days after fixing an Azure cloud outage over the weekend. Most reports came from the European region while the full scope remained under investigation, and file-sharing services, cloud storage for businesses, the admin center and protection tools were also affected, meaning errors or delays when viewing files, opening documents and accessing chats and meetings.",
+  "The company confirmed the problem is in the Azure Front Door network routing layer in Western Europe, that it is investigating the root cause and mitigation options, and that it began rerouting requests to alternative infrastructure allowing some recovery, but a full fix will take longer. It has not yet said whether the incident is linked to the previous Azure outage, which it attributed to a software component flaw rather than a cyberattack, and Outlook was not among the affected services this time.",
+  "Simply put: two major outages in one week remind companies that their whole cloud is in one basket.",
+  "Could your company work a full day if its cloud services stopped?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3848,
+ "slug": "article-3848",
+ "title": "🧭 Claude chooses its own model: the cheap one for simple tasks and the strongest for hard ones!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧭 Claude chooses its own model: the cheap one for simple tasks and the strongest for hard ones!",
+  "Anthropic launched on December 14 an experimental mode called Auto for Claude Enterprise customers. It reads the first message in each new conversation, then chooses the right model and effort level by itself: the small Haiku 5.5 model for short tasks like summarizing email and proofreading text, the mid-range Sonnet 5.5 for daily work like drafting and accounting, and the strongest, Opus 5.5, for multi-step analyses and strategies.",
+  "The chosen model usually stays fixed throughout the conversation to save cost, since reusing the cached context costs only about 5 to 10 percent of the usual price. There is no extra fee for the router itself, so each conversation is billed at its model's price, and the company says total cost stayed almost unchanged in its tests. The mode is optional, controlled by the organization's admin, and unavailable for some strict privacy settings.",
+  "Simply put: instead of guessing which model you need, the assistant now decides for you.",
+  "Do you prefer the assistant to choose its own model, or to always choose it yourself?"
+ ]
+}

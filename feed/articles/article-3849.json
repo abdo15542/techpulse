@@ -1,0 +1,22 @@
+{
+ "id": 3849,
+ "slug": "article-3849",
+ "title": "📱 Describe the widget you want and Claude builds it on your phone screen!",
+ "date": "2026-12-15",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📱 Describe the widget you want and Claude builds it on your phone screen!",
+  "The Claude app now builds custom home-screen widgets from a simple text description, including their look and colors, with ready-made templates in the settings. The widget can connect to your services or websites and request updates from Claude even while the app is closed, and tapping it may open exactly what you need, like a join button for your next meeting.",
+  "Widgets usually update every 15 to 60 minutes and cannot access your geographic location, so the weather city is set manually. Every request from the widget counts toward your usage limit, capped at 30 requests per day per widget on a single device, and you cannot share your widgets with others yet. The feature is experimental for paid-plan subscribers, on Android 12 and newer and iPhone and iPad with version 26.4 and newer.",
+  "Simply put: your phone screen is now designed by speaking, not by programming.",
+  "What is the first widget you would describe for your home screen?"
+ ]
+}
