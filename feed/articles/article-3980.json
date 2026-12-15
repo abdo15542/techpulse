@@ -1,0 +1,22 @@
+{
+ "id": 3980,
+ "slug": "article-3980",
+ "title": "🤖 Software that moves your robot's intelligence to a cheaper chip!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Software that moves your robot's intelligence to a cheaper chip!",
+  "Korean company DEEPX announced on December 15 that it will publicly showcase DX Newton in January, software designed to move robot intelligence developed on powerful GPUs onto its low-power chips while preserving as much of the original code as possible.",
+  "The problem is that robot AI is usually developed on expensive, power-hungry GPUs, then becomes hard to port at mass-production time to cheaper, cooler chips, taking weeks or months; the company aims to cut that to hours, with no announced date for customer availability. It will also show its next chip, built on a 2-nanometer process and targeting 80 trillion operations per second at about 5 watts to run language models on the device itself, but it is still in development: first physical samples next March and full mass production in 2028.",
+  "Simply put: develop on the powerful and expensive, deploy on the cheap and efficient, without rewriting everything.",
+  "Does it matter to you that your home robot works without a cloud connection at all?"
+ ]
+}

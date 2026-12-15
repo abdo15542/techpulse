@@ -1,0 +1,22 @@
+{
+ "id": 3986,
+ "slug": "article-3986",
+ "title": "🛡️ A fake notice in your site dashboard plants a backdoor!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A fake notice in your site dashboard plants a backdoor!",
+  "Security researchers warned on December 14 that the notifications feed of the Popup Maker plugin for WordPress, used on more than 600,000 sites, had been compromised, serving a malicious notice that runs code in the admin's browser as soon as they open the dashboard.",
+  "The flaw affects versions 1.17.1 to 1.24.0, because the plugin's filter allows a script element inside notices; the notice loaded a file from a domain very similar to the official one and used the logged-in admin session to upload a fake plugin that creates hidden admin accounts, grants passwordless access, file management and code execution, and sends login details to the attackers. Six upload attempts were observed on one site seconds after dashboard pages were opened, with no click at all, and the malicious notice was still being served from the official feed at the last check on December 14. The advice is not to open the dashboard to update, but to update to version 1.25.0 from the hosting panel, then delete the stored notice and inspect accounts and plugins, because updating alone does not remove what was planted.",
+  "Simply put: the most dangerous button on your site may be opening the dashboard itself before updating.",
+  "Do you update your site's plugins as soon as their security releases come out?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3972,
+ "slug": "article-3972",
+ "title": "🛡️ A hack shuts down a billing company's systems and checks its customers' data!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A hack shuts down a billing company's systems and checks its customers' data!",
+  "An Australian energy company confirmed on December 15 that a cyberattack on its subsidiary for bill payment and utility comparison services allowed access to customer systems, so it shut down the subsidiary's systems as a precaution during the investigation.",
+  "The company says it has not yet determined how many people are affected or what data was accessed, and that access to the systems alone does not mean specific records were read or copied. The subsidiary operates with an app and systems separate from the parent company, so there is no confirmation that the core energy systems themselves were breached. The two companies advised anyone who used the service to be wary of unusual messages, emails, and calls exploiting knowledge of bill details. The incident comes after a data theft in August that included names, addresses, dates of birth, phone numbers, account details, and parts of card numbers, without the company saying the two incidents follow the same pattern.",
+  "Simply put: hacking one subsidiary is enough to shut down an entire service until it is known what was actually stolen.",
+  "Do you check your bill messages more carefully after breach news like this?"
+ ]
+}

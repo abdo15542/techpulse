@@ -1,0 +1,22 @@
+{
+ "id": 3962,
+ "slug": "article-3962",
+ "title": "🛡️ AI-Powered Hacking Wave Hits NASA and 80 Government Agencies!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ AI-Powered Hacking Wave Hits NASA and 80 Government Agencies!",
+  "On December 14, a wave of AI-assisted breaches was revealed to have hit the US space agency NASA, the Department of Energy and the Patent Office, along with around 80 federal and local government agencies, through a flaw in Microsoft's well-known web server software.",
+  "The breaches were discovered in recent days because the two hackers accidentally exposed their data online, and their records included a list of victims and a step-by-step explanation of how AI tools helped with the hacking. Victims included a nuclear laboratory, a former atomic weapons testing site, federal courts, and health and environmental agencies, and in NASA's case the data pointed to stolen credentials and email files. The Patent Office said it detected a deliberate breach but that its impact was very limited, while NASA did not comment. Experts say AI lets attackers work up to 100 times faster than before, and that the two hackers' potential victims alone exceed 300.",
+  "Simply put: one flaw in widespread software, plus AI speeding up the attack, and dozens of agencies fall within days.",
+  "Do you update your organisation's servers as soon as security fixes are released?"
+ ]
+}

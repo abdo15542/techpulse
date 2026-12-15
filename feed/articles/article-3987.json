@@ -1,0 +1,22 @@
+{
+ "id": 3987,
+ "slug": "article-3987",
+ "title": "🪙 A 198-byte signature protects Bitcoin from quantum!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Bitcoin"
+ ],
+ "body": [
+  "🪙 A 198-byte signature protects Bitcoin from quantum!",
+  "Arthema Labs announced on December 14 a digital signature scheme called Winter Solstice, designed to protect Bitcoin from the threat of quantum computers, offered under a free licence limited to the Bitcoin ecosystem, with a technical paper and open implementation for community evaluation, without that meaning the network has adopted it.",
+  "The signature is only 198 bytes, about one-twelfth the size of an officially approved post-quantum signature, because larger signatures consume more block space and increase congestion and transaction costs. It is designed to replace Bitcoin's two current signature schemes and fit the existing infrastructure, with new 20-byte addresses like today's. Each key is used once and then retired, and the company estimates forging a single signature would take about 17 months even for an attacker with mining power equal to the entire Bitcoin network, can only begin after the transfer is broadcast, and loses its value about an hour after confirmation, estimates by the company that independents have not yet verified.",
+  "Simply put: quantum protection at a small size that does not choke the network, if it withstands expert scrutiny.",
+  "Are you worried about your cryptocurrencies from future quantum computers?"
+ ]
+}

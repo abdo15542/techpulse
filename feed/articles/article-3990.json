@@ -1,0 +1,22 @@
+{
+ "id": 3990,
+ "slug": "article-3990",
+ "title": "🚗 A Car Battery With No Software Inside It!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r600-w600-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Smart Cars"
+ ],
+ "body": [
+  "🚗 A Car Battery With No Software Inside It!",
+  "On December 15, NXP announced that the Changan Nevo Q06 electric car uses a battery-pack architecture that separates hardware from software, describing it as the first production application of a battery solution with no software inside the pack itself.",
+  "In conventional systems, the pack houses a dedicated control unit and embedded software that estimates charge and health, diagnoses faults, and makes control decisions, but here the core and application software and battery-management algorithms all run in the car's central domain computer, while the pack focuses only on sensing, monitoring, and actuation. The program relies on two of the company's chips: one for cell monitoring and another as a communications gateway, and NXP says redistributing functions this way simplifies design, reduces development complexity, shortens development cycles, makes software maintenance and version management easier, speeds up updates, and keeps costs in check. The solution was developed jointly by Changan's battery-systems team and NXP engineers.",
+  "Simply put: the battery senses and acts, and the car's central brain thinks and decides.",
+  "Would you prefer your car's software updated from one central place?"
+ ]
+}

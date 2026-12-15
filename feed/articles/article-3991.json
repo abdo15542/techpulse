@@ -1,0 +1,22 @@
+{
+ "id": 3991,
+ "slug": "article-3991",
+ "title": "⚙️ One Chip Quietly Drives Your Car's Motor!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r600-w600-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "⚙️ One Chip Quietly Drives Your Car's Motor!",
+  "On December 15, German company Elmos unveiled two new chips for smart motor control, each combining the control, measurement, and power electronics needed to run a motor on a single chip, needing no more than five external components.",
+  "The chips are designed for air-conditioning flaps, air vents, and small actuators in cars, and they include a freely programmable microcontroller and a high-precision measurement system, so motor control can be tailored to each application's requirements, and they connect to the car's other units via a network interface that addresses connected devices automatically, making integration into the car's network easier. The chips withstand electrostatic discharge of up to 15 kilovolts, one for three-phase brushless motors and the other for bipolar stepper motors, both for precise, ultra-quiet control in low-power applications. Final samples are available now, first series production is scheduled for 2027, and the goal is to save board space and lower overall system cost.",
+  "Simply put: a small motor in your car is driven by one silent brain instead of many circuits.",
+  "Does the sound of air vents and small motors in your car bother you?"
+ ]
+}

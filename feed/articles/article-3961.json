@@ -1,0 +1,22 @@
+{
+ "id": 3961,
+ "slug": "article-3961",
+ "title": "🏭 AI Data Centre Runs Off-Grid on Biomass Power!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏭 AI Data Centre Runs Off-Grid on Biomass Power!",
+  "On December 15, French startup Calcor raised 31 million euros in seed funding to build AI data centres next to ready-made power sources in Europe, instead of waiting years for new electricity grid connections.",
+  "The company was founded in Paris in 2025 and employs ten people, and its first site in Normandy will have 22 megawatts of capacity in its first phase, designed to run entirely off-grid on power from a neighbouring biomass plant with gas as backup, with delivery planned for December 2027. In Paris and Europe's major data centre hubs, getting a new grid connection can take 7 to 10 years, while construction itself takes only one or two years. Calcor aims to cut the time from site selection to operation to around two years, compared with an average of six years for traditional projects, by reusing existing grid capacity, plants and industrial land. Its project pipeline exceeds 800 megawatts across France, the Nordic countries and Austria, but that is planned capacity, not signed, and the company has not yet announced a customer; the funding will cover its work through 2027 to prepare the first sites for construction and secure infrastructure financing.",
+  "Simply put: instead of bringing electricity to the computers, you bring the computers to where the electricity already is.",
+  "Will off-grid data centres succeed in solving AI's energy crisis?"
+ ]
+}

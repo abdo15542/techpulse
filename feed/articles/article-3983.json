@@ -1,0 +1,22 @@
+{
+ "id": 3983,
+ "slug": "article-3983",
+ "title": "🛡️ Orphan vulnerabilities close themselves when their interface disappears!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Orphan vulnerabilities close themselves when their interface disappears!",
+  "Rapid7 launched version 8.64 of its vulnerability management platform on December 14, adding a network interface inventory model that updates each device's interface list at every authenticated scan and closes findings left behind on interfaces that no longer exist.",
+  "The problem is that networks never stand still: an operating system renames an interface, a Windows adapter identifier changes, a laptop moves between docking stations, or a network card is replaced, leaving an open vulnerability finding tied to a vanished interface that cannot be rescanned, inflating vulnerability counts, risk scores and compliance reports. The model compares the full interface list reported by the scan engine with its records, closing findings for absent interfaces, closed ports on the primary interface and duplicates, while preserving the device's history and tags. It closes nothing except on a completed authenticated scan with full evidence, so when in doubt the finding stays open; the feature is generally available but off by default and enabled through support.",
+  "Simply put: your vulnerability list reflects today's network, not interfaces that vanished months ago.",
+  "Would you trust automatic closure of vulnerability findings at your company?"
+ ]
+}

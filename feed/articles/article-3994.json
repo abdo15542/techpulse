@@ -1,0 +1,22 @@
+{
+ "id": 3994,
+ "slug": "article-3994",
+ "title": "⚛️ A Qubit That Lives on a Material's Surface, Not Inside It!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r600-w600-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Quantum Computing"
+ ],
+ "body": [
+  "⚛️ A Qubit That Lives on a Material's Surface, Not Inside It!",
+  "Researchers at the Universities of Chicago and Northwestern built a qubit that sits directly on a material's surface, with the work announced on December 15, and it holds quantum information for a duration close to leading qubits placed just below the surface.",
+  "The qubit is a small organic molecule called pentacene fixed on a thin flake of hexagonal boron nitride, and until now spin qubits had to live inside a three-dimensional crystal that protects them but keeps them away from the surface. Surface defects helped the molecules gather and align standing in a uniform direction, and replacing pentacene's hydrogen atoms with deuterium, together with noise-protecting pulses, extended coherence time to 214 microseconds at extremely cold temperatures, and the qubits also worked at room temperature but for shorter periods. The qubit already senses magnetic signals from neighboring hydrogen nuclei and electron spins, opening the door to surface quantum sensors that need no host crystal.",
+  "Simply put: a single molecule standing on a surface holds a quantum state and senses what is around it.",
+  "Can you imagine molecule-sized quantum sensors in your phone one day?"
+ ]
+}

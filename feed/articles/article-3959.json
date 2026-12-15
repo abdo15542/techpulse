@@ -1,0 +1,22 @@
+{
+ "id": 3959,
+ "slug": "article-3959",
+ "title": "🍽️ One Operator Supervises 6 Robots in a Hotel!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robots"
+ ],
+ "body": [
+  "🍽️ One Operator Supervises 6 Robots in a Hotel!",
+  "On December 15, Chinese company Xingyuan launched Duet, a robot operations system made up of an operating system and a control arm, allowing a single operator to supervise six robots working at the same site.",
+  "The system was tested in a hotel in Nanjing, where the robots started work on day five and the task handover was completed on day ten. In a dish-wiping task they completed 532 cycles, with 37 manual interventions averaging 7.6 seconds each, so total intervention time was under 5 minutes, just 1.46 percent of all operating time. The idea is that manual intervention is part of the system itself: the robots work first, then the correction data feeds back into the model so it learns from it. The company plans to start marketing in the first quarter of 2027, aiming for a single operator to supervise more than a hundred robots within two years.",
+  "Simply put: the robot works, the human steps in for a few seconds, and every intervention teaches the robot more.",
+  "Would you accept a robot setting your table in a hotel or restaurant?"
+ ]
+}

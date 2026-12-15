@@ -1,0 +1,22 @@
+{
+ "id": 3971,
+ "slug": "article-3971",
+ "title": "🖥️ A mini computer that runs AI models in your home!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computers"
+ ],
+ "body": [
+  "🖥️ A mini computer that runs AI models in your home!",
+  "On December 15, Palit, known for its graphics cards, announced its entry into the mini-PC market with a desktop device built around a super AI chip, aimed at running models on the device itself rather than in the cloud.",
+  "The chip combines a twenty-core processor with graphics packing 6,144 compute cores, and its unified memory shared between processor and graphics reaches up to 128 gigabytes as the platform maximum, allowing larger language models to be loaded locally, although the company has not announced the memory of the version that will be sold, its price, its date, its ports, dimensions, or cooling. The idea is that a personal AI agent can read your project documents and prepare a summary while you work on something else, without sending your files to a cloud service, and that image generation and video editing tools can run locally when they support the acceleration.",
+  "Simply put: a small data center's power on your desk, and your files never leave your room.",
+  "Would you buy a mini computer to run AI locally instead of cloud subscriptions?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3982,
+ "slug": "article-3982",
+ "title": "🎮 A gaming app that opens in 1.7 seconds and saves your memory!",
+ "date": "2026-12-15",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎮 A gaming app that opens in 1.7 seconds and saves your memory!",
+  "Microsoft announced on December 15 that a small team is rewriting the Xbox app for PC in Rust, making it open in under two seconds and use up to 70 percent less memory.",
+  "In the company's internal tests on a handheld gaming device, the new version reached the home screen in 1.7 seconds, compared with 4.6 seconds for November's redesigned version and 10.7 seconds for the current public version, noting that results vary by device, connection and settings. This comes just two weeks after an earlier 60 percent speedup of the app. The new version is currently available only to Windows preview testers, with no announced public launch date, as the team continues testing and gathering feedback.",
+  "Simply put: rewriting the app in a faster language cut the wait from ten seconds to under two.",
+  "Does the slow opening of gaming apps on your computer annoy you?"
+ ]
+}

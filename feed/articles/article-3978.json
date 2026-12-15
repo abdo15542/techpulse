@@ -1,0 +1,22 @@
+{
+ "id": 3978,
+ "slug": "article-3978",
+ "title": "🔐 One company memory that hides names from the model!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "🔐 One company memory that hides names from the model!",
+  "Italian startup Grace X emerged from stealth on December 15 with over €7 million in seed funding to build a private AI platform that keeps a company's knowledge under its owner's control and gives employees and agents one shared memory.",
+  "The platform sits between a company's systems and AI models, gathering documents, messages and records, merging duplicates and preserving the original access permissions, so each employee or agent retrieves only what they are entitled to see, with the sources used shown for every answer. Before information reaches an external model, names, ID numbers and amounts are replaced with consistent tokens, so the model can track relationships without knowing the real identities, and only authorized users can restore the original values. It runs on a European cloud or on the company's own premises, lets you switch models without rebuilding the memory, and allows export when you leave. The company is also researching computation on encrypted data without decrypting it, though its current speed does not suit real-time chat.",
+  "Simply put: one memory for the whole company, where the model sees tokens, not secrets.",
+  "Would you trust a platform that hides your customers' names from the AI model before it answers?"
+ ]
+}

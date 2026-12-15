@@ -1,0 +1,22 @@
+{
+ "id": 3992,
+ "slug": "article-3992",
+ "title": "🧠 48 Chips Standing on Edge Next to the Processor!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r600-w600-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🧠 48 Chips Standing on Edge Next to the Processor!",
+  "Engineers at the University of Tokyo built a package holding 48 experimental silicon chips standing on their edges, announcing the result on December 15, aiming to pack more memory close to a graphics processor without drilling electrical connections through the memory chips themselves.",
+  "Conventional high-bandwidth memory is layers of chips connected through silicon, but the new design connects each standing chip through ordinary contact pads to a thin routing board, moving the wiring to the board and removing the need for wires on the chips' edges, while standing gives each chip a shorter path for heat to escape. The team verified connectivity at every point it checked, and signals reached 6.4 gigabits per second per connection, but the prototype used dummy silicon chips to test connectivity only, and the figures of 84 gigabytes of capacity and 3.1 terabytes per second of total bandwidth came from a simulation of a package with working memory. The next step is testing the design with working components and real data.",
+  "Simply put: memory standing on its edge like books on a shelf, closer to the processor and cooling faster.",
+  "Do you expect bigger memory in upcoming graphics cards thanks to this trick?"
+ ]
+}

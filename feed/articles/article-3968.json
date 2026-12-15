@@ -1,0 +1,22 @@
+{
+ "id": 3968,
+ "slug": "article-3968",
+ "title": "🤖 A factory arm driven by your AI, straight from your code!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 A factory arm driven by your AI, straight from your code!",
+  "On December 15, ABB Robotics launched a software library that lets external programs drive its industrial and collaborative robots directly, and record their motion as data for training AI models.",
+  "The library works through interfaces for C++ and Python and an official driver for ROS 2, the well-known robotics software framework, while the robot controller remains responsible for executing motion and industrial control functions. In fast-guidance mode, motion references arrive every 4 milliseconds, but it supports only six-axis robots and four-axis loading robots, and does not fill in the path between points, so the external program must generate every intermediate step and its timing. The company stresses that commands and feedback are not safety functions, and that independent certified protection, such as light curtains, remains mandatory whatever the external program does.",
+  "Simply put: an AI model can now drive a real factory arm and learn from its movement, but the safety barrier still stays independent of it.",
+  "Would you trust an AI model to drive an industrial arm in a factory near you?"
+ ]
+}

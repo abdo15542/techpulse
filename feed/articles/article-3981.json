@@ -1,0 +1,22 @@
+{
+ "id": 3981,
+ "slug": "article-3981",
+ "title": "⚛️ A 150-qubit quantum computer tests its own error correction!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Quantum"
+ ],
+ "body": [
+  "⚛️ A 150-qubit quantum computer tests its own error correction!",
+  "IQM was selected on December 15 to lead a British consortium under a contract worth about £14 million to build a programmable superconducting quantum computer test platform with 150 qubits and explore quantum error correction on it.",
+  "The consortium includes companies, universities and the national supercomputing centre, where the system will be hosted and integrated with its infrastructure for independent evaluation by the national quantum computing centre; the contract runs for two years, with the option to apply for a second phase of up to £75 million. The company will open a research centre in Edinburgh in 2027 specializing in error correction, the biggest challenge because qubits lose their state quickly, ruining long calculations. Work is split across supercomputing integration, correction techniques, control electronics, deep cooling, and applications in life sciences and quantum-safe cryptography.",
+  "Simply put: building a large quantum computer is not enough; it must correct its own errors to be useful.",
+  "Do you expect practical quantum computers in drug discovery within ten years?"
+ ]
+}

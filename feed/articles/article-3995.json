@@ -1,0 +1,22 @@
+{
+ "id": 3995,
+ "slug": "article-3995",
+ "title": "🧪 An AI Lab Designs the Experiment and a Robot Runs It Alone!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r600-w600-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🧪 An AI Lab Designs the Experiment and a Robot Runs It Alone!",
+  "On December 15, Amazon unveiled an internal research program called Discovery Labs, investing up to $100 million in discovering new materials with artificial intelligence and robotics, in partnership with a startup specializing in AI science.",
+  "At the heart of the program is a closed-loop autonomous experimentation system: the AI designs the next experiment, the robotic lab runs it, and the results return to the AI to guide subsequent experiments, instead of researchers designing materials and another team testing them in separate steps. The first projects are cooling technology that raises data-center energy efficiency, low-carbon fuel for aviation and heavy transport, heat-sealing coatings for recyclable packaging, and materials that reduce errors in quantum computers, with the goal of materials that succeed in the lab, work reliably in the real world, and can be produced at scale. The technology will later be available to pharmaceutical, chemical, energy, and materials companies through their cloud accounts, starting in the second half of 2027, with a security system that separates each team's data and keeps it private.",
+  "Simply put: a mind that thinks and a robotic arm that experiments, with the result teaching the mind the next step.",
+  "Would you trust a lab that runs its experiments alone, without researchers at every step?"
+ ]
+}

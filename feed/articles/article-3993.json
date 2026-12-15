@@ -1,0 +1,22 @@
+{
+ "id": 3993,
+ "slug": "article-3993",
+ "title": "⚛️ A Thousand Neutral-Atom Qubits in Cambridge!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r600-w600-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Quantum Computing"
+ ],
+ "body": [
+  "⚛️ A Thousand Neutral-Atom Qubits in Cambridge!",
+  "A consortium led by British company PlanQC won a government contract worth nearly £14 million to build and operate a neutral-atom quantum computing test platform in Cambridge, announced on December 15, as part of a 24-month project with at least a thousand physical qubits.",
+  "The partners aim to prove that encoded quantum information can be more reliable than the physical operations beneath it, meaning error correction makes the quantum computer more trustworthy than its individual components, which is the biggest challenge because qubits quickly lose their state and spoil long calculations. The project also targets an algorithm for modeling impurities in materials, calculations that matter for developing new materials. Neutral atoms are usually held by laser beams in regular arrays, making it easier to scale up numbers compared with other platforms, but proving encoded reliability is the real test the platform will settle.",
+  "Simply put: a thousand atoms trapped by lasers computing together, and correcting their own errors.",
+  "Do you expect practical quantum computers in materials discovery within ten years?"
+ ]
+}

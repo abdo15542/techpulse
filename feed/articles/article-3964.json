@@ -1,0 +1,22 @@
+{
+ "id": 3964,
+ "slug": "article-3964",
+ "title": "🧱 Flaw in Website Firewall Exposes Server Secrets!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🧱 Flaw in Website Firewall Exposes Server Secrets!",
+  "On December 14, security updates were released for the open-source web application firewall ModSecurity, after flaws were discovered that could expose server secrets or crash its processes without any login required.",
+  "The most serious flaw scores 9.1 out of 10 and affects the Apache server module, as it processes redirect addresses twice; if the address is built from incoming request data, the second pass may mistake part of the request for an instruction to the firewall, revealing internal values such as server paths and environment variables, where some systems store credentials. However, this flaw only affects systems with custom local redirect rules. A second flaw, scoring 8.6, can crash processes even with the recommended settings. The update covers 60 security advisories, and the fix is in version 2.9.16 for the Apache module and 3.0.18 for the newer engine.",
+  "Simply put: the wall protecting your website can itself become the leak if it is not updated.",
+  "Do you update your website's protection tools just as you update the website itself?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3974,
+ "slug": "article-3974",
+ "title": "📡 Sixteen antennas in a single unit inside your car!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Connectivity"
+ ],
+ "body": [
+  "📡 Sixteen antennas in a single unit inside your car!",
+  "On December 15, LG announced it had verified on real roads in Seattle a wireless car connectivity technology based on antennas whose properties are controlled by software, in cooperation with a US telecom operator.",
+  "Instead of increasing the number or size of antennas for each frequency band, the technology responds to different bands through software and merges several antennas into one system without interference or signal loss. The company integrated the connectivity unit and 16 antennas into a single piece of hardware, reducing signal loss between components, simplifying wiring, saving carmakers space and cost, and removing the need for the protruding antenna on the car roof. In the road verification, data transfer speed improved by about 20 percent compared with current methods, with connectivity to commercial 4G and 5G networks. The solution won two innovation awards at an upcoming global tech show, and the company plans to present it to carmakers in January.",
+  "Simply put: many antennas in one box, faster connectivity, and a car roof with no protruding fin.",
+  "Does your car's network connectivity matter to you as much as its engine power?"
+ ]
+}

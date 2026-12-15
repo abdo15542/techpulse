@@ -1,0 +1,22 @@
+{
+ "id": 3960,
+ "slug": "article-3960",
+ "title": "⌚ Apple Watch Delays a Feature That Listens to Your Conversations!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apple"
+ ],
+ "body": [
+  "⌚ Apple Watch Delays a Feature That Listens to Your Conversations!",
+  "On December 14, Apple announced it was delaying the launch of its Siri Summary and Live Rewind features on its smartwatch, despite testing them in the beta version of watchOS 27.3, as the final version shipped without them.",
+  "The first feature runs in the background all day listening to conversations to generate a summary with a title and key points, while the second displays a transcript of the last 15 seconds of conversation when you double-press the Digital Crown. The company said the delay is to address customer feedback and add improvements, following privacy concerns about constant listening, and a US state attorney general assessing whether the two features violate consent and recording laws. Apple says audio recordings are neither created nor stored, raw audio is processed inside an isolated chamber in the chip, and the features do not identify speakers. Both features will remain in beta versions with no announced launch date.",
+  "Simply put: a watch that summarises your conversations is useful, but the people around you never agreed to be listened to.",
+  "Would you accept a watch that listens to your conversations to summarise them for you?"
+ ]
+}

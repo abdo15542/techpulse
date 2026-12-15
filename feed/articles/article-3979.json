@@ -1,0 +1,22 @@
+{
+ "id": 3979,
+ "slug": "article-3979",
+ "title": "🦠 Robots smaller than a grain of sand learn to be programmed!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦠 Robots smaller than a grain of sand learn to be programmed!",
+  "Researchers launched a $15 million project on December 15 to build the first hardware and software ecosystem for ultra-small-scale computing, aiming for teams of fully programmable microscopic robots that operate independently, each smaller than a grain of sand.",
+  "Today's robots are 40 to 70 microns long, roughly the size of single-celled microorganisms, with semiconductor components driven by ordinary electronic signals; some crawl, swim and walk, but they are not yet fully programmable. The project brings together four fronts: ultra-low-power processors, sensors and memory; languages and compilers suited to size and energy limits; coordination of large numbers as teams and swarms; and test platforms in real environments. Hoped-for applications include detecting crop fungi, monitoring pollutants and targeting diseased cells, over five to seven years.",
+  "Simply put: a complete computer inside a robot the eye cannot see, working with thousands of its kind as a team.",
+  "Can you imagine microscopic robots treating a diseased cell inside your body one day?"
+ ]
+}

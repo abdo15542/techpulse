@@ -1,0 +1,22 @@
+{
+ "id": 3988,
+ "slug": "article-3988",
+ "title": "🤖 A Robot Picks Plastic Out of Food Waste 22 Times a Minute!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r600-w600-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 A Robot Picks Plastic Out of Food Waste 22 Times a Minute!",
+  "On December 15, Swiss startup Grip raised $3 million in pre-seed funding to build robots that separate plastic from rotting organic food waste, a job workers currently do by hand at composting facilities.",
+  "The robot uses a vision model to spot contaminants, but the real difficulty is the picking itself, not seeing, so it relies on relatively cheap industrial arms with swappable fingers and intelligence that learns from every pick and shares that learning with the other robots, and it is now adding a sense of touch. It reaches 22 picks a minute even with heavy contamination, while a worker picks roughly one piece every three seconds, but the company's bet is on endurance: the robot works every shift without a break and is offered as a service. The team of six works with two facilities near Lausanne and Zurich and is launching its first projects in California, aiming for five paying customers in Europe, in a market of about 10,000 organic-waste facilities in Europe and North America.",
+  "Simply put: an eye that sees the plastic and a hand that never tires picking it out, instead of a human hand in rotting food.",
+  "Would you trust a robot to clean the plastic out of your city's organic waste?"
+ ]
+}

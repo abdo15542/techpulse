@@ -1,0 +1,22 @@
+{
+ "id": 3976,
+ "slug": "article-3976",
+ "title": "🔧 An open framework teaches the five-fingered robotic hand!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🔧 An open framework teaches the five-fingered robotic hand!",
+  "On December 15, LinkerBot launched an open-source framework designed for the five-fingered robotic hand, covering the whole path from teleoperated demonstration, data collection, and review to training the model and deploying it on a real robot.",
+  "A five-fingered hand moves more freely than a two-finger gripper, but teaching it is harder, as joint definitions, control interfaces, and data formats differ from one hand to another, so developers rebuild parts of their work with every new piece of hardware. The new framework supports control with a virtual reality headset, a game controller, a keyboard, or a web gesture panel, and turns coordinated finger movements into ready, reusable motion units, recording actual and target joint positions and camera views rather than just the gesture's name. It includes a shadow mode that reads sensors and infers without sending motion commands, for checking before actual operation, and demos of two arms folding clothes and two hands picking up a large fruit and putting it down.",
+  "Simply put: instead of building the teaching tools from scratch for every hand, the path from demonstration to training is now ready and open.",
+  "Do you expect a robotic hand to fold your clothes at home within a few years?"
+ ]
+}
