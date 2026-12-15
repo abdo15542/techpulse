@@ -1,0 +1,22 @@
+{
+ "id": 3731,
+ "slug": "article-3731",
+ "title": "🦊 AI found 146 flaws in the Firefox browser in 3 weeks!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🦊 AI found 146 flaws in the Firefox browser in 3 weeks!",
+  "Mozilla used a cyber security-specialized model called GPT-6 Cyber to examine the current Firefox browser code, and found within about three weeks 146 flaws, 17 of them high severity. Every discovery passed a practical test proving the problem, then a second smart agent reviewed it before it reached the engineers.",
+  "The company said it now finds and fixes about eight times as many flaws as in 2025, and that additional research into patterns of old flaws it fixed in 2023 uncovered 14 more new flaws. These scans also helped close flaws before a global hacking competition, so no contestant succeeded in hacking the browser.",
+  "Simply put: the same AI attackers use now fixes your browser before they reach it.",
+  "Do you update your browser as soon as an update alert appears?"
+ ]
+}

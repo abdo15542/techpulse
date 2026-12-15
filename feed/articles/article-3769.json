@@ -1,0 +1,22 @@
+{
+ "id": 3769,
+ "slug": "article-3769",
+ "title": "🏛️ France's Treasury hacked through a recent Microsoft flaw!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏛️ France's Treasury hacked through a recent Microsoft flaw!",
+  "France's Ministry of the Economy and Finance confirmed that an attacker entered the information system of the Directorate General of the Treasury on the night of December 9 to 10 by exploiting a serious recent flaw linked to a Microsoft application, and some services were suspended as a precaution throughout the investigation. The ministry did not name the application or the flaw, nor say yet whether data was stolen, while its teams work on a precise diagnosis and restore services as quickly as possible.",
+  "The Treasury is the body that advises the French government on economic and financial policy, so the sensitivity of the breach is high even without any announced theft. In the same week, an app-hosting platform of the ministries of Labour and Health suffered an attack discovered on December 6, with essential services remaining operational. This coincided with a wave of exploitation of Microsoft server flaws patched in December, but none of them has been officially linked to the Treasury breach.",
+  "Simply put: a single flaw in common software can open the door to an entire state treasury.",
+  "Do you see suspending services as a precaution as the right decision or an overreaction?"
+ ]
+}

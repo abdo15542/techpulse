@@ -1,0 +1,22 @@
+{
+ "id": 3770,
+ "slug": "article-3770",
+ "title": "📱 The 'Hotdog' flaw opens iPhone apps' files to each other!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📱 The 'Hotdog' flaw opens iPhone apps' files to each other!",
+  "A security researcher published in December a flaw he called 'Hotdog' that lets an app on an iPhone or iPad read and modify other apps' files, bypassing the wall that isolates each app from the others. The flaw works from iOS 15 through the latest beta of 27.3, and the researcher says he reported it to Apple on July 24 and waited nearly five months without a fix, so he decided to publish it publicly.",
+  "The problem lies in a background service serving the Shortcuts app that does not verify the authority of whoever asks to open files, and it chains with a bug in the photo file provider to reach app data and user media. But it cannot reach the keychain or live health data, and it needs a malicious app already present on the device, so it is not a remote attack by message. No attacks using it have been recorded yet, and the advice is to avoid untrusted apps until the fix is released.",
+  "Simply put: one bad app could read all its neighbours' files on your phone.",
+  "Do you install apps from outside the official store on your phone?"
+ ]
+}

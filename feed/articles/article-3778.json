@@ -1,0 +1,22 @@
+{
+ "id": 3778,
+ "slug": "article-3778",
+ "title": "🛡️ Meta's AI mathematically proves code is safe!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛡️ Meta's AI mathematically proves code is safe!",
+  "Meta published on December 14 research saying that AI, just as it improves at finding inputs that exploit flaws, also improves at finding logical proofs that a particular safety property holds against every possible input to a piece of code. The company released an agent skill called Code Proof that gathers what it learned, with a method for writing proofs inside a well-known mathematical proof assistant.",
+  "The research used as an example path-traversal flaws that hit a famous web server in 2021, to show how a proof demonstrates why the code excludes a type of bad behaviour whatever the input. But the company warned against the illusion that proofs mean complete freedom from errors at one hundred percent, as it is a research paper, not a product launch, and it is not yet known how widely the approach will spread outside laboratories.",
+  "Simply put: instead of trying attacks one by one, a single proof covers all possibilities.",
+  "Do you trust a mathematical proof more than traditional security tests?"
+ ]
+}

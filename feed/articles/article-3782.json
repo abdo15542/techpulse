@@ -1,0 +1,22 @@
+{
+ "id": 3782,
+ "slug": "article-3782",
+ "title": "☁️ A storage fault brought down Azure services around the world!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "☁️ A storage fault brought down Azure services around the world!",
+  "A fault in Azure's storage service began on the evening of December 13 and made many services unavailable in all Azure locations around the world except China, including backup, key vault, databases, virtual servers and web apps. Microsoft attributed the cause to faults in an internal host agent, with indications of memory corruption most likely introduced by a recent change.",
+  "The company said it found no evidence of a security incident, that the fault was largely mitigated by dawn on December 14, and that customer data was not at risk, with residual effects remaining on some resources. The advice for companies is to make sure backup tasks and services dependent on the key vault ran or were rerun for the outage period. One incident in the storage layer is enough to disable entire layers above it.",
+  "Simply put: one storage fault brought down entire cloud services around the world.",
+  "Do you keep a backup copy outside your main cloud?"
+ ]
+}

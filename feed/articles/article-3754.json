@@ -1,0 +1,22 @@
+{
+ "id": 3754,
+ "slug": "article-3754",
+ "title": "🎨 The Qwen-Image 2.1 model generates and edits images 6.7 times faster!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎨 The Qwen-Image 2.1 model generates and edits images 6.7 times faster!",
+  "Alibaba's Qwen team published the paper for the Qwen-Image 2.1 model on December 14. It is an open model with seven billion parameters that combines in one framework generating images from text, editing one or multiple images, and producing images with transparent backgrounds. It relies on a cached attention technique that allows reusing reference images and instructions instead of recalculating them at every step.",
+  "In the team's test of generating a 1024×1024 image with eight reference images, the time fell from 250.3 seconds to 37.4 seconds, a speedup of 6.70 times compared with the team's own baseline, not with competitors. The team says the model leads open models on the LMArena platform for text-to-image generation and single-image editing.",
+  "Simply put: one open model draws, edits and cuts out backgrounds, and much faster.",
+  "Have you tried generating images with open models on your computer?"
+ ]
+}

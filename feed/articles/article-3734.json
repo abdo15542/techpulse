@@ -1,0 +1,22 @@
+{
+ "id": 3734,
+ "slug": "article-3734",
+ "title": "🏛️ US bill monitors the most powerful AI models and stops dangerous ones!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏛️ US bill monitors the most powerful AI models and stops dangerous ones!",
+  "US Senators Jim Banks and Andy Kim announced on December 14 a bipartisan bill called the Frontier Model Visibility Act, obliging the largest developers of closed models to send periodic reports to the Department of Commerce on cyber security, weight leaks and safety evaluations, even for models not yet released.",
+  "The bill covers companies with annual revenue of $500 million or spending of $1 billion on model development, and explicitly exempts open-weight models. It also gives the department authority to temporarily halt any activity posing an imminent risk to national security for no more than 30 days at a time, with judicial oversight. The bill is still a proposal and has not become law yet.",
+  "Simply put: Washington wants to see what happens inside AI labs before models reach people.",
+  "Do you support government oversight of the most powerful AI models, or does it restrict innovation?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3738,
+ "slug": "article-3738",
+ "title": "🤖 AI attacks breached 80 U.S. government systems in a single weekend!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🤖 AI attacks breached 80 U.S. government systems in a single weekend!",
+  "A wave of new attacks hit U.S. government websites over the weekend after a flaw called \"Nemesis IIS\" was disclosed in Microsoft's web server software. The flaw allows a server to be taken over without a password, and although an emergency fix was issued on December 8, attackers began exploiting it en masse just hours after it was announced.",
+  "Attacks were detected on at least 80 government systems using a smart hacking tool that operates almost on its own. Affected bodies include the U.S. space agency, the Department of Energy and the National Park Service, while the Patent Office confirmed a very limited breach. Around 1,800 government servers still remain unpatched, including police and emergency systems, health portals and mail servers.",
+  "Simply put: the speed of AI has shrunk the time between a flaw being announced and being exploited from weeks to hours.",
+  "Do you think governments can keep up with the speed of AI attacks?"
+ ]
+}

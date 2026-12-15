@@ -1,0 +1,22 @@
+{
+ "id": 3771,
+ "slug": "article-3771",
+ "title": "🎓 $20 million for a Canadian institute protecting AI from attacks!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎓 $20 million for a Canadian institute protecting AI from attacks!",
+  "The creation of an AI security institute at the University of Toronto was announced on December 14 with total funding of $20 million: $8.5 million from Canada's largest bank, $1.5 million from a major Canadian telecom company, and the university matched the amount with an equal contribution. The institute will include an innovation fund supporting research into AI-powered cyber threats and multi-agent AI, with solutions applicable at Canadian institutions.",
+  "The institute will work on four axes: open-source models with transparent data, strict standards for evaluating system safety, secure infrastructure for agents operating in high-risk environments such as corporate and banking networks, and sovereign decentralized infrastructure that reduces reliance on foreign providers. It will be led academically by a computer engineering professor known for research into self-replicating malware using open models. The stated goal is for expertise and data to remain inside Canada.",
+  "Simply put: a bank, a telecom company and a university are building a research shield against AI attacks.",
+  "Do you prefer inspectable open-source models or stronger closed ones?"
+ ]
+}

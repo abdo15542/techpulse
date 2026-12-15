@@ -1,0 +1,22 @@
+{
+ "id": 3752,
+ "slug": "article-3752",
+ "title": "🌐 Ubuntu fixes six flaws in the nginx web server!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🌐 Ubuntu fixes six flaws in the nginx web server!",
+  "Ubuntu issued a security update on December 14 fixing six flaws in the popular nginx web server across its long-term support releases 22.04, 24.04 and 26.04. The most serious is a flaw allowing a remote attacker, in certain configurations that build file paths from variables, to obtain sensitive information from the server process's memory.",
+  "The remaining five flaws allow denial of service in different ways: exhausting the processor via early encryption data, crashing server processes with subrequests or hanging encrypted connections or certain headers, and a malicious media file in the video streaming module. Updating the system in the usual way is enough to get the corrected packages for each release.",
+  "Simply put: a server running millions of websites needs one update to close six doors at once.",
+  "Do you update your website's server as soon as security fixes are issued?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3767,
+ "slug": "article-3767",
+ "title": "🍔 Ransomware attack halted ordering and payment kiosks in Korean restaurants!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🍔 Ransomware attack halted ordering and payment kiosks in Korean restaurants!",
+  "South Korean Bon Group, which operates restaurant chains, confirmed on December 14 that it suffered an external ransomware attack discovered around eleven at night on December 12, so it shut down all affected servers to prevent the damage spreading and notified the competent authorities. The attack disrupted self-ordering kiosks and point-of-sale devices in some of its affiliated restaurants, which operate more than two thousand branches across the country, and its own ordering service was also disturbed.",
+  "The company is still investigating the cause of the attack and the extent of the damage, has not yet determined whether customer or branch-owner data leaked, and has not announced when systems will return to normal. It pledged to announce what it finds quickly and transparently.",
+  "Simply put: one breached server can halt ordering and payment in thousands of restaurants at once.",
+  "Do you still prefer ordering from a self-service kiosk or from an employee?"
+ ]
+}

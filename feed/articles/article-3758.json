@@ -1,0 +1,22 @@
+{
+ "id": 3758,
+ "slug": "article-3758",
+ "title": "🍎 Apple's AI finally reached China with help from the Qwen model!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🍎 Apple's AI finally reached China with help from the Qwen model!",
+  "Apple began rolling out its artificial intelligence features inside China on December 15 with updates to its phone, tablet and computer systems, bringing live translation, photo cleanup, writing tools, notification summaries and natural-language search to eligible devices. The Chinese version does not run on Apple's models alone, but uses Alibaba's Qwen model to understand text and images inside the voice assistant, writing tools and visual recognition, after signing in to a Qwen account or with an Apple account.",
+  "The update needs at least 7 gigabytes free to download the model that runs on the device, and is limited to the newest models such as iPhone 15 Pro and later, while it does not include the regular iPhone 15 and older. This first wave also does not include the full new generation of the voice assistant, and AI-generated content is marked with visible and hidden labels.",
+  "Simply put: Apple entered China with its AI, but borrowed a Chinese mind to work with it.",
+  "Do you prefer your phone's AI to run on the company's own model or the best local model?"
+ ]
+}

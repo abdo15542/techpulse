@@ -1,0 +1,22 @@
+{
+ "id": 3737,
+ "slug": "article-3737",
+ "title": "📲 Apple lets you move your app's users to a new app with their data!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📲 Apple lets you move your app's users to a new app with their data!",
+  "On December 14, Apple announced an \"App Replacement\" feature starting with iOS 27.2 and iPadOS 27.2, allowing a developer to move users of their old app to a new app with the same purpose, so the new app takes the old icon's place on the home screen and the user keeps their data and settings.",
+  "When the new app is first opened, the user is asked whether they want to move their data, and if they agree the settings transfer and the system automatically deletes the original app once the move completes. Both apps must belong to the same developer account with an identical core function, and the developer must obtain special permission from Apple and test the move before launch.",
+  "Simply put: renaming your app or rebuilding it no longer means losing your users and their data.",
+  "Have you ever lost your data because an app launched a separate new version?"
+ ]
+}

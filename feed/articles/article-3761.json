@@ -1,0 +1,22 @@
+{
+ "id": 3761,
+ "slug": "article-3761",
+ "title": "🧠 One model imagines a robot's movement then performs it without special training!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🧠 One model imagines a robot's movement then performs it without special training!",
+  "Genmo unveiled on December 14 the Mochi 2 model with 45 billion parameters, which learns physics by predicting the next frame in video across more than 70 forms of human and robot bodies. The same model simulates the task and controls real robots, from dual arms to a humanoid robot, in tasks such as picking, pouring, folding, sorting and inserting, without additional data or training specific to each task.",
+  "The model achieved 59.6 percent success in a general robot policy test, beating its rivals by more than 10 points, and topped a blind evaluation of robot video quality. But running it in real time needs a powerful data-center-class graphics processor, it remains weaker with soft, highly deformable objects, and its evaluations were conducted by the company itself and have not yet been independently repeated.",
+  "Simply put: watching video alone may teach a robot how to move in the real world.",
+  "Would you trust a robot that learned from watching only, without trying the task?"
+ ]
+}

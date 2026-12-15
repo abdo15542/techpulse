@@ -1,0 +1,22 @@
+{
+ "id": 3783,
+ "slug": "article-3783",
+ "title": "🔐 More than 200 researchers demand opening up study of AI encryption!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔐 More than 200 researchers demand opening up study of AI encryption!",
+  "More than 200 researchers in encryption and security signed an open letter demanding that two leading AI companies ease restrictions on using their models to study weaknesses in encryption. The campaign came after reports of unpublished models at the two companies that found weakness in hard mathematical problems on which some encryption systems rest, so restrictions were imposed amid discussions with US authorities and fears of accelerating attacks on private messages, banks and web traffic.",
+  "The researchers see restricting legitimate academic and defensive work as potentially preventing independent verification and leaving the public dependent on assessments controlled by the companies. The dispute is about access and research policy, and does not prove that widely used encryption has been practically broken. But it reveals a new governance problem: models may produce sensitive discoveries before institutions agree on how to verify and announce them.",
+  "Simply put: who owns the discovery of an encryption weakness, the company or the scientists?",
+  "Do you support publishing encryption-breaking research or keeping it secret?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3753,
+ "slug": "article-3753",
+ "title": "⛓️ Etherscan servers breached via Microsoft's two new flaws!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⛓️ Etherscan servers breached via Microsoft's two new flaws!",
+  "Etherscan, the most famous explorer of Ethereum transactions, confirmed on December 14 that attackers exploited some of its servers through the Nemesis IIS and IIS2Blade flaws in Microsoft server software, discovering this while reviewing its infrastructure after the two flaws were announced and fixed on December 8. The platform applied the fixes and began rotating security keys and login credentials and hardening its systems, while the investigation into the scope and impact of the breach continues.",
+  "The platform did not announce how many servers were affected, when the attackers entered, or whether they reached user data, and warned of phishing messages exploiting the news, confirming it never asks for private keys or wallet recovery phrases. There is no evidence the Ethereum network itself or users' wallets were breached, and the platform does not hold their funds in the first place.",
+  "Simply put: fixing a flaw closes the door, but does not tell you who entered before it was closed.",
+  "Do you receive suspicious messages in the name of cryptocurrency platforms?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3766,
+ "slug": "article-3766",
+ "title": "🦾 A robot learned from simulation only and succeeded in reality 92 percent of the time!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 A robot learned from simulation only and succeeded in reality 92 percent of the time!",
+  "Chinese company InSpatio open-sourced on December 15 a complete system that turns a real workstation into a digital twin, then generates training data by simulation, trains the model and deploys it on an actual robot, without any human demonstrations on the real robot. In a dual-arm test of picking and placing products, the model trained on simulation alone succeeded 92 percent of the time with products it had seen before, 88.6 percent under rotating colored lights, and 80 percent with 20 products it had never seen.",
+  "The system generated 4,400 training trajectories in just 2.8 hours with eight graphics processors, while collecting the same number by human teleoperation of the robot needs around 70 hours, about 25 times faster. The company published the code under an open license with evaluation tools and more than a thousand 3D assets of everyday products, so any team can repeat the experiment itself.",
+  "Simply put: the robot trained in an imaginary world, then mastered work in the real world.",
+  "Would you trust a robot that trained on the task only inside a simulation?"
+ ]
+}

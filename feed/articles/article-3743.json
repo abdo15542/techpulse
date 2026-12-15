@@ -1,0 +1,22 @@
+{
+ "id": 3743,
+ "slug": "article-3743",
+ "title": "🛒 Gumtree breach copied usernames and their encrypted passwords!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛒 Gumtree breach copied usernames and their encrypted passwords!",
+  "British classifieds site Gumtree told its users on December 11 that unauthorized, temporary access to part of its systems led to basic account data being copied before it was detected and stopped quickly. The copied data included names, email addresses, phone numbers for some users, and passwords in a protected encrypted form, not readable text.",
+  "The site confirmed that financial information, payment card data and bank account numbers were not copied or affected, and that it notified the UK Information Commissioner's Office and brought in independent security experts. It advised those affected to change their password directly through the official site or app, change it in any other account using the same password, and beware of suspicious messages.",
+  "Simply put: encrypting a password protects it partially, but reusing it on other sites remains a risk.",
+  "Do you use the same password on more than one site?"
+ ]
+}

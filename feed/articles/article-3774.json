@@ -1,0 +1,22 @@
+{
+ "id": 3774,
+ "slug": "article-3774",
+ "title": "🔒 HTTPS certificates move to a stronger key!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔒 HTTPS certificates move to a stronger key!",
+  "The Certbot tool changed in version 5.11.0, released on December 9, the default key for new HTTPS certificates from the P-256 curve to the stronger P-384, and most website operators will get the stronger key automatically at their certificates' next renewal. The change came after US security guidance in December no longer recommended the smaller curve for national security systems.",
+  "The larger curve gives a wider safety margin against conventional attacks, but it does not make the connection resistant to quantum computers; it is a temporary strengthening step, not a final solution. Anyone who set their tool to reuse the old key will not migrate automatically and needs a one-time manual switch. The update also does not replace certificates immediately, but waits for the renewal date, and anyone wanting to speed it up can force renewal while being careful about issuance limits.",
+  "Simply put: your site's lock will strengthen on its own at renewal, unless you freeze your old key.",
+  "Do you know what type of key your site's certificate uses, or do you leave it to the default settings?"
+ ]
+}

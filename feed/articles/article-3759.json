@@ -1,0 +1,22 @@
+{
+ "id": 3759,
+ "slug": "article-3759",
+ "title": "🎬 A Chinese video model tops all six generation and editing charts!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎬 A Chinese video model tops all six generation and editing charts!",
+  "Alibaba's HappyWan model topped the six AI video ranking charts on December 14: generation from text and from image, and video editing, each with and without sound. The charts rely on blind voting in which evaluators compare two clips generated from the same prompt without knowing which model made them, and the model was tested with 10-second clips at 1080p resolution.",
+  "Its clearest superiority was in video editing with a score of 1,247 points against 1,216 for its closest rival, while its lead in generation stayed within the margin of error with an experimental model not yet released. Generating a minute costs $12, while editing costs $24 per minute because the company counts the seconds of both the input and output clips together, and the tests do not include its claimed ability to generate 45 seconds at once.",
+  "Simply put: the new model is the undisputed king of editing, but it charges you for every second twice.",
+  "Would you pay double the price for clearly better video editing?"
+ ]
+}

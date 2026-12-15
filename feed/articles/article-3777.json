@@ -1,0 +1,22 @@
+{
+ "id": 3777,
+ "slug": "article-3777",
+ "title": "☎️ Mitel flaws are being actively exploited and there is no fix yet!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "☎️ Mitel flaws are being actively exploited and there is no fix yet!",
+  "Mitel issued on December 10 an updated version of a hardening script for its MiCollab and MiVoice communications systems after acknowledging that serious flaws in them are being actively exploited in attacks, while the security updates are still under development and have not yet been released. The flaws cover version 10.3 and earlier of MiCollab and specific versions of MiVoice, and the company urged its customers, especially those whose systems are exposed on untrusted networks, to apply the hardening without delay.",
+  "The company did not reveal the nature of the flaws, the attackers or the scale of exploitation, but researchers spotted a second crew breaching MiCollab servers in Canada and Germany through the conferencing component, stealing server secrets and trying to take over the organisation's domain and steal its backups, and it tried on December 13 to plant backdoors on monitoring sensors. This comes after five other flaws in the same product were listed in November among flaws being actively exploited.",
+  "Simply put: an exposed communications system with no fix could be a door into your organisation's entire network.",
+  "Do you know what systems are exposed to the internet at your workplace?"
+ ]
+}

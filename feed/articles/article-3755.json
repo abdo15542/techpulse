@@ -1,0 +1,22 @@
+{
+ "id": 3755,
+ "slug": "article-3755",
+ "title": "📚 A hacked release of a Zotero AI tool planted malware!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📚 A hacked release of a Zotero AI tool planted malware!",
+  "It was discovered that a release of a tool connecting AI assistants to the Zotero research reference library, issued on December 10 through the project's own official publishing pipeline, carried a malicious downloader that runs when the tool is launched on Windows and Mac. The project maintainer confirmed on December 11 that he had not published that release and his login credentials were likely stolen, so the release was quarantined, its tags deleted and the malicious code removed.",
+  "The downloader fetched a payload that on Windows could swap cryptocurrency addresses in the clipboard, collect browser files and capture the screen, and on Mac execute commands sent by the attacker's server. The previous release is clean, and experts advise disabling the tool, reverting to it, treating any device showing signs the downloader ran as compromised, and changing its passwords and keys.",
+  "Simply put: even an update coming from the official channel can be poisoned if the publisher's keys are stolen.",
+  "Do you install new AI tools as soon as they are released or wait?"
+ ]
+}

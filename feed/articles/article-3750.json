@@ -1,0 +1,22 @@
+{
+ "id": 3750,
+ "slug": "article-3750",
+ "title": "🐍 Serious flaw in the fastcore library unpatched for five months!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🐍 Serious flaw in the fastcore library unpatched for five months!",
+  "A serious flaw in the popular Python library fastcore remained unpatched as of December 14, despite the researcher who discovered it reporting it secretly on July 20 and publishing proof-of-concept exploit code on September 26. The flaw, in the library's archive extraction tool, allows a malicious compressed file to write files outside the intended extraction folder, which could modify an application's settings and data or tamper with executable files and lead to code execution.",
+  "The library is downloaded more than 19 million times a month and well-known projects depend on it, but the proposed fix has received no public review from its maintainers, and the flaw is also present in the latest release issued on December 13. There are no confirmed cases of exploitation so far, and the researcher advises temporarily upgrading to Python 3.14 or newer and avoiding extracting untrusted archives with the library.",
+  "Simply put: a library used by millions can stay exposed because its fix is waiting for someone to review it.",
+  "Do you check for updates to the libraries your work depends on?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3736,
+ "slug": "article-3736",
+ "title": "🐧 Linux system reached Mac M4 devices and runs Windows games!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Linux"
+ ],
+ "body": [
+  "🐧 Linux system reached Mac M4 devices and runs Windows games!",
+  "On December 13, the Gravity Linux project released an early beta version that runs on the Mac family with the M4 chip and on the budget MacBook Neo computer, with Vulkan 1.4 graphics support, external displays via USB-C, a new graphical installer and three desktop interfaces to choose from.",
+  "Thanks to translation layers that run Windows programs and games, the team says a heavy game runs at about 40 to 45 frames per second at 1080p resolution on a Mac mini M4. But the version is still beta: the fingerprint reader does not work yet, some devices are untested, and a backup is advised before trying it.",
+  "Simply put: modern Apple devices are no longer confined to their own system alone for those who love experimenting.",
+  "Have you ever tried installing Linux on a Mac device?"
+ ]
+}

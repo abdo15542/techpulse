@@ -1,0 +1,22 @@
+{
+ "id": 3763,
+ "slug": "article-3763",
+ "title": "📦 More than 3 million open-weight AI models waiting for someone to try them!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📦 More than 3 million open-weight AI models waiting for someone to try them!",
+  "The number of public models on the Hugging Face platform exceeded 3 million open-weight models in December, around three times what it was two years ago — models anyone can download, inspect and run on their own hardware instead of sending their text to a closed company. The best of these models today approaches the level of the best closed models from around 8 months ago, so the gap is shrinking fast.",
+  "Most striking is that the public makes more models than the labs themselves: the Qwen team uploaded 471 models, but the community made 3,821 modified versions of just one of them from 1,782 accounts, and built more than 180,000 models on the whole Qwen family. More than 950,000 models out of 3.3 million explicitly declare they are a version of another model, although few labs publish training code and data, so they are not fully open source.",
+  "Simply put: AI is no longer just a product you buy, but a raw material millions of people reshape.",
+  "Do you prefer an open model you run yourself or a ready closed service?"
+ ]
+}

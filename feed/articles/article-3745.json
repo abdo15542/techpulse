@@ -1,0 +1,22 @@
+{
+ "id": 3745,
+ "slug": "article-3745",
+ "title": "💳 Breach of one payment processor exposed data of 575,000 European travelers!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💳 Breach of one payment processor exposed data of 575,000 European travelers!",
+  "Three European airlines confirmed on December 10 and 11 that their customers' data was accessed after a breach of the Apex payment processing company used by all three. Around 575,000 customers were affected, and the data included names, contact details and booking reference numbers.",
+  "Ryanair accounted for the largest share with around 500,000 travelers, followed by Jet2 with around 75,000 customers, whose attackers also reached the payment data of 23 of them; the company contacted all of them and notified the UK Information Commissioner's Office, while only around 60 customers were affected at Virgin Atlantic. Apex said it acted immediately and contained the incident quickly, while the airlines warned of scam messages mentioning real booking numbers.",
+  "Simply put: breaching one payment company strikes customers of several companies at the same time.",
+  "Would you be wary of a message mentioning your real booking number?"
+ ]
+}

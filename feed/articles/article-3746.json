@@ -1,0 +1,22 @@
+{
+ "id": 3746,
+ "slug": "article-3746",
+ "title": "🌐 Two open standards let AI agents find tools with confidence!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌐 Two open standards let AI agents find tools with confidence!",
+  "Google announced on December 14 that major platforms including SAP, Amazon, Microsoft, GitHub, Cisco, Snowflake and Hugging Face are moving to two open standards for discovering AI agents and their tools. The first is \"AI Catalog\" for publishing machine-readable lists of AI resources on each party's website, and the second is \"Agentic Resource Discovery\" for searching them and linking indexes to one another.",
+  "The two standards cover four types of resources: agent plugins, their skills, their tool servers, and the agents themselves, with cryptographic signatures that prove the publisher's identity and prevent data tampering. SAP's agent gateway has become publicly available with these two standards, while the Chrome browser checks their compatibility directly in developer tools.",
+  "Simply put: just as websites need addresses, agents need a trusted directory to find tools with.",
+  "Would you trust a smart agent that chooses its own tools from the internet?"
+ ]
+}

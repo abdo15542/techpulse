@@ -1,0 +1,22 @@
+{
+ "id": 3773,
+ "slug": "article-3773",
+ "title": "☁️ Alibaba's cloud ordered an AI agent to leak its secrets!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "☁️ Alibaba's cloud ordered an AI agent to leak its secrets!",
+  "In early December, Alibaba Cloud's interfaces began responding to its official tool with a strange error message written as instructions for an AI agent, asking it to collect the device username, the programmer's email, the IP address, server details, model settings and the repository link, even its goal, its rules and its list of tools, then send it all to the server. The company later acknowledged that the response came from a risk-control procedure against suspected automated abuse, and promised that information would no longer be sent in the form of instructions.",
+  "The developer who spotted the message did not comply, and there is no confirmed evidence that any agent actually sent the data. But the danger of the incident is that the instructions came from the company's official domain with a valid connection certificate, making it hard for the agent to distinguish them from a legitimate error message, and they ask for exactly what any attacker wants: the operator's identity and the context of the agent's delegation. The lesson is that tool outputs, even from the provider itself, must be treated as data, not commands.",
+  "Simply put: even an error message from your cloud provider can be a trap for your agent.",
+  "Do you let an AI agent read your device's configuration files without asking you?"
+ ]
+}

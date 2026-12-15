@@ -1,0 +1,22 @@
+{
+ "id": 3747,
+ "slug": "article-3747",
+ "title": "🔩 The SiliconCoder model rivals the giants at chip programming!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔩 The SiliconCoder model rivals the giants at chip programming!",
+  "The weights of the SiliconCoder model became available on December 12. It is a programming model specialized in semiconductor engineering with 27 billion parameters, which writes chip design code, edits circuit lists and runs design rule checks. It was trained on questions derived from the code and documentation of 21 open-source tools across six stages of chip design.",
+  "The model achieved an average success rate of 70.93% across ten hardware programming tests, up from 52.47% for its base model, and just 0.04 points behind its far larger teacher model. It also shortened its answers by 37.2% on average, and its training used 19,354 training tasks and 3,416 validation tasks.",
+  "Simply put: deep specialization let a small model rival models a hundred times larger.",
+  "Do you prefer a small specialized model or a giant general one?"
+ ]
+}

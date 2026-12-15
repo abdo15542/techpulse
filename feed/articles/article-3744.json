@@ -1,0 +1,22 @@
+{
+ "id": 3744,
+ "slug": "article-3744",
+ "title": "🏥 Data of 2.2 million patients leaked via a bill-payment platform's support tool!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🏥 Data of 2.2 million patients leaked via a bill-payment platform's support tool!",
+  "U.S. company RevSpring, which runs a patient bill-payment platform for hospitals and clinics, announced a major security incident affecting the data of more than 2.2 million people. On August 17 it was discovered that an unauthorized party had reached a support tool belonging to the company, and the investigation showed it used it between May 15 and June 1 to obtain patient information.",
+  "The data included names, addresses, phone numbers, email addresses, dates of birth, Social Security numbers and places where services were received, while it did not include health information, bank accounts or payment cards. The company confirmed the incident was limited to its platform and did not reach its care-provider clients' systems, and it began sending notification letters and offered free identity monitoring services.",
+  "Simply put: one small support tool opened the door to the data of millions of patients.",
+  "Do you review your medical bills through electronic platforms?"
+ ]
+}

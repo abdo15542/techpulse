@@ -1,0 +1,22 @@
+{
+ "id": 3764,
+ "slug": "article-3764",
+ "title": "🔁 An AI agent tries sending your email and sees it, without actually sending it!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔁 An AI agent tries sending your email and sees it, without actually sending it!",
+  "Microsoft researchers presented on December 14 the ToolVisor system, which lets an AI agent execute realistic-looking commands, such as creating and editing an email draft, while all writes stay in a session-specific log and never reach the actual service. When the agent reads later, the system fetches the real data then merges its pending writes into it, so the agent sees the full effect of its actions and builds on them, and the writes are only actually executed after a specific version of the session is approved.",
+  "The system has operated since February inside the company's assistant tuning service on 713 tools across 26 servers, and one party processed through it 12.28 million tool calls in November alone. It raised agents' success in a test of 600 tasks from 48.6 to 77 percent when they could secretly try writes before committing to them, while search tools remain its weak point because result ranking is an internal secret it cannot always simulate accurately.",
+  "Simply put: the agent trains on your real email, but its pen writes in an imaginary notebook.",
+  "Would you let an AI agent try your tasks before actually executing them?"
+ ]
+}

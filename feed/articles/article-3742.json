@@ -1,0 +1,22 @@
+{
+ "id": 3742,
+ "slug": "article-3742",
+ "title": "✈️ LOT Polish Airlines passenger data stolen via an external complaints company!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "✈️ LOT Polish Airlines passenger data stolen via an external complaints company!",
+  "Polish airline LOT confirmed that hackers stole some of its data after logging into an external company that processes passenger complaints and claims, using login credentials stolen from that company, not from LOT itself. The parent company said security systems detected the activity and cut off access immediately, but part of the data had already been downloaded before the cutoff.",
+  "The company did not announce how many passengers were affected, what types of data were stolen, or the name of the external company. It notified the Polish data protection authority and is working with national cybersecurity bodies. No disruption to flights, bookings or LOT's core systems was reported, and no gang has claimed the attack so far.",
+  "Simply put: the weakest link in protecting your data may be an external company whose name you do not even know.",
+  "Do you pay attention to who holds your data when you file a complaint with an airline?"
+ ]
+}

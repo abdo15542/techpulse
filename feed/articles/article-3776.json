@@ -1,0 +1,22 @@
+{
+ "id": 3776,
+ "slug": "article-3776",
+ "title": "🌐 Cisco withdraws its domain name service from Belgium!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Internet"
+ ],
+ "body": [
+  "🌐 Cisco withdraws its domain name service from Belgium!",
+  "Cisco announced that its public domain name translation service OpenDNS will not be available to users in Belgium from December 17, because of a Belgian court order imposing the blocking of domains that allow access to pirated sports broadcasts, and said it had appealed the decision and proceedings are still ongoing. Cisco thus joins another company that decided to withdraw its similar service from Belgium in early January instead of taking on the role of content censor.",
+  "The name translation service is the internet's address book that converts a site's name into its number, and obliging its operators to change their answers whenever a rights holder asks puts them at the heart of piracy disputes, with fines that could reach one hundred thousand euros a day. Critics see such orders as weakening the stability and resilience of the naming system, while the practical effect remains that anyone in Belgium who set their router to the service's addresses will need to change them before the date, or website translation will stop working for them.",
+  "Simply put: a football piracy battle could cut the internet's address book off from an entire country.",
+  "Do you know which name translation service your home router uses?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3735,
+ "slug": "article-3735",
+ "title": "💻 GitHub Copilot assistant now reads your meetings and work messages!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "💻 GitHub Copilot assistant now reads your meetings and work messages!",
+  "Microsoft announced on December 14 that the GitHub Copilot coding assistant can now bring requirements, conversations and decisions stored in Microsoft 365 directly into the coding session, through a layer called Work IQ. Instead of copying and pasting files, you ask the assistant to find the team's conversation and design mockups, and it builds the app and tests it.",
+  "The company stresses the assistant sees only what the user themselves is entitled to see, relying on their account permissions and their organization's policies, and administrators can control access. In a demo, the assistant found an app requirements conversation and built the complete app with its tests.",
+  "Simply put: the coding assistant no longer understands only the code, but the whole work context around it.",
+  "Do you trust a smart assistant that reads your team's messages and meetings?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3740,
+ "slug": "article-3740",
+ "title": "🧠 \"Rosetta neurons\" multiply slowly as AI models grow!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 \"Rosetta neurons\" multiply slowly as AI models grow!",
+  "A study presented at the NeurIPS 2026 conference, with an explanation published on December 14, revealed a law governing special neurons called \"Rosetta neurons\" — units that recur with similar activity patterns in independently trained AI models. In language models of up to 30 billion parameters and vision models of up to 5 billion, researchers found the number of these neurons increases with model size, but more slowly than the rest of the neurons, so their share gradually shrinks.",
+  "They also noticed a \"neuron polarization effect\": Rosetta neurons become more selective and specialized as models grow, as if each one specializes in a single clearer concept, while the remaining neurons stay mixed in meaning. The researchers explain this by large models cramming in more concepts than they have neurons, leaving only a shrinking share clean and shared across models.",
+  "Simply put: bigger models do not become clearer as a whole, only clearer in a small part of them.",
+  "Does it matter to you that we understand how AI thinks from the inside?"
+ ]
+}

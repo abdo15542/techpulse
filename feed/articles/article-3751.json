@@ -1,0 +1,22 @@
+{
+ "id": 3751,
+ "slug": "article-3751",
+ "title": "📧 Microsoft 365 flaw sent 10 million phishing emails in the name of 101 brands!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📧 Microsoft 365 flaw sent 10 million phishing emails in the name of 101 brands!",
+  "Researchers revealed on December 14 a phishing campaign that exploited a flaw in the Microsoft 365 email service to impersonate 101 well-known brands, including GitHub, Cisco, Hilton and American Airlines, with messages that passed all authentication checks and reached inboxes without any warning. The campaign began in October, and 50,000 of its messages were detected among the discovering security company's clients alone, estimated at around 10 million messages in total.",
+  "The trick relied on a free account, a trusted mail connector and a forged header carrying an address copied from the impersonated brand's record, so Microsoft itself stamped the messages as verified. The company was notified on November 9 and issued an emergency fix on December 6 and published its guidance on December 10; the campaign stopped after the fix and the attackers' accounts were closed, and users need take no action.",
+  "Simply put: even a message that passes every security check can be forged if the checking system itself is deceived.",
+  "Do you check the link in any message before clicking it, however official it looks?"
+ ]
+}

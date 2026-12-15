@@ -1,0 +1,22 @@
+{
+ "id": 3741,
+ "slug": "article-3741",
+ "title": "🪟 Modal opens isolated cloud Windows computers for AI agents!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🪟 Modal opens isolated cloud Windows computers for AI agents!",
+  "On December 14, the Modal platform launched a public beta of \"Windows Sandboxes\" — small virtual computers running Windows Server 2025 under a full license, managed through the same programming interface used for Linux environments. AI agents can thus run Windows programs, build and test their applications, and control their desktop.",
+  "Each sandbox runs in a completely independent virtual machine without sharing the system kernel with others, and starts with a ready desktop at 1920×1080 resolution that allows screenshots and mouse and keyboard control. The platform claims it can scale to hundreds of thousands of simultaneous desktops, with payment only for actual use, and the processor price is one and a half times higher because of the Windows license cost.",
+  "Simply put: AI agents are no longer confined to Linux; they now have a full Windows office in the cloud.",
+  "Would you let a smart agent control your personal computer?"
+ ]
+}
