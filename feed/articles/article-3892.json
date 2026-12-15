@@ -1,0 +1,22 @@
+{
+ "id": 3892,
+ "slug": "article-3892",
+ "title": "🧠 A Chinese model builds 3D scenes and video from code for one yuan!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 A Chinese model builds 3D scenes and video from code for one yuan!",
+  "On December 14, SenseTime launched its lightweight SenseNova 6.9 Flash model for building 3D scenes and making video by writing code, priced at just one yuan per million input tokens and four yuan per million output tokens. It understands a scene, its spatial relationships and camera movement, and drives 3D design programs to build editable places.",
+  "Most notably, the model runs on three Chinese AI chips it was specially tuned for, and the company says its local chips already process a trillion tokens of inference a day, aiming for local chips to carry at least 80 percent of its services in the first half of 2027. Claims of outperforming much larger models come from the company's own tests and have not yet been independently verified.",
+  "Simply put: China is building its models and its chips together, at a price that breaks the market.",
+  "Would a model this cheap tempt you to build your scenes and videos with it?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3914,
+ "slug": "article-3914",
+ "title": "🎙️ A voice agent that hears you, thinks, and knows when to speak!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ A voice agent that hears you, thinks, and knows when to speak!",
+  "Fish Audio opened the weights of the core of its voice agent Real-Time 1 Mini on December 14: a reasoning model of 35 billion parameters, of which 3 billion run at each step, and a second model that judges every 320 milliseconds whether you have finished speaking, paused for a moment, or are interrupting.",
+  "The model listens to your raw voice directly without converting it to text first, picking up hesitation and emphasis, and has a context of 262 thousand tokens. The company says its hosted agent ranked fifth among 23 systems in a voice conversation test, but the open release does not include the voice layer, so you need a separate speech engine, and its license is free for research and for companies with annual revenue under $500,000.",
+  "Simply put: the voice agent now hears, thinks and times its speech well, rather than just waiting for your silence.",
+  "Would you talk to a voice agent that books you an appointment exactly like a human?"
+ ]
+}

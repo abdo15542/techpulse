@@ -1,0 +1,22 @@
+{
+ "id": 3893,
+ "slug": "article-3893",
+ "title": "🎙️ The Seed 2.2 model finally arrives, understands voice, at a 95 percent discount!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ The Seed 2.2 model finally arrives, understands voice, at a 95 percent discount!",
+  "On December 14, ByteDance put a preview version of its upcoming Seed 2.2 model inside its office product Doubao Work. Its biggest novelty is that it accepts voice input for the first time compared with the previous generation, with stronger understanding of text, images and audio together, plus agent capabilities for professional work, game development, making video from code and 3D modeling.",
+  "The model temporarily consumes only 0.05 of a user's subscription quota — a discount of about 95 percent to encourage people to try it — but the company has not yet published its size, context length, test results or developer pricing. The model was planned for last August, then delayed by about four months for longer training and improvements to coding and tool calling.",
+  "Simply put: the long delay ended with a cheap preview, and the real verdict on its numbers has not appeared yet.",
+  "Would you try a new model at a big discount before knowing its numbers?"
+ ]
+}

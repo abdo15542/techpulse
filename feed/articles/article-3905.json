@@ -1,0 +1,22 @@
+{
+ "id": 3905,
+ "slug": "article-3905",
+ "title": "🔐 A flaw steals coding agents' keys from your test server!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 A flaw steals coding agents' keys from your test server!",
+  "Active exploitation was revealed on December 14 of a critical flaw rated 9.1 in the development server of Vite, the popular tool for building JavaScript sites, allowing an attacker to run their code on a developer's machine if the test server is exposed to the network, even though patched versions have been available since last November.",
+  "A second attack group that appeared on December 12 plants a hidden backdoor inside the server, and goes first for the access keys of AI coding agents such as Claude Code and Codex and Google tools, then secure connection keys and cloud secrets, leaving a key to return later. The fix is to update the tool immediately, close the test server off from the network, and change every secret that was on an exposed machine.",
+  "Simply put: your forgotten test server has become a door to all your AI and cloud keys.",
+  "Is your test server exposed to the internet without you knowing?"
+ ]
+}

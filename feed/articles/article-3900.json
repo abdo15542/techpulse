@@ -1,0 +1,22 @@
+{
+ "id": 3900,
+ "slug": "article-3900",
+ "title": "🎙️ Dubbing that sings your song in more than 90 languages in your own voice!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ Dubbing that sings your song in more than 90 languages in your own voice!",
+  "ElevenLabs launched its Dubbing 2.5 model on December 15, which it says is the first dubbing model that can sing: you send the full song video with its music, and it comes back with the vocals translated into more than 90 languages, while the singer's voice, rhythm and pitch stay as they are, without touching the accompanying music or separating the tracks.",
+  "The company says in its internal tests that word errors fell by 60 percent compared with the previous version, and leakage of the original accent fell by 51 percent, but there are no independent tests yet, and no published price specific to this version. At launch it is being used by video platforms and work and trading companies to dub their real content, while song translation rights remain a legal obstacle the model does not solve.",
+  "Simply put: a song can now cross languages in its owner's voice, but the rights holder's permission is still required.",
+  "Would you listen to your favorite song dubbed in its singer's own voice?"
+ ]
+}

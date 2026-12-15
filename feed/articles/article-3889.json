@@ -1,0 +1,22 @@
+{
+ "id": 3889,
+ "slug": "article-3889",
+ "title": "🧊 Six images become a 3D model with textures at up to 8K resolution!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧊 Six images become a 3D model with textures at up to 8K resolution!",
+  "On December 14, ByteDance launched its Seed 3D 3.0 model, which turns a single image into six reference images from different angles and then into a 3D model, with geometry at up to 4K-level detail and surface textures at 4K or 8K resolution. It offers five quality levels, from a quick draft in seconds to detail fine enough for 3D printing.",
+  "More importantly, the model splits the object into understandable, closed parts, so any single part can be improved on its own and then put back in its original place. It also produces physical materials that make metal and leather look right under any lighting, and an AI agent can even adjust weight, friction and joints so the model is ready for robotics simulation. But the company admits that lightweight, low-polygon models and very small text are still weak points under development.",
+  "Simply put: a photo of your product is now a model that moves, opens and fits together, not a static image.",
+  "Would you make a 3D model from photos on your phone?"
+ ]
+}

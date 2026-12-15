@@ -1,0 +1,22 @@
+{
+ "id": 3910,
+ "slug": "article-3910",
+ "title": "🦾 A robotic hand with 22 joints and a glove that teaches it your touch!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🦾 A robotic hand with 22 joints and a glove that teaches it your touch!",
+  "American company Proception launched its first robotic hand and a companion sensing glove on December 15 and began shipping the first batch to researchers and robotics companies, after raising $11 million in a seed funding round.",
+  "The hand has 22 degrees of freedom with multiple joints in each finger, pulled by cables like tendons to stay light and compact, and is covered by sensitive skin that detects touch and helps adjust grip. The glove turns that same skin into a tool worn by a human hand to capture grasping and pressure data without a robot, then the skill transfers to the robotic hand. The company says its team designed electronics at Apple and built robots at Tesla.",
+  "Simply put: the glove learns from your real hand, and the robotic hand performs what it learned.",
+  "Would you teach a robot to grasp objects with a glove like this?"
+ ]
+}

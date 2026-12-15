@@ -1,0 +1,22 @@
+{
+ "id": 3917,
+ "slug": "article-3917",
+ "title": "🚀 Your agent builds your app and publishes it with its database!",
+ "date": "2026-12-15",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🚀 Your agent builds your app and publishes it with its database!",
+  "SpaceX SI announced on December 14 that its agent Grok Bot now builds web apps and publishes them from the conversation, with hosting, database and sign-in built in, and nothing goes public before you choose to publish it yourself.",
+  "You describe the app in the conversation and a cloud agent works on building it, then you preview it and choose its address; the system runs four security checks that cannot be turned off before publishing, sets up a database automatically when needed, and requests secret keys without the agent seeing them. The feature is for paid plans with cloud agents, and hosting prices, limits and backups have not yet been announced, so it suits internal tools and prototypes first.",
+  "Simply put: from an idea in a conversation to a working app with a link, without a server to buy or a database to set up.",
+  "Would you build your work app through a conversation with an AI agent?"
+ ]
+}

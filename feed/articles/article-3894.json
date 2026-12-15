@@ -1,0 +1,22 @@
+{
+ "id": 3894,
+ "slug": "article-3894",
+ "title": "🛡️ 13 Chinese companies give you a switch to turn off your phone's ad ID!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ 13 Chinese companies give you a switch to turn off your phone's ad ID!",
+  "Thirteen major Chinese companies, including Huawei, Xiaomi, Oppo, Vivo, Honor, Tencent and Baidu, have signed a voluntary agreement announced on December 14 that gives phone users a clear, easy switch to reset their anonymous advertising ID or turn it off entirely. If it is turned off, the phone sends apps an empty value or zeros instead of the real ID.",
+  "These IDs track your activity across apps to show ads and recommendations, prevent fraud and analyze usage. The agreement adds a separate, easy-to-reach option to stop personalized recommendations, and requires companies to explain why data is collected and for how long, and not to obtain consent through pre-ticked boxes or annoying repeated pop-ups. The agreement is not yet law, and in its first phase it covers smartphones only.",
+  "Simply put: one switch cuts the ad-tracking thread between your apps.",
+  "Would you turn off the ad ID on your phone if you found the switch?"
+ ]
+}

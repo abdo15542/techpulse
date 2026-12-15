@@ -1,0 +1,22 @@
+{
+ "id": 3890,
+ "slug": "article-3890",
+ "title": "🌐 An AI browser that works on your files without uploading them to the cloud!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌐 An AI browser that works on your files without uploading them to the cloud!",
+  "China's Meituan has released version 2.0 of its smart browser Tabbit, and its biggest change is a local task mode that moves the AI's work from the cloud onto your own computer. The user picks a folder and the agent works inside it on large files, code and tools without uploading them to the internet, with a sandbox that prevents any file outside the allowed folders from being modified.",
+  "The release also adds a tool that builds small desktop apps from a single sentence while their data stays on your device, a customizable home page, complete separation of data between multiple accounts, and a full version for Linux. The browser can preview 129 file formats and edit 67 of them, and it opens its interface to AI agents from other companies so they can work on websites in the background without taking over your mouse.",
+  "Simply put: the browser is now a workshop on your device, and your files never leave it.",
+  "Would you rather have an AI agent work on your device or in the cloud?"
+ ]
+}
