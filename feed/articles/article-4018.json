@@ -1,0 +1,22 @@
+{
+ "id": 4018,
+ "slug": "article-4018",
+ "title": "⚡ Software cuts AI server power by 23 percent!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r603-w603-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Data Centers"
+ ],
+ "body": [
+  "⚡ Software cuts AI server power by 23 percent!",
+  "US startup NeuralWatt raised $7 million in a seed round on December 15, bringing its total raised to $9.25 million, to expand software that improves power use in AI data centers.",
+  "The problem is that data centers run at only about half their installed electrical capacity, because power is reserved for peaks that do not always come. The company's engine measures the power of each task and adjusts GPU capacity every 100 milliseconds, slowing the chip slightly when a task does not need maximum speed. In a live trial with a major US utility, the software cut server fleet power by 23.3 percent while serving all traffic within the speed target, and with direct liquid cooling on the chip, power fell by a further 18 to 19 percent with no noticeable loss of performance. Its cloud product bills developers for actually measured power rather than token count, capped so it does not exceed the token price, and includes an estimate of the carbon footprint. It is based in Seattle, and the money will go to expanding its engineering and deployment teams and moving from trials to full enterprise deployment.",
+  "Simply put: reserved electricity sleeps in the center, and software wakes it up to work.",
+  "Would you rather be billed for AI by power consumed or by word count?"
+ ]
+}

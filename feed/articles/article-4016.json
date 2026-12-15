@@ -1,0 +1,22 @@
+{
+ "id": 4016,
+ "slug": "article-4016",
+ "title": "📝 An interview card that AI fills half of and you fill the rest!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Hiring"
+ ],
+ "body": [
+  "📝 An interview card that AI fills half of and you fill the rest!",
+  "Fusemachines launched configurable interview scorecards on December 15 inside its HireFoundry AI talent acquisition platform, letting hiring teams decide field by field what AI writes and what humans write themselves.",
+  "After every interview, a lot of time is lost on documentation, but handing the whole card to AI risks sensitive information about candidates and hiring decisions that should remain human. The new solution is precise controls at the level of a single field: the company defines which fields AI fills and which employees must complete, reviews, edits or replaces any generated answer before submission, and clearly distinguishes what AI wrote from what a human wrote or edited. Fields that may carry sensitive or legally protected information are flagged and excluded from AI completion. The cards adapt to existing applicant tracking systems, each job's requirements and governance policies, the company plans to expand these controls across the whole platform, and it announced no price for the feature.",
+  "Simply put: AI writes the draft, and you decide where it stops and where you begin.",
+  "Would you accept AI filling in your job interview scorecard?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4023,
+ "slug": "article-4023",
+ "title": "🚗 Open car software from more than 30 rival companies!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r603-w603-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cars"
+ ],
+ "body": [
+  "🚗 Open car software from more than 30 rival companies!",
+  "The Eclipse Foundation released version 1.0 of the S-CORE platform on December 15, open-source middleware that can be certified for safety for high-performance electronic control units in cars.",
+  "Cars have become software-defined, and the cost of building and maintaining core software is ballooning for each manufacturer alone. The platform lets companies share this effort: it began in 2024 with collaboration among five companies including BMW and Mercedes-Benz, and has become a community of more than 30 companies and hundreds of developers under neutral governance. The release provides shared services between the operating system and car applications: communication between applications, lifecycle management, data storage, and diagnostic logs, with working examples, integration tests, verification reports, and a list of software components. Its components and documentation help meet the requirements of the international functional safety standard for cars, but each manufacturer remains responsible for proving its application's compliance. Industry estimates suggest shared middleware could cut engineering effort by 20 to 40 percent and shorten time to market by three to ten months, expected benefits rather than measured results. The platform is available under an open license to any manufacturer or developer in the world.",
+  "Simply put: rivals build one foundation, and compete above it, not below it.",
+  "Do you support car companies sharing their core software?"
+ ]
+}

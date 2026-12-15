@@ -1,0 +1,22 @@
+{
+ "id": 4020,
+ "slug": "article-4020",
+ "title": "⚖️ 128 questions AI judges your content with at once!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r603-w603-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Digital Tools"
+ ],
+ "body": [
+  "⚖️ 128 questions AI judges your content with at once!",
+  "AI media generation platform Modelix added the Modelix Decisions service on December 15, letting teams ask specific questions about content and get all the answers in a single response.",
+  "One request can carry content and up to 128 questions depending on each model's limits, and the content can be text, an image, audio, video, or a document. There are four ways to ask: a yes-or-no probability, a choice among options, a score on a defined scale, and locating something inside an image. So you can rank ad variants, route documents for review, check images against a policy, or give an AI agent a clear basis for choosing; for example, generate 50 ad variants, evaluate them all by the same criterion, and send only the best 10 for human review. At launch the service includes six decision models from different companies, all accepting text and images, and one of them also accepts audio, video, and documents. Pricing is usage-based and failed calls are not billed, the service works with the same existing platform key, and it is also available as a connector for AI agents.",
+  "Simply put: AI does not just create content, it judges which of it is fit to publish.",
+  "Would you accept AI choosing the best ad before you see it?"
+ ]
+}

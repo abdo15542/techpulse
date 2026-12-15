@@ -1,0 +1,22 @@
+{
+ "id": 4007,
+ "slug": "article-4007",
+ "title": "🧮 A Computer Proof for a Conjecture With a Million-Dollar Prize!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Mathematics"
+ ],
+ "body": [
+  "🧮 A Computer Proof for a Conjecture With a Million-Dollar Prize!",
+  "OpenAI added four mathematical manuscripts to its public repository on December 14, the first of which claims a proof of the Beal conjecture, an open problem since 1993 carrying a million-dollar prize, along with a new proof of Fermat's Last Theorem, and published with them a proof written in the Lean language in which a computer checks every step.",
+  "The conjecture says that if two powers of positive integers add up to a third power, with all the exponents three or more, then the three bases must share a common prime factor, as in the example 27 plus 216 equals 243, all multiples of three. The case of equal exponents is Fermat's theorem itself. On December 15, an independent researcher built the proof on his own computer outside the company: Lean accepted it with no unproven step and no assumptions beyond its three standard axioms, and the accepted statement was the explicit text of the conjecture in five lines. But that does not mean the matter is settled: no number theory specialist has yet published a reading of the proof, nobody can yet explain why it works, it has not been peer reviewed, and the prize requires publication in a peer-reviewed journal and community acceptance for at least two years, so the prize question is years away even if the proof holds up.",
+  "Simply put: a computer checked every step and accepted it, and humans have not understood the proof yet.",
+  "Would you trust a proof that a computer accepted and no specialist has read yet?"
+ ]
+}

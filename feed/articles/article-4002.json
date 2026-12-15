@@ -1,0 +1,22 @@
+{
+ "id": 4002,
+ "slug": "article-4002",
+ "title": "🏥 An AI Read 44 Million Medical Episodes From Doctors' Notes!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Medical AI"
+ ],
+ "body": [
+  "🏥 An AI Read 44 Million Medical Episodes From Doctors' Notes!",
+  "British startup Amorphs, founded by researchers from the University of Oxford, emerged from stealth on December 15 with $2.3 million in seed funding, to analyze hospitals' vast patient data with artificial intelligence.",
+  "Around 80 percent of clinically important information in hospitals is stored as free text: doctors' notes, discharge summaries and surgery reports, making it hard to analyze at scale. The company has built three products: a data engine that turns free-text records into structured data, a tool that lets hospital teams analyze it in plain language, and an AI assistant that reads clinical guidelines and the available data, forms hypotheses, runs analyses and presents the results to the service team. Its latter two products have already analyzed 44 million medical episodes at Latvia's national health service. The money will go toward product development, further machine learning research and expanding partnerships with European electronic medical record providers, and the company's ambition is for pattern discovery this way to become the norm in healthcare, with an AI testing thousands of hypotheses and highlighting the important findings.",
+  "Simply put: notes written by doctors' hands become data that a researching AI can read.",
+  "Would you accept an AI analyzing hospital records to find patterns that improve your treatment?"
+ ]
+}

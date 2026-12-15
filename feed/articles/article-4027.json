@@ -1,0 +1,22 @@
+{
+ "id": 4027,
+ "slug": "article-4027",
+ "title": "🛡️ One security policy guards every AI model!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r603-w603-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ One security policy guards every AI model!",
+  "Rafay Systems launched an instant security partner ecosystem for its Token Factory platform on December 15, connecting external guardrail providers through one open interface so the same policies apply to every model the operator serves.",
+  "Guardrails inspect what a model receives and what it returns, and have become a requirement for enterprise customers and regulated sectors, but each product needed a custom integration with each inference platform. Now any provider that speaks the general guardrails interface connects without custom integration, and a single policy applies to models inside your cluster and to large external providers, with no change to applications because the guardrails operate at the routing layer. A different provider can be assigned to each tenant and the policy adjusted as needed. The launch partners are three verified through integration tests: one for agent security and data controls with low latency, one a control layer for AI factory data, and one that detects open model vulnerabilities and attempts to bypass security. The ecosystem is available today to platform customers, customers license the guardrail products directly from each provider, and no prices have been announced.",
+  "Simply put: one guard with one policy, instead of a different guard for each model.",
+  "Do you prefer a unified security policy or one specific to each AI model?"
+ ]
+}

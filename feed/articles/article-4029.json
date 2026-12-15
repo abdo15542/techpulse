@@ -1,0 +1,22 @@
+{
+ "id": 4029,
+ "slug": "article-4029",
+ "title": "📶 Your Phone SIM Protects Your Connected Devices Without Certificates!",
+ "date": "2026-12-15",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📶 Your Phone SIM Protects Your Connected Devices Without Certificates!",
+  "Peerpoint brought its Certless service to the US market on December 15, to protect connected devices from AI attacks and the quantum computing threat to current encryption.",
+  "The service uses the trust that already exists between the SIM and the mobile network to verify a device's identity, then creates fresh symmetric keys to protect the link between the device and its application with strong encryption, without device certificates that are issued, renewed and expire, cutting the connection. Compatible utility meters, factory sensors and fleet trackers keep their current hardware and SIMs, and need no extra security network on top of them, just supported software on the device and a link to the receiving application. The service originally launched over Vodafone's network in Europe and Africa, and the company is working with operators in Asia and the United States to expand availability in 2027, with operators offering it directly to their customers. No pricing was announced.",
+  "Simply put: your SIM already knows your device, so why give it a second ID card that expires?",
+  "Do you support protecting your connected devices through the phone SIM itself?"
+ ]
+}

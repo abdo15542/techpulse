@@ -1,0 +1,22 @@
+{
+ "id": 4009,
+ "slug": "article-4009",
+ "title": "🏦 229 million euros in loans for AI computers near Paris!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCenters"
+ ],
+ "body": [
+  "🏦 229 million euros in loans for AI computers near Paris!",
+  "French AI lab Mistral secured 229 million euros in debt financing, about $246 million, from six lenders on December 15 to expand its computing capacity in the Les Ulis area south of Paris.",
+  "A partial French government guarantee covers lender risk through a strategic projects guarantee scheme, and the company says it is the first AI computing financing to use this scheme; neither the loan term nor the guarantee share was disclosed. The lab is building its own computing capacity to reduce reliance on foreign cloud providers, aims to secure 200 megawatts of capacity in Europe by the end of 2027, and has also committed 1.2 billion euros to data centers in Sweden. The loan follows $830 million in debt in March to equip a site near Paris with 13,800 graphics chips, and a 3 billion euro equity round in September that valued the company at more than 21 billion euros. Debt funds the hardware without issuing new shares, but it is money that must be repaid from future cash flows.",
+  "Simply put: banks fund the AI chips, and the state guarantees part of the risk.",
+  "Do you think building local computing capacity matters more than relying on foreign clouds?"
+ ]
+}

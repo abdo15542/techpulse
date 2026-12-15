@@ -1,0 +1,22 @@
+{
+ "id": 4001,
+ "slug": "article-4001",
+ "title": "🧠 One Customer Memory That Every AI Agent Can Read!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI Agents"
+ ],
+ "body": [
+  "🧠 One Customer Memory That Every AI Agent Can Read!",
+  "Swiss startup Mentiora raised 12 million euros on December 15 in seed funding, to build a unified, continuously updated customer data layer that gives AI agents secure, governed access to customer information.",
+  "Customer data is usually scattered across ordering, account and support systems, so every request is treated as an isolated ticket and the AI agent is weakened because it sees only one source. The company's platform brings these sources together into a single record that grows richer with every interaction, so the company's team and its agents, and agents the client company builds itself, all work from the same context. The first application is customer service: agents handling requests by voice, chat and email, such as issuing refunds and rebooking deliveries, even in regulated sectors like banking and healthcare, and when human intervention is needed they work alongside support teams inside their existing platforms. The company says its technology cuts the time to a useful response from three minutes to ten seconds, automatically resolves up to 90 percent of requests, follows company policies with accuracy above 98 percent, and works in more than 50 languages. Its founder led quality engineering for a well-known AI app at a global research lab.",
+  "Simply put: one customer memory that never forgets, and every agent reads from it before replying.",
+  "Does it bother you when a company's support forgets what you told it last time?"
+ ]
+}
