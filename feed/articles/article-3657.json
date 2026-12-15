@@ -1,0 +1,22 @@
+{
+ "id": 3657,
+ "slug": "article-3657",
+ "title": "🏔️ Databases and AI Models Without a Single-Vendor Monopoly!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "🏔️ Databases and AI Models Without a Single-Vendor Monopoly!",
+  "The open-source OpenEverest project released on December 14 the first alpha version of release 2.0, with a modular architecture that makes each database, data service or AI workload an independent provider connected to a single control plane on Kubernetes. The project began in 2023 to run databases on a company's own infrastructure instead of depending on a single vendor or cloud, and became an independent community project in January 2026.",
+  "The add-on hub provides fifteen providers, including analytical databases, cache, vectors, object storage and an AI model-serving service with GPU scheduling and autoscaling. Any Kubernetes operator can become a provider through a description file without new interface code, providers ship their updates on their own schedules, and more than 80 developers have contributed to the project since the start of 2026. But this is a first alpha version, not yet a stable production release.",
+  "Simply put: one dashboard for all your databases and models, with an open door to add more.",
+  "Do you prefer running your databases yourself or leaving them to a cloud service?"
+ ]
+}

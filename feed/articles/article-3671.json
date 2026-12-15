@@ -1,0 +1,22 @@
+{
+ "id": 3671,
+ "slug": "article-3671",
+ "title": "📧 Fake email passing with Microsoft's own stamp!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📧 Fake email passing with Microsoft's own stamp!",
+  "A flaw in Microsoft 365 was revealed on December 14 that had allowed attackers since October to send phishing email impersonating 101 major brands, including coding platforms, airlines and banks, from their real addresses themselves, passing every sender verification check and reaching the inbox with no warning at all. More than 50,000 messages were spotted within security researchers' visibility alone over two months, pointing to more than 10 million messages worldwide.",
+  "The attackers did not hack the brands themselves; they opened a free account on the service, connected their server to it, and planted a fake address from the brand's record, so Microsoft's servers stamped the fake result with their correct digital stamp and passed it through. The company was notified on November 9, confirmed the flaw on December 5 and rolled out an urgent fix on December 6, after which the campaign went quiet. Users need take no action, but the lesson is that a correct sender address is no longer proof of safety on its own.",
+  "Simply put: the stamp was real, and the message it stamped was fake.",
+  "Do you check the sign-in link before entering your password?"
+ ]
+}

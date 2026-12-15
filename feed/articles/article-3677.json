@@ -1,0 +1,22 @@
+{
+ "id": 3677,
+ "slug": "article-3677",
+ "title": "📚 A malicious research assistant update steals your browser and wallet!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📚 A malicious research assistant update steals your browser and wallet!",
+  "A malicious release numbered 0.18.1 of the Zotero MCP Server package, which connects AI assistants to researchers' reference libraries, was published on December 10 through its developer's own account and the project's official publishing pipeline, so theft of his login credentials is suspected. The malicious code does not run on installation, but when the server starts or on an ordinary command from it on Windows or Mac, downloading hidden malware.",
+  "The malware was designed to swap cryptocurrency addresses in the clipboard, collect browser files, take screenshots and download other files, although its version failed on many Windows systems because of an error in its size, and the Mac version never reached its server. The platform deleted the malicious release and blocked the next one, the safe version is 0.18.0, and anyone who ran the malicious release should disable it, go back to the safe version, and change their passwords and keys as a precaution.",
+  "Simply put: the official publishing stamp proves who published, not that what was published is safe.",
+  "Do you check your tools' versions before updating them automatically?"
+ ]
+}

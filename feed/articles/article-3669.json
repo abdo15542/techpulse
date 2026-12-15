@@ -1,0 +1,22 @@
+{
+ "id": 3669,
+ "slug": "article-3669",
+ "title": "💎 Lab-grown diamond cools AI chips faster than copper!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💎 Lab-grown diamond cools AI chips faster than copper!",
+  "The startup Kara raised $8.2 million in a seed round on December 14 to draw heat away from AI chips using thin pieces of lab-grown diamond, because diamond conducts heat about five times better than copper. Instead of rebuilding the whole data center, the company replaces the copper around the chip with diamond so heat spreads quickly from the hotspot, then ordinary air fans or liquid cooling remove it.",
+  "The company makes its diamond by depositing gases such as methane and hydrogen layer upon layer, like 3D printing at the atomic level, and is also developing a way to bond diamond to silicon despite their different thermal expansion, because any small gap traps heat. It is shipping samples from small plates to wide chips and has pilot agreements and purchase orders, but has not yet published performance figures for its product, although an independent study in June 2026 showed a temperature reduction of more than 20 degrees Celsius. The money will fund expanding the team and building a US facility to make diamond and bond it to chips.",
+  "Simply put: the most expensive stone in a ring has become the cheapest way to cool the most expensive chip.",
+  "Do you expect diamond to enter every AI server soon?"
+ ]
+}

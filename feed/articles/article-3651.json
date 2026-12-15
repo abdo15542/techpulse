@@ -1,0 +1,22 @@
+{
+ "id": 3651,
+ "slug": "article-3651",
+ "title": "🧠 An AI Agent Needs Your Company's Dictionary, Not Just Its Data!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 An AI Agent Needs Your Company's Dictionary, Not Just Its Data!",
+  "Denodo announced on December 14 its Denodo 9.6 platform, which gives AI agents a company's definitions, business rules and task instructions alongside governed live data, without gathering all the data in one place. Access to a number does not explain what \"customer\" means or the rules for accepting a return, and without that understanding an agent may answer in ways that conflict with company practices.",
+  "The new version adds richer metric views, an expanded knowledge graph, agent skills that reach external tools via the MCP protocol, assisted modeling through conversation and diagrams, and a hybrid gateway that connects the cloud to local data without opening inbound ports in the firewall. The platform also monitors AI token consumption by component, user and activity to support auditing and cost control.",
+  "Simply put: data without meaning is silent numbers; the dictionary lets the agent understand the business.",
+  "Does your company have one agreed definition of its customer?"
+ ]
+}

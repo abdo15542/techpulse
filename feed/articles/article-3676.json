@@ -1,0 +1,22 @@
+{
+ "id": 3676,
+ "slug": "article-3676",
+ "title": "🏥 Three cyber strikes in three months on patient images!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DigitalHealth"
+ ],
+ "body": [
+  "🏥 Three cyber strikes in three months on patient images!",
+  "US medical imaging center company RadNet disclosed in an official filing dated December 11 three separate cyber incidents in October, November and December 2026. In October, attackers exploited a flaw in old versions of imaging software belonging to its subsidiary to access one client's data, with possible exposure of patient data, and investigations found no other client environments compromised.",
+  "In November, an incident hit an intermediary server for exchanging the software's data, so the server was isolated, the service moved, and possibly exposed login credentials disabled, with another possible exposure of patient data but no disruption to clinic work. In December, an incident hit the company's cloud environment, so systems were isolated and services temporarily stopped, disrupting operations for a limited number of clients and some imaging centers themselves, and the investigation is still ongoing with no announcement of how many patients were affected or confirmation of data theft.",
+  "Simply put: an X-ray image carries your name, so protecting it protects your whole privacy.",
+  "Do you ask the imaging center how it protects your medical images?"
+ ]
+}

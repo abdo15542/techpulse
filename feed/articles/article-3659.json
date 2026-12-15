@@ -1,0 +1,22 @@
+{
+ "id": 3659,
+ "slug": "article-3659",
+ "title": "⚛️ A million qubits in one fridge, ten times smaller!",
+ "date": "2026-12-14",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "⚛️ A million qubits in one fridge, ten times smaller!",
+  "QuamCore raised $34 million on December 14 to speed up building a superconducting quantum computer that is about ten times smaller, cheaper and less power-hungry than current approaches, taking its total funding to $69 million. The round brought forward a working 128-qubit system by three years, to the end of 2027, inside a compact dilution refrigerator that keeps the circuits near absolute zero.",
+  "The company puts its control electronics inside the fridge itself, millimetres from the qubits, instead of on external racks connected by millions of cables that add heat and bulk. Its architecture is expected to need roughly a tenth of the physical qubits per logical qubit compared with the common approach, and its longer-term goal is a million qubits in a single fridge, though the full system has not been built yet.",
+  "Simply put: bringing the control brain closer to the qubit cuts cables, heat and size all at once.",
+  "Do you expect quantum computers to become as small as ordinary servers?"
+ ]
+}

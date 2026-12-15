@@ -1,0 +1,22 @@
+{
+ "id": 3666,
+ "slug": "article-3666",
+ "title": "🔐 A blockchain with two signatures guards it from quantum computers!",
+ "date": "2026-12-14",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A blockchain with two signatures guards it from quantum computers!",
+  "A digital asset investment firm announced on December 14 that last May it led a $2.5 million seed round in the QMS network, an Ethereum-compatible layer-1 blockchain already testing quantum-resistant finality. The money will fund the move from testnet to mainnet, expanding the engineering team, independent security audits and a developer programme.",
+  "The network uses two digital signatures together to approve each block: an established traditional signature and another from the standard post-quantum algorithm family, so finality stays secure as long as one of the two signatures remains intact. Its first testnet processed more than 50 million transactions in about 470,000 blocks and more than 6.6 million addresses, and average block finality on its second network was about 20 seconds, but the mainnet has not launched yet.",
+  "Simply put: two different locks on the same door, so breaking one is not enough.",
+  "Are you worried quantum computers could break the signatures protecting your digital money?"
+ ]
+}

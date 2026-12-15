@@ -1,0 +1,22 @@
+{
+ "id": 3653,
+ "slug": "article-3653",
+ "title": "🗄️ $500 Million for a Database That Answers in Under a Second!",
+ "date": "2026-12-14",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🗄️ $500 Million for a Database That Answers in Under a Second!",
+  "ClickHouse raised $500 million on December 14 in a new funding round at a $25 billion valuation, up from $15 billion in its previous round in January 2026. The company serves more than 5,000 customers and says its platform combines analytics, transactions, observability and AI workloads in a single real-time engine that ingests billions of rows per second.",
+  "The money will fund expanded research, development and marketing for managed Postgres, observability, AI engineering and security services. Customers claim infrastructure cost cuts of up to 75 percent and reports that once took days turned into answers in under a second for AI agents — figures the company presents about its customers, not a comprehensive independent measurement.",
+  "Simply put: the faster the agent asks, the more it needs a database that answers at its speed.",
+  "Do you prefer one database for everything or a specialized tool for each task?"
+ ]
+}
