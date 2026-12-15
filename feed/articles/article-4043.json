@@ -1,0 +1,22 @@
+{
+ "id": 4043,
+ "slug": "article-4043",
+ "title": "📄 A company intranet page built from one sentence of verified knowledge!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Productivity"
+ ],
+ "body": [
+  "📄 A company intranet page built from one sentence of verified knowledge!",
+  "Finland's Happeo unveiled on December 15 its AI Free Pages, becoming the first intranet to launch an AI page builder that works from a plain-language prompt, so teams describe the page to their AI assistant and watch it built inside the platform from verified documents only, in their brand's look and tone, ready to edit and publish.",
+  "Designing a page people want to read used to take weeks, and keeping it verified even longer; now you describe what the page is and whom it serves, and the assistant builds it live in the editor, from a structured page of platform tools to a fully designed experience with interactive timelines, org charts, calculators and quizzes, drawn from the company's own pages and cloud documents so it speaks the company's language about its people and policies. Every page is built from knowledge the team has already verified, follows the organization's brand patterns and respects its permissions, the assistant works only where the user can edit, nothing goes public before an editor approves it, custom code runs in a protected isolated frame with no access to platform data, and verified pages carry an owner and a review date. The pages are searchable with AI search, mobile-ready and measured by analytics, through a secure connection to the enterprise AI assistant, working with Claude today and ChatGPT and Gemini next. The waitlist is open today, availability for selected customers comes in January 2027 and full availability in February, and no prices were announced.",
+  "Simply put: one sentence describes the page, and your company's verified knowledge writes and designs it.",
+  "Would you build your company's intranet pages from a single sentence?"
+ ]
+}

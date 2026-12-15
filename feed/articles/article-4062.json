@@ -1,0 +1,22 @@
+{
+ "id": 4062,
+ "slug": "article-4062",
+ "title": "🛰️ Satellites Watch Other Satellites Like a Control Tower for Space!",
+ "date": "2026-12-15",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r607-w607-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Satellites"
+ ],
+ "body": [
+  "🛰️ Satellites Watch Other Satellites Like a Control Tower for Space!",
+  "On December 15, Austrian startup Aice raised more than 11 million euros in an oversubscribed seed funding round led by Matterwave Ventures, to build satellites that monitor other satellites, an air traffic control system for Earth orbit.",
+  "The company's satellites carry radar and optical, thermal and radio-frequency sensors, approach objects to monitor them up close and analyze data on board with artificial intelligence, while ground stations suffer gaps due to location, weather and time of day. The company was founded in Linz in 2023, and its customers include the US Space Force, the German government and satellite operator Eutelsat OneWeb, and its two privately funded missions previously detected space debris smaller than one centimeter that ground instruments cannot see. Its next step is launching the Adler-3 satellite, the size of a refrigerator and weighing about 200 kilograms, carrying radar for the first time in April 2027, at a time when about 17,000 active satellites and more than a million pieces of debris larger than a centimeter orbit Earth.",
+  "Simply put: orbit has become crowded, so it now needs someone to monitor its traffic from within.",
+  "Does space need a control tower like airports?"
+ ]
+}

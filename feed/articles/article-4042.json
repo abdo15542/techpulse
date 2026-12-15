@@ -1,0 +1,22 @@
+{
+ "id": 4042,
+ "slug": "article-4042",
+ "title": "🛒 A marketplace for AI agents: 251 million payments recorded publicly!",
+ "date": "2026-12-15",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🛒 A marketplace for AI agents: 251 million payments recorded publicly!",
+  "Roundhouse launched its new platform on December 15, an independent home for AI-agent commerce bringing discovery, payment and a comprehensive ledger together in one place, built primarily for AI agents rather than people, and including a non-custodial payment facilitator, an agent marketplace and a data dashboard, to fully replace the company's current dashboard.",
+  "Agents are programs that act on behalf of a person or company, and they increasingly pay for the data, software and services they use through an open payment standard that lets a program pay at the moment of use: one request and a small payment, with no account and no subscription. The marketplace is a directory of priced services grouped by function, such as web search, text completion and data search, so agents and their owners can compare providers and prices before paying, and digital services such as web search now have a live spot price. The live public ledger adds every indexed payment: who paid, to whom, how much and for which service, and recorded payments have exceeded 251 million, worth $54.5 million across five networks, with 481,588 services listed in the marketplace as of December 14. Anyone can query the ledger in plain language and get downloadable texts, tables, charts and documents, and use the platform's agent to try paid services with their approval for each payment.",
+  "Simply put: AI agents have become paying customers, so a marketplace and a ledger were built for them.",
+  "Would you let your AI agent buy services by itself, with your approval?"
+ ]
+}

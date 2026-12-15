@@ -1,0 +1,22 @@
+{
+ "id": 4069,
+ "slug": "article-4069",
+ "title": "🛡️ A security platform no AI agent can bypass!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r608-w608-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A security platform no AI agent can bypass!",
+  "US company Aurascape launched an AI security platform on December 15 that it says no user and no AI agent can use to bypass company policy, raising $55 million in a new funding round alongside the launch and taking its total raised past $100 million.",
+  "The problem is that every security tool today watches a single entry point: a browser solution misses anyone who switches to a desktop app, and a device solution misses agents running in the cloud. The new platform brings three monitoring points under one policy engine: software on the device that sees which programs use AI, a network gateway that decodes AI requests, responses, and tool calls, and software connectors that extend protection to agents in the cloud. It reads sessions and blocks abuse such as pasting customer data into an AI prompt. The company says large firms in regulated sectors are already running the platform at scale, and the money will go toward expanding its sales and support teams and entering new markets.",
+  "Simply put: one security policy follows AI wherever it works in your company.",
+  "Does your company know every AI app its employees use?"
+ ]
+}

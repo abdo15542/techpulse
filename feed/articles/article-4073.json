@@ -1,0 +1,22 @@
+{
+ "id": 4073,
+ "slug": "article-4073",
+ "title": "📹 A video call checks you are consenting freely before your money moves!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r608-w608-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Payments"
+ ],
+ "body": [
+  "📹 A video call checks you are consenting freely before your money moves!",
+  "FaceSign launched its platform commercially on December 15 and raised $3.7 million in seed funding, to answer a question a face scan alone cannot: does the person approving the transaction understand it and act freely, or is a fraudster coaching them on what to say?",
+  "The platform targets payment fraud in which victims are tricked into transferring money themselves, holding a live conversation with the customer before the money moves and looking for signs of coaching. Its checks range from quick liveness tests with a blink and a glance, to a live conversation lasting seconds with an animated AI face, to a consent gesture for AI agents' actions. It was founded by a team that invented two-factor verification by text message, a client bank began using it on December 1, and it is in talks with more than 70 companies, from local banks to global credit bureaus. The money will go toward expanding its engineering and sales teams.",
+  "Simply put: before your money is transferred, a face asks whether you really mean it.",
+  "Would you accept a verification call before every large transfer?"
+ ]
+}

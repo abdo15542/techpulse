@@ -1,0 +1,22 @@
+{
+ "id": 4075,
+ "slug": "article-4075",
+ "title": "🎬 A 45-second video with voice and dialogue from a single generation!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r608-w608-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "VideoAI"
+ ],
+ "body": [
+  "🎬 A 45-second video with voice and dialogue from a single generation!",
+  "Chinese platform Kling launched a preview version of its new video-generation model on December 14, creating a clip of up to 45 seconds in a single continuous generation, instead of the previous generation's 30-second limit, with dialogue, music, and sound effects generated along with the image itself.",
+  "The model accepts instructions of up to 16,000 tokens, enough to specify shot order, camera movements, character actions, and the rhythm of the whole scene in one prompt, and supports lip-synced dialogue in 26 languages, with Arabic and 17 new languages added. It includes a low-resolution draft mode to test an idea cheaply before paying for the final high-definition version, with subscriber prices starting at $0.014 per second for drafts and $0.072 per second for final versions, so a full 45-second clip costs about $3.24 before retries. The preview is available to subscribers via the website, and the company is still improving the model before its full release.",
+  "Simply put: a complete scene with its sound and Arabic dialogue, from one prompt and with no cutting and pasting.",
+  "Would you make your next ad video with AI alone?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4055,
+ "slug": "article-4055",
+ "title": "🔐 A Security Chip Verifies a Post-Quantum Signature at Every Boot!",
+ "date": "2026-12-15",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A Security Chip Verifies a Post-Quantum Signature at Every Boot!",
+  "American company Crossbar announced on December 15 that its programmable Daric security chip is now running in production with post-quantum signature verification, encryption designed to withstand future quantum computers, at the root of trust that checks everything before it runs.",
+  "Most security chips fix their encryption in hardware, so if an algorithm weakens the chip cannot keep up with the change; this one runs post-quantum encryption in software, so its algorithms change with an update. In devices built on it, the chip checks two firmware signatures at every start: a traditional signature and a post-quantum signature, and every production release since October 2026 carries both, with its algorithms certified under the American cryptographic algorithm validation program. The chip combines an 800 megahertz processor, 4 megabytes of embedded resistive memory and 2 megabytes of static random-access memory in a single piece, its design is open, and the company publishes its post-quantum code. Two products run on it: a hardware wallet with no recovery phrase in which the phone and wallet sign every transaction together, available for preorder with delivery in the first quarter of 2027, and an open hardware wallet for developers. Signing transactions with post-quantum encryption will come as each blockchain adopts a standard for it.",
+  "Simply put: your device's lock can learn the locks of the future through an update, not by being replaced.",
+  "Does it matter to you that your wallet's security withstands quantum computers?"
+ ]
+}

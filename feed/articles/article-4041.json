@@ -1,0 +1,22 @@
+{
+ "id": 4041,
+ "slug": "article-4041",
+ "title": "🗄️ One data layer connects your AI to your files wherever they live!",
+ "date": "2026-12-15",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Storage"
+ ],
+ "body": [
+  "🗄️ One data layer connects your AI to your files wherever they live!",
+  "Hitachi Vantara announced on December 15 an expansion of its strategic agreement with Hammerspace for AI data systems, to deliver enterprise data solutions combining Hammerspace's distributed file system and data-orchestration technology with the VSP One storage platform, the validated Hitachi iQ infrastructure, and engineering and support services.",
+  "The problem is that company data is scattered across systems, sites and clouds, becoming a bottleneck for AI performance; a study cited in the announcement says 59 percent of organizations see their current infrastructure limiting their AI's effectiveness, and 37 percent struggle to show results despite increased investment. The solution creates a global data layer connecting AI to data across sites, clouds and storage, with high-performance access over standard protocols, metadata services and scalable transfer nodes, so a team reaches distributed data from a single global namespace without spending time locating, moving and preparing it, and without unnecessary duplicate copies. Policies place data near AI compute according to business requirements to improve GPU utilization and speed results, with a full data-availability guarantee and a guaranteed four-to-one effective capacity reduction on the storage platform. No prices were announced.",
+  "Simply put: your files are scattered across cities and clouds, but your AI sees them as one library.",
+  "Is your company's data ready for AI, or scattered waiting for someone to gather it?"
+ ]
+}

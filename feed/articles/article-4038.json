@@ -1,0 +1,22 @@
+{
+ "id": 4038,
+ "slug": "article-4038",
+ "title": "🧠 An AI model your company owns, learning from its customer data!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Data"
+ ],
+ "body": [
+  "🧠 An AI model your company owns, learning from its customer data!",
+  "Zeta Global and Palantir announced on December 15 an expansion of their strategic partnership, so that customers of the Foundry platform can connect the Tellium data infrastructure to their environments, bringing their direct customer data into their organizations' human workflows and AI agents.",
+  "Tellium captures in real time how a company's customers browse, buy and interact, and at the customer's choice this data connects to the Foundry environment while they retain sovereignty over their data and the models built on it. Planned post-training capabilities are designed to let eligible customers fine-tune open-weight AI models on their own structured data, because most models were trained on public data and never saw the company's internal data, limiting their performance on it. Every customer who chooses the service will own their model tuned on their data, and Zeta's proprietary intelligence completes the picture with insights the company might not see from its own data alone. Tellium will remain an open platform interoperable with customers' existing technology choices and data governance, and no prices were announced.",
+  "Simply put: do not rent a generic mind; train a model on your data and own it.",
+  "Would you prefer an AI model your company owns, or a ready-made outside service?"
+ ]
+}

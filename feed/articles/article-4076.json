@@ -1,0 +1,22 @@
+{
+ "id": 4076,
+ "slug": "article-4076",
+ "title": "📱 AI builds your phone's home screen from a single sentence!",
+ "date": "2026-12-15",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r608-w608-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📱 AI builds your phone's home screen from a single sentence!",
+  "Anthropic launched an experimental feature in the Claude app on December 14 that builds personal widgets for your phone's home screen: describe in simple language what you want to see and how it should look, and the AI builds it for you to add to an iPhone, iPad, or Android screen with no programming at all.",
+  "Examples include a widget showing your next meeting with your notes and a join button, a launch countdown with a list of unfinished tasks, and a store orders list you can ask about its numbers. A widget can connect to one linked app or approved websites with your permission and keeps updating even while the app is closed, usually every 15 to 60 minutes, but updates stop if you do not open the app for seven days. The feature is for subscribers on paid plans and needs the latest version of the app and Android 12 or later or Apple system 26.4 or later; creating widgets and their requests counts toward your plan's usage limits, and they cannot be shared with others yet.",
+  "Simply put: your phone screen is now designed with words, not programming.",
+  "What is the first widget you would build for your phone's home screen?"
+ ]
+}

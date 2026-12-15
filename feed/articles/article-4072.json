@@ -1,0 +1,22 @@
+{
+ "id": 4072,
+ "slug": "article-4072",
+ "title": "🧠 $6.2 million for an AI model that resembles you, not the average!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r608-w608-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧠 $6.2 million for an AI model that resembles you, not the average!",
+  "Startup Esona raised $6.2 million in seed funding on December 15 to build personal AI models that reflect each user's ideas and personality, instead of general models that the company says crush the diversity of human thought and push everyone toward similar answers.",
+  "The company believes writing longer instructions for a model is not enough, because its personality has already collapsed toward the average during post-training, so it proposes modifying the model's weights themselves, using open-source models running on hardware the user owns. The company has not yet announced an available product, customers, revenue, or independent performance metrics for its models, so the bet is still an early research one.",
+  "Simply put: AI that thinks your way, not everyone's way.",
+  "Do you want an AI assistant that always agrees with you or one that disagrees?"
+ ]
+}

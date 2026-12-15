@@ -1,0 +1,22 @@
+{
+ "id": 4054,
+ "slug": "article-4054",
+ "title": "🦷 AI Numbers Your Teeth in a Panoramic X-Ray Image!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Dentistry"
+ ],
+ "body": [
+  "🦷 AI Numbers Your Teeth in a Panoramic X-Ray Image!",
+  "Dexis announced on December 15 that it is expanding its dental imaging AI to panoramic X-ray images, with tools that identify and number teeth, segment anatomy and detect existing restorations inside its clinical software, arriving with its next update in early 2027.",
+  "The planned workflow can also generate a two-dimensional panoramic image from a three-dimensional scan and analyze it, bringing 3D imaging information into panoramic review, while the cleared algorithms process only two-dimensional images. Anatomy segmentation includes the mandible, the inferior alveolar nerve canals and the maxillary sinuses, and restoration analysis classifies existing fillings, implants and prosthetic crowns. In a retrospective validation on independent images from American and European clinics, tooth identification sensitivity reached 98.4 percent with 98.6 percent precision, and restoration detection sensitivity at the tooth level was 87.5 percent with 87.8 percent precision. The existing software has 145,000 users and processes two million AI images a month, but the clearance confirms the software does not replace the dentist's complete review and clinical judgment.",
+  "Simply put: AI organizes the image and numbers the teeth, and the dentist remains the decision-maker.",
+  "Would you like AI to explain your dental image before your dentist does?"
+ ]
+}

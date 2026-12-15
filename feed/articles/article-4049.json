@@ -1,0 +1,22 @@
+{
+ "id": 4049,
+ "slug": "article-4049",
+ "title": "🤖 A Two-Armed Robot Sorts 450 Products an Hour With 98 Percent Accuracy!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 A Two-Armed Robot Sorts 450 Products an Hour With 98 Percent Accuracy!",
+  "Chinese company Simplicity Robotics launched its IX robot on December 15, a general-purpose embodied platform on a wheeled chassis with two arms, along with a companion development platform that brings data collection, model training and deployment to the real robot together in a single interface.",
+  "The robot has 24 active degrees of freedom excluding the hands, 14 of them in the arms, and each arm is built from seven independent joint modules that control force and change length according to the workstation, with an end that swaps between grippers and dexterous hands; one arm's payload fully extended is 3 kilograms, and its position repeatability is 0.1 millimeters. The chassis moves at a top speed of 1.5 meters per second and carries two 1,700 watt-hour batteries that swap without stopping, and it can be fitted with NVIDIA's Thor computing platform to run embodied AI models on board. Its first commercial deployment is a sorting line in a large retailer's front warehouse, completed in November, where mobile robots deliver mixed goods to its station and it picks them up, reorients them, scans their codes and sorts them by order; the company says a single robot sorts up to 450 products an hour with accuracy exceeding 98 percent without building a dedicated model for each product, figures from a single site that have not been independently audited. The launch comes after a large pre-Series A funding round of $100 million at a $1.6 billion valuation in November.",
+  "Simply put: two arms that feel the force of their touch, and a robot that learns sorting without programming every product.",
+  "Would you trust a robot to sort your purchases in a store warehouse?"
+ ]
+}

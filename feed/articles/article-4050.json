@@ -1,0 +1,22 @@
+{
+ "id": 4050,
+ "slug": "article-4050",
+ "title": "💻 A Free Coding Assistant Paid for by Ads, Not by You!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Coding"
+ ],
+ "body": [
+  "💻 A Free Coding Assistant Paid for by Ads, Not by You!",
+  "American startup Freebuff raised $15 million in a large Series A funding round on December 15 to expand a free AI assistant and coding agent funded by text ads instead of user subscriptions or model access fees.",
+  "The service relies on open-source models that improved greatly between its first launch in March and its relaunch in May, and works as a smart assistant with an agent named Buffy and a tool for building apps and games and publishing websites. The company says its users have exceeded one million, including about 300,000 monthly active users and 50,000 daily users, many of them students and developers managing AI expenses, and that its annual recurring revenue reached $7.5 million, growing 10 percent a week. The ads sit above the writing window and do not stop the work, unlimited use is available in 16 countries with five free hours a day in other markets, and the company plans agentic ads in which the user agrees that the agent will carry out a task for the advertiser, such as integrating its API into their code. Its team is ten people in San Francisco.",
+  "Simply put: instead of paying a subscription, a small ad pays the cost of your model.",
+  "Would you use a free coding assistant in exchange for text ads?"
+ ]
+}
