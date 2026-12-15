@@ -1,0 +1,22 @@
+{
+ "id": 3940,
+ "slug": "article-3940",
+ "title": "🚩 An AI agent cleans expired feature flags out of your code!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🚩 An AI agent cleans expired feature flags out of your code!",
+  "Vercel announced on December 14 that its agent now cleans up feature flags whose rollout is complete by opening a pull request that removes the flag from your code, a feature in public beta for business and enterprise plans.",
+  "A feature flag is a switch that lets you roll out a feature gradually, but once the rollout is complete it stays in the code as a forgotten burden. Now one command lists the old flags with a reason for each, a second checks whether a flag is ready for removal, and adding the agent option opens the pull request for you to review and merge yourself. Cleanup can also be started from the dashboard once a flag has served a single value in production for three days. The agent never merges the request, never deploys and never changes the flag on the platform, and if safe removal is not possible it tells you why. The feature requires a connected repository, and cleanups are billed at the usual agent usage rates with no free allowance.",
+  "Simply put: forgotten rollout flags clean themselves up, but the merge decision stays in your hands.",
+  "Do you leave old feature flags in your code, or clean them up as you go?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3947,
+ "slug": "article-3947",
+ "title": "🚁 A drone with an electric stun gun turns up in its company's code!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🚁 A drone with an electric stun gun turns up in its company's code!",
+  "A report on December 14 revealed that American company Axon, the largest supplier of police body cameras and stun guns in its country, is developing a drone that fires electric stun darts, with its details appearing in its public software code rather than in a product announcement.",
+  "The code describes a drone that the operator arms and fires with video-game-like controls, with a magazine of up to six darts, laser aiming and a stealth mode the company has not explained. A dashboard records the number of darts fired and energy discharges, records that matter for use-of-force reviews and courts. Administrators can enable or disable a requirement for supervisor approval before firing, so the safeguard is optional, not mandatory. The company did not deny the project, saying a stun drone has been in development for years, with no announcement of a design, testing or availability date. Its ethics board had voted against the idea in 2022, and nine of its twelve members resigned after it was announced.",
+  "Simply put: a flying police weapon is approaching, and the question of who approves firing has not been settled.",
+  "Would you accept a police drone armed with a stun gun over your city?"
+ ]
+}

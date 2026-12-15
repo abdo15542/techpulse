@@ -1,0 +1,22 @@
+{
+ "id": 3943,
+ "slug": "article-3943",
+ "title": "⚡ The same model three times faster: 200 text units per second!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "⚡ The same model three times faster: 200 text units per second!",
+  "China's MiniMax launched the ultra-fast version of its flagship M4 model on December 14 and opened access to it through its developer interface at the same time.",
+  "The company says the fast version keeps the same level of intelligence as the original model, but runs far more efficiently, outputting more than 200 text units per second, two to three times faster than the regular version. The price is exactly double the original: $1.60 per million input units and $6.20 for output, versus $0.80 and $3.10. The original model was released in early December with 2.74 trillion total parameters, of which about 66 billion are activated per unit, and supports a context of one million units plus text, images and video. The speed is aimed at applications that need an instant response, such as agents working in long loops and waiting on replies.",
+  "Simply put: the same intelligence, but the wait is half or a third, and the bill is double.",
+  "Would you pay double the price for the model to answer you three times faster?"
+ ]
+}

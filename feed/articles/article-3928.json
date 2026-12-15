@@ -1,0 +1,22 @@
+{
+ "id": 3928,
+ "slug": "article-3928",
+ "title": "🎬 A 60-second AI video with its full audio in one go!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎬 A 60-second AI video with its full audio in one go!",
+  "On December 15, the PixVerse platform launched its flagship V7 model for AI video generation, saying it ranks first in text-to-video and ties for first in image-to-video, according to human preference voting on an independent evaluation platform.",
+  "In beta mode, the model generates up to 60 seconds of continuous video with native audio in a single pass, across up to 40 shots and at up to 2K resolution, keeping characters, locations, lighting and camera movement consistent throughout the scene. You can direct timing to a tenth of a second within your prompt, placing cuts, movement, dialogue and music on a single timeline, and work from up to 50 images, 5 videos and 5 audio clips as references. The company says generation is about five times faster than most leading models and about 75 percent cheaper, according to its internal tests. The model is available now on the web, on phones and through the developer API.",
+  "Simply put: a complete scene with its audio from a single description, instead of short clips you stitch together yourself.",
+  "Would you make your product ad with a full one-minute AI video?"
+ ]
+}

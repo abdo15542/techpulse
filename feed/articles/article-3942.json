@@ -1,0 +1,22 @@
+{
+ "id": 3942,
+ "slug": "article-3942",
+ "title": "🛡️ Eight serious flaws in a popular web framework, and their fix is out today!",
+ "date": "2026-12-15",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Eight serious flaws in a popular web framework, and their fix is out today!",
+  "The team behind the Next framework for building websites releases its monthly security update on December 15, fixing eight high-severity vulnerabilities, one medium and one low in the framework itself, plus a medium one in its integration with its hosting platform.",
+  "The surprise is that the fixes come only on the 16.5 release line, so anyone still on 16.4 cannot get by with a small update but must first upgrade to the new minor release, then apply the fix. That is why the team gave two weeks' notice instead of one, to give teams time to test the upgrade. Details of the flaws and affected versions come out with the fix itself, so attackers do not learn of a flaw before its remedy exists. The team says AI has made finding subtle bugs in large codebases cheaper, so published security advisories rose from 6 in 2024 to more than 51 in 2026, and security releases have been monthly since July.",
+  "Simply put: the security fix is now a monthly appointment, and whoever falls two releases behind pays with a rushed upgrade.",
+  "Do you update your website's framework as you go, or wait until the fix becomes urgent?"
+ ]
+}

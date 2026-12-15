@@ -1,0 +1,22 @@
+{
+ "id": 3932,
+ "slug": "article-3932",
+ "title": "⚛️ Your encryption today could be cracked tomorrow: a ready-made package against quantum computers!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "⚛️ Your encryption today could be cracked tomorrow: a ready-made package against quantum computers!",
+  "On December 15, Canadian company Super Q announced that its Super PQC cybersecurity package is now production-ready, following an urgent directive from the U.S. National Security Agency to speed up the transition to encryption that resists quantum computers.",
+  "The threat is called \"harvest now, decrypt later\": attackers collect encrypted data today to crack it with future quantum computers, and today's common encryption is at risk as these computers advance. The package combines two capabilities: automated discovery of encryption keys and their weaknesses across the cloud and company devices together, with an inventory of them, then migration to officially approved post-quantum algorithms, to protect legacy software, cloud infrastructure and blockchain records without disrupting networks. The company says its technology protects digital assets for a financial company, and that it tested a connection protected by it in a live military exercise.",
+  "Simply put: what you encrypt today with old encryption, your opponent may read tomorrow, and the migration starts now.",
+  "Has your company started preparing for the quantum computer era, or is it still waiting?"
+ ]
+}

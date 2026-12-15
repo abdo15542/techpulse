@@ -1,0 +1,22 @@
+{
+ "id": 3919,
+ "slug": "article-3919",
+ "title": "📹 Cameras from different companies work on a single robot platform!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "📹 Cameras from different companies work on a single robot platform!",
+  "Advantech launched its UniCam architecture on December 15, bringing robot cameras from different companies together on a single fast connection, instead of each camera type needing its own driver and special settings.",
+  "The platform automatically recognizes a supported camera and generates its settings, synchronizes the cameras in hardware, and connects them to the ROS 2 robot programming environment, shortening the first trial cycle from weeks to days, according to the company. The platform starts with support for NVIDIA Jetson computers and will extend to Intel and Qualcomm platforms, combining depth cameras, stereo cameras, and regular cameras in one system.",
+  "Simply put: choose the camera that suits your robot best from any company, and the platform takes care of its compatibility.",
+  "Do you prefer cameras from one company, or mixing types freely?"
+ ]
+}

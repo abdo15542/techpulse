@@ -1,0 +1,22 @@
+{
+ "id": 3923,
+ "slug": "article-3923",
+ "title": "🎞️ Record your app demo once and re-shoot it after every change!",
+ "date": "2026-12-15",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🎞️ Record your app demo once and re-shoot it after every change!",
+  "The open-source Tab Retake tool appeared on December 15 to record web app demos once and save their steps in an editable file, so if the app's interface changes, you rerun the same steps instead of filming from scratch.",
+  "The tool produces an animated image for the project profile file and a vertical video at a 9 to 16 ratio, with zooming on clicks and captions at the bottom of the screen, and all processing happens locally on your device. If a button's name changes, you update only its step in the file, and if only the look changes, you re-export from the saved recording without re-running the steps. The tool works on Windows, Mac, and Linux, and coding agents can run it too.",
+  "Simply put: your app demo has become a saved recipe you cook again after every update.",
+  "Do you re-film your product demo manually after every interface change?"
+ ]
+}

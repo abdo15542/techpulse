@@ -1,0 +1,22 @@
+{
+ "id": 3925,
+ "slug": "article-3925",
+ "title": "✅ A coding agent writes and submits nothing without your approval twice!",
+ "date": "2026-12-15",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "✅ A coding agent writes and submits nothing without your approval twice!",
+  "The Merge Hand tool appeared on December 15 to run an AI coding agent from a written task to a ready merge request, but with two human approval gates: no code before you approve the plan, and no submission before you approve the result.",
+  "The agent reads your code on your device or in your own integration pipeline, writes acceptance criteria and open questions, then implements in a separate copy, while a fresh agent that did not write the code reviews it, tests every criterion, and shows its evidence: passed, failed, or unverified, and anything unchecked never shows green. The tool works with multiple code platforms and task tools, using your own AI account with no markup on tokens, and the final merge always stays with your team. The professional version is free for 30 days with no card.",
+  "Simply put: the agent works alone between the two gates, and the decision at the start and the end is yours.",
+  "Would you approve the agent's plan before it writes its first line of code?"
+ ]
+}

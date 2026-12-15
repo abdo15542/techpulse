@@ -1,0 +1,22 @@
+{
+ "id": 3933,
+ "slug": "article-3933",
+ "title": "🤖 A new test only an AI agent can pass, to reveal itself!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🤖 A new test only an AI agent can pass, to reveal itself!",
+  "On December 14, Huskies Security launched its patent-pending Compliance CAPTCHA technology, the reverse of the traditional CAPTCHA test: a challenge designed for an AI agent alone to complete, revealing itself to the website.",
+  "The platform maps how each website and app works and places the challenge at points that are off-limits to agents or allowed only under conditions, so if an agent completes it in a prohibited zone it is stopped immediately or routed to deeper investigation before the action is carried out. One example is an airline that requires the passenger personally to confirm their bags contain no hazardous materials, so an agent may not confirm that on their behalf no matter how good its intentions. The goal is for companies to open their sites to customer agents without bothering humans, while enforcing their own policies rather than one policy for everyone. The company has raised $35 million so far.",
+  "Simply put: instead of asking the visitor whether they are human, the question is now whether their action is allowed at all.",
+  "Would you let an AI agent book and pay for you on every website?"
+ ]
+}

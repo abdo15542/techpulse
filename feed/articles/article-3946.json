@@ -1,0 +1,22 @@
+{
+ "id": 3946,
+ "slug": "article-3946",
+ "title": "🎥 Ten cameras on your head and wrists teach a robot your movements!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎥 Ten cameras on your head and wrists teach a robot your movements!",
+  "China's Deepterm launched Nova, a wearable system for collecting robot training data, on December 14. It consists of a head ring, two wrist rings and a backpack, with ten cameras in total.",
+  "Six cameras on the head ring cover the wearer's view and surroundings, and a stereo pair on each wrist points at the close-up work of the hands. A single session produces three synchronized streams: color images, depth, and the trajectories and poses of the head and hands. The system matches the optics of the robot's own body units in field of view and resolution, narrowing the gap between what the device records and what the robot perceives. The company says trajectory accuracy is 5 millimeters compared with an optical motion-capture system, that the backpack records four continuous hours and fast-charges in one hour, and that it works in lighting from 300 to 100,000 lux — all company figures.",
+  "Simply put: you move naturally, and the robot learns directly from your eyes and hands.",
+  "Would you wear ten cameras to teach a robot your trade?"
+ ]
+}

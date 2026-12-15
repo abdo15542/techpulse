@@ -1,0 +1,22 @@
+{
+ "id": 3918,
+ "slug": "article-3918",
+ "title": "🔦 Search by a word you remember and it finds your coding agents' files!",
+ "date": "2026-12-15",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🔦 Search by a word you remember and it finds your coding agents' files!",
+  "The free SearchLight app for Mac appeared on December 13 to solve a familiar problem for anyone working with coding agents: you remember a line from a file the agent created, but you have forgotten the file's name, its project, and the conversation that produced it.",
+  "The app opens with a keyboard shortcut and searches inside the contents of eligible files from your Codex and Claude Code conversation history on your device, tolerates spelling mistakes in your search word, and shows all your active agent conversations together at the press of a key so you can jump between them. The index stays on your device in memory and never leaves it, but it does not search your whole disk or the full text of conversations, and it requires an Apple Silicon processor and macOS 26 or later.",
+  "Simply put: remembering a single line is enough to recover the file and its conversation.",
+  "Do you lose files a coding agent made because you forgot their names?"
+ ]
+}

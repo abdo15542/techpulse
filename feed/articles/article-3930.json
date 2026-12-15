@@ -1,0 +1,22 @@
+{
+ "id": 3930,
+ "slug": "article-3930",
+ "title": "🛡️ Australian AI that scans your code and fixes its flaws inside your company!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Australian AI that scans your code and fixes its flaws inside your company!",
+  "On December 15, Australian company Maincode announced the general availability of its Matilda Secure platform, an AI platform that scans code, identifies security vulnerabilities and runs proposed fixes on infrastructure controlled by the client company itself.",
+  "In one example, the platform scanned 95 repositories containing about 3.42 million lines of code, and the agent classified 457 of 936 candidate findings as real vulnerabilities, rejected 361 false alarms, and left 118 awaiting practical verification. The platform runs in the developer's data center, on the client's own machines, or in environments completely isolated from external networks, without retaining client data, and it reproduces the vulnerability in a safe, isolated environment and then tests the fix on it before proposing it. It currently supports Python and TypeScript in depth, with checks for other languages.",
+  "Simply put: your code never leaves your company, and the AI finds the flaw, proves it and tries out its fix.",
+  "Do you trust AI running inside your company more than an external cloud service?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3926,
+ "slug": "article-3926",
+ "title": "🌬️ The best AI model gets a third of energy questions wrong!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🌬️ The best AI model gets a third of energy questions wrong!",
+  "Danish company Aegir launched the AI Energy Bench test on December 15 to measure how reliable language models are in supporting investment decisions in wind and solar energy, storage, and data centers.",
+  "The company tested 12 models on 480 questions from a bank of 1,500 questions drawn from the work of energy investment teams, and even the top models fell short on about one question in three. The top five models were reliable at extracting facts from documents and close to the computational evaluation model when given the project's inputs, but less reliable when they set their own assumptions and cost estimates. The company also tried five small open models on local hardware to protect sensitive commercial information.",
+  "Simply put: AI is good at reading an energy project's numbers, and stumbles when it guesses its assumptions.",
+  "Would you trust an AI model with an investment decision worth billions of dollars?"
+ ]
+}
