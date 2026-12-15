@@ -1,0 +1,22 @@
+{
+ "id": 3955,
+ "slug": "article-3955",
+ "title": "🛡️ WhatsApp scam alert stops the chat before you reply!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ WhatsApp scam alert stops the chat before you reply!",
+  "WhatsApp launched its \"Scam Alert\" feature in India on December 8 in partnership with India's securities regulator, an optional tool that warns the user when a message from an unknown number looks suspicious, rolling out gradually on Android and iPhone.",
+  "When the feature is enabled from Settings, then Account, a machine-learning model on the phone itself analyzes messages from people not in your contacts and compares them against known scam patterns, such as fake investment offers, easy-money promises and bogus parcel messages. If it suspects a message, it pauses the chat and shows a warning and information about the sender, such as their location and shared groups, so the user can choose to block and report or mark it as trusted. The check runs on the device, so messages are not sent to the company and remain encrypted, but the feature does not itself verify whether any investment offer is genuine — it gives you time to verify — and it starts with English-speaking countries, with other languages coming next year.",
+  "Simply put: a warning pause between the scammer's message and your money, but the decision to verify remains yours.",
+  "Would you want a feature like this in your country and in Arabic?"
+ ]
+}

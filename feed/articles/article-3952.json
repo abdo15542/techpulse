@@ -1,0 +1,22 @@
+{
+ "id": 3952,
+ "slug": "article-3952",
+ "title": "🔋 Anode-free battery keeps 80 percent after 200 charges!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🔋 Anode-free battery keeps 80 percent after 200 charges!",
+  "Researchers at the Korea Advanced Institute of Science and Technology announced on December 14 that controlling what sticks to the copper surface inside a lithium-metal battery before the first charge greatly extends its life, and their experimental battery retained 80 percent of its capacity after 200 charge and discharge cycles.",
+  "These batteries dispense with the traditional anode material, so lithium deposits onto a thin copper foil at the first charge, saving weight and volume and raising energy density. But uneven deposition gradually consumes the lithium. The researchers predicted through calculation that ions from a particular salt stick to copper more strongly, so they added it to the liquid, forming a thin protective layer before charging even began, and the lithium deposited more densely and evenly. In a larger cell, after 100 cycles the battery delivered 160 percent more discharge capacity than its ordinary counterpart, with an energy density of 496.1 watt-hours per kilogram.",
+  "Simply put: the secret of a battery's lifespan begins before the first charge, in a layer invisible to the eye.",
+  "Would lighter, longer-lasting batteries change your decision to buy an electric car?"
+ ]
+}
