@@ -1,0 +1,22 @@
+{
+ "id": 3689,
+ "slug": "article-3689",
+ "title": "🧊 A model turns your images into an object a robot can take apart!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧊 A model turns your images into an object a robot can take apart!",
+  "On December 14, ByteDance launched the Seed 3D 3.0 model, which turns one to six images of an object into a 3D model, then divides it into separate parts. A microwave comes with an independent door and a complete interior, and a water bottle with a removable cap, instead of a single closed model that does not move.",
+  "The goal is training robots inside simulation before real work, as an AI agent sets each part's size, mass, friction, and joints, and in the demo a two-armed robot opened the microwave, took out a bowl, unscrewed the bottle cap, and poured water. The model supports five levels of detail, with geometry up to 4K and textures up to 8K, and the company says 120 expert reviewers preferred it over five unnamed competing models, without publishing its win rates against them. It still struggles with faces, fingers, thin structures, and very small text.",
+  "Simply put: the image is no longer just a shape, but something with parts that move.",
+  "Would you trust a robot that trained in a virtual world before entering your home?"
+ ]
+}

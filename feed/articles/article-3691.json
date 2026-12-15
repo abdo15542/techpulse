@@ -1,0 +1,22 @@
+{
+ "id": 3691,
+ "slug": "article-3691",
+ "title": "🪪 Who sent the AI agent? Government identity answers!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🪪 Who sent the AI agent? Government identity answers!",
+  "On December 14, Hopay presented a prototype that proves which human stands behind an AI agent before allowing it to buy or move money. An agent can today browse stores, fill a cart, and complete payment, but a recent test of everyday shopping tasks showed agents succeeding in only 57.2 percent of attempts, and in about 54 percent of failed attempts the agent completed the purchase despite the error.",
+  "The solution rests on three steps: verifying the human, setting the agent's limits, then checking both at the moment of execution. At checkout the store requests proof, the user approves with their government digital identity, and the store receives only the data it requested, such as age or residence, then payment completes. The service supports more than 80 government identities and digital wallets, with 22 more planned, instead of a card image that ends in a confidence score rather than certainty.",
+  "Simply put: before asking what the agent can do, we must know who sent it.",
+  "Would you approve your agent's purchases with your government identity every time?"
+ ]
+}

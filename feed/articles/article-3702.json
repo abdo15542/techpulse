@@ -1,0 +1,22 @@
+{
+ "id": 3702,
+ "slug": "article-3702",
+ "title": "🎙️ An open voice agent answers your calls for $1.20 an hour!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎙️ An open voice agent answers your calls for $1.20 an hour!",
+  "On December 14, Fish Audio launched the Real-Time 1 Mini model, an open-weight voice agent designed for phone calls that listens and speaks at the same time and stops if you interrupt it. The model processes audio directly without first converting it to text, preserving tone, hesitation, and spoken names and numbers, and costs $1.20 per hour of conversation through the company's interface.",
+  "The model has 35 billion parameters, of which only 3 billion work on each chunk of speech, keeping replies fast at about a second and a half in the company's tests. Commercial use is free for companies with annual revenue under $500,000, while larger ones need a written license. The company itself warns that the real test needs realistic calls with real voices, accents, and noise before relying on it.",
+  "Simply put: a complete smart call center could run on your own servers, not someone else's.",
+  "Would you trust a voice agent to answer your call instead of an employee?"
+ ]
+}

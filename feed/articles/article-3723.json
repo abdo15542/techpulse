@@ -1,0 +1,22 @@
+{
+ "id": 3723,
+ "slug": "article-3723",
+ "title": "🍩 Japanese robot chip 6 times faster on a fifth of the power!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🍩 Japanese robot chip 6 times faster on a fifth of the power!",
+  "Japanese company Donut Robotics unveiled on December 14 an AI chip called Gamma, designed specifically for humanoid robots, to work inside the robot itself without an internet connection. This reduces the risk of hacking over the network and helps in disaster sites and places with poor connectivity.",
+  "In a small language model test, the prototype achieved 4,834 text units per second compared with 795 for a powerful Nvidia card, about six times faster, and the company estimates the final version will consume about a fifth of the power per unit compared with a well-known robotics computer. Mass production is targeted for 2029, and the current figures come from a prototype, not a finished product.",
+  "Simply put: a robot that thinks on the spot with no internet and less power means a longer battery and greater safety.",
+  "Would you prefer a robot that works without internet or one always connected to the cloud?"
+ ]
+}

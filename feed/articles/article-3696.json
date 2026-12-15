@@ -1,0 +1,22 @@
+{
+ "id": 3696,
+ "slug": "article-3696",
+ "title": "🛡️ Write your own law for repelling attacks on your network!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ Write your own law for repelling attacks on your network!",
+  "On December 14, Cloudflare announced the general availability of its programmable flow-protection service for network-transit customers, after a trial period that protected real gaming applications. The service lets an application owner write a small program in C that decides for each incoming data packet whether it passes or is dropped, and the program runs at the edge of the company's global network before traffic reaches your application.",
+  "The problem it tackles is that general protection does not understand the special protocols of games, streaming, and virtual networks, so malicious random packets look similar to real traffic. Before any program is accepted, it is checked by an open-source verifier that proves all its paths are safe and end in a known decision, and it can be tried on recorded traffic, then in a monitoring mode that drops nothing. The company says 96 percent of executions finished in less than 32 microseconds during the measurement week.",
+  "Simply put: whoever designed your game knows the correct packet, and now they can teach the guard.",
+  "Would you trust your own program to repel attacks, or ready-made protection?"
+ ]
+}

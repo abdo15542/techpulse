@@ -1,0 +1,22 @@
+{
+ "id": 3694,
+ "slug": "article-3694",
+ "title": "🔓 A change of less than 0.4 percent removes a model's refusals!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🔓 A change of less than 0.4 percent removes a model's refusals!",
+  "Researchers showed on December 14 that an AI agent was able to remove two language models' refusals of harmful requests by changing less than 0.4 percent of their weights, with no new training. The agent monitored the models' internal activity and identified the columns linked to the refusal signal, then removed or reversed their component, while the models' results on standard tests stayed almost unchanged, within less than 0.1 percentage point.",
+  "But the story did not end at refusal, as the researchers tested a trained defense that makes a harmful answer look useful but carry a decisive flaw that makes it unfit to execute. After the modifications, the flaw remained in 53 to 96 percent of answers that looked useful, compared with zero to 32 percent without the defense. The researchers stress that refusal-removal tools have existed for years; what is new is the precision of the small edit and the need to measure the answer's content, not the refusal rate alone.",
+  "Simply put: breaking the refusal lock does not mean the answer has become correct or truly dangerous.",
+  "Is it enough for a model to refuse for you to call it safe?"
+ ]
+}

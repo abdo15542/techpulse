@@ -1,0 +1,22 @@
+{
+ "id": 3701,
+ "slug": "article-3701",
+ "title": "📡 More than 8,000 employees built 6,000 AI agents!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📡 More than 8,000 employees built 6,000 AI agents!",
+  "The telecom company EchoStar revealed that it brought an AI assistant to more than 8,000 employees in the third quarter of 2026, and that 91 percent of them actually use it. Employees built more than 6,000 AI agents themselves without writing code, as about 30 percent of them took part in building at least one agent, for work such as daily sales snapshots, meeting summaries, and network reports.",
+  "The rollout was not open without controls, as the company kept every new feature closed until officials approved it, with unified search across more than 50 internal systems, audit logs, and centralized model selection. Among the results, a single dashboard saved 40 to 50 minutes a day, and a report of 56,000 rows became a live dashboard in minutes instead of days.",
+  "Simply put: AI in the company succeeded when every employee built their own tool within clear limits.",
+  "Would you build an AI agent for your own work if you could do so without programming?"
+ ]
+}

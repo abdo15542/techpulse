@@ -1,0 +1,22 @@
+{
+ "id": 3727,
+ "slug": "article-3727",
+ "title": "💻 A small model writes a program that tests its own answer!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "💻 A small model writes a program that tests its own answer!",
+  "Researchers at IBM presented on December 14 a method called \"programmatic reasoning\": instead of answering directly, the model first writes a Python program specific to your request that includes checks for your conditions, then runs it, and if a check fails it retries only the wrong part with a note about the error.",
+  "The researchers tried the method on the two small Granite 4.1 models, and their scores on instruction-following tests rose by 4.7 and 5.3 points, so much so that the smaller model with the new method beat the larger one without it. But the check cannot catch a condition the program forgot in the first place, and attempts may run out before everything is fixed.",
+  "Simply put: an AI that writes itself an exam before answering makes fewer mistakes, even if it is small.",
+  "Do you trust an AI answer that checked itself before reaching you?"
+ ]
+}

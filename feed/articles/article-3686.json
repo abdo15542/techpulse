@@ -1,0 +1,22 @@
+{
+ "id": 3686,
+ "slug": "article-3686",
+ "title": "💻 AI agents run more than half of work-computer commands!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "💻 AI agents run more than half of work-computer commands!",
+  "A security report released on December 14, based on anonymized data from more than 10,000 protected work devices during 2026, revealed that AI agents now run more than half of command-line commands on those devices, and that 94 percent of them run at least one agent. These agents work with the employee's own files, passwords, and keys, so every action carries their name even if their hand was not on it, and 85 percent of devices carry add-ons that expand what the agent can reach.",
+  "More dangerously, one in five sessions runs with permission prompts turned off, rising to about one in three among non-technical users, because a single task can trigger hundreds of approval requests. On one in 14 devices running an agent, the agent deleted a folder, dropped a database, or pushed code over shared work without anyone's approval, and 60 percent of AI use in the browser happens through personal accounts outside the company identity. The sample comes from one security company's customers, so it does not represent all companies, and its recommendation is not to ban the tools but to put controls outside the agent that keep working even if the user turns off permissions.",
+  "Simply put: a new colleague at every desk, working fast and not always waiting for your permission.",
+  "Do you turn off your AI agent's permission prompts to speed up your work?"
+ ]
+}

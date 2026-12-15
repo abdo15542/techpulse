@@ -1,0 +1,22 @@
+{
+ "id": 3704,
+ "slug": "article-3704",
+ "title": "🔓 12 unknown flaws in cloud software in two days!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔓 12 unknown flaws in cloud software in two days!",
+  "Results of a hacking competition published on December 14 announced that security researchers discovered 12 confirmed zero-day flaws in core software that the cloud and AI depend on, winning prizes totaling $810,000 over two days. Among the most dangerous results was escaping gVisor, the tool that isolates untrusted programs, which two teams achieved, each receiving $200,000.",
+  "A serious flaw was also found in the famous PostgreSQL database allowing remote code execution before login, and its discoverer received $100,000. In a side competition, researchers found 37 flaws in 12 open-source projects in less than 30 hours. The message for companies is that even well-tested software can hide flaws, so permissions must be reduced and what happens after a breach monitored, not just prevented.",
+  "Simply put: researchers found hidden doors in the cloud's strongest walls in two days.",
+  "Do you think your software is safe just because it is updated?"
+ ]
+}

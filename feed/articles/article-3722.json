@@ -1,0 +1,22 @@
+{
+ "id": 3722,
+ "slug": "article-3722",
+ "title": "🧪 Hack of French laboratories exposes patients' social security numbers!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🧪 Hack of French laboratories exposes patients' social security numbers!",
+  "French medical laboratory network Cerballiance, which runs more than 700 laboratories, confirmed on December 14 that an unauthorized party accessed patients' administrative data through a flaw in an app that manages sample collection, on a server run by one of its technology service providers. The company shut off access to the app and brought in cyber security teams.",
+  "The data includes names, dates of birth, addresses, phone numbers, email addresses and French social security numbers, and the company has not announced how many patients are affected. A seller in a criminal forum has claimed since November to hold more than 2.1 million records, but no link has been proven between his claim and this confirmed hack.",
+  "Simply put: the weakest link in protecting your data may be an outside company whose name you do not even know.",
+  "Do you trust medical laboratories to protect your health data?"
+ ]
+}

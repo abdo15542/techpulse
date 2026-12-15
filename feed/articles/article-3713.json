@@ -1,0 +1,22 @@
+{
+ "id": 3713,
+ "slug": "article-3713",
+ "title": "🦾 LG robot's brain earned the first global safety certificate!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 LG robot's brain earned the first global safety certificate!",
+  "LG Electronics obtained the UL 3115 safety certification for the AI software that drives its industrial robots, becoming the first robotics company in the world to receive this certification for physical AI. The software understands images and language commands, then turns them into movements the robot performs.",
+  "The assessment relied on data from a real trial of the company's robot at a washing machine factory in the US state of Tennessee, and covered how data is managed, the model is trained and operated, and how it is governed. The company tests its robots in conditions harder than actual work, and the robot reviews any movement before performing it and can recover from expected errors.",
+  "Simply put: the safety of a robot's brain is now examined and certified, not left to company promises.",
+  "Would you accept a robot in your home if its brain were certified for safety?"
+ ]
+}

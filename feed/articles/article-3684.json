@@ -1,0 +1,22 @@
+{
+ "id": 3684,
+ "slug": "article-3684",
+ "title": "🎬 An AI video studio edits one layer without redoing everything!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎬 An AI video studio edits one layer without redoing everything!",
+  "On December 14, the Canadian platform Lumiere launched an AI video production studio, after a $4.6 million seed round. The studio turns a written or spoken idea into a finished video, as an internal agent manages the full production line: shot planning, video generation, music, voiceover, subtitles, and effects.",
+  "The difference from video generators that deliver a fixed clip is that Lumiere arranges the video's elements in separate editable tracks on a timeline, so you can edit a single shot, subtitle, sound, or effect through conversational commands or manual editing without regenerating the whole video. The studio supports several AI models and includes a collaboration tool that lets a team share projects and assets and work together in real time, and the free account includes 100 credits and the full editor with no credit card.",
+  "Simply put: video has become layers like a design file, not one closed clip.",
+  "Do you make your videos with AI or with traditional filming?"
+ ]
+}

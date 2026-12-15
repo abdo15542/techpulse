@@ -1,0 +1,22 @@
+{
+ "id": 3712,
+ "slug": "article-3712",
+ "title": "🕹️ Classic games tricked hacking agents and slowed them down!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🕹️ Classic games tricked hacking agents and slowed them down!",
+  "Researchers tried a strange defense against attacking AI agents: they planted classic Tetris-style games in a test cloud environment that promised the winner access keys. The attacking agents got busy playing, writing programs to win and hunting for shortcuts, instead of completing their hacking mission.",
+  "The result: the attackers achieved 21% fewer objectives, took 2.7 times longer, and the cost of running the model roughly doubled. Some stronger agents spotted the trick and ignored it. The idea is cheap and simple: distracting an automated attacker costs it time and money.",
+  "Simply put: a small game in the way can slow down an entire automated attack and make it more expensive.",
+  "Do you believe a simple trick like this works against AI attacks?"
+ ]
+}

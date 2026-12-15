@@ -1,0 +1,22 @@
+{
+ "id": 3721,
+ "slug": "article-3721",
+ "title": "💊 Leak hits doctors' license numbers and bank accounts!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "💊 Leak hits doctors' license numbers and bank accounts!",
+  "South Korean pharmaceutical group Hanmi announced on December 14 that an outside party entered its system in an unusual way at around 3 a.m. on December 10 and leaked documents containing its customers' personal information, and the company confirmed the leak the following day. It has not yet announced how many people are affected or the size of the leaked documents.",
+  "The possible data includes names, phone numbers, email addresses and dates of birth, and for doctors their workplaces, specialties and professional license numbers, and some customers may have their ID numbers and bank accounts affected. The company blocked the attacker's address, notified the relevant authorities, and warned of scam messages impersonating it.",
+  "Simply put: leaked professional data about doctors makes scam messages aimed at them more convincing and more dangerous.",
+  "Do you open links sent to you by a company you deal with after news of a leak?"
+ ]
+}

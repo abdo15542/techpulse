@@ -1,0 +1,22 @@
+{
+ "id": 3678,
+ "slug": "article-3678",
+ "title": "🖥️ AI watches your screen live and clicks 17 times faster!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🖥️ AI watches your screen live and clicks 17 times faster!",
+  "On December 14, OpenAI launched the Sky Drive interface inside the ChatGPT app for Mac, to operate your computer in real time through spoken or typed commands. Instead of taking a sequence of screenshots as the previous control tool did, the interface streams live video of your desktop to the model, so it clicks, types, and moves between apps, and starts the first step while you are still explaining what you want.",
+  "The company says response time is now 17 times faster at the default level and 26 times faster at the fastest level, and that an office task that used to take about 11 minutes is now done in about two minutes with similar accuracy. You can take back control by moving the mouse, and the interface pauses for review before sending a message or permanently deleting files, while screen images, video, and microphone audio are not stored, according to the company. The launch reaches subscribers to professional plans outside Europe, Britain, and Switzerland first, and premium business users worldwide, with a Windows version coming soon but no set date.",
+  "Simply put: the AI no longer looks at a picture of your screen — it watches it move.",
+  "Would you let an AI operate your computer while you watch?"
+ ]
+}

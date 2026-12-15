@@ -1,0 +1,22 @@
+{
+ "id": 3707,
+ "slug": "article-3707",
+ "title": "☁️ A breach halts a cloud service and reaches its customers!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "☁️ A breach halts a cloud service and reaches its customers!",
+  "On December 14, HashiCorp confirmed that unauthorized access inside its HCP Terraform cloud service environment affected a small group of customers, and that the service remains down while the company carries out security hardening before restoring it. The company also restricted new software releases as a precaution.",
+  "The story began with suspicious activity in software build and testing systems, as two automated company accounts pushed code designed to steal secrets to 12 repositories on December 5, and credentials were stolen from at least six repositories, including secret-management tools, image builders, and major cloud providers. The danger is that stolen credentials may open other doors at the customers themselves, so they must be changed rather than merely stopping the service.",
+  "Simply put: breaching build tools can reach everyone who uses what was built with them.",
+  "Do you change your access keys when any service you use is breached?"
+ ]
+}

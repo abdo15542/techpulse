@@ -1,0 +1,22 @@
+{
+ "id": 3692,
+ "slug": "article-3692",
+ "title": "🏥 Poor hospitals cannot monitor their medical AI!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🏥 Poor hospitals cannot monitor their medical AI!",
+  "A health official at the Parkland public system in Dallas warned on December 14 that most hospitals serving the poor lack the money, technology, or staff to monitor medical AI tools as they should. At his hospital, the innovation team detected a change in a prediction algorithm's results after its model was updated, so they stopped the tool, reviewed it with its developer, and fixed the flaw before restoring it — work funded by private donations.",
+  "In another case, monitoring discovered that a deterioration-risk tool approved for adults had been used for a child, so they stopped that use, revalidated it, and trained the team. The official sees the danger as a two-tier health system: rich hospitals using safe AI early, and rural and poor hospitals delaying adoption because they cannot verify and monitor it. He calls for financial support for them, or incentives that make developers prove their tools' safety before selling them.",
+  "Simply put: buying medical AI is easy; guarding it every day is the real price.",
+  "Would you accept treatment assisted by an AI that nobody monitors?"
+ ]
+}

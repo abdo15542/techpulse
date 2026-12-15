@@ -1,0 +1,22 @@
+{
+ "id": 3700,
+ "slug": "article-3700",
+ "title": "💬 Work mode in ChatGPT melted into the conversation!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💬 Work mode in ChatGPT melted into the conversation!",
+  "On December 14, OpenAI merged the agent tools of Work mode into the regular ChatGPT interface, so the separate tabs for chat and work disappeared. The change came after many complaints from users who did not know which mode to choose for each task, so now you can move from a quick question to building a website, preparing presentations, or carrying out a task on the web within the same conversation.",
+  "If you directly ask to cancel your subscription, for example, ChatGPT may raise its thinking level and open its browser by itself, whereas if you ask how to cancel, it explains the steps first and offers to carry them out. Automatic escalation can be turned off in settings. The change reaches Plus, Pro, and business plans globally, with large enterprises to follow in the coming weeks, and ChatGPT and the Codex coding tool now share the same usage limit.",
+  "Simply put: you no longer need to choose the mode — the assistant decides by itself when to think deeper.",
+  "Do you prefer the assistant to decide by itself, or to control every step yourself?"
+ ]
+}

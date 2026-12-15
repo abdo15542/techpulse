@@ -1,0 +1,22 @@
+{
+ "id": 3688,
+ "slug": "article-3688",
+ "title": "📱 A new iPhone update fixes more than 125 flaws!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "📱 A new iPhone update fixes more than 125 flaws!",
+  "On December 14, Apple released the iOS 27.3 update for iPhones, along with a long list of security fixes exceeding 125 flaws by an initial count. The fixes cover sensitive parts of the phone such as cloud storage, messages, contacts, and the voice assistant — doors attackers usually use to reach data or run malicious code.",
+  "The update was not limited to iPhone, as security notes were also issued for computer, watch, TV, and headset systems, in addition to older versions still supported. The older-phone version 26.7.4 had not yet been released for iPhone at announcement time, but publication of its security notes suggests it is coming soon. The practical advice is simple: update your phone from Settings, then General, then Software Update, and enable automatic updates so flaws do not stay open.",
+  "Simply put: the update is not just new features, but the closing of more than 125 back doors.",
+  "Do you update your phone as soon as an update is released or wait a few days?"
+ ]
+}

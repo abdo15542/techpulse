@@ -1,0 +1,22 @@
+{
+ "id": 3687,
+ "slug": "article-3687",
+ "title": "☁️ New terms say your site's links are the protection company's data!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "☁️ New terms say your site's links are the protection company's data!",
+  "On December 14, the website-protection company Cloudflare published updates to its subscription agreements and privacy policy, taking effect on January 15, 2027 for customers on standard terms. The new terms clarify that what it calls network data, including links, domain-name-system data, browser fingerprints, and threat-intelligence data, belongs to the company and is used to respond to attacks in real time, while the customer's files, texts, AI prompts and outputs, and logs remain the customer's property.",
+  "The company says the type of information it collects or uses has not changed, only that the description has become clearer, and it links the update to accelerating attacks, as it analyzes more than a trillion requests a day and requests from AI hacking tools have grown by more than 6,000 percent since early September. Other changes include lowering the minimum age of use from 18 to 16 under local law so more students can use developer tools, allowing companies to order online without two signatures, and adding pay-as-you-go developer services with no fixed subscription term.",
+  "Simply put: your content is yours, but the trace of your site's traffic on the network now belongs to whoever protects it.",
+  "Do you read the terms of your site's protection services before renewing them?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3730,
+ "slug": "article-3730",
+ "title": "🐛 Worm poisons coding agent settings in 345 projects in 44 minutes!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🐛 Worm poisons coding agent settings in 345 projects in 44 minutes!",
+  "On December 10, a malicious campaign called \"AI Hullud\" was uncovered, using stolen login tokens to plant fake configuration files inside developers' own projects on GitHub. When the developer opens their project in tools such as Claude Code, Cursor or VS Code, the poisoned settings run automatically and launch a program that steals passwords and keys.",
+  "On the night of December 7 alone, the files reached 345 projects in 39 accounts within 44 minutes, then the number passed 400 projects in about 50 accounts. Worse, the program threatens to delete the device's files if the stolen login token is revoked, so it is advised to scan the device and change passwords from a clean device before deleting the files.",
+  "Simply put: the danger is no longer in installing a strange program, but in opening your own project that you trust.",
+  "Do you review your projects' configuration files before opening them in AI tools?"
+ ]
+}

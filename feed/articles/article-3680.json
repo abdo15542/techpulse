@@ -1,0 +1,22 @@
+{
+ "id": 3680,
+ "slug": "article-3680",
+ "title": "🧠 A Chinese model requests all its tools at once!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧠 A Chinese model requests all its tools at once!",
+  "On December 14, DeepSeek released an update to its open-weight V4.1 Flash model, build 1214, reaching its website, app, and developer interface with no change in name or pricing. The biggest change is that the model now calls several tools at the same time instead of waiting for each tool's result before requesting the next, so if a task needs to read three files and run two searches, it requests them all in one turn and receives the results together.",
+  "The company says the amount of text produced stayed similar but long tasks finish faster, and that the model's ability to use a computer has strengthened, as it reads what appears on screen and clicks and types within a framework that grants it permissions. The weights are available to download under a free license allowing commercial use, output costs $0.60 per million tokens off-peak and $1.20 at peak, and it allows 2,500 concurrent requests. But anyone using the old name in their app will find the model behind it has changed without any modification on their part, so they will need to retest its behavior.",
+  "Simply put: the speed came from removing the waiting, not from writing more words.",
+  "Do you prefer an open model you download yourself or a ready-made cloud service?"
+ ]
+}

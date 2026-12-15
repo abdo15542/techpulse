@@ -1,0 +1,22 @@
+{
+ "id": 3710,
+ "slug": "article-3710",
+ "title": "💻 AI agents rewrote software at half its size!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "💻 AI agents rewrote software at half its size!",
+  "Researchers at Nvidia presented a new method called Nanolyze: AI agents rebuild open-source software projects from scratch, and the new version comes out 45 to 59% smaller in lines of code, while keeping all the functionality exactly as it was.",
+  "The secret is a \"firewall\" between two agents: one writes the code, and an independent one designs the tests, so the writer cannot cheat the exam because it never sees it. Smaller code means fewer bugs, easier maintenance and greater speed, exactly what companies burdened with huge legacy programs need.",
+  "Simply put: one AI writes and another examines, and the result is leaner software that works just as efficiently.",
+  "Would you trust software that AI rewrote entirely?"
+ ]
+}

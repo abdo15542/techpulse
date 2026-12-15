@@ -1,0 +1,22 @@
+{
+ "id": 3685,
+ "slug": "article-3685",
+ "title": "🤖 An open-source agent learns from its experience and remembers you!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🤖 An open-source agent learns from its experience and remembers you!",
+  "Version 1.0.4 of the open-source Hermes agent was released on December 14; it was developed by an American AI research company, which describes it as a self-improving agent that grows with its user. The release covers desktop apps for Mac, Windows, and Linux, the Microsoft Store, the command-line tool, containers, and the cloud version, and it also works through messaging apps and email from a single gateway, and can run on a five-dollar virtual server.",
+  "The agent builds a curated memory by itself, writes new skills after complex tasks and improves them while using them, searches its full past conversations, and builds a deep model of its user across sessions. It is not tied to a single AI model, as you can switch providers or use your own key, and it includes a task scheduler that works unsupervised and isolated sub-agents for parallel work. The project had gathered about 272,000 stars on the code platform by December 14, an indicator of popularity rather than a measure of quality, and its software is free, though the AI model you connect it to may be paid.",
+  "Simply put: an agent whose code and memory you own, not one you rent from a single company.",
+  "Do you prefer an open agent on your own server or a ready-made service?"
+ ]
+}

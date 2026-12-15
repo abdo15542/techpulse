@@ -1,0 +1,22 @@
+{
+ "id": 3683,
+ "slug": "article-3683",
+ "title": "🧭 A tool watches AI decisions before they change your product!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧭 A tool watches AI decisions before they change your product!",
+  "On December 14, the Polish-American company Brilliant raised $4 million in a seed round to develop a tool that monitors AI agents' decisions while they write software. The problem it tackles is that a coding agent may make a decision about the product itself, such as changing how a feature works or ignoring an agreed design, without anyone noticing, so the product slowly drifts from its original plan with every edit.",
+  "The tool installs an app on code-management platforms, reads product specifications and architecture decision records, then reviews every code merge request and comments on it inside the request itself, showing what the agent decided and its impact. The money will fund expanding the development team in the city of Krakow, improving the platform, and pursuing corporate customers in several markets, at a time when coding agents have become a standard part of development teams.",
+  "Simply put: a reviewer that does not ask whether the code works, but whether this is what we wanted to build in the first place.",
+  "Do you review everything a coding agent writes before merging it?"
+ ]
+}

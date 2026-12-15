@@ -1,0 +1,22 @@
+{
+ "id": 3690,
+ "slug": "article-3690",
+ "title": "📚 A plan to buy and scan 20 million books to train AI!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📚 A plan to buy and scan 20 million books to train AI!",
+  "Internal documents that surfaced on December 14 in copyright lawsuits revealed that Meta planned, in a secret project, to buy and scan up to 20 million paper books within months to train its AI models. The plan included cutting off book covers and scanning their pages to turn them into digital texts, and studying spending between $20 million and $80 million to obtain a million books in a week or two, with booksellers, scanning companies, and a possible large facility in the state of Texas.",
+  "The project's data was later used to train the company's model family, according to the documents. But authors and publishers have filed lawsuits saying that buying a paper copy does not grant the right to copy its contents to train AI without a license, and that buying was chosen because it is cheaper than licenses. The company responds that fair use of protected material is a vital legal framework for building this technology, and the dispute has not yet been settled in court.",
+  "Simply put: the battle is not over the book itself, but over the right to turn it into food for AI.",
+  "Is buying a single book enough to train a model on it?"
+ ]
+}

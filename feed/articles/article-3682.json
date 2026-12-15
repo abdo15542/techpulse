@@ -1,0 +1,22 @@
+{
+ "id": 3682,
+ "slug": "article-3682",
+ "title": "🔗 A fake code-review link hides a malicious command from your eyes!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔗 A fake code-review link hides a malicious command from your eyes!",
+  "It was revealed on December 14 that a flaw in the Cursor AI code editor, documented since July 2026 and given a severity rating of 8.7 out of 10 on December 9, still has no announced fix in the public record. The flaw exploits the installation window for additional servers that give the editor new tools: an attacker places a hidden install link inside a link that looks like a code review, so the developer clicks what they think is a review and an installation dialog appears.",
+  "The dialog deceives the eye because the command field is a single line, so the command begins with an innocent word followed by long spaces that push the malicious part off-screen; if the user approves, the editor runs the full chain with their permissions and without isolation, on a machine that usually holds access keys, cloud data, and source code. The flaw was tested on versions up to 3.9.8, and the company said an external vendor closed the report by mistake and that it has reopened it and is investigating, with no reports of an actual attack using this method so far. The current advice is to limit installation to named servers from their original source and block install links at the email and web gateway.",
+  "Simply put: the approve button does not protect you if the real command is hiding off-screen.",
+  "Do you read the full install command before approving it?"
+ ]
+}

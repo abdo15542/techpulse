@@ -1,0 +1,22 @@
+{
+ "id": 3703,
+ "slug": "article-3703",
+ "title": "🛡️ An offensive agent changed password-stealing malware 7 times in two hours!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛡️ An offensive agent changed password-stealing malware 7 times in two hours!",
+  "Investigations published on December 14 revealed an attack on the update channel of engine-diagnostic software belonging to the German company Deutz, which began in early December and reached more than a thousand devices in hundreds of companies. The attackers breached the update server, so the official program itself distributed malware that steals browser, virtual-network, cloud-tool, and email passwords.",
+  "Strikingly, the data-collection program was modified and resent seven times in less than two hours, and the last three versions arrived within about nine minutes — a speed suggesting the use of an offensive framework run by AI agents. The lesson for companies is that deleting the malware is not enough; every password and session that was on the infected devices must be changed, because what was stolen remains valid after deletion.",
+  "Simply put: when an attacker breaches the official update, they reach you through your own trust.",
+  "Do you update your work programs immediately or wait to verify first?"
+ ]
+}

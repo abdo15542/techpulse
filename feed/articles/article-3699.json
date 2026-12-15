@@ -1,0 +1,22 @@
+{
+ "id": 3699,
+ "slug": "article-3699",
+ "title": "💻 Your laptop feels what you type from its vibration!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "💻 Your laptop feels what you type from its vibration!",
+  "A researcher published on December 14 an open-source tool that reads what you type on a MacBook from its built-in motion sensor alone, with no microphone, camera, or keylogging spyware. Each key press shakes the computer's body slightly, the sensor captures this vibration 800 times per second, and apps can read it in macOS 26 without any permission request.",
+  "The tool trains a small neural network on a few minutes of your typing, learning how each key's vibration looks, then guesses new letters. In tests it recovered 87.9 percent of letters in typing sessions it had never seen, and hit the correct key on the first attempt in about 68 percent of cases, compared with 3 percent by random guessing. But the experiment was conducted on one person and one computer, and it has not yet been tested whether it can read another person's typing.",
+  "Simply put: your computer's own vibration could reveal your words to anyone with an ordinary app.",
+  "Did you know your computer's motion sensor works without your permission?"
+ ]
+}

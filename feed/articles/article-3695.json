@@ -1,0 +1,22 @@
+{
+ "id": 3695,
+ "slug": "article-3695",
+ "title": "🧭 Claude chooses its own model according to your task!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🧭 Claude chooses its own model according to your task!",
+  "On December 14, Anthropic launched an experimental model router for Claude business customers that reads the first message in a conversation and automatically chooses the right model and effort level. Short tasks such as summarizing an email or correcting grammar go to the smaller, faster model, everyday work such as drafting documents goes to the mid-sized model, and multi-step analysis and strategic planning go to the strongest model.",
+  "The choice usually stays fixed throughout the conversation so the full context is not reprocessed when switching, saving cache costs. There is no extra fee for the router itself, each conversation is billed at the chosen model's price, and the company says total cost in its tests was roughly neutral, though it varied between organizations. The feature is optional and enabled by the administrator, members can change the model manually, but it is not yet available to some organizations with zero-retention or private-encryption requirements.",
+  "Simply put: you no longer choose the engine — you describe the journey and it chooses.",
+  "Would you let the AI choose its model, or do you prefer to stay in control yourself?"
+ ]
+}

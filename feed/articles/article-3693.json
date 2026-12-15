@@ -1,0 +1,22 @@
+{
+ "id": 3693,
+ "slug": "article-3693",
+ "title": "💾 A coding agent writes 287 gigabytes for a small log!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "💾 A coding agent writes 287 gigabytes for a small log!",
+  "It was revealed on December 14 that a flaw in Google's Antigravity coding agent rewrites a background task's entire log roughly every second, instead of adding only the new lines. In one documented case, the program wrote 287 gigabytes to disk over about three and a half hours, while the final log did not exceed 25 megabytes, because each rewrite costs the full current size of the log.",
+  "The flaw is still confirmed in the latest version of the command-line tool on Linux, Mac, and Windows and in the desktop app, and the company has marked it as a bug with no fix or comment as of that day. The danger is not just slowness, but consuming the lifespan of solid-state drives, which is measured in total bytes written, especially in laptops whose drive cannot be replaced. The temporary advice is to keep long, noisy commands away from the agent's background tasks and stop forgotten tasks.",
+  "Simply put: a single new line can cost you rewriting the entire log every second.",
+  "Do you check how much your coding agent writes to your disk?"
+ ]
+}
