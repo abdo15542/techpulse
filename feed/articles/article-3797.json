@@ -1,0 +1,22 @@
+{
+ "id": 3797,
+ "slug": "article-3797",
+ "title": "🧪 $10.2 million to simulate a code change before breaking it!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "🧪 $10.2 million to simulate a code change before breaking it!",
+  "A startup raised $10.2 million on December 14 in a seed round for a platform simulating the effects of code changes before they reach the production environment, aimed at engineering teams and AI coding agents that write a growing share of code. The platform builds a real-time causal model of the cloud and infrastructure the customer manages, then simulates the proposed change's effect on services, permissions and workloads.",
+  "If an engineer modifies a network rule, the platform shows them which services might lose access and why, then they rerun the simulation after the fix before any deployment. The company says it flagged more than 60 percent of the thousands of its customers' infrastructure changes it analysed as unsafe, a figure from its own analysis, not an independent study. It was founded by four former colleagues at an electric car company.",
+  "Simply put: try breaking the system in simulation before you break it for real.",
+  "Should every coding-agent change have to pass a simulation before deployment?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3790,
+ "slug": "article-3790",
+ "title": "✈️ Fake payment messages mention real flight bookings!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "✈️ Fake payment messages mention real flight bookings!",
+  "A Canadian low-cost airline sent two alerts to its customers on the evening of December 13: the first about fraudulent messages asking to confirm a credit card and mentioning real booking information for upcoming flights, and the second five hours later explaining that an unauthorised party entered passenger booking records on November 27 through a flaw in a third-party booking system the company uses.",
+  "The data that may have been exposed included names, gender, booking reference numbers, dates of birth, email and phones, varying from one traveller to another. The company said there is no evidence of access to payment cards or account passwords, and that it restricted access, added security measures and is investigating with an external party, without announcing the number affected or the name of the booking system provider.",
+  "Simply put: when a fake message knows your real booking, spotting it becomes harder.",
+  "Would you click a payment link reaching you before your flight without checking?"
+ ]
+}

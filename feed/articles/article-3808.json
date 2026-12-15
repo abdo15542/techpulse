@@ -1,0 +1,22 @@
+{
+ "id": 3808,
+ "slug": "article-3808",
+ "title": "📸 Your Phone Photo Measures Your Body Fat With 2.86 Percent Error!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r582-w582-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📸 Your Phone Photo Measures Your Body Fat With 2.86 Percent Error!",
+  "An American company launched on December 14 an artificial intelligence model that calculates body composition and fat percentage from phone photos, with an average error of 2.86 percent compared with the reference medical X-ray device in the company's internal tests, about 20 percent less than its previous models.",
+  "Older methods reconstructed body circumferences from photos and then estimated fat from them, a method that can err with some body shapes. The new model reads full 360-degree scan frames directly, with millions of light points in each scan, without going through the circumference step. But the test is internal from the company itself, and it did not publish the previous figure for comparison, so the result is a promise needing independent verification before medical reliance.",
+  "Simply put: your phone may become an approximate fat scale, not a substitute for a medical device.",
+  "Would you trust a phone photo to measure your body fat instead of a medical device?"
+ ]
+}

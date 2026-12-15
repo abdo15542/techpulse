@@ -1,0 +1,22 @@
+{
+ "id": 3807,
+ "slug": "article-3807",
+ "title": "📸 WhatsApp Suggests Your Latest Photo When You Open a Chat!",
+ "date": "2026-12-15",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📸 WhatsApp Suggests Your Latest Photo When You Open a Chat!",
+  "WhatsApp began rolling out on December 14 a feature that suggests the latest photo or video from your phone gallery as soon as you open a chat, on Android and iPhone with the latest app versions, and it is enabled automatically when it reaches your account. The suggestions appear either as a small notification with a thumbnail above the chat bar with a close button, or the photo temporarily replaces the camera icon.",
+  "Tapping the photo sends nothing; WhatsApp first opens the drawing editor to review the item and add a caption or stickers, or exit without sending. But the feature does not care about the photo's source, so it may suggest a private screenshot, an image downloaded from a website, or a video saved from another app. To turn it off, go to Settings, then Chats, and turn off recent media suggestions; the rollout is gradual with no announced date for reaching everyone.",
+  "Simply put: a handy shortcut that may display your latest private screenshot at an awkward moment.",
+  "Would you keep the latest-photo suggestion on or turn it off immediately?"
+ ]
+}

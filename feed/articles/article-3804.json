@@ -1,0 +1,22 @@
+{
+ "id": 3804,
+ "slug": "article-3804",
+ "title": "📚 Memory Standing Like Books on a Shelf Above the Processor!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "📚 Memory Standing Like Books on a Shelf Above the Processor!",
+  "Researchers at a Japanese university developed a new way to stack memory chips standing on their edges like books on a shelf, directly above another chip such as a graphics processor, and presented it at an international electronics devices conference on December 14. They built a working stack of 48 chips to test the connections.",
+  "The key is an organic interposer board that carries the difficult wiring instead of the memory chips, so the chips need no special modification, no holes through them, and no ultra-fine bonding. The researchers measured signals up to 6.4 gigabits per second per connection and energy of 1.1 picojoules per bit, and simulated a system with real memory of 84 gigabytes capacity and 3.1 terabytes per second of bandwidth, at less than half the energy of comparable solutions. But the prototype used dummy test chips, not real memory, and the first expected beneficiary is AI data centers.",
+  "Simply put: instead of stacking memory like pancakes, they stood it up like books, making it cooler and cheaper.",
+  "Do you prefer bigger memory or cooler memory in your next device?"
+ ]
+}

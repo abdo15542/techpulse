@@ -1,0 +1,22 @@
+{
+ "id": 3825,
+ "slug": "article-3825",
+ "title": "🦾 A Wheeled Two-Armed Robot Sorts 450 Products an Hour!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 A Wheeled Two-Armed Robot Sorts 450 Products an Hour!",
+  "A Chinese company unveiled on December 15 its AX robot on a wheeled frame with two arms whose length adjusts to the workstation, with 24 degrees of freedom excluding the hands, a top speed of 1.5 meters per second, and two batteries swappable without stopping it.",
+  "Each arm has seven joint modules that sense force, its payload at full extension is 3 kilograms and its positioning accuracy a tenth of a millimeter, its end can be swapped between a gripper and a dexterous hand, and AI models can optionally run on board. Its first commercial operation was a sorting line in a supermarket warehouse completed in November: the two arms pick products, rotate them, scan their codes, and sort them by orders, up to 450 products an hour with accuracy exceeding 98 percent without a special model for each product, figures from the company itself.",
+  "Simply put: a warehouse worker on wheels with two arms that does not tire or mix up orders.",
+  "Do you prefer warehouse robots over human labor for sorting?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3830,
+ "slug": "article-3830",
+ "title": "🗄️ A database raises $500 million at a $25 billion valuation!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Companies"
+ ],
+ "body": [
+  "🗄️ A database raises $500 million at a $25 billion valuation!",
+  "ClickHouse raised $500 million on December 14 in a new funding round led by Goldman Sachs' investment arm, lifting its valuation to $25 billion after it stood at $15 billion last January alone, an increase of nearly two-thirds in less than a year.",
+  "The company builds a fast data platform that answers questions in fractions of a second even with billions of rows, serving more than 5,000 customers including car companies, banks and major social networks, and says some of them cut their infrastructure costs by more than half. The excitement stems from AI agents launching hundreds of queries in a single task, making a fast database the heart of their work. The company will spend the money on research and development and expanding its products in analytics, security and systems monitoring.",
+  "Simply put: the more the agents work, the more valuable whoever answers them fastest becomes.",
+  "Do you expect databases to become more important than the models themselves?"
+ ]
+}

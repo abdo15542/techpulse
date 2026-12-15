@@ -1,0 +1,22 @@
+{
+ "id": 3793,
+ "slug": "article-3793",
+ "title": "🎬 An open video editor turns your description into a video!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎬 An open video editor turns your description into a video!",
+  "An AI video company updated on December 14 the guide to its open-source editor that builds video from a plain-language description: titles, graphics, motion, subtitles, voiceover and layout, then exports a ready video file. The idea differs from generating a new scene each time; the project stays editable, and you ask to change a title or subtitle and only that part changes.",
+  "It can be used in three ways: inside an AI assistant via a connector, or in a visual studio in the browser and a desktop app, or with a coding agent for developers. The framework and rendering on your computer are free and open source, the studio has free and paid plans, and videos have no watermark and may be used commercially. It is designed for designed motion videos, not realistic filmed scenes.",
+  "Simply put: describe the video, edit it in words, and export it without regenerating it all.",
+  "Do you edit your videos by description or by the traditional timeline?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3788,
+ "slug": "article-3788",
+ "title": "📚 Hack of a reviews platform exposes shoppers' orders!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📚 Hack of a reviews platform exposes shoppers' orders!",
+  "A major US bookstore chain warned its customers on December 14 that their names, email and order details, and sometimes their phone numbers, were exposed in a hack at a platform managing product reviews for its online store and a sister store. The platform confirmed on December 13 that an unauthorised party entered one of its internal systems and copied data, after it had alerted its stores on December 10 to a theft claim.",
+  "The stolen data did not include, according to the companies, payment card details or passwords, but the real danger is phishing messages mentioning your real order by name so they seem convincing. Similar notices appeared from two brands in Finland using the same platform, while the number of affected shoppers, how the attacker got in, and since when, were not announced. The advice is not to click links in messages asking for a password or payment.",
+  "Simply put: one reviews list can turn into fraud messages that know what you bought.",
+  "Would you trust a message mentioning your real order and asking for confirmation?"
+ ]
+}

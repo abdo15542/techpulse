@@ -1,0 +1,22 @@
+{
+ "id": 3791,
+ "slug": "article-3791",
+ "title": "🤖 A five-year project to teach robots as humans learn!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🤖 A five-year project to teach robots as humans learn!",
+  "A team led by a US university received five-year research funding to study how robots learn complex physical tasks with strategies humans develop through practice, instead of only teaching them the final movement. The project was announced on December 10 as part of a multidisciplinary university research initiative, with ten researchers from the university and an institute specialising in human and machine cognition taking part.",
+  "The researchers will follow volunteers as they train on assembly and goods-handling tasks, with simultaneous measurement of their gaze direction, movement and the force they exert, to discover when they change their approach. Then they will build a foundation model of skills linking the science of human learning with embodied robot intelligence. The project is research, not a ready product, and no proven robot performance results have been announced yet.",
+  "Simply put: the question is not what a robot can do once, but how it trains to improve.",
+  "Would a robot learn faster if it imitated how you train, not just your movement?"
+ ]
+}

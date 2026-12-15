@@ -1,0 +1,22 @@
+{
+ "id": 3820,
+ "slug": "article-3820",
+ "title": "📧 An Official Email Program Installer Carried Hidden Malware!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "📧 An Official Email Program Installer Carried Hidden Malware!",
+  "Mailbird revealed on December 14 that some of its official installers and internal updates for the Mailbird Next version on Windows were modified to carry malware that opens a door for a potential attacker inside the computer, without being able to confirm whether anyone actually exploited it.",
+  "The infected and clean packages carried the same version number 4.38.2, released on November 19, so having that version alone does not mean the device is infected. Mac and phone users were not affected, and the number of those harmed is limited with no figure announced. Updating to 4.39.1 or later detects the malware, shows an alert, and removes it, and the company recommends afterward a full antivirus scan and changing passwords from a trusted device, even reinstalling Windows if the alert appears, because removal alone does not rule out other changes.",
+  "Simply put: the danger came through the official update door itself, not a fake website.",
+  "Do you install your program updates immediately or wait a few days as a precaution?"
+ ]
+}

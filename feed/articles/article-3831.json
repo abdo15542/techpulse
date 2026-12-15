@@ -1,0 +1,22 @@
+{
+ "id": 3831,
+ "slug": "article-3831",
+ "title": "⛓️ A blockchain signs every block with two seals against quantum computers!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⛓️ A blockchain signs every block with two seals against quantum computers!",
+  "The QMS network announced on December 14 that it had received a $2.5 million investment to build a blockchain ready for the post-quantum era, designed from the start to withstand future quantum computers that could break today's digital signatures. The money will go to launching its main network, auditing its security and expanding its team.",
+  "Its trick is that every block is sealed with two signatures together: a familiar traditional one and an officially approved post-quantum one, so if one is broken the other remains on guard, and either half can be replaced without rebuilding the network. Its first test network processed more than 50 million transactions across about 470,000 blocks, and the second launched on December 2 and seals a block in about 20 seconds, while other major networks race toward similar upgrades after American security warnings earlier this month.",
+  "Simply put: two different locks on the same door; it is enough for one to survive.",
+  "Does it worry you that quantum computers might one day break crypto wallets?"
+ ]
+}

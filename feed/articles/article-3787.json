@@ -1,0 +1,22 @@
+{
+ "id": 3787,
+ "slug": "article-3787",
+ "title": "📱 India ties messaging accounts to the phone SIM!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "📱 India ties messaging accounts to the phone SIM!",
+  "India decided that messaging apps such as WhatsApp, Telegram and Signal will tie accounts to the phone SIM from January 1, 2027, so new accounts are only created by linking the SIM, and existing accounts are linked automatically. Non-compliant accounts face gradual restrictions then permanent logout, while web and desktop versions can continue after being linked to a SIM-linked device.",
+  "The decision means the SIM number becomes the account's core identity, making anonymous or temporary accounts used in fraud harder, but it raises privacy questions for those who swap SIMs or use secondary numbers. Organisations with employees in India on SIM-less devices or secondary numbers should expect demands and possible logouts as implementation begins. A regulatory step that could spread to other countries if it succeeds.",
+  "Simply put: your messaging account is tied to your SIM or it goes out of service.",
+  "Do you support tying messaging accounts to the phone SIM to fight fraud?"
+ ]
+}

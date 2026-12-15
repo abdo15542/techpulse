@@ -1,0 +1,22 @@
+{
+ "id": 3792,
+ "slug": "article-3792",
+ "title": "🗄️ An agent platform for small companies that runs on your server!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🗄️ An agent platform for small companies that runs on your server!",
+  "A new open-source platform appeared on December 14 gathering for small and medium companies, from ten to a hundred people, a work platform for AI agents that runs on the company's own server instead of sending its data to an external service. The platform combines internal knowledge-base questions with references, and an agent that calls tools, inspects files and analyses data inside an isolated environment.",
+  "Its most important feature is a human approval gate before executing selected skills, writes or calls, with approval cards sent to work messaging apps. It runs on a single machine with at least two cores and four gigabytes of memory, with no need for complex orchestration platforms, and supports multiple models and local models. But it is a very new project, and running it requires managing multiple containers and configuring model keys yourself.",
+  "Simply put: a complete company agent inside your network that does not move on sensitive steps without your approval.",
+  "Do you prefer an agent on your server or a ready cloud service?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 3832,
+ "slug": "article-3832",
+ "title": "📚 A plan to buy millions of books, cut off their covers and scan them!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📚 A plan to buy millions of books, cut off their covers and scan them!",
+  "Court documents unsealed on December 14 revealed that Meta planned an internal project to buy millions of printed books, cut off their covers and scan their pages to train its AI models. Its employees discussed spending up to $80 million on one million books within two weeks, and even buying entire libraries to expand the collection.",
+  "The shift came after a court ruling last year considered training AI on legally purchased books fair use, while training on pirated copies is unacceptable. The company wrote in an internal presentation: training on pirated books is prohibited, and buying a book, cutting off its cover and scanning it is allowed. Meta says courts have endorsed this practice, but publishers and authors are suing it for copyright infringement, and the company has not confirmed whether the project is still running.",
+  "Simply put: when the door to piracy closed, the company bought the library itself.",
+  "Do you see scanning a book you bought to train an AI as fair use?"
+ ]
+}

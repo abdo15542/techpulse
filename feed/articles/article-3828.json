@@ -1,0 +1,22 @@
+{
+ "id": 3828,
+ "slug": "article-3828",
+ "title": "🎬 100 million yuan for an AI that learns physics from internet videos!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🎬 100 million yuan for an AI that learns physics from internet videos!",
+  "Chinese startup Meridian Light Year announced on December 14 that it had closed an initial funding round worth 100 million yuan, led by Hillhouse with participation from Sequoia China and another fund. It will spend the money on developing its models, expanding its team and turning its technology into commercial products.",
+  "Founded in Beijing last June, the company builds general physical AI models for robots and autonomous driving that understand the state of the world around them and predict how it will change, helping the machine make its decisions. Its distinction is that its first model, Orca, was trained on internet videos alone, with no motion data recorded from real robots, because collecting robot data is slow and expensive while video is available in huge quantities.",
+  "Simply put: instead of teaching the robot itself, it watches millions of videos to understand how the world moves.",
+  "Is watching video enough to teach a machine the laws of physics?"
+ ]
+}

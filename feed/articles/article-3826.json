@@ -1,0 +1,22 @@
+{
+ "id": 3826,
+ "slug": "article-3826",
+ "title": "🏭 Factory Robots Can Now Be Driven and Learn From External Software!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🏭 Factory Robots Can Now Be Driven and Learn From External Software!",
+  "ABB Robotics launched on December 15 a software library letting external programs drive its industrial and collaborative robots and record their motion data to train artificial intelligence models, with interfaces for the C++ and Python languages and the ROS 2 system.",
+  "The library records joint positions, speeds, and torques every 4 milliseconds and provides three external control modes for teleoperation, learned policies, and connecting cameras and dexterous hands. It requires a specific option in the robot software and works with one external client at a time. The goal is for AI developers to connect their systems directly to the real robot, experiment quickly, and train their models on realistic data, while safety remains the factory's responsibility with independent measures and comprehensive verification before production.",
+  "Simply put: the industrial robot opened its door to an AI brain from outside the company.",
+  "Would you trust external AI to drive a heavy factory arm?"
+ ]
+}

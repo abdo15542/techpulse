@@ -1,0 +1,22 @@
+{
+ "id": 3789,
+ "slug": "article-3789",
+ "title": "⚛️ $34 million for a smaller, cheaper quantum computer!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "⚛️ $34 million for a smaller, cheaper quantum computer!",
+  "A quantum computing company raised $34 million on December 14 in a new funding round, bringing its total raised to about $69 million, including $63.6 million from private investors and $5.8 million in approved government funding. The company said the investment brings forward by three years the goal of operating a 128-qubit quantum computer, to the end of 2027.",
+  "Its design puts superconducting control chips inside the cooler itself, millimetres from the qubits, instead of external electronics racks and many cables, aiming for a much smaller, cheaper and less power-hungry computer that will eventually fit a million qubits inside a single cooler. These are announced goals not yet achieved, the working system has not been revealed, and its estimated value now is hundreds of millions, under $500 million.",
+  "Simply put: moving the control brain inside the quantum fridge to shrink the whole computer.",
+  "Will the quantum computer become practical when it shrinks and gets cheaper?"
+ ]
+}

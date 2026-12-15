@@ -1,0 +1,22 @@
+{
+ "id": 3796,
+ "slug": "article-3796",
+ "title": "🔋 The first production car battery with no software inside it!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "🔋 The first production car battery with no software inside it!",
+  "A chip company announced on December 14 that a new Chinese electric car is the first production car using a battery pack with no software inside it, in a design separating hardware from software. Instead of a control unit and embedded program inside the pack to estimate charge and health, diagnose faults and make control decisions, all these functions moved to the car's central domain control unit.",
+  "The pack remains responsible for precise sensing, monitoring and execution, via a cell-monitoring chip and a communications gateway, while the algorithms run centrally. The two partners say this simplifies design, reduces development complexity, shortens its cycles and eases software maintenance and updating. But the announcement gave no figures on cost, weight, range or charging-time savings, nor an independent reliability assessment.",
+  "Simply put: the battery's brain moved from the pack to the car's central computer.",
+  "Would you trust a battery managed by the car's whole computer?"
+ ]
+}

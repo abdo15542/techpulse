@@ -1,0 +1,22 @@
+{
+ "id": 3834,
+ "slug": "article-3834",
+ "title": "🤖 Hundreds of millions of yuan to teach robots the sense of touch!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Hundreds of millions of yuan to teach robots the sense of touch!",
+  "A Chinese company called Daimon Robotics raised hundreds of millions of yuan on December 14 in a strategic funding round to teach robots the sense of touch, bringing its total raised in six months to about one billion yuan, with participation from energy and telecom companies and a major optical module manufacturer.",
+  "The company believes robots see well but do not feel the pressure of their fingers on objects, so it builds AI models that learn from touch data and infrastructure to collect it, and is preparing to launch a new touch model trained on larger data and a framework integrating a general language model for precise grasping of objects. Its investor list now includes 10 major industrial companies, among them payments, telecom and phone groups, helping it with manufacturing, components, data collection and cloud computing instead of relying on venture money alone.",
+  "Simply put: the eye alone is not enough; the robot needs fingers that feel.",
+  "Is touch the missing link for factory and home robots?"
+ ]
+}

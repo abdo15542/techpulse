@@ -1,0 +1,22 @@
+{
+ "id": 3812,
+ "slug": "article-3812",
+ "title": "🛡️ Your Computer Locks Rogue AI Agents in Isolated Rooms!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r582-w582-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ Your Computer Locks Rogue AI Agents in Isolated Rooms!",
+  "A major American computer company unveiled on December 14 a security tool that confines artificial intelligence agents inside small isolated virtual machines and gives IT teams visibility into hidden AI use inside the company, as part of a new set of work products including business laptops and tablets.",
+  "The protection runs beneath the operating system and is backed by the hardware itself, so the agent reaches only the resources its task needs. Visibility into AI behavior is free on most of the company's commercial computers, and a free developer version lets agents be tried in a safe environment. The danger the tool addresses is real: an agent acting alone could delete files or leak data if not confined and monitored.",
+  "Simply put: the AI agent works inside a locked room and does not roam your whole computer.",
+  "Would you let an AI agent work on your computer if it were confined and monitored?"
+ ]
+}

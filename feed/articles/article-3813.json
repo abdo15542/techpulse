@@ -1,0 +1,22 @@
+{
+ "id": 3813,
+ "slug": "article-3813",
+ "title": "💳 A Radar Catches AI Credit Thieves Before Payment!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r582-w582-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "💳 A Radar Catches AI Credit Thieves Before Payment!",
+  "An American payments company expanded its anti-fraud product on December 14 to protect artificial intelligence companies from credit theft: fraudsters collect free credits from many accounts or consume the service without paying, then sell access at cheaper prices to those wanting models blocked in their country or data to train a competing model.",
+  "The new feature assesses the risk of the whole customer, not each payment alone, by linking devices, email, and payment methods across accounts, with checks at signup and login to detect multiple and shared accounts, and instant alerts when the risk level changes. Preventing free-trial abuse now also covers all eligible payment methods, and usage can be limited or prepayment requested before a bill that will not be paid accumulates.",
+  "Simply put: fraud is now caught from the first signup, not after the credit is stolen.",
+  "Have you noticed offers of cheap access to paid AI models?"
+ ]
+}

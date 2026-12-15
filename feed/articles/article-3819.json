@@ -1,0 +1,22 @@
+{
+ "id": 3819,
+ "slug": "article-3819",
+ "title": "🔐 A Security Chip Verifies With a Post-Quantum Signature at Every Boot!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔐 A Security Chip Verifies With a Post-Quantum Signature at Every Boot!",
+  "CrossBar announced on December 15 that its Daric security chip is now running in actual production with post-quantum verification, meaning it checks the device software signature at every boot with an algorithm designed to withstand future quantum computers. It is the point of trust that checks everything before it runs.",
+  "Most security chips fix their encryption in hardware so they cannot keep up if an algorithm weakens, but Daric runs encryption as updatable software and checks two signatures together: a traditional one and a post-quantum one, and all its releases since October 2026 carry both signatures. The chip combines an 800-megahertz processor and built-in memory and will run in two cryptocurrency wallets, one without a recovery phrase, but signing the transactions themselves with post-quantum awaits each blockchain adopting its standard.",
+  "Simply put: the device guard now checks its identity with two seals, one of them against future computers.",
+  "Would you trust a digital wallet guarded by a chip whose encryption can be updated?"
+ ]
+}

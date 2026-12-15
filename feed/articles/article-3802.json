@@ -1,0 +1,22 @@
+{
+ "id": 3802,
+ "slug": "article-3802",
+ "title": "🔌 A Korean AI Chip That Runs on Just Five Watts!",
+ "date": "2026-12-15",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Technology"
+ ],
+ "body": [
+  "🔌 A Korean AI Chip That Runs on Just Five Watts!",
+  "The Export-Import Bank of Korea announced on December 14 a direct investment of about $15.1 million in a Korean AI chip company to support next-generation on-device chips and expand its exports. The investment raises the company's ongoing funding round total to more than 200 billion won.",
+  "Since 2018, the company has made a first chip using 5-nanometer technology, and 59 percent of its orders come from abroad, worth nearly $13.3 million across more than ten countries. The investment funds a 2-nanometer chip designed to run generative AI locally on about 5 watts only, for robots and industrial equipment, because on-device processing reduces response time and energy consumption compared with sending data to a distant cloud. Customer evaluation samples are planned for the second quarter of 2027 and initial production for the fourth quarter.",
+  "Simply put: AI inside the robot itself on five watts, without waiting for a distant server.",
+  "Do you prefer AI running on your device or a stronger but slower cloud?"
+ ]
+}

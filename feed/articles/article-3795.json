@@ -1,0 +1,22 @@
+{
+ "id": 3795,
+ "slug": "article-3795",
+ "title": "🛡️ Claude reviews its agents daily and stops the dangerous ones!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r580-w580-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛡️ Claude reviews its agents daily and stops the dangerous ones!",
+  "An AI company added on December 10 daily risk detection to its self-hosted agent platform, which companies run on their own infrastructure. A smaller model reviews agent sessions and compares what they did with their instructions and allowed tools, and flags behaviours such as data leakage, misuse of credentials, following hidden instructions in external text, and escaping the isolated environment.",
+  "The first scan covers sessions from the last 28 days, then a daily scan runs with an email alert when high-risk sessions appear. If you enable automatic stopping, the agent stops at three or more high-risk sessions within 24 hours until an administrator restores it. The scans are not free and stop at a daily spending cap, and the model may miss a risk or wrongly flag a sound session.",
+  "Simply put: an agent watches your company's agents every day and stops the repeatedly dangerous one.",
+  "Would you allow your agent to be stopped automatically when risk repeats?"
+ ]
+}
