@@ -1,0 +1,22 @@
+{
+ "id": 4091,
+ "slug": "article-4091",
+ "title": "🏦 An AI agent prepares your payment and does not pay without your approval!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Banking"
+ ],
+ "body": [
+  "🏦 An AI agent prepares your payment and does not pay without your approval!",
+  "A Brazilian digital bank launched on December 14 a service letting eligible customers connect external AI assistants to their bank accounts to query financial data and prepare online shopping payments, with the customer approving every payment inside the bank's app.",
+  "The customer chooses the data to share, such as balances, account activity, card bills, purchases and credit limits, and the agent summarizes money in and out, checks whether a transfer arrived and categorizes spending. For shopping, the agent searches for a gift, book or ticket and prepares a payment request at a compatible store, but does not complete the payment alone, and cannot transfer to people, pay by card or request a loan in the first phase. The customer sets a limit per payment and a daily limit and can unlink at any time; linking is free for eligible customers, with a waiting list for the rest.",
+  "Simply put: the agent prepares, and you alone press the pay button.",
+  "Would you connect an AI agent to your bank account?"
+ ]
+}

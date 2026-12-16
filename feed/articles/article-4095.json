@@ -1,0 +1,22 @@
+{
+ "id": 4095,
+ "slug": "article-4095",
+ "title": "🖼️ A Single Image Could Run Code on Your Server!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖼️ A Single Image Could Run Code on Your Server!",
+  "A code management platform issued an urgent fix on December 15 for a critical flaw in its built-in image metadata reading library that could lead to code execution on self-hosted servers, and the patched versions are available now.",
+  "The flaw lies in library versions 13.20 through before 13.68, where code hidden inside image metadata is evaluated when its tags are copied, so a specially crafted image or metadata file runs code with the privileges of whoever copies the tags. The cloud platform is already patched and dedicated hosting customers need take no action, but self-hosted installations from version 18.7 must be upgraded immediately, and anyone who built their own system should make sure their library is 13.68 or newer. There are no confirmed attacks so far and no workaround other than upgrading.",
+  "Simply put: hidden data inside an image turns into commands.",
+  "Have you updated the image reading libraries on your server?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4094,
+ "slug": "article-4094",
+ "title": "🫀 A Smart Map of Your Heart in 3 Seconds Instead of 30!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HealthTech"
+ ],
+ "body": [
+  "🫀 A Smart Map of Your Heart in 3 Seconds Instead of 30!",
+  "A medical technology company received U.S. clearance on December 15 for the latest version of its AI-powered mapping software, which helps cardiac electrophysiologists identify the drivers of atrial fibrillation, and a limited launch has begun, with expansion across the United States planned in 2027.",
+  "The software interprets three-dimensional anatomical and electrical maps of the atria from intracardiac recording data gathered during fibrillation, highlighting specific areas of interest from which the signal spreads in multiple directions. Its fast mapping mode cuts data collection time to just 3 seconds instead of the default 30 seconds when the rhythm is regular enough, and it automatically tags recurring activation patterns on the map to make them easier to interpret. The software is compatible with the two mapping platforms most widely used in clinical practice, so labs do not need to change how they work — important because one in three patients undergoes repeat ablation for fibrillation.",
+  "Simply put: a clearer map of the source of your irregular heartbeat, and faster.",
+  "Would you trust smart software to guide your cardiologist during a procedure?"
+ ]
+}

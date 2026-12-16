@@ -1,0 +1,22 @@
+{
+ "id": 4078,
+ "slug": "article-4078",
+ "title": "🔓 Hacker steals parking records for 38,679 cars in Singapore!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 Hacker steals parking records for 38,679 cars in Singapore!",
+  "A Singapore government agency apologized on December 15 for a cyber breach that allowed an attacker to access 47,820 car parking session records on Saturday, affecting 38,679 vehicle numbers, after entering an administrative portal for government agency staff between 7:47 and 8 p.m.",
+  "Each record includes the vehicle's license plate number, where and when it parked, and the amount paid, and the attacker also accessed the complete parking history of one car, but no names, phone numbers, email addresses or payment card details were stolen. The breach was caused by an unused login feature that was misconfigured to let anyone register for the portal, on the assumption that all accounts were created by the team itself and therefore needed no explicit permission to view the data. The attacker's address was blocked, then they returned from three other addresses, before the attack was contained with an emergency fix at 8:53 p.m. The service will be moved to a government login system that only creates accounts for verified staff, with regular penetration tests using AI tools.",
+  "Simply put: a forgotten sign-up door opened a whole city's parking records.",
+  "Do you know what data your parking app collects about you?"
+ ]
+}

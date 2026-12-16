@@ -1,0 +1,22 @@
+{
+ "id": 4081,
+ "slug": "article-4081",
+ "title": "🛡️ AI agents patch your vulnerability before the fix is released!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ AI agents patch your vulnerability before the fix is released!",
+  "US cybersecurity company Vicarius announced on December 15 a new capability called vShield AI that uses AI agents to build and verify custom protection for a specific vulnerability, even when no vendor fix is available or it cannot be deployed immediately, and it will be available on January 1, 2027.",
+  "The agents build a copy of the target application environment and first confirm the vulnerability is actually exploitable, then develop a \"hardening\" that injects a targeted correction inside the vulnerable component itself, preventing exploitation while the program keeps running. Each hardening passes two tests: that it stops the exploit, and that it does not break the application's functions, and it only reaches customers after human approval, with the whole process taking less than an hour in the company's lab. The capability works on Windows, Mac and Linux without a restart, and each hardening can be enabled or disabled individually. The company says 79 percent of participants in its study suffered a security incident within a year because of a vulnerability they already knew about.",
+  "Simply put: do not wait for the vendor's patch — harden the weak part itself.",
+  "Would you trust an AI agent to build protection for your company's vulnerabilities?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4080,
+ "slug": "article-4080",
+ "title": "🔓 Hackers stole customer data from a global insurance giant!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Insurance"
+ ],
+ "body": [
+  "🔓 Hackers stole customer data from a global insurance giant!",
+  "US insurance giant MetLife confirmed on December 15 that hackers stole information about its customers in the United States during a cyberattack on November 18, and that information in a US group benefits portal was exposed to the attackers.",
+  "The portal lets US residents manage their health and dental coverage, personal information and payment details, but the company has not yet said what types of data were stolen or how many people it will notify, and it serves more than 100 million customers worldwide. The breach comes amid a wave of attacks on insurance and financial services companies in recent months, many linked to AI-powered hacking tools that favor speed over stealth, exploiting simple vulnerabilities and stealing data before defenders notice. The company said the attack did not affect its ability to provide benefits to its customers.",
+  "Simply put: your health insurance data may now be in hackers' hands.",
+  "Do you know what data your insurance company holds about you?"
+ ]
+}

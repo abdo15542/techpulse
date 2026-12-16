@@ -1,0 +1,22 @@
+{
+ "id": 4084,
+ "slug": "article-4084",
+ "title": "🔬 First chemical key to a cancer protein resistant to drugs!",
+ "date": "2026-12-15",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cancer"
+ ],
+ "body": [
+  "🔬 First chemical key to a cancer protein resistant to drugs!",
+  "Researchers in London discovered on December 15 the first potent and selective inhibitor of a cancer-linked enzyme called DHX8, a high-quality chemical tool for studying an important class of drug targets that has long resisted targeting.",
+  "This enzyme helps the cell edit RNA messages before they are translated into proteins, and regulates the cellular stress response many cancers depend on, but proteins in its family are highly mobile and structurally similar, making it hard to bind strongly to just one of them. The researchers started from small molecules that bind a pocket in the enzyme, then improved them through repeated design rounds until their binding strength increased more than 20,000-fold, producing a compound that inhibits the enzyme at very low concentrations and alters message editing in living cancer cells; it is taken orally and reached effective concentrations in mouse tumors. But its narrow long-term tolerability margin makes it unsuitable as a treatment for patients; its value is as a first-of-its-kind probe letting scientists understand the enzyme and chart a path to targeting its relatives in the future.",
+  "Simply put: not a drug yet, but the first key to a door that was locked.",
+  "Will this tool open the door to new cancer drugs?"
+ ]
+}
