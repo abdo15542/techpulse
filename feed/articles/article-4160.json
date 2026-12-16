@@ -1,0 +1,22 @@
+{
+ "id": 4160,
+ "slug": "article-4160",
+ "title": "🧾 AI agents audit your company's expenses and close cases on their own!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Finance"
+ ],
+ "body": [
+  "🧾 AI agents audit your company's expenses and close cases on their own!",
+  "US company Oversight launched on December 15 specialized AI agents for auditing corporate expenses for everyone, after a trial phase, as the agent takes the suspicious transaction the platform detected, investigates it, evaluates the evidence, follows up with its owner, then closes the case or escalates it to a human reviewer, within policies and permissions the company itself defines.",
+  "The agents work in two modes: autonomous, investigating and closing eligible cases on its own within the controls, and assistant, gathering evidence and suggesting the solution while leaving the final step to the human auditor. Their decisions rest on 100 million classified audit decisions and more than two decades of experience in spending risk, with a documented explanation for every decision. The company says its early customers saw a 30 percent increase in audit team productivity, its goal is to automate more than 80 percent of audit review tasks by the end of 2027, and the service is an additional license for new and existing customers.",
+  "Simply put: the human auditor decides on the big things, and the agent finishes the repetitive ones.",
+  "Would you trust an AI agent to close your company's expense cases on its own?"
+ ]
+}

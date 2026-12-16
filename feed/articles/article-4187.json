@@ -1,0 +1,22 @@
+{
+ "id": 4187,
+ "slug": "article-4187",
+ "title": "🧬 Synthetic Peptides Disable Bacteria's Antibiotic-Resistance Switch!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Antibiotics"
+ ],
+ "body": [
+  "🧬 Synthetic Peptides Disable Bacteria's Antibiotic-Resistance Switch!",
+  "On December 15, researchers published a study in which they designed arginine-rich synthetic peptides that disable the action of a small RNA called MicF in E. coli bacteria, a regulator controlling genes including antibiotic resistance and bacterial virulence, making the bacteria more sensitive to the antibiotic cephalothin.",
+  "Small RNAs act as fast regulatory switches with which bacteria respond to their environment, binding to messenger RNA usually with the help of a companion protein called Hfq. The researchers randomized natural peptide sequences and screened them, finding two peptides that interfere with MicF's ability to regulate a membrane protein that is also an entry gate for some antibiotics, and simulations showed the peptides do not directly break MicF's binding to its target but hinder the companion protein from binding it in the same region, and they were specific to MicF over two other structures and disabled two additional targets of it. The result supports synthetic peptides as a potential tool for modifying small RNA action in bacteria, not a ready medicine yet.",
+  "Simply put: instead of killing the bacteria, disable their defense switch.",
+  "Could disabling bacteria's switches open the door to new antibiotics?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4171,
+ "slug": "article-4171",
+ "title": "🎣 Phishing Steals Your Work Account in 18 Seconds Despite Verification!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phishing"
+ ],
+ "body": [
+  "🎣 Phishing Steals Your Work Account in 18 Seconds Despite Verification!",
+  "Security researchers revealed on December 15 a phishing kit called Hostile Harbor targeting Microsoft 365 accounts, able to register an attacker-controlled verification method on your account just 18 seconds after the first successful sign-in, so changing your password is not enough to kick the attacker out.",
+  "The kit acts as a middleman between you and the real sign-in service: a fake page relays your password and your genuine two-factor approval to Microsoft in real time, so the session token is issued to the attacker's server rather than your browser, then the kit automatically registers a software verification method that generates temporary codes without a phone. The messages start out disguised as invoices, e-signature requests, shared documents and employee directory updates, and their links often begin on legitimate services. The campaign was linked to more than 2890 successful sign-ins across 286 identities in 265 organizations within the researchers' partner network alone, the full takeover sequence appeared in 206 of 256 closely examined incidents, and it was followed by mailbox access and message-hiding rules. Protection comes from phishing-resistant verification such as passkeys and security keys, and after a breach you must revoke sessions and delete unauthorized verification methods before changing the password.",
+  "Simply put: you approved the sign-in, but the session went to the attacker.",
+  "Is your work account protected by a passkey that cannot be relayed?"
+ ]
+}

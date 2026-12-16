@@ -1,0 +1,22 @@
+{
+ "id": 4162,
+ "slug": "article-4162",
+ "title": "🎙️ A tool hears your voice alone amid all the noise of the place!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "VoiceAI"
+ ],
+ "body": [
+  "🎙️ A tool hears your voice alone amid all the noise of the place!",
+  "Company krisp launched on December 15 a new API that isolates the main speaker's voice and removes background voices and noise in real time before the audio reaches the voice AI agent, so the agent does not confuse the caller with a television in the next room or a conversation at the next desk, and does not stop mid-sentence thinking your turn has ended.",
+  "The API works in the company's cloud and any programming language connects to it over a live connection, with algorithmic delay not exceeding 15 milliseconds plus network time, and it charges you per hour of audio with free credit for new accounts. In the company's open test on 265 real recordings, speech-to-text errors fell by 74.8 percent compared with raw audio, to 5.82 percent versus 10 percent for the nearest competitor, but the results come from the company's own test, and in clean phone calls with few competing voices raw audio was slightly more accurate.",
+  "Simply put: the voice agent finally knows who is actually talking to it.",
+  "Does it bother you when your voice assistant confuses your voice with the voices around you?"
+ ]
+}

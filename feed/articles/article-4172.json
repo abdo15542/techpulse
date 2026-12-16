@@ -1,0 +1,22 @@
+{
+ "id": 4172,
+ "slug": "article-4172",
+ "title": "📐 AI Agents Pass the Professional Engineering Design Exam!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Engineering"
+ ],
+ "body": [
+  "📐 AI Agents Pass the Professional Engineering Design Exam!",
+  "American company Spectral Labs launched a new engineering design program called Quartz on December 15, announcing it had raised 27 million dollars in total, including 20 million in a new round and 7 million earlier, to develop AI agents that work on different parts of a design at the same time.",
+  "The company says its agent passed all three sections of a professional computer-aided design certification exam without human help in a single session of about three hours, an exam that requires building parts from drawings, making complex modifications and assembling a mechanism of more than 20 components. The engineer opens their assembly and describes the change, the agents propose modifications to every affected part and test strength, heat and vibration through simulation, and the engineer accepts or rejects each proposal before the design returns to their original program. In a demo, when simulation showed a gripping part was weak, the program found a suitable replacement in a supplier catalog and updated the design. Waitlist registration is open for companies.",
+  "Simply put: engineering design has become teamwork for parallel agents.",
+  "Would you let an AI agent modify the design of a real machine?"
+ ]
+}

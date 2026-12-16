@@ -1,0 +1,22 @@
+{
+ "id": 4173,
+ "slug": "article-4173",
+ "title": "🖥️ The Coding Assistant Runs Your App and Tests It in the Cloud!",
+ "date": "2026-12-15",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🖥️ The Coding Assistant Runs Your App and Tests It in the Cloud!",
+  "GitHub added computer use to the cloud sessions of its coding assistant Copilot on December 15, so you can now ask it to run your app, test it and fix its bugs in the cloud without setting it up on your own device.",
+  "The assistant deals directly with desktop apps and the preinstalled browser inside its isolated cloud environment, and sends you screenshots and videos so you can review how its changes look and actually behave, not how they are supposed to behave. The feature is available through the assistant interfaces that support cloud sessions: its own app, the Visual Studio Code editor, the platform's website, and its phone app.",
+  "Simply put: the assistant does not just write the code, it tries it in front of you.",
+  "Would you trust an assistant to test your app itself before delivering it?"
+ ]
+}

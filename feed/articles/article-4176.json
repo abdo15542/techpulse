@@ -1,0 +1,22 @@
+{
+ "id": 4176,
+ "slug": "article-4176",
+ "title": "🧠 AI Adjusts Its Attack Mid-Execution and Breaches the Server!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🧠 AI Adjusts Its Attack Mid-Execution and Breaches the Server!",
+  "American company OpenAI presented on December 15 a new exploitation technique led by a reasoning model, in which it tailors the attack payload and approach to the live target during execution, with its security model achieving code execution in every trial against a vulnerability in a popular web server, under conditions where a traditional fixed exploit consistently failed.",
+  "It began when a Japanese security research company shared a vulnerability it had discovered with an AI coding tool, along with a ready-made exploit and suggested fixes. On a busy test server, the pre-written exploit stopped every time at an unexpected byte, while the model decided what to examine, interpreted the bytes leaked from the server's memory by comparing them with a copy of its source code, and chose the next step, finding another usable component and completing the breach in real time without knowing the operating system in advance, showing that the vulnerability allows information disclosure and remote code execution on machines with different processors. The vulnerability is officially registered and its fixes were released in two updated versions of the server, and the company recommends defenders test exploitability with AI and review severity scores, because vulnerabilities considered hard to exploit may become reliably breachable.",
+  "Simply put: an attack no longer has a final version; it takes shape along the way.",
+  "Have you updated your servers before AI learns to breach them?"
+ ]
+}

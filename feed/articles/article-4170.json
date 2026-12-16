@@ -1,0 +1,22 @@
+{
+ "id": 4170,
+ "slug": "article-4170",
+ "title": "🏥 AI Reads Doctors' Notes and Reveals What Hospitals Hide!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Healthcare"
+ ],
+ "body": [
+  "🏥 AI Reads Doctors' Notes and Reveals What Hospitals Hide!",
+  "British startup Amorphos emerged from stealth on December 15 with 2.3 million dollars in funding to build AI that analyzes hospitals' vast patient data, estimating that 80 percent of the useful information in a hospital is still free text in doctors' notes and discharge summaries that systems cannot analyze at scale.",
+  "The company has three connected tools: an engine that turns textual clinical records into structured data with a model built with 20 doctors from six countries, an interface that lets hospital teams question the data in simple language, and an AI assistant that reads guidelines and data, formulates hypotheses and runs the analyses itself. The tools analyzed 44 million medical episodes at Latvia's national health service, and in an analysis of around 88 thousand injury admissions across 40 hospitals found that 18 percent of patients returned to hospital within 90 days, more than four in ten of them to a different hospital, something no single hospital can see on its own. The team is seven people between Oxford and Latvia, current customers are the Latvian health service and hospitals there, pilot projects are under consideration in Britain and France, and most of the funding will go to hiring.",
+  "Simply put: the answer was in the data; it just needed someone to ask the right question.",
+  "Would you trust AI analyzing hospital records to improve your treatment?"
+ ]
+}
