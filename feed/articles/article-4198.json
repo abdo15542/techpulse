@@ -1,0 +1,22 @@
+{
+ "id": 4198,
+ "slug": "article-4198",
+ "title": "💻 Meta's personal agent has finally arrived on Windows!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Windows"
+ ],
+ "body": [
+  "💻 Meta's personal agent has finally arrived on Windows!",
+  "On December 15, Meta launched its personal agent app, Muse, on Windows through the Microsoft Store, months after it reached phones and Mac. You can now delegate everyday tasks to it from your computer, such as browsing websites, filling in forms and shopping online, and connect it to external services like email and your online store to automate your work.",
+  "The agent does not control your computer directly. Instead, it carries out its tasks inside a secure cloud computer dedicated to it that holds your connected data, so it keeps working even after you close the app or switch off your device. The app runs on a recent version of Windows 10 and on Windows 11, but it is not a fully native app; it is a web interface with Windows elements, and it requires you to manually run a small installer after downloading it from the store. It is only available where the service itself is already available in your country.",
+  "Simply put: your agent is now on your computer, and it works even while your device is switched off.",
+  "Would you delegate shopping and form-filling to an AI agent?"
+ ]
+}

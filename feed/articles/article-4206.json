@@ -1,0 +1,22 @@
+{
+ "id": 4206,
+ "slug": "article-4206",
+ "title": "⚡ A model decides in 18 hundredths of a second without writing a letter!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Nvidia"
+ ],
+ "body": [
+  "⚡ A model decides in 18 hundredths of a second without writing a letter!",
+  "On December 15, Nvidia launched its first open decision model, Nemotron 3.5 Decision, with eight billion parameters. It never writes text: you give it the evidence, the question and the options, and it reads them all at once and returns a probability for each option, as if you ask it whether this ticket is urgent and it replies with a probability of 0.98 for yes and 0.02 for no.",
+  "The model is designed for the small, repeated decisions inside AI agents: which tool should it use? Is this action safe? Should it escalate the request to a bigger model or to a human? In an independent test, its median decision time reached about 18 hundredths of a second on a single graphics processor, the fastest in its size class. It has two modes: a fast one that reads the evidence once and answers all the questions, and an accurate one that re-reads it with every question. It is open and can be trained on your own examples, and companies have used it in sorting security alerts, classifying documents and detecting attempts to trick agents, with the company's warning that its probabilities are not a calibrated measure of decision correctness and that low-confidence cases should be escalated to a bigger model or a human.",
+  "Simply put: instead of a long paragraph of explanation, one number says how confident it is.",
+  "Would you trust an AI decision issued in hundredths of a second?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4203,
+ "slug": "article-4203",
+ "title": "🗂️ An app gathers your chats with every AI chatbot into organized pages!",
+ "date": "2026-12-16",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIApps"
+ ],
+ "body": [
+  "🗂️ An app gathers your chats with every AI chatbot into organized pages!",
+  "On December 15, public registration opened for the beta version of the new Galileo app, built by a former Microsoft executive who led the Windows Phone and Windows 10 experience together with his son, a graduate student, in less than a year and with the help of smart programming tools that wrote almost all of its code.",
+  "The app works on Windows, Mac, iPhone and Android, and imports your old chats from ChatGPT, Claude, Gemini and Copilot, automatically sorting them into a tree of topics that you can rearrange by dragging or with a command to the AI. Each topic has a knowledge page written by the AI with the important facts and decisions, which you can edit yourself, such as a family trip page gathering the hotel, the participants and each day's plan. The app itself replies using Claude models only, and after a small free credit you pay with your own programming key, but it does not sync new chats automatically, so you either re-import them or chat inside it, and setting it up is tiring because every service exports its data in a different way. Its two makers describe it as a science project to show what chat apps could be, and they plan to open it soon to everyone who has a programming key, then publish its code as open source.",
+  "Simply put: your chats scattered among the chatbots become one organized notebook.",
+  "Do important answers get lost in your chat history with AI?"
+ ]
+}

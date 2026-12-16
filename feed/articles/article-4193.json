@@ -1,0 +1,22 @@
+{
+ "id": 4193,
+ "slug": "article-4193",
+ "title": "🧭 AI Picks Its Own Model for Every Work Conversation!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Claude"
+ ],
+ "body": [
+  "🧭 AI Picks Its Own Model for Every Work Conversation!",
+  "On December 14, Anthropic introduced the experimental \"Auto\" mode for the enterprise version of Claude: it reads the first message in each new conversation and chooses the right model and effort level, without the employee deciding every time. An admin enables it for the whole company or for selected roles, making it the default, while manual switching remains possible.",
+  "Short tasks like summarizing email, extracting data or fixing grammar go to the smaller Haiku 5.5 model, everyday work like drafting documents, updating records and accounting goes to Sonnet 5.5, and multi-step or high-risk work like data analysis and strategy goes to Opus 5.5, with a conversation generally staying on its model so its content is not reprocessed at higher cost. There is no extra fee for the router itself; each conversation is billed at its model's price, and the company said total cost in its testing was roughly neutral, but enabling the mode cancels the limits on the three models set by the admin, and it does not reach organizations with zero data retention or custom encryption keys.",
+  "Simply put: a small question for a small model, and a big task for a big model, automatically.",
+  "Would you leave choosing the model to AI, or do you prefer it in your hands?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4191,
+ "slug": "article-4191",
+ "title": "📷 Snap Anything in Your Browser and It Searches by Image!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Safari"
+ ],
+ "body": [
+  "📷 Snap Anything in Your Browser and It Searches by Image!",
+  "On December 15, Apple added image search inside the Safari browser to the first beta versions of iOS 27.4 and iPadOS 27.4: a new camera icon in the Smart Search field that you tap to take a photo, or upload an image or file from the add button beside the address bar, and it is automatically uploaded to Google or your chosen search engine.",
+  "The first time you launch the browser after the update, the system asks you to enable or decline the feature, and there is a switch in Safari settings to toggle instant uploading of attachments whenever you like. No other features have appeared in this update so far, and it will likely focus on bug fixes and performance improvements, since testing began during the holiday season.",
+  "Simply put: instead of describing what you saw in words, photograph it and let search recognize it.",
+  "Do you usually search by image, or do you prefer typing?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4204,
+ "slug": "article-4204",
+ "title": "🌐 A simultaneous translator speaks in your own voice before you finish your sentence!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Translation"
+ ],
+ "body": [
+  "🌐 A simultaneous translator speaks in your own voice before you finish your sentence!",
+  "On December 14, China's Tencent quietly published, with no announcement at all, its open-weight model HyVoice Simul 4B for simultaneous speech-to-speech translation. It listens to Chinese, English, Japanese or Korean and decides by itself when it has heard enough, then speaks the translation in the original speaker's own voice, along with written text.",
+  "The model covers ten translation directions between the four languages, and its name hides its size: the number in its name refers to the thinking part alone, while its complete system is about 6.3 billion parameters and its download size is about 14 gigabytes. In the company's tests, the first translated sound begins after a median of 4.8 seconds in the eight directions outside Chinese and English, faster than its competitors, but its translation quality sits in the middle among them, and it was measured locally while the competitors were measured over the network, so the comparison is not entirely fair. Running it requires a full graphics processor for each single live translation session, and its licence is open for commercial use but explicitly excludes the European Union, with a warning against imitating anyone's voice without their consent.",
+  "Simply put: a conference translator that does not wait for the end of the sentence, and keeps your voice.",
+  "Would you trust simultaneous translation that speaks in your own voice?"
+ ]
+}

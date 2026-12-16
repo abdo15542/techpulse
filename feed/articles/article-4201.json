@@ -1,0 +1,22 @@
+{
+ "id": 4201,
+ "slug": "article-4201",
+ "title": "🎙️ A voice agent answers in Arabic in 1.3 seconds!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "VoiceAI"
+ ],
+ "body": [
+  "🎙️ A voice agent answers in Arabic in 1.3 seconds!",
+  "On December 15, PolyAI launched a major update to its voice model, Dialog RSN 1.1, designed for real customer-service calls. It now speaks nine languages fluently, including Arabic, alongside English, Spanish, French, German, Dutch, Portuguese, Japanese and Chinese, in a single unified model.",
+  "In an independent test, the model recorded the fastest median response time on the list: 1.30 seconds, and succeeded in 76.4 percent of calls, up from 67.9 percent in the previous version, because it works directly from voice rather than transcribed text, so it hears the caller's tone and the timing of their speech. It now also follows complex multi-step instructions without waiting for guidance at every step, and knows when to speak while searching for information, telling the caller what it is doing if the search takes long and staying silent if it is quick. The update reached users of its programming interface automatically, with no changes needed from them.",
+  "Simply put: a customer-service call in Arabic that answers you before you finish your pause.",
+  "Do you prefer a smart voice response or waiting for a human employee?"
+ ]
+}

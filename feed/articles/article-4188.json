@@ -1,0 +1,22 @@
+{
+ "id": 4188,
+ "slug": "article-4188",
+ "title": "🎼 AI Plans Your Song Before the First Note and Edits a Single Section!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MusicAI"
+ ],
+ "body": [
+  "🎼 AI Plans Your Song Before the First Note and Edits a Single Section!",
+  "On December 15, Google launched its Lyria 4 music model, which now plans a song's structure before generating it: intro, verses, chorus, bridge and outro, along with tempo, instruments, style and lyrics, for songs from 45 seconds to five minutes long at 48 kHz audio quality.",
+  "The model starts from your own recording: a drum beat, a guitar riff or a melody you hum, then builds the full arrangement around it or turns your humming into an instrument. You can rewrite a single section, replace one instrument or flip the entire genre without touching the rest of the song, and even translate the lyrics into other languages while keeping the singer's voice and melody. Access has begun in the company's creative tools, its API and the Gemini app for subscribers to its top tier, and every clip carries an inaudible audio watermark proving it was AI-generated, while the company admits that very fine-grained edits and lyric pronunciation in some languages are still being improved.",
+  "Simply put: you no longer start from scratch at every mistake, you just edit the spot where it happened.",
+  "Would you rather have a song generated complete at one click, or edit it section by section?"
+ ]
+}

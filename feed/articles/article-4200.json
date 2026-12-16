@@ -1,0 +1,22 @@
+{
+ "id": 4200,
+ "slug": "article-4200",
+ "title": "🪪 Your digital driving licence now lives on your phone!",
+ "date": "2026-12-16",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DigitalIdentity"
+ ],
+ "body": [
+  "🪪 Your digital driving licence now lives on your phone!",
+  "On December 16, Germany activated the digital driving licence inside its official vehicle registration app, after postponing it from the end of November. Drivers can now show their licences from their phones, and the app is already available for Android and iPhone and also stores the vehicle registration document.",
+  "Setup requires an electronic identity with a six-digit PIN and a phone that supports near-field communication, which the identity card is tapped against; it then fetches the licence data from the register and displays it in the app. It requires a relatively recent system and does not currently work on Huawei devices. But the digital licence alone is not enough at a checkpoint because it is issued without a photo, so an identity card or passport must be carried with it. Anyone who forgets their PIN can reset it for free at the citizens' office or by a letter sent to their registered address. In early 2027, the licence will also arrive in the government's digital identity wallet, while the current app remains.",
+  "Simply put: your licence is on your phone, but your identity card is still its mandatory companion.",
+  "Do you prefer a digital licence on your phone or a plastic card in your wallet?"
+ ]
+}
