@@ -1,0 +1,22 @@
+{
+ "id": 4263,
+ "slug": "article-4263",
+ "title": "🔓 A Flaw That Gave a Hacker Control of Your Server in Under a Second and Stole Its Directory in 69 Seconds!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r627-w627-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔓 A Flaw That Gave a Hacker Control of Your Server in Under a Second and Stole Its Directory in 69 Seconds!",
+  "On 15 December, the US cybersecurity agency added a VMware vCenter flaw to its list of vulnerabilities actually being exploited, giving federal agencies until 18 December to patch and carry out forensic checks. The flaw, rated 9.8 out of 10, is in the directory service: an attacker who can reach the server over the network bypasses authentication with no password at all and performs administrator operations, including creating admin accounts and accessing sensitive single sign-on information. The fix was released on 24 November, but it is not enough if you stopped at an earlier patch for a sibling flaw.",
+  "In a documented AI-assisted attack just five days after disclosure, an attacker targeted a Japanese server exposed on the internet, created a hidden admin account that persists even after patching, copied the entire single sign-on directory with more than 1,500 entries in 69 seconds, and extracted signing keys that allow forging login tokens for any user, although no actual forgery was observed. The lesson for any organisation: patch immediately, look for strange admin accounts, and reset secrets at any sign of compromise.",
+  "Simply put: the server's back door was open, and the hacker made his own key.",
+  "Does your company update its servers as soon as a fix is released, or wait?"
+ ]
+}

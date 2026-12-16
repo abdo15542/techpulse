@@ -1,0 +1,22 @@
+{
+ "id": 4271,
+ "slug": "article-4271",
+ "title": "🛰️ $11.5 Million for Navigation Satellites That Pinpoint You to Five Centimetres!",
+ "date": "2026-12-16",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ $11.5 Million for Navigation Satellites That Pinpoint You to Five Centimetres!",
+  "On 16 December, Indian company Vyomik raised $11.5 million to build a constellation of navigation and timing satellites in low Earth orbit, an independent alternative to current global navigation systems. The money is for research, engineering and launching a first experimental satellite into orbit in 2027, then a phased deployment reaching 250 satellites worldwide by 2033, for defence, finance, communications and autonomous systems.",
+  "The problem with current satellites is that their signals travel about 20,000 kilometres, arriving weak and easy to jam and spoof. The company's satellites are closer to Earth, with atomic clocks on board, inter-satellite links and encrypted signals, targeting position accuracy of five centimetres and timing accuracy of five billionths of a second. These are declared goals not yet proven in orbit, and the real test is its upcoming ground demonstration, then the 2027 satellite. It previously raised $1.6 million and $1.4 million from a space technology adoption fund.",
+  "Simply put: closer satellites mean a stronger signal, a more precise position and harder jamming.",
+  "Does your self-driving car need position accuracy to the centimetre?"
+ ]
+}

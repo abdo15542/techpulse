@@ -1,0 +1,22 @@
+{
+ "id": 4244,
+ "slug": "article-4244",
+ "title": "🧠 $6.2 Million for an AI Model That Thinks Like You, Not Like Everyone Else!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧠 $6.2 Million for an AI Model That Thinks Like You, Not Like Everyone Else!",
+  "On December 15, the American company Aisona raised $6.2 million in seed funding to build AI models tuned to one specific individual, reflecting that person's personality, ideas and decisions, instead of general models that answer everyone in the same spirit. The idea is for every person to own their own model outright, running on hardware they own, acting on their behalf as they would have acted themselves.",
+  "In a company study, it trained 13 leading models on 30 detailed personalities, each with its own upbringing, goals, values and fears, then tested them in more than 500 ethical, social and political situations, and most models reverted to their standard personality and showed less than half the natural variation between humans. That is why the company does not rely on text prompts, but adjusts the model's own weights to resemble its owner's way of deciding. The company has not announced a launch date, prices or customers, so the project remains research.",
+  "Simply put: instead of one assistant that resembles everyone, a small model that resembles you alone.",
+  "Would you trust a digital copy of you to make decisions on your behalf?"
+ ]
+}

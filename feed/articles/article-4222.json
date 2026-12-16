@@ -1,0 +1,22 @@
+{
+ "id": 4222,
+ "slug": "article-4222",
+ "title": "📦 The Spot robot delivers your parcel from the car to your door!",
+ "date": "2026-12-16",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r623-w623-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Delivery"
+ ],
+ "body": [
+  "📦 The Spot robot delivers your parcel from the car to your door!",
+  "On December 15, Boston Dynamics announced a partnership with parcel delivery platform Veho to trial its four-legged robot Spot for last-mile delivery: the robot works alongside the human driver, carrying the parcel on its own from the vehicle to the front door while the driver moves on to other parcels. Spot follows a route first mapped by a human operator to avoid lawns, flower beds and sensitive areas, and it is designed to climb stairs, walk on sidewalks, and steer clear of people, pets, boxes and toys.",
+  "Software called Orbit coordinates the robot and driver working together, and trials have begun in residential neighborhoods around Boston, with driver training set to start in early 2027 and deployment expanding later that year. Customers can choose where the parcel is placed or request human-only delivery if they do not want the robot. The two companies are betting on a huge market: roughly $90 billion is spent each year on last-mile delivery inside America alone, most of it on the final meters from car to door.",
+  "Simply put: the driver drives, and the robot walks the parcel to your door.",
+  "Would you accept a robot delivering your parcel to your front door?"
+ ]
+}

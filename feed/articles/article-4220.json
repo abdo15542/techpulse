@@ -1,0 +1,22 @@
+{
+ "id": 4220,
+ "slug": "article-4220",
+ "title": "🤏 A soft robotic sensor pinches your skin like a doctor's fingers!",
+ "date": "2026-12-16",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r623-w623-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤏 A soft robotic sensor pinches your skin like a doctor's fingers!",
+  "Researchers at the Institute of Industrial Science at the University of Tokyo have developed a soft robotic device, roughly one square centimeter in size, that measures tissue stiffness by gently pinching the skin, just as a doctor does with their fingers when feeling a suspicious spot. Inside is a shape-memory alloy coil that acts as an artificial muscle, contracting with a small electrical pulse, and a stretchable liquid-metal sensor that measures how much it actually contracts: it contracts further on soft skin and stops at its limit on hard surfaces, so the device infers stiffness from the difference.",
+  "The device's readings matched known mechanical tests and a clinical suction tool, and it distinguished hard heel skin from softer cheek and belly skin. With a wireless unit, it displayed muscle stiffness on a smartphone in real time, held up through 12 hours of wear, and even tracked a tomato softening as it ripened over five days. The idea is that changes in tissue stiffness could warn of tumors or lymphedema before visible symptoms appear, but the researchers stress that further clinical studies are needed before it can be approved for medical use.",
+  "Simply put: a small, measured pinch tells you how stiff what lies beneath the skin is, without surgery.",
+  "Would you wear a sensor that measures your muscle stiffness and shows it on your phone?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4247,
+ "slug": "article-4247",
+ "title": "🔌 $5.7 Million for AI Agents That Choose Your Electronic Parts Without Error!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Electronics"
+ ],
+ "body": [
+  "🔌 $5.7 Million for AI Agents That Choose Your Electronic Parts Without Error!",
+  "On December 15, the American company Rapidflare raised $5.7 million in seed funding, bringing its total funding to $8.2 million, for a platform that turns manufacturers' own documents into verified knowledge about electronic products, with every value tied to its source. Engineers, buyers and AI agents use it to choose the right part for a design, verify what works with it, and find an alternative when a part goes out of production.",
+  "In a company test on real product-selection questions, the accuracy of seven leading models reached around 17 percent on their own and 48 percent with web search, and jumped to more than 90 percent when connected to the company's platform, while the company's own agent reached 95 percent. The company serves 28 customers among manufacturers and distributors, and plans to add more than a million parts to its public catalog within a year, aiming to help its customers to new sales exceeding $100 million by 2028, a declared goal, not yet an achieved result.",
+  "Simply put: one error in a part's specification could cost a complete board redesign, so accuracy here is money.",
+  "Would you trust an AI agent to choose the components of your next device?"
+ ]
+}

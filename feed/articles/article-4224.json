@@ -1,0 +1,22 @@
+{
+ "id": 4224,
+ "slug": "article-4224",
+ "title": "🎯 The new Gemini model decides in 120 milliseconds!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r623-w623-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Google"
+ ],
+ "body": [
+  "🎯 The new Gemini model decides in 120 milliseconds!",
+  "On December 15, Google launched Gemini Decision 2, a decision model rather than a chat model: instead of writing long text, it answers specific questions with probability scores in a single step — ask it whether a contract was signed or not and it replies with a confidence percentage. The model tops an independent decision benchmark with 79 points, up 13 points from its predecessor, responds within 120 to 170 milliseconds, and natively reads text, images, audio, video and PDF files, with a context of 256 thousand tokens.",
+  "Its price is unchanged: 10 cents per million input tokens, with output free, and the decisions interface has logged more than 30 billion decisions since launching last month. In the company's demos, the model scanned a hundred PDF agreements in under a second and picked out 97 signed ones from 3 unsigned, and settled 2,330 decisions on video clips in 9.7 seconds. It is available now to developers in AI Studio, and in public preview for business.",
+  "Simply put: an AI that does not chatter, but decides fast with a clear confidence score.",
+  "Do you prefer an AI that answers yes or no with a confidence percentage?"
+ ]
+}

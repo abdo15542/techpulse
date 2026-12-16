@@ -1,0 +1,22 @@
+{
+ "id": 4229,
+ "slug": "article-4229",
+ "title": "🐟 Open-source coding agent led by a model that hands work to other models!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🐟 Open-source coding agent led by a model that hands work to other models!",
+  "On December 15, Japan's Sakana launched the coding agent Sakana Code, the same tool it uses internally every day, and open-sourced its engine and text interface under a free license, with a Mac desktop app and versions for Mac and Linux; Windows support has not arrived yet. Alongside it comes a new model called Fugu Max in its second version, which is not a single model but a trained coordinator that assigns each part of a task to the most suitable model from an open and closed pool whose names it does not reveal.",
+  "The model costs $1 per million input tokens and $4.5 per million output tokens, half the input price of the first version, with a $10 trial credit until the end of January 2027. In the company's own tests it solved 85% of hard programming tasks at a cost of $0.56 per task, but these are the company's figures, not an independent evaluation, the tool is still experimental with no guaranteed support, and the service is not yet available in Europe.",
+  "Simply put: the tool is open and you can read its code, while the brain leading it is a relatively cheap paid service.",
+  "Would you try a new coding agent at a lower price, or stick with your usual tool?"
+ ]
+}

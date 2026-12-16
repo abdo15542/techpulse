@@ -1,0 +1,22 @@
+{
+ "id": 4233,
+ "slug": "article-4233",
+ "title": "🖥️ One Chinese cabinet packs 192 local AI cards like a supercomputer!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🖥️ One Chinese cabinet packs 192 local AI cards like a supercomputer!",
+  "On December 15 in Beijing, China's Sugon unveiled a new series of supernodes headed by ScaleX 192: a liquid-cooled cabinet packing 192 domestically made compute cards, all interconnected with each other on a single plane, with 55.3 terabytes of unified-address memory and total bandwidth of 1.38 petabytes per second, and announced computing power of up to 1.2 exaflops at low precision, to support training trillion-parameter models inside a single cabinet.",
+  "The company also showed a design for a 100,000-card cluster built from smaller units, and a modular data-center solution in which a cabinet holds 500 kilowatts and a 100-megawatt center is built in 79 days after the foundations, because 90% of the work is done in the factory. All the figures come from the company's announcements with no independent testing, the huge cluster is a showcased design rather than a working facility, and there are no announced customers or delivery dates yet. The message is clear nonetheless: competition is shifting from the power of a single chip to the size of the cabinet and the speed of building.",
+  "Simply put: when chips are constrained, a bigger cabinet and faster building make up for it.",
+  "Will huge data centers decide the AI race, or the power of the chip alone?"
+ ]
+}

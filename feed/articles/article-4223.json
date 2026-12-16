@@ -1,0 +1,22 @@
+{
+ "id": 4223,
+ "slug": "article-4223",
+ "title": "🌊 A one-meter underwater drone you launch by hand that dives 100 meters!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r623-w623-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Drones"
+ ],
+ "body": [
+  "🌊 A one-meter underwater drone you launch by hand that dives 100 meters!",
+  "Strident, from the US state of Maryland, emerged from stealth on December 15 after raising $15.3 million in seed funding, announcing its autonomous underwater vehicle Spear-1: it is one meter long and weighs 20 kilograms, so a single person can carry it and launch it by hand from a small boat or a dock, with no cranes or large ships.",
+  "The vehicle runs for up to 18 continuous hours and dives to a depth of 100 meters, carrying swappable mission payloads depending on the job: inspecting ship hulls, imaging the seabed, surveillance, and countering sea mines. Its Poseidon software coordinates swarms of 10 to a thousand vehicles working together, even in places where positioning signals are lost. The company expects its capacity to exceed five thousand vehicles a year by the end of 2027, turning sea drones from rare, expensive equipment into tools as widespread as aerial drones.",
+  "Simply put: a small sea drone in your hand, and swarms of them mapping the seabed.",
+  "Do you see underwater drones as useful for protecting your country's ports and coasts?"
+ ]
+}

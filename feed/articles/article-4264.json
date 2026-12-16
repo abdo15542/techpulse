@@ -1,0 +1,22 @@
+{
+ "id": 4264,
+ "slug": "article-4264",
+ "title": "₿ A Hidden Pattern in Signatures Exposed 678 Bitcoin Keys Holding 103 Coins!",
+ "date": "2026-12-16",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r627-w627-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Bitcoin"
+ ],
+ "body": [
+  "₿ A Hidden Pattern in Signatures Exposed 678 Bitcoin Keys Holding 103 Coins!",
+  "Six German researchers analysed about 310 million Bitcoin Taproot signatures and found 678 private keys that could be recovered from the public signatures alone, because unknown signing software always set the lowest six bits of the temporary secret number to zero in 202,103 signatures since 2022. About 52 signatures of this type are enough to reveal the key, and those keys held about 102.83 bitcoin in August, with each key alone enough to move what it holds.",
+  "The researchers did not use the keys and published neither them nor their addresses, and no theft from them has been reported, but many owners cannot be warned because wallets do not reveal their owners. At the same time, a hardware wallet maker published on 15 December a report on a similar flaw in its system, which it fixed with an update on 12 November, without proof that the study's keys came from it. Anyone who sent bitcoin from a Taproot account with an old app should update and then immediately move their funds to a new recovery phrase, because updating alone does not protect an address that signed before the fix.",
+  "Simply put: your public signature may whisper your wallet's secret if the software gets it wrong.",
+  "Do you update your crypto wallet as soon as a security fix is released?"
+ ]
+}

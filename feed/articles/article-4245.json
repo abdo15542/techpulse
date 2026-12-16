@@ -1,0 +1,22 @@
+{
+ "id": 4245,
+ "slug": "article-4245",
+ "title": "🩺 A Robot Working Inside the MRI Scanner to Catch Cancer While It Is Small!",
+ "date": "2026-12-16",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MedicalRobotics"
+ ],
+ "body": [
+  "🩺 A Robot Working Inside the MRI Scanner to Catch Cancer While It Is Small!",
+  "On December 15, the American company Polarity Surgical raised $10.5 million in seed funding to build a robotic platform that works inside the MRI scanner itself during live imaging. Its specially designed hydraulic arm moves with high precision inside the operating scanner, so the doctor can guide it remotely to take a biopsy from a small tumor or destroy its targeted tissue, in the liver, kidneys, prostate and breast.",
+  "The idea is that every tumor 3 centimeters in size was once only 3 millimeters, and imaging and AI now detect disease earlier than doctors are able to intervene. Instead of moving the patient from the detection device to another operating room, the scanner itself becomes a treatment platform, so the scan that found the cancer is the scan that treats it. But the platform is still in development and awaiting approval from the U.S. Food and Drug Administration, so no treatment is available to patients yet.",
+  "Simply put: instead of the doctor seeing the tumor and then waiting, the robot treats it while seeing it live.",
+  "Would you trust a robotic arm working inside an MRI scanner on your body?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4262,
+ "slug": "article-4262",
+ "title": "🔥 A Chinese AI Chip That Uses 3,000 Watts and Needs a Diamond Layer to Cool Down!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r627-w627-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🔥 A Chinese AI Chip That Uses 3,000 Watts and Needs a Diamond Layer to Cool Down!",
+  "On 15 December in Beijing, Chinese company Hygon unveiled its DCU 4G accelerator with 288 gigabytes of memory, 7.2 terabytes per second of bandwidth and 290 billion transistors, with declared performance of 6.3 petaflops at low precision, but peak consumption reaching 3,000 watts for a single chip, so it added a diamond material to spread the heat. Its capacity matches its American rival's latest chips, but its declared computing power is lower and its bandwidth narrower, and it did not clarify how precision is counted, so a direct comparison is not settled.",
+  "The chip is still at the sample stage with key customers and software adaptation, with no price, shipping date or broad sales revenue yet, and a cheaper-memory version is planned for 2027 and 2028. The Chinese bet is clear: offset a single chip's weakness by linking huge numbers of them with new interconnect switches in giant systems. All the figures come from the company's announcements without independent testing, and the real verdict will come when samples turn into paid orders.",
+  "Simply put: a chip with the power of a small oven, and the diamond here is a cooler, not jewellery.",
+  "Will chip efficiency decide the AI race, or the number of chips in the cabinet?"
+ ]
+}

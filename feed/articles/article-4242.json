@@ -1,0 +1,22 @@
+{
+ "id": 4242,
+ "slug": "article-4242",
+ "title": "🛰️ €11 Million for Guardian Satellites That Watch Other Satellites!",
+ "date": "2026-12-16",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ €11 Million for Guardian Satellites That Watch Other Satellites!",
+  "On December 15, the Austrian company IC raised seed funding of more than €11 million to build satellites that watch other satellites, like an air traffic control tower but in orbit. Its guardian satellite is a highly maneuverable autonomous satellite that stands beside an important satellite and watches it around the clock with radar that works in darkness and light alike, plus cameras and thermal and radio sensors, while AI analyzes the data on board to alert operators the moment any object approaches.",
+  "The problem is that ground radars and telescopes only see a satellite when it passes over them, and in low orbit they only track objects larger than around 10 centimeters, while a smaller piece could disable a satellite worth millions of dollars. The company's previous experimental missions detected objects smaller than one centimeter, and its next mission in April 2027 will test the operational radar for the first time. Its customers include the U.S. Space Force, the German government and a large European satellite operator, but the full system is still in the proof stage, not a mature service.",
+  "Simply put: orbit has become crowded, so satellites now need a guardian flying beside them.",
+  "Does space need traffic police before disaster strikes?"
+ ]
+}

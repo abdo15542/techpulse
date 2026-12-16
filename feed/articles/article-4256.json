@@ -1,0 +1,22 @@
+{
+ "id": 4256,
+ "slug": "article-4256",
+ "title": "🔦 A Multi-Billion-Dollar Deal for Lasers Linking AI Centres!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r626-w626-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCentres"
+ ],
+ "body": [
+  "🔦 A Multi-Billion-Dollar Deal for Lasers Linking AI Centres!",
+  "Europe's STMicroelectronics announced on December 16 a second multi-year, multi-billion-dollar commercial agreement with Amazon Web Services to develop and supply indium phosphide laser products at scale that optically connect artificial intelligence data centres. The agreement establishes the company as a strategic supplier of advanced semiconductor technologies that Amazon integrates into its computing infrastructure to give its customers greater capacity and efficiency.",
+  "Amazon also received rights to buy up to 13.6 million of the company's shares at an initial price of about $40.80, vesting in tranches tied substantially to payments for the laser products, and exercisable over seven years. Neither the deal's exact figure nor the delivery schedule was disclosed, so the headline is billions but the precise financial details are unpublished, and the bet is that AI's bottleneck has become moving data between chips, not the chips alone.",
+  "Simply put: AI centres need optical fibres and lasers as much as they need processors.",
+  "Can you imagine that light has become more valuable than copper in computing?"
+ ]
+}

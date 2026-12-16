@@ -1,0 +1,22 @@
+{
+ "id": 4274,
+ "slug": "article-4274",
+ "title": "🔓 A Flaw in Your Office Software That Ran a Hacker's Commands Without Logging In!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔓 A Flaw in Your Office Software That Ran a Hacker's Commands Without Logging In!",
+  "On 15 December, the US cybersecurity agency added a serious flaw rated 9.8 out of 10 in ONLYOFFICE Workspace to its list of vulnerabilities actually being exploited, giving federal agencies until 18 December to patch and carry out forensic checks. The flaw is in versions up to 12.8 on Linux: the login page does not verify the integrity of hidden state data, so an attacker with no account sends forged data that runs commands with the privileges of the software's service account.",
+  "The flaw was discovered in October during a live breach, before a fix existed, as the attacker planted files and a web shell, copied configuration files and ran a reverse-connection tool, never once logging in successfully. The fix was released on 18 November in version 12.9.0 and adds verification with a unique key for each installation. Anyone running the software on Linux or containers reachable from the internet should upgrade immediately and look for signs of compromise, because upgrading alone does not remove what was planted before it.",
+  "Simply put: the login page itself became the hacker's back door.",
+  "Do you update your office software as soon as a security fix is released?"
+ ]
+}

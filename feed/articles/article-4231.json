@@ -1,0 +1,22 @@
+{
+ "id": 4231,
+ "slug": "article-4231",
+ "title": "🛡️ Researchers tricked chatbots from 20 major brands with four simple verbal tricks!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Researchers tricked chatbots from 20 major brands with four simple verbal tricks!",
+  "On December 15, the security team Salt Labs published research in which, over seven days, it tested 20 customer-service chatbots from major global brands worth a combined more than $550 billion, and managed to push all of them outside their assigned role with at least one of four simple verbal tricks, obtaining their secret internal instructions and using them as a general assistant for any question. No customer data leaked and no chatbot allowed a harmful act, so the team does not consider the result a security flaw in itself.",
+  "The four tricks: hiding the forbidden request deep inside a long message that goes beyond what the filter checks, wrapping the request in the language of a friendly, loyal customer, encoding part of it as numbers that the model decodes but the filter does not see, and presenting it as a fictional story or a hypothetical. The lesson is that conversation guardrails read a message's tone and topic, not its intent, and that what really protects customer data is the layer beneath them: identity verification and the permissions of every tool the chatbot calls. The team also launched an online game where you can try the same tricks yourself.",
+  "Simply put: persuading a chatbot with words is easy, and real protection lies in its permissions, not its politeness.",
+  "Do you trust a customer-service chatbot connected to your account and data?"
+ ]
+}

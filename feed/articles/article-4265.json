@@ -1,0 +1,22 @@
+{
+ "id": 4265,
+ "slug": "article-4265",
+ "title": "🛰️ 8.58 Crore Rupees for a Tiny Laser That Links Satellites to Each Other at Speed!",
+ "date": "2026-12-16",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r627-w627-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ 8.58 Crore Rupees for a Tiny Laser That Links Satellites to Each Other at Speed!",
+  "On 16 December, Indian company SpaceRelays raised 8.58 crore rupees in an early seed round to build optical communication infrastructure between satellites. The problem with low-orbit satellites is that their windows for contacting ground stations are short, so the company is building chip-scale optical communication terminals that use lasers to transfer data at high speed from satellite to satellite, with optical phased arrays that steer the beam electronically without bulky mechanical systems.",
+  "The company says its technology could make terminals up to 90% smaller and lighter than traditional alternatives, a claim made before orbital testing. It has finished its initial design and simulations and is moving to developing and testing integrated hardware, and the money will go to prototypes, technical validation and expanding the team. Its target customers are satellite makers, operators and systems integrators, with no signed customer, valuation or delivery date announced, so the bet still rests on proving the hardware.",
+  "Simply put: instead of waiting for a ground station, a satellite passes its data to a neighbour in space by laser.",
+  "Does satellite data arrive faster when satellites talk to each other?"
+ ]
+}

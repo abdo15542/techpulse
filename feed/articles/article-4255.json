@@ -1,0 +1,22 @@
+{
+ "id": 4255,
+ "slug": "article-4255",
+ "title": "🚦 An Open-Source Gate That Stops the AI Agent Before It Deletes!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r626-w626-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AISafety"
+ ],
+ "body": [
+  "🚦 An Open-Source Gate That Stops the AI Agent Before It Deletes!",
+  "Alibaba open-sourced its Open Guardrail tool on December 15, a self-hosted safety gate that decides whether to allow or refuse before an AI agent carries out a dangerous action such as deleting files, changing a database or proceeding with a software deployment. The tool does not filter the model's words but its actions: the team defines from one to twenty checks, the agent presents evidence and a verdict for each check, and it only passes if they all succeed, while any forbidden or unknown verdict means refusal.",
+  "The decision is tied to the exact tool and parameters and expires after one hour by default, so changing any parameter forces a fresh evaluation, and the company uses it internally to review the first batch of its production releases. But it is still a development preview with no production support and no published performance measurements, and most importantly it does not verify the truth of the evidence presented to it, so the gate is only as strong as the honesty of whoever hands it the paperwork.",
+  "Simply put: a traffic light for the smart agent: no complete evidence, no passage.",
+  "Should your agent ask for permission before every deletion?"
+ ]
+}
