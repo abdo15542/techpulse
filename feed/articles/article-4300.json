@@ -1,0 +1,22 @@
+{
+ "id": 4300,
+ "slug": "article-4300",
+ "title": "🚜 A Forklift That Sees the Worker and Brakes by Itself Before Hitting Them!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Safety"
+ ],
+ "body": [
+  "🚜 A Forklift That Sees the Worker and Brakes by Itself Before Hitting Them!",
+  "Korean company Surepoint raised a major first funding round from the investment arm of GS Construction, announced on December 15 without disclosing the amount, to develop its technology, hire hardware specialists and expand its installation and maintenance network. The company has so far supplied more than 1,000 safety devices to around 80 clients.",
+  "Its AI-S3 device mounts on a forklift, and its cameras recognise nearby workers without any card or wearable device; if it detects a collision risk, it takes control of the brakes and stops the forklift automatically, while the diesel version works through a hydraulic valve on the existing foot brake. Recordings and data are then used to analyse the causes of accidents. The next step is taking the technology from forklifts to trucks, excavators and construction sites.",
+  "Simply put: an AI eye on the forklift, and its hand on the brakes.",
+  "Would you trust a machine that brakes by itself to save a worker?"
+ ]
+}

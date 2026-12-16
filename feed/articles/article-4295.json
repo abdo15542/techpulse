@@ -1,0 +1,22 @@
+{
+ "id": 4295,
+ "slug": "article-4295",
+ "title": "🤖 Hundreds of Millions of Yuan for a Robot That Understands Humans Before Moving!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Hundreds of Millions of Yuan for a Robot That Understands Humans Before Moving!",
+  "On December 15, Chinese company Xingyao Tongshi announced completing two seed funding rounds totalling hundreds of millions of yuan, the second led by Ant Group. It is a six-month-old company developing a foundation model that helps robots understand humans. Its focus is on the general thinking and planning layer alone, leaving motion generation and hardware control to other partners.",
+  "Its method reconstructs humans in 3D and blends processed internet video, data from its own environments, and synthetic scenes constrained by the laws of physics. It says its first-generation model is complete, works with smart home and companion robot companies, and its data business already earns revenue from 3D data labelling for customers in sports and health. No date has been announced for a product reaching your home yet.",
+  "Simply put: a mind that understands you first, and the body comes from someone else.",
+  "Do you want a home robot that understands your habits, or only follows your orders?"
+ ]
+}

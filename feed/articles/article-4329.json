@@ -1,0 +1,22 @@
+{
+ "id": 4329,
+ "slug": "article-4329",
+ "title": "🔓 A 24-Year-Old Flaw Opens Your Database With No Password!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔓 A 24-Year-Old Flaw Opens Your Database With No Password!",
+  "On December 16, a critical flaw rated 9.8 out of 10 was disclosed in an Oracle database, allowing an attacker who can reach the network to run commands on the server without any account or password, through a component that reads login data before verifying it.",
+  "The flaw has existed since a 2002 release and affects several recent versions, and the company fixed it in its December security update. There is no evidence so far of it being exploited in real attacks, but researchers advise restricting the database port to trusted clients and blocking the unused web path until the update is installed.",
+  "Simply put: your database door had been open for a quarter of a century.",
+  "Do you update your company's databases as soon as a fix is released?"
+ ]
+}

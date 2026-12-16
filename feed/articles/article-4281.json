@@ -1,0 +1,22 @@
+{
+ "id": 4281,
+ "slug": "article-4281",
+ "title": "📱 iPhone Flaw Published Publicly After 140 Days of Silence!",
+ "date": "2026-12-16",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "📱 iPhone Flaw Published Publicly After 140 Days of Silence!",
+  "On December 11, a security researcher published details of the “Hot Dog” flaw in iPhone and iPad, saying he had reported it to Apple on July 24, 2026 — 140 days earlier — without it taking action. The flaw allows a malicious app already on the phone to read and modify other apps' files, breaking the rule that apps are isolated from each other, and according to the researcher affects versions from 15 to 27.3.",
+  "The flaw does not reach saved passwords or health data, and does not work from a website or message; it needs a malicious app installed. No attacks have been reported so far, the company has not commented publicly, and it is unclear whether the latest version has fixed it. The advice: update your system, avoid untrusted apps, and delete anything you do not recognise.",
+  "Simply put: one malicious app could open the files of all your other apps.",
+  "Do you update your phone as soon as a security update is released?"
+ ]
+}

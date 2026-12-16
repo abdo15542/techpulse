@@ -1,0 +1,22 @@
+{
+ "id": 4303,
+ "slug": "article-4303",
+ "title": "🏥 AI Reads Your Medical File and Writes the Hospital Bill by Itself!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HealthTech"
+ ],
+ "body": [
+  "🏥 AI Reads Your Medical File and Writes the Hospital Bill by Itself!",
+  "On December 16, German company Doctario revealed a seed funding round worth €915,000; it helps hospitals bill privately insured and self-paying patients. Founded in Munich in October 2025, its team is seven people, and it works with 10 hospitals that together bill private services worth hundreds of millions of euros a year.",
+  "Its software reads what the hospital already produces: discharge letters, surgery reports and diagnostic results, on paper or digitally, then suggests billing codes, fee multipliers and their justifications linked to the exact paragraph in the patient's file for staff to review, and it handles sending invoices, tracking payments and chasing overdue ones. At one hospital group, case processing time fell by around 60 percent. It charges its fees only from payments the hospital actually receives, with no base fee.",
+  "Simply put: your medical bill is written by AI that read your whole file.",
+  "Do you review your hospital bill item by item before paying?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4304,
+ "slug": "article-4304",
+ "title": "💡 Memory That Reads and Writes with Light: a Thousand Times Faster!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💡 Memory That Reads and Writes with Light: a Thousand Times Faster!",
+  "On December 16, Dutch company Memstera raised €2.5 million in a seed round to build a memory chip that stores data with light instead of electricity, with a first trial planned for late 2027. Its technology is the fruit of two decades of university research into controlling magnetism with light.",
+  "Each bit, zero or one, lives in a magnetic element smaller than a thousandth of a millimetre; an ultra-short laser pulse flips it from one state to another, and reading is done by shining light and detecting how the magnet changes it, with no electric current in either step, and data stays saved when power is cut because the magnet retains its state on its own. Lab tests suggest speed more than a thousand times that of the high-bandwidth memory in today's AI systems, but there are no published figures for a complete system yet. A first customer has already requested a trial, and the biggest challenge is manufacturing the magnetic material inside a photonic chip.",
+  "Simply put: your data travels as light and lives as light, with no translation into electricity.",
+  "Can you imagine a computer that needs no electricity to remember?"
+ ]
+}

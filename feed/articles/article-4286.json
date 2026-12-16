@@ -1,0 +1,22 @@
+{
+ "id": 4286,
+ "slug": "article-4286",
+ "title": "🚨 Security Company Hacked Through a Flaw It Warned the World About!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 Security Company Hacked Through a Flaw It Warned the World About!",
+  "On December 15, cybersecurity company Trend Micro confirmed that one of its servers was hacked in a global wave of attacks exploiting the dangerous “Nemesis IIS” flaw, rated 9.8 out of 10, in Microsoft web servers. Full names, company names, email addresses, usernames and portal passwords were stolen from its partner portal, affecting a portion of its users.",
+  "The company stopped the attack early, but after the data leaked, so it reset the exposed passwords, contacted those affected and notified the authorities. It says its products, services and customer contracts were not affected, and has not confirmed unauthorised access using the stolen data. The flaw was patched on December 8 and its exploitation spread within hours, so anyone who did not patch immediately paid the price — even a security company.",
+  "Simply put: even the security guard needs to patch its server the same day.",
+  "Do you patch your company's servers the day a fix is released?"
+ ]
+}
