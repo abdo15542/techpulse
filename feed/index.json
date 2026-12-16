@@ -1,7 +1,107 @@
 {
- "count": 4207,
- "generated": "2026-12-16T00:32:49.048276Z",
+ "count": 4217,
+ "generated": "2026-12-16T01:22:43.665297Z",
  "articles": [
+  {
+   "id": 4217,
+   "slug": "article-4217",
+   "title": "📰 The New York Times sells its content to Google's AI in a deal!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4216,
+   "slug": "article-4216",
+   "title": "🎵 Ask the app store and music app like you ask a chatbot!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4215,
+   "slug": "article-4215",
+   "title": "🔓 An iPhone update brought back a flaw leaking your real address to websites!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4214,
+   "slug": "article-4214",
+   "title": "📍 Android 18 tells you if an app only sees your approximate location!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4213,
+   "slug": "article-4213",
+   "title": "🤖 The smart Qira assistant reaches 21 Motorola phones!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4212,
+   "slug": "article-4212",
+   "title": "🎙️ Siri's voice now adjusts its speed and expression in three new accents!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4211,
+   "slug": "article-4211",
+   "title": "📈 Ask AI about 1,500 investment strategies and execute instantly!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4210,
+   "slug": "article-4210",
+   "title": "🚪 AI agents build your company software through six approval gates!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4209,
+   "slug": "article-4209",
+   "title": "💳 Your digital business card now manages your clients for $5!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4208,
+   "slug": "article-4208",
+   "title": "📞 A country gives AI free to all its citizens by phone and text!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4207,
    "slug": "article-4207",
