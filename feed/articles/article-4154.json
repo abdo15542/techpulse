@@ -1,0 +1,22 @@
+{
+ "id": 4154,
+ "slug": "article-4154",
+ "title": "♻️ A breach exposes data of 5,400 electrical appliance donors!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataBreach"
+ ],
+ "body": [
+  "♻️ A breach exposes data of 5,400 electrical appliance donors!",
+  "Hong Kong authorities announced on December 15 that hackers entered the electrical appliance donation request system of a contractor for the WEEE Park e-waste processing and recycling facility, exposing data of about 5,400 applicants, in addition to contact details of about 1,300 social workers and charity staff who helped with the requests.",
+  "The data included names, phone numbers, addresses and parts of identity document numbers. The system collects requests for old appliances fit to be refurbished and donated to those in need, and it is still in internal testing and has not yet opened for use. The contractor shut down its systems and disconnected its servers from the outside when the breach was discovered, notified the police and the privacy commissioner, will inform those affected, and was asked for a detailed investigation report within seven days, while it is not yet known how the attackers got in or who they are.",
+  "Simply put: even a system not yet open to the public can hold sensitive data.",
+  "Would you donate your old appliance through an electronic system that asks for your identity details?"
+ ]
+}

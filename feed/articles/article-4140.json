@@ -1,0 +1,22 @@
+{
+ "id": 4140,
+ "slug": "article-4140",
+ "title": "🛒 Data from 1.29 million accounts leaked at a drinks store!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🛒 Data from 1.29 million accounts leaked at a drinks store!",
+  "On December 14, Japanese company Hitomil announced that an attacker exploited a flaw in its customer information system software and pulled data from 1,291,116 accounts at the Kakuyasu online drinks store, over about two hours on the evening of December 11.",
+  "The leaked data included names, dates of birth, gender, addresses, phone numbers and email addresses, while the company confirmed that passwords, card details and bank account details were not leaked, and that the store does not keep card data at all. Notably, a detailed external security test in July did not discover the flaw, and the company said it has so far seen no publication or misuse of the data, will contact those affected, and will open a dedicated phone line on December 18.",
+  "Simply put: even a good security test can miss one flaw.",
+  "Do you change your password as soon as a leak alert arrives?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4156,
+ "slug": "article-4156",
+ "title": "🤖 A Chinese AI model runs your computer in the background!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🤖 A Chinese AI model runs your computer in the background!",
+  "Chinese company DeepSeek updated its Flash model on December 14 to a new version that reached the web, the app and the developer API under the same name and price, so anyone using it in their programs is now using the stronger version with no change to their code.",
+  "The two biggest novelties: calling multiple tools in parallel instead of waiting for each tool separately, shortening the time for long agent tasks, and background computer use that reads the screen and carries out sequential steps with your permission, on Mac and Windows systems. The model's score in a terminal-tasks test jumped from 39.2 to 61.1 according to the company's figures, it was trained on American and Chinese chips together, its weights are open under a license allowing commercial use, and its context is one million tokens. But the test figures come from the company itself and have not yet been verified by independent parties.",
+  "Simply put: the same model at the same price, but faster and it runs your computer.",
+  "Would you allow an AI agent to run your computer in the background?"
+ ]
+}

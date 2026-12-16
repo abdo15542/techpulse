@@ -1,0 +1,22 @@
+{
+ "id": 4155,
+ "slug": "article-4155",
+ "title": "🛡️ A flaw in a build tool steals coding agents' keys!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A flaw in a build tool steals coding agents' keys!",
+  "Security researchers revealed on December 13 that attackers are exploiting a critical flaw in the JavaScript build tool Vite to plant a hidden backdoor inside a programmer's development server, whose first goal is stealing login credentials for AI coding tools such as Claude Code, Codex and Google tools, before anything else.",
+  "The flaw has a severity score of 9.1 out of 10, and works only if the development server is exposed on the network, as the server builds virtual modules from text in the request URL without safe escaping, so the attacker can read files outside the project or run code with the programmer's privileges. The backdoor hides in a concealed path and steals credential files, access tokens, cloud keys and environment files, and may escalate to root privileges via the Docker socket and plant its own access key. Three versions of it were spotted within seven hours on December 12 across 48 addresses in 20 countries, and fixes have been released in updated versions of the tool.",
+  "Simply put: an exposed development server can hand over the keys to your subscriptions and your company's accounts.",
+  "Do you open your development server to the network or keep it local only?"
+ ]
+}
