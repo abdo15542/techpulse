@@ -1,0 +1,22 @@
+{
+ "id": 4104,
+ "slug": "article-4104",
+ "title": "🧾 An AI Agent Fights Your Household Bills and Pays Them With Your Permission!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🧾 An AI Agent Fights Your Household Bills and Pays Them With Your Permission!",
+  "British company Hello Bill came out of stealth on December 8 announcing £3.5 million in funding secured in the first quarter of 2026, to launch a personal AI agent that takes over managing household bills, develop its technology and prepare for its consumer launch.",
+  "The agent monitors energy, water and broadband bills, starting from just a postcode to look up the energy provider, meter type and water company, or receiving an uploaded bill or one sent by email, or connecting to the mailbox or bank account to find bills itself. It checks for errors and price rises, compares tariffs across the whole market, and spots money the customer may be owed as a leftover account balance. With the customer's permission and a one-time signed authorization, it writes to providers copying the customer in to challenge wrong bills and request better prices and refunds, escalates eligible complaints with the customer's approval, and switches provider for a better deal, never changing any contract without the customer's approval. It also pays bills under a secure authorization in which payment details stay separate from the agent so it never sees them.",
+  "Simply put: an agent that reads your bill, argues with your provider and pays only with your permission.",
+  "Would you authorize an AI agent to argue with your energy provider for you?"
+ ]
+}

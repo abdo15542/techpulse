@@ -1,0 +1,22 @@
+{
+ "id": 4102,
+ "slug": "article-4102",
+ "title": "⚡ Software That Doubles AI Capacity Without Extra Electricity!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCenters"
+ ],
+ "body": [
+  "⚡ Software That Doubles AI Capacity Without Extra Electricity!",
+  "U.S. company Neural Watt announced on December 15 that it had raised $7 million in its first funding round, to deploy its software, which it estimates can double data centers' capacity to answer AI requests without increasing the electricity they need.",
+  "The idea works because graphics processing chips are far more efficient when running at a fraction of their power rather than at maximum, and because AI requests are irregular and not every user needs an instant reply. The company's product adjusts the chips' power every 100 milliseconds, slowing them to save energy while keeping response times within promised limits. In a real trial with a computing company and a large U.S. electric utility, the server cluster used 23.3 percent less electricity without slowing the service. The company will use the funding to move from trials to wide deployment in enterprises.",
+  "Simply put: a slightly slower chip may answer more requests on the same electricity.",
+  "Would you prefer a reply a few seconds faster or far less electricity?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4098,
+ "slug": "article-4098",
+ "title": "🧩 $10 Million for a Memory That Travels With Your Agent Across Your Tools!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🧩 $10 Million for a Memory That Travels With Your Agent Across Your Tools!",
+  "U.S. company Plastic Labs announced on December 15 that it had raised $10 million to spend on the talent and computing behind its mission: intelligence aligned with every individual, organization and entity, without individuals and companies needing permission from a lab, a government or a model to align their agents.",
+  "Its product is a memory and continuous learning layer for stateful agents, absorbing context scattered across agent traces, documents, corporate knowledge bases and walled gardens, and reasoning over everything a user or organization produces to build a constantly updated representation of them, using reasoning models the company trains specifically for the task. The product works as memory infrastructure in agent products, a coordination layer inside organizations, and a plugin that carries memory across different agent frameworks. Ten months after launching its third version, it recorded more than 60,000 users and processed more than 1.3 trillion tokens, with the first half-trillion taking 196 days and the second just 67 days. It is available as a managed service and as open-source software teams can run on their own infrastructure.",
+  "Simply put: the model changes with one line of configuration; your accumulated representation does not.",
+  "Do you want your agent's memory to be yours and travel with you across tools?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4122,
+ "slug": "article-4122",
+ "title": "🛡️ Hackers Stole the Passwords of a Security Company's Partners!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Hackers Stole the Passwords of a Security Company's Partners!",
+  "Security company Trend Micro announced on December 15 that attackers exploited a serious vulnerability in Microsoft servers and stole from one of its servers customers' names, their companies, their email, their login names and their partner portal passwords.",
+  "The company examined more than 50,000 assets in its network potentially affected by the vulnerability, and said its products, services and customer contracts were not affected, and that it reset the affected portal passwords as a precaution and had not detected unauthorized access using them so far. Microsoft itself fixed the same vulnerability on December 8, but its exploitation is spreading quickly enough to hit a major security company itself.",
+  "Simply put: even the gatekeeper may forget to lock his back door.",
+  "Do you use the same password on more than one account?"
+ ]
+}

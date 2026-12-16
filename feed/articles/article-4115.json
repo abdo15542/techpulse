@@ -1,0 +1,22 @@
+{
+ "id": 4115,
+ "slug": "article-4115",
+ "title": "🛒 Hackers Reached Christmas Food Order Data!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Hacking"
+ ],
+ "body": [
+  "🛒 Hackers Reached Christmas Food Order Data!",
+  "British retail chain Sainsbury's confirmed on December 15 that an unauthorized party may have accessed customers' personal information through its food pre-order website, and it began notifying potentially affected customers after containing the incident, one day before the Christmas orders deadline.",
+  "The potentially affected data includes full names, home addresses, email addresses and phone numbers, while passwords, payment card data and loyalty cards were not touched, and the main grocery website, the mobile app and the group's Argos stores were not affected. Existing orders can continue as planned, and the company has not announced how many people were affected, the method of the breach, or whether the data was downloaded, and specialists warn of phishing messages impersonating customer service in a season when people are waiting for news of their orders.",
+  "Simply put: your contact details alone are enough for a convincing phishing message.",
+  "Do you verify any message about your order through official channels only?"
+ ]
+}

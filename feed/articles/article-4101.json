@@ -1,0 +1,22 @@
+{
+ "id": 4101,
+ "slug": "article-4101",
+ "title": "🎯 $5 Million for Small Models 467 Times Cheaper!",
+ "date": "2026-12-15",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIModels"
+ ],
+ "body": [
+  "🎯 $5 Million for Small Models 467 Times Cheaper!",
+  "U.S. company ScaleDown announced on December 15 that it had raised $5 million in its first funding round, to increase GPU capacity, expand its library of specialized models, and build infrastructure to serve them reliably at large scale so every request stays fast.",
+  "Its idea is that giant models were built for complex reasoning, while most of their use is simple tasks: sorting tickets, extracting fields from contracts, choosing the right tool — yet companies pay giant-model prices for every call. Its small models use constrained decoding, each model for a single task: classification, extraction, summarization, compression or tool calling, and they skip the token-by-token generation loop where most computing goes, so every answer comes from the input context itself. The company says its models run up to 467 times cheaper and 200 times faster than large language models, with accuracy equal or better and 15 percent higher consistency, and they can run on the customer's own devices so their data stays with them. Its five models are free without limits through its API until the end of December.",
+  "Simply put: a simple task does not need a giant model, but a small specialized one.",
+  "Do you prefer one model for everything or a small model for each task?"
+ ]
+}

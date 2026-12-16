@@ -1,0 +1,22 @@
+{
+ "id": 4099,
+ "slug": "article-4099",
+ "title": "💼 Hackers Reached the Payrolls of a Consulting Giant's Employees!",
+ "date": "2026-12-15",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "💼 Hackers Reached the Payrolls of a Consulting Giant's Employees!",
+  "Global consulting firm Deloitte notified its employees in December that attackers had accessed their payroll records and personal information in September, confirming it found no evidence the data was leaked online or misused.",
+  "The company detected the incident on September 21, the day it happened, immediately blocked the unauthorized access, began an investigation supported by outside security experts, and notified law enforcement. The exposed information includes names, Social Security numbers, dates of birth, financial account and bank routing numbers, or corporate credit card numbers without expiry dates or security codes, along with compensation information. The company stresses the breach affected only the internal payroll records of its U.S. arm's employees, that no clients or their systems were affected, and it has not disclosed how many employees were affected or how the attackers got in.",
+  "Simply put: even those who sell security to the world can be hacked in their own payroll.",
+  "Do you trust your company to protect your salary and bank account data?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4111,
+ "slug": "article-4111",
+ "title": "🦠 A Giant Virus That Barely Ever Mutates Sets a New Record!",
+ "date": "2026-12-15",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Viruses"
+ ],
+ "body": [
+  "🦠 A Giant Virus That Barely Ever Mutates Sets a New Record!",
+  "Researchers at Virginia Tech and Arizona State University discovered that mimivirus, one of the largest known viruses and one that infects amoebas, has the lowest mutation rate ever measured in a virus, about 28 times lower than the previous record, in a study published on December 15.",
+  "This virus's genome is huge, at about 1.1 million genetic letters compared with about 13,500 letters for the influenza virus, yet after 50 viral populations and 60 successive rounds of infection, the researchers found only 18 single-letter changes and two insertions or deletions, while they had expected hundreds of mutations. The virus has 12 DNA-repair genes that likely protect its giant genome from damage, and an examination of 343 giant viruses showed that those with the largest genomes carry more repair genes.",
+  "Simply put: the bigger the genome, the more precise the repair it needs to stay intact.",
+  "Will this virus's stability change our understanding of how viruses evolve?"
+ ]
+}

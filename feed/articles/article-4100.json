@@ -1,0 +1,22 @@
+{
+ "id": 4100,
+ "slug": "article-4100",
+ "title": "📧 An Official Email Program Carried Malware in Its Update!",
+ "date": "2026-12-15",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Malware"
+ ],
+ "body": [
+  "📧 An Official Email Program Carried Malware in Its Update!",
+  "Mailbird warned users of its email program on Windows on December 15 that some official installation and update packages for version 4.38.2 had been modified to include malware that could open a wide door into the computer for an attacker, that a limited number of users were affected, and that Mac and phone users were not.",
+  "The modified and original packages carried the same version number, so not everyone with this version is infected, and the risk covered both direct downloads and in-app updates. The company removed the infected files from its public links, notified protection and domain providers to block the malware, and released version 4.39.1, which automatically detects the malware, alerts the user and removes its components. It advises updating immediately and running a full antivirus scan, changing sensitive passwords from a trusted device if an alert appears, even cleanly reinstalling Windows as a precaution, and never reusing an old installer.",
+  "Simply put: even an official update can be tainted, so update to the fixed version.",
+  "Do you update your programs as soon as a security fix is out, or do you put it off?"
+ ]
+}
