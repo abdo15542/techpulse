@@ -1,0 +1,22 @@
+{
+ "id": 4217,
+ "slug": "article-4217",
+ "title": "📰 The New York Times sells its content to Google's AI in a deal!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Journalism"
+ ],
+ "body": [
+  "📰 The New York Times sells its content to Google's AI in a deal!",
+  "The New York Times newspaper struck an AI content licensing deal with Google on December 15 that expands their existing commercial partnership and extends for several years, allowing Google to display instant summaries and short excerpts from the paper's content across various AI products and services, and to use its text content in training its foundation models; the deal's financial value was not announced.",
+  "Google said more than 400 global publications in its AI news program are paid for delivering and licensing content to explore AI features that connect people with news, and the paper said the deal fits its approach to partnerships that recognize the value of its journalism. This is the paper's second AI licensing deal after its agreement with Amazon in May 2025, and its willingness to license its journalism for training stands against its court battles with companies it accuses of using millions of its articles without permission to train their systems, having sued OpenAI and Microsoft, then Perplexity and the company behind the Grok chatbot. The deal comes while newspapers suffer declining search visits, as publishers' page views from Google search fell by 34 percent year over year.",
+  "Simply put: whoever pays trains on its articles, and whoever doesn't faces the court.",
+  "Should AI companies pay newspapers for training their models?"
+ ]
+}

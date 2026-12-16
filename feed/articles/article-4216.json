@@ -1,0 +1,22 @@
+{
+ "id": 4216,
+ "slug": "article-4216",
+ "title": "🎵 Ask the app store and music app like you ask a chatbot!",
+ "date": "2026-12-16",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apple"
+ ],
+ "body": [
+  "🎵 Ask the app store and music app like you ask a chatbot!",
+  "Apple is testing a new search experience in the Music app and the App Store in the iOS 27.4 beta: when enabled, the search tab shows a chat interface resembling the Siri chatbot instead of the usual list of results. It is an experiment split across groups that hasn't reached all beta testers yet, and the search field carries the phrase “Search or ask” with an experimental tag.",
+  "The conversation shows text, comparison tables and media clips, and after the answer you can ask follow-up questions or jump to the highlighted content; Apple appears to call the feature “in-app conversations.” Direct searching by an app or artist name gives the traditional results, while questions phrased as inquiries go to the full AI experience: in Music you request artists fitting a certain mood or create a playlist directly, and in the store you compare features of apps in one category or learn an app's details without entering its page. The feature is still in internal testing and may arrive with the official release; it may be limited to certain countries or languages and require a device supporting Apple Intelligence, and the company hasn't announced it officially, so it could remove it in a later beta altogether.",
+  "Simply put: your search in the store and music turns into a conversation that answers and compares.",
+  "Do you prefer searching with a list of results or with question and answer?"
+ ]
+}

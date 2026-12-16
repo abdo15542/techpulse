@@ -1,0 +1,22 @@
+{
+ "id": 4214,
+ "slug": "article-4214",
+ "title": "📍 Android 18 tells you if an app only sees your approximate location!",
+ "date": "2026-12-16",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Android"
+ ],
+ "body": [
+  "📍 Android 18 tells you if an app only sees your approximate location!",
+  "A small but useful change in the location permission settings was spotted in the first beta of Android 18, which reached supported Pixel phones about a week ago: a new line on the location permission page explicitly tells you that the app only sees your approximate location, and the change was seen on a Pixel 9 Pro XL running the beta.",
+  "Google has allowed sharing approximate location in apps since Android 12, and Android 17 added a location button that grants precise access for a single session only. When you open an app for the first time it lets you choose between precise and approximate location, and apps with precise access show a switch at the bottom of the permission page to toggle between the two types, but there was no indicator showing that an app had been granted approximate location alone after that first prompt — so Android 18 brings an explicit line saying: “Approximate location only.” Settings linked to Android 17's location button were also found in the system code, designed to prevent apps that use it — to discover nearby hotels, shops or restaurants — from gaining continuous location access through settings, so users don't end up granting full precise location unintentionally.",
+  "Simply put: one line makes clear who sees your general area and who sees your exact place.",
+  "Do you grant your apps your precise location or the approximate one?"
+ ]
+}

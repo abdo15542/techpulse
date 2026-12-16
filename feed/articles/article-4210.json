@@ -1,0 +1,22 @@
+{
+ "id": 4210,
+ "slug": "article-4210",
+ "title": "🚪 AI agents build your company software through six approval gates!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "EnterpriseAI"
+ ],
+ "body": [
+  "🚪 AI agents build your company software through six approval gates!",
+  "Creatio launched its AI Accelerator platform with its winter release on December 15 — AI agents that carry out customer relationship management software projects from design to launch, but through a methodology of six governance gates where work only passes with named human approval at each stage. The company says its goal is delivery up to ten times faster than traditional implementation, without publishing the basis for its calculation or figures for specific clients.",
+  "The design agent reads the approved requirements and meeting notes and links them to data models, pages, processes and business rules, drafting acceptance criteria for each task; it waits for the architect's approval before any building and flags what needs custom code. Then the build and testing agents set up the app on a private sandbox, run the tests and package the result for launch: interfaces, data models, workflows, reporting dashboards and permission roles. The sponsor approves the plan and the launch, the business owner approves the specifications and acceptance test results, and someone who didn't build the change reviews it before it goes live. The agents' work is measured in AI credits spread across seven packages reaching up to 7.5 million credits and 1,200 consulting hours, and from early 2027 new orders include ten thousand credits per licensed user per year, with additional blocks of half a million credits for five thousand dollars.",
+  "Simply put: the AI builds and tests, but a human signs off at every gate.",
+  "Would you trust an AI agent to set up your company software if humans approved every step?"
+ ]
+}

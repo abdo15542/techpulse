@@ -1,0 +1,22 @@
+{
+ "id": 4215,
+ "slug": "article-4215",
+ "title": "🔓 An iPhone update brought back a flaw leaking your real address to websites!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "🔓 An iPhone update brought back a flaw leaking your real address to websites!",
+  "The iOS 27.3 update Apple released on Monday brought back an old flaw in the iCloud Private Relay feature that reveals your device's real IP address to websites, even though the company fixed it in August and the fix held until the previous release; the two researchers who originally discovered it described what happened as a regression.",
+  "The feature, part of the iCloud+ subscription, works through two separate relays so that no party — not even Apple itself — can link your address to the site you visit, limiting tracking of you via your address. In August the researchers found three ways to leak the real address despite the feature being enabled, and Apple fixed the WebTransport method, registered with a vulnerability number and a severity score of 4.3, but major changes to this technology inside the browser engine in the new update revived the flaw, and the researchers suspect some of the original leak fixes never reached the code branch that brought the changes. Apple was asked for comment and no fix has been issued yet, and the main protection now is enabling Lockdown Mode, which disables WebTransport technology entirely and so nullifies the leak path.",
+  "Simply put: a feature hides your address from websites, and an update exposed it to them again.",
+  "Will you enable Lockdown Mode on your iPhone or wait for the fix?"
+ ]
+}
