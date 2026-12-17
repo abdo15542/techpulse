@@ -1,0 +1,22 @@
+{
+ "id": 4638,
+ "slug": "article-4638",
+ "title": "🧬 A Fluorine Chemical Shield Protects DNA Robots!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧬 A Fluorine Chemical Shield Protects DNA Robots!",
+  "Researchers at Aarhus University in Denmark gave nanorobots made of RNA a shield of fluorine atoms, and an armed structure stayed intact for up to 52 hours in diluted blood serum, while ordinary RNA is cut up by enzymes within minutes. A robot designed in 2024 that received the same shield could still be activated after 30 minutes in serum, while the unprotected version could not.",
+  "The robot works like two-factor verification: it only opens and its dye only glows when two specific pieces of RNA are present together as two keys, reducing false alarms in future diagnostics. The shield replaces a chemical group with a fluorine atom in two of RNA's four building blocks, but it changes how the structure folds and functions, so it needed a new design. The warning matters: the researchers added the two keys themselves, and the robot has not yet been tested as a real diagnostic tool.",
+  "Simply put: a tiny fluorine shield let a molecular robot live in blood for hours instead of minutes.",
+  "Would you trust a medical diagnosis made by molecular robots inside your body?"
+ ]
+}

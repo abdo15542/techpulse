@@ -1,0 +1,22 @@
+{
+ "id": 4629,
+ "slug": "article-4629",
+ "title": "🎣 Hackers for Hire Hunt Gulf Governments with Friendly Messages!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r664-w664-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Phishing"
+ ],
+ "body": [
+  "🎣 Hackers for Hire Hunt Gulf Governments with Friendly Messages!",
+  "Security researchers revealed on December 16 a suspected hackers-for-hire espionage group they tracked from November 2025 to September 2026 targeting government, investment, and energy entities in the UAE and Saudi Arabia, and the consulting and law firms that work with them. Its method is patient: innocent opening messages with no links or attachments to build familiarity, then a phishing link to steal login details after the target replies, sometimes five days later in the same thread.",
+  "The campaigns lead to pages that impersonate login screens and relay the session in real time, including the two-factor verification step, and also reached phones with text messages impersonating device authentication to steal Apple accounts, and a QR code page that links an encrypted messaging app to the attacker's device. The operators likely work Gulf hours from Sunday to Thursday, their Arabic texts are machine-translated, and whoever pays them is unknown.",
+  "Simply put: the danger does not start with a malicious link, but with a friendly conversation that builds trust first.",
+  "Do you reply to a friendly professional message from someone you do not know?"
+ ]
+}

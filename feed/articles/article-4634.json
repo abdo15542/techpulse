@@ -1,0 +1,22 @@
+{
+ "id": 4634,
+ "slug": "article-4634",
+ "title": "🎧 Train an Audio Model on Your Work and Mix 14 Styles!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r664-w664-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Audio"
+ ],
+ "body": [
+  "🎧 Train an Audio Model on Your Work and Mix 14 Styles!",
+  "Stability AI launched on December 17 \"Signature Models\" for its audio model Stable Audio 3, letting a musician or sound designer train a private version on their own work without technical expertise. You upload files you own the rights to — five to ten files with a consistent sound are recommended — then choose from checkpoints during training, which takes minutes to hours, and afterwards generate new material in the spirit of your style.",
+  "Up to 14 signature models can be mixed in a single generation, adjusting the strength of each and saving the mix, and the service is available on the website and through a beta API for developers and audio platforms. The company stresses that your files are not used to train its models except with explicit permission, and that it checks copyrighted content before training.",
+  "Simply put: instead of one model that sounds like everyone, every artist now has a model in their own sound.",
+  "Would you train an audio model on your work if you owned its rights?"
+ ]
+}

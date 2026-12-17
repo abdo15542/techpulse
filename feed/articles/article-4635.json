@@ -1,0 +1,22 @@
+{
+ "id": 4635,
+ "slug": "article-4635",
+ "title": "🎖️ India Unveils an Isolated Sovereign Military AI Model!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r664-w664-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Defense"
+ ],
+ "body": [
+  "🎖️ India Unveils an Isolated Sovereign Military AI Model!",
+  "India unveiled on December 17 \"Pratham,\" its first sovereign military language model, developed by Neuralix AI for the Indian Army under a defense innovation program. The model has 10 billion parameters and a mixture-of-experts architecture, was trained from scratch inside India on a military corpus, and is designed as a decision-support tool for the army, running on the army's unified AI platform.",
+  "The essential point is that it is completely isolated from networks: it was developed, trained, and deployed in a closed environment, with the model, data, and infrastructure all inside India and no foreign technology. The company says it outperforms models three to ten times larger on several tasks and matches them on others, but it has published no test figures proving this, so the claim remains without independent verification.",
+  "Simply put: sensitive military AI does not leave the country and does not connect to the internet at all.",
+  "Do you support every country building its own military AI model?"
+ ]
+}

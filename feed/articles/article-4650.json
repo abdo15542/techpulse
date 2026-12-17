@@ -1,0 +1,22 @@
+{
+ "id": 4650,
+ "slug": "article-4650",
+ "title": "🔋 Infrared light dries battery electrodes faster!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Batteries"
+ ],
+ "body": [
+  "🔋 Infrared light dries battery electrodes faster!",
+  "European researchers are developing near-infrared technology to heat the coating on lithium battery electrodes directly instead of relying entirely on hot-air ovens, aiming to cut drying time by 50% and energy use by 20% at production speeds of up to 80 meters per minute, as presented on December 17. Drying is one of the most energy-hungry stages of battery making: metal foil coated with a wet mixture passes through ovens that can be 100 meters long to remove solvents, and a British study indicates drying consumes about 47% of the energy used to manufacture a lithium battery.",
+  "The infrared light delivers energy directly to the coating and its metal substrate instead of heating the surrounding air, which could speed up heat transfer without enlarging production lines. But speed alone is not enough: small changes in drying affect particle arrangement, pores and adhesion, and tiny traces of moisture can ruin a battery. The project is therefore testing cooled units that are safe near flammable vapors, a continuous post-drying system and a more precise moisture sensor, while the jump to gigafactories remains a challenge.",
+  "Simply put: instead of heating the air in a 100-meter oven, heat the coating itself with light.",
+  "Will cheaper battery manufacturing bring down electric car prices?"
+ ]
+}

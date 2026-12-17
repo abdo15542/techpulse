@@ -1,0 +1,22 @@
+{
+ "id": 4684,
+ "slug": "article-4684",
+ "title": "🤖 $6 Million for AI Agents With a Computer and a Budget!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Agents"
+ ],
+ "body": [
+  "🤖 $6 Million for AI Agents With a Computer and a Budget!",
+  "San Francisco company Solid announced on December 17 that it had raised $6 million in a seed round to expand AI agents that manage company operations from start to finish. Each agent gets its own operating environment: its own computer, its own accounts and an approved budget, so it can set up services and run software across the web, desktop, phone and programming interfaces, and a network of agents shares complex work in parallel.",
+  "The client determines the degree of autonomy: a marketing team might allow agents to access accounts and publish content, while a finance team requires human approval for payments. The platform is a neutral layer on top of models, calls in coding agents from other companies, and runs in the company's cloud, the client's private cloud or on its premises. The company says a manufacturing client with 90,000 employees uses it for programming equipment and designing parts at a 100-person facility, tripling its productivity. The funding will go toward expanding the agents' capabilities, its infrastructure and its engineering teams.",
+  "Simply put: the agent does not just suggest; it has an account and a budget to get things done.",
+  "Would you give an AI agent a budget to spend on its own?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4643,
+ "slug": "article-4643",
+ "title": "🔐 A Quantum-Resistant Private Network for AI Agents!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Security"
+ ],
+ "body": [
+  "🔐 A Quantum-Resistant Private Network for AI Agents!",
+  "On December 16, IllaWorks launched IllaNet, a private network that lets AI agents from different organisations verify identity, communicate and get work done with encryption resistant to quantum computers, and it is already in use by the company's customers. The launch comes in response to a security warning issued on December 2 by major companies including Amazon, Anthropic, Apple, Google, Microsoft and OpenAI.",
+  "Agents need no public connection points, and the quantum-resistant encryption protects against 'collect now, decrypt later' attacks, where an attacker stores encrypted data while waiting for a quantum computer. The channels are encrypted and invisible even to the network itself, with enterprise governance, transaction limits and full audit logs. The first commercial use connects truck fleets in North America with repair service providers, and the network is free for eligible organisations in a gradual rollout.",
+  "Simply put: AI agents now have a private encrypted line that even future computers cannot open.",
+  "Would you trust an AI agent to negotiate and pay on behalf of your company?"
+ ]
+}

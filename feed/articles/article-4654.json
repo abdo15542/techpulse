@@ -1,0 +1,22 @@
+{
+ "id": 4654,
+ "slug": "article-4654",
+ "title": "📦 Amazon robots scanned a thousand products they had never seen!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Amazon"
+ ],
+ "body": [
+  "📦 Amazon robots scanned a thousand products they had never seen!",
+  "Amazon's FAR lab presented the FAR-1 Manipulation model for robot object handling on December 16, built on a foundation model with 60 billion parameters, and tested it in a scanning test simulating logistics work: four robot stations ran the same policy for about four continuous hours in a single take, picking more than 1,000 unique products they had never seen from crowded bins, turning each until its barcode showed, then scanning and sorting it. Of 1,089 barcodes in the test, only 14 had appeared in training.",
+  "The lab says the model's step-by-step reasoning before moving improved its handling of unfamiliar objects, and that its average score across six real robot tasks rose from 52% to 92% over five training rounds. It also showed its research robot FAR-Draco, a two-armed torso on a fixed pole with a scanner in its chest, completing a scan cycle every 7 seconds on average, or 514 products an hour according to the company. Note: all figures come from Amazon itself, and the model's weights are not published for outside verification.",
+  "Simply put: a warehouse robot learned to scan products it does not know instead of memorizing a fixed list.",
+  "Would a robot like this work in your neighborhood store?"
+ ]
+}

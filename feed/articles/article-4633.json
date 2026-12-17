@@ -1,0 +1,22 @@
+{
+ "id": 4633,
+ "slug": "article-4633",
+ "title": "🔋 German 240 MWh Battery Wins Building Permit!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r664-w664-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Energy"
+ ],
+ "body": [
+  "🔋 German 240 MWh Battery Wins Building Permit!",
+  "The battery storage project in Apollensdorf in the German state of Saxony-Anhalt received final building approval on December 17, with construction set to begin in early 2027 and operation in the first half of 2028. The project has a capacity of 55 MW and storage of 240 MWh, around four hours of discharge at full power, in 24 liquid-cooled lithium iron phosphate battery containers.",
+  "The smartest idea is in the connection: the project links to the 110 kV grid under a flexible agreement that changes permitted operation according to grid conditions rather than fixed limits; when wind and solar production is in surplus, the battery absorbs the excess and prevents it being wasted at midday and on stormy nights, and when production drops, its charging is limited. The aim is to use the existing grid efficiently and reduce the need to expand it.",
+  "Simply put: a huge battery charges and discharges by rules that change with the grid's condition moment by moment.",
+  "Do you prefer a flexible battery connection or simple fixed limits?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4628,
+ "slug": "article-4628",
+ "title": "💳 Payment Processor Hack Exposes Cards of Children and Parents!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r664-w664-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Payments"
+ ],
+ "body": [
+  "💳 Payment Processor Hack Exposes Cards of Children and Parents!",
+  "British prepaid card company HyperJar warned its customers on December 14 of a hack at an unnamed external card processor that exposed personal data and card details of adults and children; the company issues cards to under-16s linked to a parent's account. The exposed data includes names, home addresses, emails, phone numbers, card numbers, and expiry dates, while the company says there is no evidence that security codes, PINs, or children's dates of birth were accessed.",
+  "The processor informed the company on December 12, so it temporarily suspended card payments and transfers, then restored transfers, chip-and-PIN payments, and phone wallets in stores, while online shopping remained suspended with no announced date. The company has not announced how many people are affected, says its own systems were not hacked, that funds are held with a regulated e-money institution and were unaffected, and that any unauthorized payment will be refunded in full.",
+  "Simply put: your child's card is safe in their pocket, but its data at an intermediary company was not.",
+  "Would you trust a prepaid payment card for your child after news like this?"
+ ]
+}

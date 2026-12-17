@@ -1,0 +1,22 @@
+{
+ "id": 4670,
+ "slug": "article-4670",
+ "title": "🔋 1.68 million euros to protect your battery and extract more energy from it!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Batteries"
+ ],
+ "body": [
+  "🔋 1.68 million euros to protect your battery and extract more energy from it!",
+  "On December 17, Danish startup Algodin raised 1.68 million euros in funding to expand production of its battery management system, the electronic brain that monitors and protects battery cells. The system requires identity verification even for direct wired access to the battery, and separates the safety software from the performance software, so an intruder cannot disable the protection or cut power to a vehicle or device without permission.",
+  "Its second advantage is a more accurate measurement of the remaining charge, based on temperature, cell voltage and the current flowing in and out, while accounting for battery ageing and rising internal resistance, with all the calculations running on a one-dollar chip inside the management system itself. The company estimates its software could unlock up to 15% more energy from the same cells in a modelled storage scenario, meaning a longer range for a vehicle or a smaller battery with the same range. Ten pilot customers are testing the system now, and one of them is moving into production. The new funding will scale up manufacturing in Germany and commission independent performance tests, while also adapting the algorithms for sodium-ion batteries.",
+  "Simply put: a battery that knows its charge precisely and guards itself against intruders.",
+  "Would you trust an internet-connected battery in your car or home?"
+ ]
+}

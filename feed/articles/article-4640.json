@@ -1,0 +1,22 @@
+{
+ "id": 4640,
+ "slug": "article-4640",
+ "title": "🔭 Nanowires See Two Photons in the Dark!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Infrared"
+ ],
+ "body": [
+  "🔭 Nanowires See Two Photons in the Dark!",
+  "Researchers at the Australian National University have developed a short-wave infrared detector based on an array of nanowires thousands of times thinner than a human hair, announced on December 17. The detector works without an external voltage source, and picked up a signal of 6.5 picowatts at a temperature of 223 kelvin — about two photons per pulse — and 118.1 picowatts at roughly room temperature.",
+  "Each wire consists of a core and a shell made of two semiconductor materials, trapping light and collecting the electrical signal while reducing the noise that usually drowns out faint signals. The team succeeded in producing images under extremely low infrared light, which could open the door to smaller, cheaper night cameras and medical and industrial sensors that need less deep cooling, but it is still a laboratory achievement.",
+  "Simply put: a forest of microscopic wires has become an eye that sees light your eye cannot.",
+  "Would you want a night camera this sensitive in your phone?"
+ ]
+}

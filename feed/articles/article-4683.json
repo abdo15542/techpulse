@@ -1,0 +1,22 @@
+{
+ "id": 4683,
+ "slug": "article-4683",
+ "title": "💾 Designing a Custom Chip in 4 Weeks Instead of 8 Months!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "💾 Designing a Custom Chip in 4 Weeks Instead of 8 Months!",
+  "Indian company InCore announced on December 17 that it had raised funding in its Series A round, without disclosing its value, from a new Japanese investor and its previous investor, after raising $3 million in its seed round in May 2023. The company, founded in Chennai in 2018, develops reusable RISC-V processor intellectual property and a system-on-chip generation platform, enabling companies to develop custom chips with shorter design cycles.",
+  "The company says its platform automates stages of chip development, including intellectual property integration, logic circuit design and verification environment generation, cutting design time to four weeks, compared with six to eight months using traditional methods. It will use the funding to expand from selling processor cores to a complete portfolio of RISC-V and AI solutions, coordinate chip design and manufacturing from start to finish, and build additional AI blocks for edge applications such as computer vision and advanced driver assistance.",
+  "Simply put: a library of ready-made processor parts shortens building your own chip.",
+  "Could the Arab region one day design its own chips itself?"
+ ]
+}

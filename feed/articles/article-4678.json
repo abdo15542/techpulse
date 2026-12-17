@@ -1,0 +1,22 @@
+{
+ "id": 4678,
+ "slug": "article-4678",
+ "title": "🤖 15 million dollars for an AI engineer that runs the whole project!",
+ "date": "2026-12-17",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Engineering"
+ ],
+ "body": [
+  "🤖 15 million dollars for an AI engineer that runs the whole project!",
+  "On December 17, the London lab Vertical emerged from stealth with seed funding of 15 million dollars to build an \"autonomous engineer\" that works in the cloud. Unlike typical AI agents, it does not carry out a single step, but takes on a complete engineering objective: from the initial design and simulation setup to analysing the results and refining the design, working continuously inside engineers' existing software and verifying the results against the laws of physics.",
+  "Its agents already work on drone aerodynamics, satellite stability during launch, the safety of advanced nuclear reactors, and the thermal performance of batteries and brakes. It starts with five customers in Europe and the United States in aerospace, defence, space, fusion and fission, whose combined value exceeds 15 billion dollars, and with collaboration with about 200 design partners. Its founders are a Cambridge physicist, the former head of fluid dynamics in a Formula 1 team, and a former researcher at a large AI lab.",
+  "Simply put: AI is moving from writing texts to designing machines and testing them.",
+  "Would you trust an AI engineer to design an aircraft or a reactor?"
+ ]
+}

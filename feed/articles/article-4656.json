@@ -1,0 +1,23 @@
+{
+ "id": 4656,
+ "slug": "article-4656",
+ "title": "☀️ A branched molecule protects the solar cell from moisture!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Solar"
+ ],
+ "body": [
+  "☀️ A branched molecule protects the solar cell from moisture!",
+  "Researchers found that a small change in a molecule's shape slowed moisture damage sixfold in a material being studied for future solar cells, as published on December 17. The team worked on perovskite, a family of materials that absorb sunlight strongly and suit thin cells that convert light into electricity, but moisture is an obstacle to using them outdoors, since water can spoil the arrangement that makes the material good at transporting charge even without rain wetting the surface.",
+  "In the layered materials studied, small carbon molecules help keep the layers apart, and they were known to affect how the material deals with water, but the experiment showed their shape changes what happens inside the crystal. The researchers exposed powders and thin films to air at 100% relative humidity and tracked the changes with X-rays, finding that replacing a straight spacer with its branched counterpart made the crystal's rearrangement with water less favorable, so the affected powder broke down at one-sixth the speed of the straight spacer. Some of the more stable materials even coexisted with liquid water under the study conditions.",
+  "An important note: the experiments are on material samples, not complete panels, and a working panel must withstand heat, sun and changing weather, so only full-device tests can prove the improvement carries over to electrical output and longer outdoor life.",
+  "Simply put: a small bend in a molecule made the cell's crystal refuse water.",
+  "Would thin solar panels withstand the humidity of your coastal city?"
+ ]
+}

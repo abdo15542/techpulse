@@ -1,0 +1,22 @@
+{
+ "id": 4630,
+ "slug": "article-4630",
+ "title": "🛒 Food Ordering Site Hack Exposes Customers' Addresses!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r664-w664-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Retail"
+ ],
+ "body": [
+  "🛒 Food Ordering Site Hack Exposes Customers' Addresses!",
+  "British supermarket chain Sainsbury's announced on December 15 that an unauthorized party may have accessed customer data from its separate site for pre-ordering occasion and party food. The possible data includes names, phone numbers, and email and home addresses, while the company says passwords, payment card data, and the loyalty program were untouched, orders were unaffected and will arrive as planned, and its main store, app, and other services are safe.",
+  "The company said it contained and fixed the incident quickly and the site is now safe, and it emailed those affected, without announcing their number, how entry was gained, or the attacker's identity. The practical danger after the leak is phishing messages impersonating the store and asking for data or payment; the company stresses it never asks for personal or payment data by email, phone, or messages.",
+  "Simply put: the small seasonal site was the weakest link, not the main store.",
+  "Do you watch out for messages impersonating your store after your data leaks?"
+ ]
+}

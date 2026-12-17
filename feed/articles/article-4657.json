@@ -1,0 +1,22 @@
+{
+ "id": 4657,
+ "slug": "article-4657",
+ "title": "🎨 New image model draws with a transparent background at a tiny price!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Images"
+ ],
+ "body": [
+  "🎨 New image model draws with a transparent background at a tiny price!",
+  "Tencent launched the HY Image 3.5 model for professional image generation on December 17, saying its overall capability improved by more than 30% over the previous beta version in an internal blind test. The model turns text into images and images into images, accepts up to five reference images, produces multiple dimensions at resolutions up to 2K, and continues editing across successive rounds drawing on the work history.",
+  "The new features are three capabilities: generation with a transparent background and element cutouts, producing consistent image sets in one go, and visually pointing to an element in the image instead of rewriting the description. The price is 0.20 yuan per 2K image through a cloud interface, and the company says it is the cheapest among models in its class, claiming it leads one rival, roughly matches another and still trails a third — the company's comparisons, not an independent test. The model is available in the company's apps and cloud interfaces.",
+  "Simply put: a design-ready image with a transparent background for almost nothing.",
+  "Do you use AI images in your daily work?"
+ ]
+}

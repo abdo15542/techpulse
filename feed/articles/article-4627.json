@@ -1,0 +1,22 @@
+{
+ "id": 4627,
+ "slug": "article-4627",
+ "title": "🛡️ A No-Login Flaw Takes Over Corporate Email Gateways!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r664-w664-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A No-Login Flaw Takes Over Corporate Email Gateways!",
+  "Barracuda revealed on December 16 that attackers exploited a critical flaw in its email security gateway appliances, gaining root privileges, planting persistent malicious files, and deleting logs from the device. The flaw has a severity score of 9.2 out of 10 and lets a remote attacker run operating system commands with no login at all, provided they can reach the device's interface on the network, and the company said the exploitation affected a limited number of devices.",
+  "The bug is in a component that processes the device's email logs and does not verify identity: the attacker plants a crafted script in the log, and the device runs its commands when processing it. All versions before 9.4.0.033 are affected, and the fix is a patch for supported branches or a full upgrade for older ones; November's earlier patches do not fix it. The patch prevents new attacks but does not erase what a previous attacker planted, so the device must be checked afterwards.",
+  "Simply put: the email guard itself became an open door, and the patch alone does not clean up what got in.",
+  "Does your company check email security appliance patches or leave them automatic?"
+ ]
+}
