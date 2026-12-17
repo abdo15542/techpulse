@@ -1,0 +1,22 @@
+{
+ "id": 4533,
+ "slug": "article-4533",
+ "title": "🎯 One molecule maps the tumor in a scan, then treats it with radiation!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cancer"
+ ],
+ "body": [
+  "🎯 One molecule maps the tumor in a scan, then treats it with radiation!",
+  "A patient in Germany with advanced prostate cancer, according to what was published on December 17, received the first therapeutic version of a new molecule called FTX-426, tolerated the treatment well, and scans showed the molecule reached the spread tumors as planned. The idea is for doctors to use one agent that lights up the tumor in a scan and another that carries radiation to it, but the two agents are usually different molecules, so the scan does not always predict how the treatment will behave in the body. This molecule targets a receptor on the surface of cells that is present at high levels in some prostate and breast cancers.",
+  "The trick is in the chemistry: the imaging and treatment versions share the same atomic structure, so the scan acts as a preview of the treatment, and the design is modular like building blocks: the same base carries a radioactive material for imaging or a radioactive material for treatment depending on the version. But one patient is not a clinical trial, and it has not yet been proven that the treatment eliminates the disease; what could change is a scan that shows the doctor, before any dose, where the radiation will most likely go, so treatment can be tailored to each patient. Other studies are under way in prostate and breast cancer patients, and a first formal trial and an imaging study are planned in the United States.",
+  "Simply put: one image tells the doctor where the treatment will strike before it begins.",
+  "Would you accept radiation treatment guided by a smart molecule if trials prove it works?"
+ ]
+}

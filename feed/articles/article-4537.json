@@ -1,0 +1,22 @@
+{
+ "id": 4537,
+ "slug": "article-4537",
+ "title": "⌚ A luxury watch store hack exposed orders dating back to 2017!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⌚ A luxury watch store hack exposed orders dating back to 2017!",
+  "The Swiss luxury watch company Omega revealed on December 16 a hack of its online store, after attackers exploited a flaw in a software component from an external company that connects the store to payment providers. The incident took place between November 27 and 29, 2026, and the attackers accessed customer data linked to online orders from 2017 to 2021, nearly nine years before the hack was discovered. The potentially affected data includes first and last names, email addresses, phone numbers and purchase amounts.",
+  "The reassuring part is that payment card data, bank accounts and passwords were not breached, but the real danger is convincing phishing messages: someone who knows your name and the price of your watch can write a message that looks official. The company closed the store as soon as it discovered the problem, fixed the flaw and added extra protection, did not announce how many people were affected, and no group has claimed responsibility. The company advises caution with unexpected messages and changing your password on any account that uses the same password as its account.",
+  "Simply put: an old order you forgot may come back to you in a phishing message that knows your name and what you paid.",
+  "Do you keep your old orders in online stores, or delete your account after buying?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4548,
+ "slug": "article-4548",
+ "title": "🧱 A firewall flaw plants a hidden admin that survives updates!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🧱 A firewall flaw plants a hidden admin that survives updates!",
+  "Fortinet published on December 9 a fix for a dangerous flaw in its FortiWeb device, a firewall that protects websites, scoring 9.8 out of 10 and allowing an attacker with no password at all to act as the device's admin through a carefully crafted web address. Only six days later, exploitation actually began: researchers put a test device on the internet on December 15, and the first hacking attempt came within two hours, from eight different sources within one day.",
+  "The most dangerous trick is that attackers do not settle for entering; they create their own admin account that keeps working even after the device is updated and the flaw closed. On December 16, one attacker logged in with his planted account and within two and a half hours stole the device's complete configuration file, including passwords and secret keys for websites, then logged into internal applications that the internet cannot reach at all. The fix is available in versions 8.0.6, 7.6.10, 7.4.14 and 7.2.13, but alone it is not enough: any unfamiliar admin must be deleted and all stored passwords changed.",
+  "Simply put: closing the flaw does not expel whoever entered before you and left himself a key.",
+  "Do you update your devices as soon as a fix is released, or wait?"
+ ]
+}

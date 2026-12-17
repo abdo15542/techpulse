@@ -1,0 +1,22 @@
+{
+ "id": 4570,
+ "slug": "article-4570",
+ "title": "🤖 Bots now send 60% of web page requests!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Internet"
+ ],
+ "body": [
+  "🤖 Bots now send 60% of web page requests!",
+  "An annual review published on December 16 showed that bots sent about 60% of HTML web page requests across Cloudflare's network during 2026. This did not happen because humans left the internet, but because human requests grew 27% on stable-traffic sites, while automated requests jumped 94%.",
+  "Search engine crawlers became about 19% of verified bot requests in November, and data-collection crawlers for AI training about 18%, while Claude got half of AI agent requests in the fourth quarter. Note that the figure concerns page requests on one network, not all internet traffic or the number of users, but it shows machines now read the web more than humans do.",
+  "Simply put: your site today addresses humans and robots together, and robots request more.",
+  "Have you noticed your search results now coming through AI agents?"
+ ]
+}

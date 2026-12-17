@@ -1,0 +1,22 @@
+{
+ "id": 4525,
+ "slug": "article-4525",
+ "title": "🛡️ An AI Guard Reads Your Company's Logs for Two Cents per Million Words!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r653-w653-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ An AI Guard Reads Your Company's Logs for Two Cents per Million Words!",
+  "Perplexity launched on December 16 a new model called Guardian 1 Decider whose job is guarding company systems: it examines security logs, AI agent sessions, and untrusted content, and compares them against policies written in ordinary language humans understand, to detect prompt injection, phishing, and suspicious actions, returning violation probabilities in a single pass without generating text. Its price is only two cents per million input tokens with free outputs, its context window is 256,000 tokens, and it is built on an open model with 35 billion parameters, 3 billion of them active, and is 4.5 times faster than its predecessor on the longest samples.",
+  "In the company's internal test of 5,463 cases including 2,342 violations, the model caught 806 violations, or 34.4%, at a false alarm rate no higher than 1%, compared with 434 violations and 18.5% for the previous model. Internally, the company scanned with it about 11 billion tokens across more than 250,000 sessions between November 10 and December 3 at an estimated cost of only $217, and it produced 382 requests to modify protection rules, 225 of which were merged. The more AI agents work inside companies, the more they need a guard that reads everything they do.",
+  "Simply put: a guard that never sleeps reads all your company's logs for the price of a cup of coffee.",
+  "Do you trust an AI guard to monitor other AI agents in your work?"
+ ]
+}

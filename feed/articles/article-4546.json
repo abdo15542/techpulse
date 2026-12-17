@@ -1,0 +1,22 @@
+{
+ "id": 4546,
+ "slug": "article-4546",
+ "title": "🥗 A smart patch tastes your food and detects its spoilage!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "FoodTech"
+ ],
+ "body": [
+  "🥗 A smart patch tastes your food and detects its spoilage!",
+  "Researchers from Sungkyunkwan University in Korea and the California Institute of Technology developed a smart sensing patch that assesses food quality merely by touching its surface, without a pump, without damaging the sample and without sending it to a laboratory, and the results were published on December 8. The team drew inspiration from cactus spines that guide water droplets in one direction, designing microchannels that draw tiny amounts of liquid from the food's surface to the sensors on their own. The patch works on drinks, viscous sauces and uneven solid foods such as fish with no prior preparation.",
+  "The patch carries chemical sensors that measure sugars, salt and acidity, which make taste, in addition to compounds released when food spoils, and physical sensors that measure viscosity and temperature. Machine learning treats each food's data as its own fingerprint, so the patch distinguished between similar-looking drinks and similar types of fish, and detected stages of spoilage the eye cannot see. Researchers hope it will be used to verify food authenticity, monitor freshness and reduce food waste, and that laboratory testing will become available to anyone in the field.",
+  "Simply put: a sticker-sized patch tastes the fish and tells you if it is fresh before you smell it.",
+  "Would you trust a patch that tells you your food is spoiled, or rely on your smell and taste?"
+ ]
+}

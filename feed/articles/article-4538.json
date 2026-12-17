@@ -1,0 +1,22 @@
+{
+ "id": 4538,
+ "slug": "article-4538",
+ "title": "⚽ Liverpool fans' data leaked from the reviews company!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "⚽ Liverpool fans' data leaked from the reviews company!",
+  "English club Liverpool warned its fans on December 16 of a hack that hit the external company Yotpo, which it uses to manage customer reviews and its online store services. An unauthorized attacker accessed and downloaded personal data, which may include names, email addresses, phone numbers and postal addresses, and in some cases details of previous orders and products. The club confirmed the external company did not hold passwords, payment card data or bank accounts, so the club's own accounts were not breached.",
+  "The company announced the hack on December 10 and said the unauthorized access was contained by December 14, after shutting down its platform and services during the investigation, and some of its customers received messages from the attackers themselves. The damage was not limited to Liverpool: other stores in Australia, Finland, Ireland, Britain and the United States were also affected. The club asks fans to be wary of messages claiming to be from it or from a delivery company about an order or refund, and not to click their links or share verification codes.",
+  "Simply put: the club was not hacked, but the company that collects its store reviews was, and your data is with it too.",
+  "Do you read store reviews before buying, or buy without looking at them?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4574,
+ "slug": "article-4574",
+ "title": "🗺️ $85 million for a map that knows every cable in the data center!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Networks"
+ ],
+ "body": [
+  "🗺️ $85 million for a map that knows every cable in the data center!",
+  "NetBox Labs raised more than $85 million in a third round announced on December 14, led by Lead Edge Capital, with participation from investment arms of companies including Cisco, IBM, Grafana, and Schneider Electric, bringing its total funding to $140 million. The company builds an open-source platform for modeling and managing networks and data centers.",
+  "The platform maps sites, devices, and their connections, and tracks components down to cables, fans, and power supplies, in addition to private network links and security rules. The company said its customer base doubled since its previous round about 18 months ago and its recurring revenue rose by about 400%, amid pressure from AI data centers that make knowing where every device and cable is a matter of operations and security, not just documentation.",
+  "Simply put: you cannot fix a network whose true map you do not know.",
+  "Does your work network document all its devices and cables?"
+ ]
+}

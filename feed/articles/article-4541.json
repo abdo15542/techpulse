@@ -1,0 +1,22 @@
+{
+ "id": 4541,
+ "slug": "article-4541",
+ "title": "🚗 A Japanese company president steps down after 1.46 million licenses leaked!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚗 A Japanese company president steps down after 1.46 million licenses leaked!",
+  "The Japanese company Park24 announced on December 15 that its chief executive will leave his post on January 28, 2027 and become chairman of the board without representative authority, and that its chief information officer will leave the board, taking management responsibility for the hack of the Times Car car-sharing service. Data from 6.63 million accounts was taken, and encrypted images of identity documents, mostly driving licenses, were sent for 1.46 million people. The company is paying 3,000 yen to each person whose image was sent, and recorded an extraordinary loss of 5.5 billion yen.",
+  "On December 16, Japan's Personal Information Protection Commission published what the company had not: the flaw was in a software framework used since 2009 whose support ended years ago, and the company's security assessments had discovered it around 2022 but classified it as medium or low, so the framework was not fixed because it requires a major rebuild and no alternative protection was put in place. The decision stayed with the systems department and never reached management, and identity images were kept for seven years after members left. The company will appoint its first chief information security officer in its history and open a consultation office in February 2027 for those financially affected.",
+  "Simply put: a flaw known for years with no repair date cost the company its president and billions of yen.",
+  "Should a company president step down when customer data is hacked?"
+ ]
+}

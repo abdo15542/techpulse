@@ -1,0 +1,22 @@
+{
+ "id": 4569,
+ "slug": "article-4569",
+ "title": "🧾 A smart judge reviews 5 million tokens of an agent's work!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🧾 A smart judge reviews 5 million tokens of an agent's work!",
+  "LangChain launched on December 16 its Raven-1 model dedicated to evaluating AI agent trajectories, meaning the record of their messages, tool calls, results, and errors. The model can process a trajectory of up to 5 million tokens and answer multiple questions while showing the passages it relied on, instead of cutting or summarizing the record and losing important details.",
+  "The model works in two steps: a small model of 70 million parameters reads the trajectory in chunks of 128 tokens and selects the important parts, then a larger decision model answers and identifies the evidence. In the company's internal test it scored 77.3 points at a cost of $1.14 per thousand trajectories, versus 85.3 points and $497 for a competing model, about 90% of the accuracy at roughly 450 times lower cost, but it is an internal result not yet verified by an independent party.",
+  "Simply put: before we trust an agent, we need a cheap judge that reads everything it did.",
+  "Do you review your smart agent's record before approving its work?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4542,
+ "slug": "article-4542",
+ "title": "🏓 A robot plays table tennis using only its own cameras!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🏓 A robot plays table tennis using only its own cameras!",
+  "Researchers from the University of Hong Kong and the company Kinetics built a system called Smash that lets a humanoid robot play table tennis relying only on its onboard cameras, the first humanoid robot to do so in this way. Sports robots usually need a room full of external cameras capturing movement from every angle, an expensive and complex room. This system works on a Unitree G1 robot with equipment costing less than $2,500 instead of a motion-capture room.",
+  "The secret is speed: the system's perception-and-movement loop takes less than 20 thousandths of a second, meaning the robot sees the ball, decides and moves its paddle in far less than the blink of an eye, which is what a fast table tennis ball requires. A scientific paper on the system was accepted in a specialized robotics journal. If the idea succeeds off the court, robots could learn other fast tasks with cheap cameras instead of expensive laboratory equipment.",
+  "Simply put: the robot's own eyes are now enough to return a fast ball without a camera room.",
+  "Would you play table tennis against a robot if you had the chance?"
+ ]
+}

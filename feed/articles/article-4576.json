@@ -1,0 +1,22 @@
+{
+ "id": 4576,
+ "slug": "article-4576",
+ "title": "🧠 Brain electrodes printed in 8 hours recording 126 channels!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🧠 Brain electrodes printed in 8 hours recording 126 channels!",
+  "Preliminary results were published on December 14 for a direct-printing platform that makes high-density bioelectronic interfaces without a cleanroom, using a polyimide base, conductive paths of MXene material, and a flexible silicone coating. The platform produces multilayer devices with features under 250 micrometers in less than 8 hours, and the electrodes maintained their performance after medical steam sterilization under pressure.",
+  "In rodent tests the devices recorded and stimulated cortical activity, then a printed 126-channel array was used during epilepsy surgeries in patients, recording spontaneous epileptic activity, high-frequency responses to speech, and changes when waking from anesthesia. But the results are preliminary and not yet peer-reviewed, and do not prove direct superiority over current clinical arrays or safety for long-term implantation.",
+  "Simply put: printing electrodes could make precise brain maps faster, cheaper, and easier to customize.",
+  "Would you accept a printed brain interface if it improved epilepsy diagnosis?"
+ ]
+}

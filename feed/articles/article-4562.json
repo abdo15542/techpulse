@@ -1,0 +1,22 @@
+{
+ "id": 4562,
+ "slug": "article-4562",
+ "title": "🛡️ Anthropic pauses work with a data supplier after a breach!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Anthropic pauses work with a data supplier after a breach!",
+  "Anthropic suspended its work on December 17 with Mercor, the company that provides data and experts to train AI models, after a major cyberattack hit it in late November. Anthropic said it has no evidence its models or customer data were accessed or affected, but the attack may have hit other prominent clients and also pushed Google to pause its work with the company, and the nature of the attack is still unknown.",
+  "If confirmed, it would be the second reported attack on Mercor this year after a breach in March. Mercor connects tech companies with experts whose knowledge is used to train and test models and agents, and it was valued at $20 billion after a funding round in November. The danger here is hidden: training data is the model's food, and breaching its supplier could poison the food before it arrives.",
+  "Simply put: a model's security begins with the security of whoever feeds it data.",
+  "Do you think about your apps' supplier chain when your data leaks?"
+ ]
+}

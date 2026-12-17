@@ -1,0 +1,22 @@
+{
+ "id": 4553,
+ "slug": "article-4553",
+ "title": "🦠 Cancer cells steal acid from their neighbors to grow faster!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cancer"
+ ],
+ "body": [
+  "🦠 Cancer cells steal acid from their neighbors to grow faster!",
+  "Researchers discovered a striking mechanism published on December 16: cancer cells steal mitochondrial DNA from neighboring healthy cells to survive and grow. Mitochondria are the cell's power stations and have their own small DNA; if it is damaged, the cell cannot produce energy. The team tracked this DNA inside mouse tumors using a technique that gave each copy a distinctive fingerprint, and found that skin cancer cells with damaged DNA first failed to grow, then seized healthy DNA from their neighbors, regained their energy, grew faster, and became smaller and better able to invade tissue.",
+  "In one cell type, about 60% of tumor cells seized DNA from the host mouse's cells, and the share exceeded 95% in mice without an adaptive immune system. Stranger still, the amount of stolen DNA changed the cell's very identity: the more it stole, the more it lost its original traits and became more flexible and aggressive. The exchange works both ways, as healthy cells around the tumor in turn seize DNA from the cancer. The study did not directly examine treatment resistance, but it raises a question: is this theft how cells survive treatment?",
+  "Simply put: a tumor does not evolve alone; it borrows genetic spare parts from its neighbors.",
+  "Do you expect blocking this theft to become a new cancer treatment?"
+ ]
+}

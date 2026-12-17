@@ -1,0 +1,22 @@
+{
+ "id": 4567,
+ "slug": "article-4567",
+ "title": "🤖 One brain for robots raises $1.5 billion!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 One brain for robots raises $1.5 billion!",
+  "Physical Intelligence raised $1.5 billion in new funding on December 16, led by Avenir and Lux Capital, bringing its total funding to about $3.5 billion and its value to $20.6 billion. The company is developing a general AI brain that can be installed in different robots, instead of each manufacturer building its own model from scratch.",
+  "The company launched the same day its Pi 1 model with eight billion parameters, trained from scratch on text, images, video, and real robot data led by remote operators. The model can perform long multi-step tasks such as unpacking groceries, cooking, and making wire braids, but the company still focuses on research and data collection more than wide commercial sales.",
+  "Simply put: the bet is not on the robot's body, but on one brain that fits many bodies.",
+  "Would you trust a robot that cooks and tidies your home with one general brain?"
+ ]
+}

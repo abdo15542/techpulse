@@ -1,0 +1,22 @@
+{
+ "id": 4518,
+ "slug": "article-4518",
+ "title": "🤖 Atlas Robot Completed 98% of Car Part Tasks but Needs Help Every 20 Minutes!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r653-w653-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 Atlas Robot Completed 98% of Car Part Tasks but Needs Help Every 20 Minutes!",
+  "Boston Dynamics published on December 16 the results of a full week of testing its humanoid robot Atlas inside a Hyundai factory near Savannah, Georgia, in the United States. The robot succeeded in completing 98% of car part sequencing runs from start to finish, in tasks each involving 10 to 20 parts and taking one to two minutes per part. But it needed human intervention at a rate of 9.5%, roughly once every twenty minutes, and most of the intervention was simple language guidance rather than remote control. In a mid-October scoreboard, it completed 219 successful tasks across 15 sessions with a 98.6% success rate and an average of 2.2 minutes per task.",
+  "The company acknowledges the robot is slower than the factory's real production speed and aims to double its speed, and says it will be ready for real production work in 2027, while Hyundai's plan puts the start of its work at the Georgia factory in 2028, with a plan to deploy 25,000 units in Hyundai and Kia factories and build an American factory producing 30,000 robots a year. These figures remain the company's own assessment, not an independent audit by an outside party.",
+  "Simply put: the robot has become a hardworking employee, but it is not yet faster than the production line.",
+  "Would you accept a robot working beside you in a factory, or do you prefer a human colleague?"
+ ]
+}

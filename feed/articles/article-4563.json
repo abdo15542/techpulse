@@ -1,0 +1,22 @@
+{
+ "id": 4563,
+ "slug": "article-4563",
+ "title": "📧 An AI agent sends email on your behalf without entering your inbox!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📧 An AI agent sends email on your behalf without entering your inbox!",
+  "OpenAI expanded on December 15 the email feature of its Dots agents in ChatGPT: the agent can now send initial messages on your behalf and handle replies, without accessing your own inbox, after agents received dedicated email addresses last week to receive tasks and forwarded messages. The agent can message sellers, coordinate group events, and manage entire conversations.",
+  "The agent identifies itself by default and keeps you copied on every message unless you ask otherwise, so you always know what was said in your name. The feature is for selected paid-plan users, and if the other party copies a new person in their reply, the agent needs your permission before messaging them. The idea is smart for security: a separate address for the agent means its mistake does not expose your whole email.",
+  "Simply put: a digital secretary with its own email, not the keys to yours.",
+  "Would you trust an agent to message people in your name?"
+ ]
+}

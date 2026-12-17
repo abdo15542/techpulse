@@ -1,0 +1,22 @@
+{
+ "id": 4534,
+ "slug": "article-4534",
+ "title": "🔬 A 10-picoliter chip lives inside a living cell!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🔬 A 10-picoliter chip lives inside a living cell!",
+  "Engineers, in a study published on December 16, built a complete silicon circuit measuring only about 10 picoliters, a trillionth of a liter, powered by light and with an energy density close to the metabolic rate of a living cell itself. A thousand chips can be made from a single wafer 4 square millimeters in area, and several chips can be operated and read at the same time under a microscope, and one was implanted inside a giant single-celled organism that lives in the sea without much disturbance to it. Light coming through the microscope supplies each chip with power and carries its data, so there is no battery and no wire.",
+  "The circuit consumes about one picowatt per picoliter, a rate close to a cell's energy consumption, and its small size lets it fit inside that giant organism's cytoplasm without displacing much of it. But this is a laboratory demonstration inside one giant cell, not an implant in an animal or a human, and researchers do not yet know whether the chips work inside much smaller animal or human cells, how long they last, or what they do to cell health over time. Still, it is a step toward cell-sized electronics that monitor life from within.",
+  "Simply put: a tiny computer lives inside a cell and feeds on light.",
+  "Can you imagine a chip inside your cells monitoring your health from within?"
+ ]
+}

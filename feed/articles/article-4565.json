@@ -1,0 +1,22 @@
+{
+ "id": 4565,
+ "slug": "article-4565",
+ "title": "📈 ByteDance models pass 50 billion yuan and 400 trillion tokens a day!",
+ "date": "2026-12-17",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📈 ByteDance models pass 50 billion yuan and 400 trillion tokens a day!",
+  "The head of ByteDance's cloud arm said at a conference in Shanghai on December 16 that annualized recurring revenue from its large-model business exceeded 50 billion yuan, about $7.5 billion, by the end of November, roughly doubling in four months from the July average, figures from the company that are unaudited. Daily token calls for its Doubao models exceeded 400 trillion tokens in December, six times last year.",
+  "A token is the unit of text a model processes, and counting them is like counting processed words. The company's share of China's model-as-a-service market is 45.1%, in first place, and more than 500 customers each exceeded a trillion tokens this year. The surprise is that video generation is only 1.4% of tokens, and the company runs it on old chips it designed about five years ago at a cost of about $30 per chip.",
+  "Simply put: the cheapest model to run may earn more than the strongest.",
+  "Do you use a Chinese AI assistant in your work?"
+ ]
+}

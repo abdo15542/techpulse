@@ -1,0 +1,22 @@
+{
+ "id": 4557,
+ "slug": "article-4557",
+ "title": "💊 A test detects fake malaria medicine without opening the box!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Health"
+ ],
+ "body": [
+  "💊 A test detects fake malaria medicine without opening the box!",
+  "Researchers at the University of Ottawa developed a way to test malaria medicines while they are still inside their sealed box, and their study was published on December 16. The test relies on chlorine atoms present in most of these medicines: when exposed to radio waves, they vibrate at a frequency determined by the drug's crystal structure, so the frequency acts like a fingerprint or hidden barcode revealing the active ingredient. If the tablet is fake, damaged, or differently composed, the fingerprint differs from the genuine drug.",
+  "The test takes less than a minute, needs no sample preparation and no ionizing radiation, and keeps tablets intact, unlike expensive laboratory methods that may destroy the sample. The method successfully identified the active ingredients in seven common malaria medicines and gave matching readings for 11 boxes bought from pharmacies in Senegal, and the team also tested tablets from Nigeria. The hope is a small, cheap device at borders, in pharmacies, and in rural clinics, because fake or poor-quality medicines may cause up to 267,000 deaths a year.",
+  "Simply put: every medicine has a hidden fingerprint, and the device reads it through the box.",
+  "Do you always trust that the medicine you buy is genuine?"
+ ]
+}

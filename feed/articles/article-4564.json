@@ -1,0 +1,22 @@
+{
+ "id": 4564,
+ "slug": "article-4564",
+ "title": "🎙️ Talk to Claude Code and it answers while you program!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🎙️ Talk to Claude Code and it answers while you program!",
+  "Anthropic added voice conversations to its Claude Code programming tool in a beta version for its paid plans, announced on December 15, working in the desktop app and on the browser, in both local and cloud sessions. You press the talk button, say what you want to build or change, and Claude replies in its voice and passes your request to the work session while it continues.",
+  "Permission requests, plan approvals, and multiple-choice questions stay on screen, because approving by sight is more precise than approving by hearing. This differs from old dictation, which turns your speech into written text without answering you. The company has not announced the call languages, how they count toward usage limits, or whether voice is stored, which are important privacy questions before trying it.",
+  "Simply put: programming is turning from writing commands into a dialogue with a colleague.",
+  "Would you program with your voice or do you prefer the keyboard?"
+ ]
+}
