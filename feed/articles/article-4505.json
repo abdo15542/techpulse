@@ -1,0 +1,22 @@
+{
+ "id": 4505,
+ "slug": "article-4505",
+ "title": "📚 A neutral research platform publishes free, reviewed by AI before publication!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "📚 A neutral research platform publishes free, reviewed by AI before publication!",
+  "An astronomy professor at the University of California, Berkeley launched the Valency platform for publishing scientific research, announcing on 16 December that it had raised $6.2 million in seed funding from two funds and individual investors among data and AI leaders. The idea is to be a 'neutral Switzerland' owned by no large AI lab: a place where academics publish and distribute their work with a permanent digital identifier for citation, without the page fees that reach thousands of dollars at major journals, and with a permanent record that cannot be erased — a paper can be retracted but stays in the world. The platform makes its money from an enterprise version giving large companies zero data retention and private searching of the scientific literature away from AI labs' eyes.",
+  "The platform comes at a time when preprint servers are drowning in AI-generated papers, to the point that the most famous limited submissions to two papers a month per researcher from October, and human volunteers still review them. So Valency offers free AI review of every paper before publication as an initial quality check, working behind the scenes with a mix of major models, and its published papers are searchable by AI tools through an open protocol, linking each paper to the code, data and evidence behind it. The platform does not want to abolish existing servers, but for researchers to publish on both, and its founder hopes AI labs will publish their results there instead of code platforms where they are easy to delete. Proving it can compete with entrenched habits remains the test.",
+  "Simply put: a research library owned by no lab, publishing free and checked by AI before it goes out.",
+  "Would you trust a scientific paper reviewed by AI first and then read by humans?"
+ ]
+}

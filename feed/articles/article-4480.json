@@ -1,0 +1,22 @@
+{
+ "id": 4480,
+ "slug": "article-4480",
+ "title": "🔋 A home battery starting at 5 kilowatts and growing to 90!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Batteries"
+ ],
+ "body": [
+  "🔋 A home battery starting at 5 kilowatts and growing to 90!",
+  "Chinese company Sunshare unveiled on December 16 two home solar energy storage systems with an initial expandable capacity of 5.024 kilowatt-hours, one for upgrading existing solar installations while keeping the current inverter, and the second connecting directly to the panels and supporting a maximum solar input of 4.2 kilowatts with four independent maximum power point trackers. A single system's capacity expands to 30 kilowatt-hours, and three systems can be connected in parallel through a special device to reach a total capacity of 90 kilowatt-hours.",
+  "The batteries provide backup power during a grid outage of up to 3.68 kilowatts and a switching time of no more than 10 milliseconds, so devices barely notice the outage. They are managed by a cloud AI platform that optimises charging and discharging based on weather forecasts, electricity tariffs and smart meter readings in real time, and supports self-consumption, time-of-use operation and charging from the grid. The company did not announce the cell technology, efficiency, lifespan or price, and the two systems are scheduled to launch in Europe in 2027.",
+  "Simply put: a small battery today that grows with your home without replacing the whole system.",
+  "Would 5 kilowatt-hours be enough to run your home for a full night?"
+ ]
+}

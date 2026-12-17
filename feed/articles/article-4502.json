@@ -1,0 +1,22 @@
+{
+ "id": 4502,
+ "slug": "article-4502",
+ "title": "🎵 Two twisted atomic layers sing at a frequency finally measured!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Science"
+ ],
+ "body": [
+  "🎵 Two twisted atomic layers sing at a frequency finally measured!",
+  "Indian researchers measured for the first time a very slow, hidden movement in two semiconductor layers one atom thick, with the results published on 16 December. When the layers are placed at a small twist angle, a larger repeating pattern of dips forms, and pairs of charges created by light settle in it. The measured movement is the two layers sliding over each other, so the whole pattern moves beneath the charge pairs, and scientists call it the 'phason'.",
+  "This movement oscillates from one billion to five billion cycles per second, much slower than the vibration of atoms themselves, which reaches trillions of cycles, so usual methods could not detect it. The team used two ultrafast laser pulses: the first creates the charge pairs, and the second examines them after a precisely set interval; by changing the interval, the movement was reconstructed frame by frame. Seeing it requires the layers to be very pure and cooled near absolute zero, and the charges to settle where the sliding affects them. Understanding this movement is a step toward designing atomic materials that control light and charge precisely.",
+  "Simply put: two layers an atom thick slide slowly, and a fast laser finally caught their song.",
+  "Can you imagine future chips built from layers one atom thick?"
+ ]
+}

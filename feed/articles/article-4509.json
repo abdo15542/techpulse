@@ -1,0 +1,22 @@
+{
+ "id": 4509,
+ "slug": "article-4509",
+ "title": "🏦 An insider stole French bank customers' account numbers!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Banking"
+ ],
+ "body": [
+  "🏦 An insider stole French bank customers' account numbers!",
+  "French banking institution Floa, part of the BNP Paribas group and specializing in consumer credit and instalment payments, confirmed on 15 December that the leak of its customers' data was not an external cyberattack, but unauthorized access by a person identified internally who extracted the information without permission. The stolen data includes first and last names and email addresses and, for some customers, international bank account numbers (IBAN), while login details, passwords and card numbers were not affected. Reports say the affected accounts are fewer than eighty thousand, a figure the institution has not officially confirmed, and the date and duration of the unauthorized access and the volume extracted are unknown.",
+  "The institution opened an internal investigation, filed a complaint the previous week and notified the French data protection authority, saying it had identified the source of the incident and taken measures to prevent any further access, that its services are operating normally, and that no publication or fraudulent use of the data has been detected so far. The danger of an account number together with name and email is that it feeds unauthorized direct debit attempts, convincing phishing messages and fake bank adviser calls, even though the number alone does not open an account or transfer money. The institution therefore advises monitoring banking movements, reporting any suspicious movement immediately, and never sharing login details or security codes.",
+  "Simply put: the most dangerous hacker is sometimes the one who already holds the key.",
+  "Do you monitor your bank account movements regularly, or only when needed?"
+ ]
+}

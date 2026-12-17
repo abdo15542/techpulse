@@ -1,0 +1,22 @@
+{
+ "id": 4457,
+ "slug": "article-4457",
+ "title": "🧭 $16 million for camera navigation without satellites!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Navigation"
+ ],
+ "body": [
+  "🧭 $16 million for camera navigation without satellites!",
+  "U.S. company Terra AI announced on December 16 that it had raised $16 million in a major first funding round at a $96 million valuation, bringing its total raised to $24 million, to build software that determines a machine's location with cameras alone when the satellite signal is absent or jammed.",
+  "The technology works with an AI model that reads images from cameras already present on the plane, drone, ship or vehicle, with no high-precision maps and no new sensors, even over the moving surface of the sea with no fixed landmarks. In a flight test over the coast with a single camera pointed at the water, the calculated position deviated from the true one by only 0.15%, while similar military navigation sensors cost about $250,000 each. The company will put the money into engineering and expanding into construction, mining, and oil and gas.",
+  "Simply put: the camera's eye has become a compass, even when the satellites fall silent.",
+  "Would you trust navigation that relies on the camera alone in the open sea?"
+ ]
+}

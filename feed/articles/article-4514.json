@@ -1,0 +1,22 @@
+{
+ "id": 4514,
+ "slug": "article-4514",
+ "title": "🍽️ Suspicious Activity Shuts Down Reservations at 25,000 Restaurants for More Than Seven Hours!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Restaurants"
+ ],
+ "body": [
+  "🍽️ Suspicious Activity Shuts Down Reservations at 25,000 Restaurants for More Than Seven Hours!",
+  "Restaurant booking platform Resy, owned by American Express since 2019, took its services offline on December 16 after detecting suspicious activity on its systems early in the day, disrupting the booking service for more than seven hours. The platform allows bookings at more than 25,000 places, including restaurants and wineries, and restaurants use its Resy OS software to view reservations and assign tables to guests. The outage covered the app, the website, and the restaurant software together, so customers could not log in or book a table, and restaurants could not see their reservations.",
+  "The company said it began investigating immediately and took proactive steps to protect its customers, and that its app, website, and restaurant software were temporarily unavailable, while the services of sister platform Tock kept working. Even direct booking from restaurants' own websites faltered, because the booking tool embedded in them and the Reserve with Google integration were among 27 components suffering a major outage, including login, account management, and booking. The company did not say what the suspicious activity was or whether anyone accessed customer accounts, payment data, or restaurant guest data, and the outage came at the peak of the year-end booking season.",
+  "Simply put: when a single platform goes dark, the tables of thousands of restaurants are left without a reservation book.",
+  "Do you book your table through an app or by calling the restaurant directly?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4516,
+ "slug": "article-4516",
+ "title": "🛒 French Store Resets Passwords After Shoppers' Data Was Captured!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Ecommerce"
+ ],
+ "body": [
+  "🛒 French Store Resets Passwords After Shoppers' Data Was Captured!",
+  "French e-commerce platform Cdiscount announced on December 16 that data some of its customers entered while browsing its website may have been captured by a third party, in an external malicious act that targeted the website without breaching its own IT systems. The information potentially exposed includes first and last names, dates of birth, postal and email addresses, and passwords, while banking data was not affected, according to the company. The company notified affected customers on December 15, without announcing their number, the period during which the data was captured, or the method used.",
+  "The company said the incident had been resolved and the website secured after taking the necessary measures, reset the passwords of affected customers and asked them to create new ones to access their accounts, and warned that the captured data could be used for fraud and phishing, urging caution about requests for personal information and login details. The company will notify the French data protection authority and file a complaint about the incident. The most important lesson is that the reset protects only the store account, while the captured password remains valid on every site where it was reused, especially email, until its owner changes it there too.",
+  "Simply put: what you type on a page may be read by a thief without him ever entering the store's vault.",
+  "Do you use a different password for every site or one for them all?"
+ ]
+}

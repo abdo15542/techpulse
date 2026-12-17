@@ -1,0 +1,22 @@
+{
+ "id": 4478,
+ "slug": "article-4478",
+ "title": "📡 One satellite network connects your phone where coverage ends!",
+ "date": "2026-12-17",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Satellites"
+ ],
+ "body": [
+  "📡 One satellite network connects your phone where coverage ends!",
+  "American company Skylo announced on December 16 the commercial availability of its complete direct-to-device satellite system for telecom companies, satellite operators and governments, a technology that connects phones, watches and devices to satellites when there is no cellular signal. The system covers every layer of the service: the radio network, the 5G core, and a gateway that lets several companies share the same satellites while each company's network, customers and prices remain independent, in addition to billing, settlement, operations, regulatory compliance and emergency alerts.",
+  "More than 20 telecom companies rely on Skylo's licensed network in more than 41 countries, operating across six satellite constellations, with 15 ground stations and about 72 million square kilometres under a round-the-clock service guarantee, and more than 100 device certification projects covering more than 85% of the world's modem makers. The company recently showcased a single radio unit supporting both narrowband and non-terrestrial 5G standards and accommodating up to 256 companies, and its base stations run as software on ordinary commercial servers, so the user needs no new device.",
+  "Simply put: the last coverage tower is no longer the end of your phone's network, as the satellite completes the journey.",
+  "Would you pay an extra subscription to get a signal in the desert and at sea?"
+ ]
+}

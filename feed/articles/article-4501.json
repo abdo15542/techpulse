@@ -1,0 +1,22 @@
+{
+ "id": 4501,
+ "slug": "article-4501",
+ "title": "🧬 A hidden network inside proteins could open the door to more precise drugs!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Health"
+ ],
+ "body": [
+  "🧬 A hidden network inside proteins could open the door to more precise drugs!",
+  "Researchers revealed on 16 December that proteins are not fixed templates but tiny machines whose shapes constantly change, and that their subtle movements create internal communication networks that organize their work. The study focused on a medically important family of enzymes linked to diabetes, obesity, cancer and immune and neurological diseases, but their active sites are so similar that making a drug that hits one member without the others became difficult, earning them the label 'undruggable'.",
+  "The team analysed 170 crystal structures of twenty-six enzymes and built an open-source computational tool that maps networks of interacting amino acids and compares them across the whole family. The enzymes were found to share one core network, but each has its own fingerprint that tunes its function, and the network predicts the effect of mutations: changing a highly connected position alters enzyme activity more than changing an isolated one, even if it is far from the active site. This opens hidden control points far from the similar active site, where more selective drugs could be designed.",
+  "Simply put: a protein's shape is not its picture, but a hidden wiring network moving inside it.",
+  "Could a drug targeting one hidden point change treatment of diseases like diabetes and cancer?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4495,
+ "slug": "article-4495",
+ "title": "🧠 The secret of brain ageing hides in protein production, not its messages!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Brain"
+ ],
+ "body": [
+  "🧠 The secret of brain ageing hides in protein production, not its messages!",
+  "Researchers have developed a new method, announced on 16 December, that measures in the same single cell both the amount of messenger RNA and how much protein is actually made from it, and also maps where proteins are made inside the cell with high precision. It solved a puzzle that had baffled scientists: as the brain ages, nerve cell connections weaken and inflammation increases, yet RNA messages inside old cells looked close to those in young cells, because the real change happens in how efficiently the message is translated into protein, not in the number of messages themselves.",
+  "The team measured 2,043 genes in about 94,000 cells from the brains of mice aged two months and 21 months, roughly equivalent to late adolescence and the sixties in humans. Young and old cells looked similar when looking at messages alone, but clear differences appeared when looking at translation. In old nerve cells, translation of genes for synapse functions — the communication connections between cells — fell, while translation of immune response genes rose in several cell types, and proteins from particular genes declined despite their messages staying constant. The team is now applying the method to Parkinson's disease models and to healthy and diseased human brain tissue.",
+  "Simply put: the message is still there, but the factory now reads it less efficiently.",
+  "Could this open a door to treating brain ageing at its roots?"
+ ]
+}

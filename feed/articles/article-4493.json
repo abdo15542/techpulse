@@ -1,0 +1,22 @@
+{
+ "id": 4493,
+ "slug": "article-4493",
+ "title": "🎹 $12 million for a robot that learns to play from an ordinary video!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🎹 $12 million for a robot that learns to play from an ordinary video!",
+  "Persim Labs emerged from stealth on 16 December with $12 million in seed funding to build software that teaches robots fine hand skills from ordinary videos, without tracking gloves and without anyone demonstrating the movement in person. Its technology reconstructs the scene, objects and three-dimensional movement from video, then transfers the movement to the robot's joints and trains it on thousands of simulated copies of the same scene before it tries it for real.",
+  "In its first demo, the robot played a famous piano piece and got 93 notes wrong or extra on the first attempt, then reached zero errors on the fifth. But the results come from a demo prepared by the company itself and have not yet been verified independently, and there is no product for sale yet, only a waiting list for the first model and data. The company is targeting robot makers and companies that have videos of their workers at work.",
+  "Simply put: instead of training a robot hand in hand, it watches the video and trains alone in a virtual world.",
+  "Would you trust a robot that learned a delicate skill just by watching a video?"
+ ]
+}

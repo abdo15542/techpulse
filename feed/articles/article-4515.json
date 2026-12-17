@@ -1,0 +1,22 @@
+{
+ "id": 4515,
+ "slug": "article-4515",
+ "title": "🛡️ Insurance Company Breach Exposes ID Numbers of More Than a Million People!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataBreach"
+ ],
+ "body": [
+  "🛡️ Insurance Company Breach Exposes ID Numbers of More Than a Million People!",
+  "American insurer Mutual of Omaha reported a data breach affecting 1,037,007 people, including 120,132 residents of the state of Texas, according to an official record published on December 15 listing names, addresses, and Social Security numbers among the exposed information. The company detected unusual activity on an internal server on October 30, and it quickly became clear that an unauthorized party had entered it and obtained personal information including full names and data such as addresses, while the Texas record says the discovery was on November 17, and notifications were sent to those affected by mail.",
+  "The company isolated the server, disabled the affected accounts, forced password resets, revoked service account administrator privileges, added threat detection software, and strengthened multi-factor authentication, and is offering free credit monitoring and identity restoration with enrollment open until March 31, 2027. The danger of Social Security numbers is that they are not easily replaced like a bank card, and can be used for years to open new accounts, file fake tax returns, or claim benefits in their owner's name. The official filings do not say how the attacker entered the server or who those affected are, whether customers, beneficiaries, or employees, so anyone who receives a notification is advised to read it carefully, freeze their credit, and monitor their statements.",
+  "Simply put: if your ID number is stolen, the danger stays with you for years, because it does not change.",
+  "Do you freeze your credit as a precaution or wait until damage happens?"
+ ]
+}

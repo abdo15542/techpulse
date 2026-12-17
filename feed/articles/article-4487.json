@@ -1,0 +1,22 @@
+{
+ "id": 4487,
+ "slug": "article-4487",
+ "title": "🐙 Open research AI working as a team of cooperating agents!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🐙 Open research AI working as a team of cooperating agents!",
+  "Perplexity launched on December 16 its research model Hydra 1 Flash with open weights and a licence allowing even commercial use, a huge model of 321 billion parameters of which only eight experts out of 288 are activated for each word. What is new in its training is that it learned by reinforcement alone, that is, by reward for the success of its attempts, without imitating ready-made answers and without supervision of the messages its agents exchange, so copies of it work as a team researching the live web and coordinating through a shared message board.",
+  "The model was trained on about 212 billion text units across 12,000 isolated research environments and a thousand powerful graphics processors over roughly five days, raising its performance on a broad and deep research test by more than 35 percentage points over the base model it was built on. In an independent external evaluation of legal research it topped open models with a score of 55.77% at a cost of nine cents per task, and also improved on a test for financial agents to 63.52% at a cost of six cents, and developers can run its weights on their own devices.",
+  "Simply put: instead of one smart researcher, you now have a team of researchers sharing the task and checking each other.",
+  "Would you trust a team of agents to research for you and write a report with its sources?"
+ ]
+}

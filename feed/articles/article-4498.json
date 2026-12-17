@@ -1,0 +1,22 @@
+{
+ "id": 4498,
+ "slug": "article-4498",
+ "title": "🔑 One Claude account opens 22 apps for you, with no new passwords!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "🔑 One Claude account opens 22 apps for you, with no new passwords!",
+  "Anthropic launched on 16 December, in beta, a 'Sign in with Claude' feature that lets you create an account or sign in to supported add-ons, apps and websites using your Claude account itself instead of a new password for each service. At launch the feature supports 22 add-ons, including Airtable, Zapier, Vercel, Wix, WordPress, Netlify and Evernote, with two more services coming soon, and it works on free and paid plans up to the Teams plan, while the large Enterprise plan was absent from the list.",
+  "The feature is based on an open sign-in standard, so users see a consent page showing what the app requests: an account identifier and, when requested and approved, only name and email. The app never sees the Claude password or its conversations or files. Most importantly, signing in does not give the app credit from the Claude plan or let it use the model on the user's behalf or bill them; it is only a doorway. Because it is a beta that may change, the company advises developers to keep an alternative sign-in method for every account, especially as some members of enterprise organizations cannot use it at all, and the suggestion window does not appear on phone apps.",
+  "Simply put: one key for several doors, without handing each door's owner a copy of your original key.",
+  "Do you prefer signing in with one account to all your services, or a separate password for each?"
+ ]
+}

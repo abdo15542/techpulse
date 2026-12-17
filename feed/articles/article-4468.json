@@ -1,0 +1,22 @@
+{
+ "id": 4468,
+ "slug": "article-4468",
+ "title": "🔐 $2.6 million for AI that works inside your company and never leaves it!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "EnterpriseAI"
+ ],
+ "body": [
+  "🔐 $2.6 million for AI that works inside your company and never leaves it!",
+  "Brazilian company Jampad closed on December 15 a $2.6 million seed funding round, its second after an earlier $1 million, to accelerate its commercial plan and its investment in technology.",
+  "Its platform is an AI layer for companies installed inside the client's own environment, in its cloud or on its servers, so the company does not receive its clients' data. Employees use a familiar chat with models approved by their company, and it answers from its systems, documents and meetings, choosing the right model for each request, restricting the more expensive models to those who need them, with AI budgets for the company, departments and individuals, with limits and alerts. Every action in every system has a permission rule: the agent may read a message but does not send it except after human approval. Its clients include a Brazilian paper and packaging company and a Brazilian cybersecurity company.",
+  "Simply put: the company's AI stays within its walls, and the data does not leave to the vendor.",
+  "Would you trust AI working on your company's data if it stayed on its servers?"
+ ]
+}

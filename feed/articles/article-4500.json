@@ -1,0 +1,22 @@
+{
+ "id": 4500,
+ "slug": "article-4500",
+ "title": "🏨 Hostel booking hack exposed guests' names and phones to scam messages!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🏨 Hostel booking hack exposed guests' names and phones to scam messages!",
+  "Travel booking platform Hostelworld began notifying its customers of a data breach in which attackers exploited a flaw in its technical systems to access guest booking information, with the news published on 16 December. The breach occurred on 10 December, and the company notified affected properties by letter the day before publication, while signs of exploitation had appeared since at least 12 December in phishing messages carrying private booking information. The platform lists about 16,500 hostels in more than 180 countries and is one of the largest online travel agencies specializing in hostels and budget accommodation for young and backpacking travellers.",
+  "The data that may have been exposed included full names, email addresses, phone numbers, booking dates and the properties booked, while the company said passwords, profile photos, activity data, payment details and banking information were not exposed. It fixed the flaw within hours of discovering it, notified affected guests, reported to Ireland's data protection authority and strengthened its measures and monitoring, but did not announce how many guests were affected, the range of booking dates, or the nature of the flaw. Since 12 December, users have reported suspicious WhatsApp messages mentioning their upcoming trips and asking them to confirm bookings through links and enter payment details; those who asked the hostel found they were fraud attempts, so people are advised to report and block them, and anyone who entered their details should contact their bank immediately and cancel their card.",
+  "Simply put: your real booking data is the best bait for a convincing scam message.",
+  "Do you check with the hostel directly before tapping a booking confirmation link?"
+ ]
+}

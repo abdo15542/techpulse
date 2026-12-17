@@ -1,0 +1,22 @@
+{
+ "id": 4486,
+ "slug": "article-4486",
+ "title": "❄️ Superconductivity near zero Celsius under crushing pressure!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Physics"
+ ],
+ "body": [
+  "❄️ Superconductivity near zero Celsius under crushing pressure!",
+  "Researchers confirmed in a study published on December 16 reproducible superconducting behaviour in lanthanum and scandium hydrides at transition temperatures near 270 kelvin, about zero degrees Celsius, but under enormous pressures of hundreds of gigapascals. Superconducting materials conduct electricity with no resistance, and if they worked at room temperature they would revolutionise energy transmission and quantum technologies, yet hydrogen-rich compounds are stable only under extreme pressure, and their experiments were hard to reproduce with conflicting results.",
+  "The team combined ultra-high-pressure technology with precise microfabrication, extracting a tiny piece of the starting material and loading it precisely onto a small diamond anvil over an area of just 20 square micrometres using a computer-controlled focused ion beam. Four samples became superconducting between 258 and 267 kelvin, while reference samples without scandium did so only below 250 kelvin, and distinctive magnetic behaviour was also observed near 260 kelvin. The researchers hope the standardised method will accelerate the discovery of hydrides with higher transition temperatures, and that it will be automated in future with AI assistance.",
+  "Simply put: electricity with no resistance near the temperature of ice, but at a pressure that crushes everything.",
+  "Will we one day see superconducting wires in our homes?"
+ ]
+}

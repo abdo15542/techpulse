@@ -1,0 +1,22 @@
+{
+ "id": 4492,
+ "slug": "article-4492",
+ "title": "🛒 British store hack exposed customers' data and cards!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛒 British store hack exposed customers' data and cards!",
+  "The group that owns the British retail chains The Range, Wilko and Homebase announced on 16 December that an unauthorized attacker briefly accessed part of its systems and viewed customers' account and online order data. The exposed data included names and addresses and, in some cases, credit and debit card details. The largest and most serious share belonged to The Range customers, including the cardholder's name, expiry date, card type and partially masked number, as well as email, phone, and billing and delivery addresses, while data from the other two chains was limited to names, contact details and orders, without cards.",
+  "The company said it cut off and shut down the affected systems and blocked the attackers as soon as it learned of the incident, brought in outside digital forensics experts, apologized to those affected and notified data protection authorities in Britain and Ireland. It confirmed that full card numbers, security codes and bank account details were untouched, but experts warned that combining a name, address, card type and details of a real order makes scam calls and messages very convincing, advising customers to be suspicious of any urgent contact mentioning their orders. The company did not announce how many people were affected or how the attacker got in.",
+  "Simply put: incomplete data from your card may be enough for a fraudster to sound like your bank.",
+  "Do you change your password as soon as you hear a store you bought from was hacked?"
+ ]
+}

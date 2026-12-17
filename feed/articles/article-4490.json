@@ -1,0 +1,22 @@
+{
+ "id": 4490,
+ "slug": "article-4490",
+ "title": "📧 AI living in your email, organising your messages and drafting your replies!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "📧 AI living in your email, organising your messages and drafting your replies!",
+  "Anthropic announced on December 16 the general availability of its Claude for Outlook add-in on all its paid plans, joining its add-ins in spreadsheet, presentation and word processing programs, thus completing its add-ins in four of the most important apps in the Microsoft 365 suite. The AI inside email helps sort unread messages, summarise long threads into decisions and open items, read attachments without opening them and draft replies. It even learns the user's writing style if told a draft is too formal or longer than it should be, saving the note for future drafts, and also supports recurring meetings and finding free times that suit attendees.",
+  "The announcement came with two other updates: in the word processor, the AI's tracked changes are now listed in one place for the user to accept or reject one by one, which particularly helps legal teams with contracts, and in the presentation program the AI now builds several slides at the same time, taking the first slide as a template for the rest and adhering to company templates. The email add-in works on the web, Windows and Mac provided the mailbox is on the Exchange Online service, is not available on phones or in the free plan, and drafts remain unsent until the user reviews them personally.",
+  "Simply put: an assistant reads your piled-up email and prepares the reply, and the final decision is yours.",
+  "Would you let AI draft your email replies in your style?"
+ ]
+}

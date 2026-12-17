@@ -1,0 +1,22 @@
+{
+ "id": 4512,
+ "slug": "article-4512",
+ "title": "🎬 From a Written Script to a Full Film: 82 AI Models Create the Scenes!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIFilm"
+ ],
+ "body": [
+  "🎬 From a Written Script to a Full Film: 82 AI Models Create the Scenes!",
+  "San Francisco startup Koyal raised $3.35 million in seed funding led by Y Combinator, alongside the launch of its Koyal Act 3 platform for making films with artificial intelligence, announced on December 16. The platform aims to turn a simple written script into a full feature film, without expensive cameras, studios costing millions of dollars, or human actors. Today's video tools make dazzling five-second clips, but collapse in front of a long story: low quality, characters and props that suddenly change from one scene to the next, and directors turned into prompt engineers trying hundreds of models over and over to produce a single usable scene.",
+  "The platform starts from the script, just as a real film does: the filmmaker uploads the screenplay file to a built-in assistant called Coco, which analyzes the plot from beginning to end, identifies the characters, props, and locations, divides the story into scenes, then generates visual storyboards, a first cut of the entire film, and an organized timeline the director works through scene by scene. Its secret is that it does not rely on a single model, but on 82 image, video, and editing models ranked on a public leaderboard with more than 9.5 million human votes, so it picks for each shot the models best suited to the characters, background, dialogue, and sound, preserving consistency from the start of the film to the end. The company is also working on its own horror film with an Indian studio to showcase its capabilities, planned for release next year.",
+  "Simply put: the film starts from the script, not the camera, and the platform wants to be the entire studio.",
+  "Would you watch a full film made by AI from a written script?"
+ ]
+}

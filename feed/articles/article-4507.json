@@ -1,0 +1,22 @@
+{
+ "id": 4507,
+ "slug": "article-4507",
+ "title": "🚨 AI-powered hacking wave hits US Justice Department emergency alert system!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🚨 AI-powered hacking wave hits US Justice Department emergency alert system!",
+  "The US Department of Justice confirmed on 16 December that hackers entered an old emergency alert system the department was about to shut down permanently, as part of an AI-supported attack wave exploiting a flaw in Microsoft server software disclosed on 9 December. The targeted system is the Federal Crisis Communication System, which sends emergency alerts to employees; it has been taken offline and the incident is under investigation, with no major service disruptions so far, according to the department.",
+  "A cybersecurity company that tracked the wave says the breach included stealing phone numbers and text messages from the alert system, while the department has not confirmed any data theft. This breach was not alone: about eighty government bodies were hit in the same wave, including the space agency NASA, the Department of Energy and the Patent Office, because the flaw is in widely spread software. Details of the attacks came to light because the hackers accidentally left parts of their data and activities exposed on the internet, allowing security companies to track them.",
+  "Simply put: one flaw in a common program opened the doors of dozens of government bodies at once.",
+  "Do you update your servers as soon as a security update is released, or wait days?"
+ ]
+}
