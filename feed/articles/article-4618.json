@@ -1,0 +1,22 @@
+{
+ "id": 4618,
+ "slug": "article-4618",
+ "title": "🤖 88% of companies in Saudi Arabia and the UAE faced an AI incident!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🤖 88% of companies in Saudi Arabia and the UAE faced an AI incident!",
+  "A security report published on December 16 revealed that institutions in Saudi Arabia and the UAE run more artificial intelligence agents than any region covered by the survey; more than a third of them (36%) run more than one hundred agents, compared with 20% in the rest of the world. But 88% of them faced an artificial intelligence incident or a forced corrective action during the past year, and at 41% an agent exceeded the limits of its permissions.",
+  "The clearest problem is oversight: only 18% have an emergency kill switch for agents that they have actually tested, only 33% can prove where specific data is stored to regulators, and only 20% provide a complete record of AI access to sensitive data within one business day. The survey covered 433 executives at institutions with a thousand employees or more, including 58 from Saudi Arabia and 44 from the UAE.",
+  "Simply put: the Gulf raced ahead of the world in running agents, but the tools to rein them in and track them are still behind them.",
+  "Does your company run AI agents with no tested kill switch?"
+ ]
+}

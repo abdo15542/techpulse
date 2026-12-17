@@ -1,0 +1,22 @@
+{
+ "id": 4622,
+ "slug": "article-4622",
+ "title": "🌍 Two Spanish companies are building \"Earth intelligence\" from satellites!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Satellites"
+ ],
+ "body": [
+  "🌍 Two Spanish companies are building \"Earth intelligence\" from satellites!",
+  "On December 17, Spanish companies Zobel and Multiverse Computing announced a strategic partnership to build \"Earth intelligence\" solutions with artificial intelligence. Zobel collects continuous observation data of the planet from its own constellation of satellites and turns it into tables ready for AI, and its partner specializes in compressing large models and reducing their size and cost while preserving accuracy.",
+  "The targeted sectors: energy, infrastructure, agriculture, supply chains, insurance and the public sector, to understand changes in the physical world and predict what comes next. But the announcement is an exploratory partnership; there is no joint product ready yet, and no announced customers or dates, and the first step is identifying the highest-value applications for companies and governments.",
+  "Simply put: daily satellite images meet cheap compressed models, making decisions about the Earth faster.",
+  "Would you trust agricultural and insurance decisions built on satellite data?"
+ ]
+}

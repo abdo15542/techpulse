@@ -1,0 +1,22 @@
+{
+ "id": 4621,
+ "slug": "article-4621",
+ "title": "🎨 Figma's agent now remembers your preferences and watches video!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Design"
+ ],
+ "body": [
+  "🎨 Figma's agent now remembers your preferences and watches video!",
+  "On December 15, Figma announced nine updates to its smart agent inside the design tool, most notably a memory for each file that carries the project goals and design preferences between conversations so you do not explain them again every time, although the memory is currently limited to a single file, not across projects. You can now also attach a video as a reference for motion, as the agent watches the image and understands the sound.",
+  "The updates include calling the agent inside comments to carry out what the team agreed on, choosing the model and effort level to control credit consumption, queuing successive tasks while it works, building and editing prototypes, and a glass effect on layers. Memory, video, mentions and model choice will arrive gradually over the coming weeks, and the rest are available to those who already have the agent.",
+  "Simply put: the design assistant has become a colleague that remembers your decisions and sees what you want instead of you describing it.",
+  "Do you want your smart assistant to remember each project's preferences?"
+ ]
+}

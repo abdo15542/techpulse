@@ -1,0 +1,22 @@
+{
+ "id": 4617,
+ "slug": "article-4617",
+ "title": "⚛️ French quantum computing enters Saudi Arabia's Humain cloud!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Quantum"
+ ],
+ "body": [
+  "⚛️ French quantum computing enters Saudi Arabia's Humain cloud!",
+  "On December 17, Saudi company Humain, owned by the Public Investment Fund, signed a memorandum of understanding with French quantum computing company Pasqal to integrate its quantum capabilities into the Humain Cloud platform and market them together. The SA1 quantum processor, which works with neutral atoms, is already operating inside Saudi Arabia, and qualified users will be able to develop and test quantum applications on locally hosted hardware.",
+  "The two sides also plan to link the Humain One agentic system with Pasqal's software so tasks are distributed among ordinary processors, graphics processors and quantum processors. The first areas of exploration: optimizing financial portfolios and analyzing risk, scheduling oil and gas production and simulating materials, and planning transport and fleet routes. But it is a memorandum of understanding, not a ready service, and the stated goal is to test where quantum truly outperforms traditional computing.",
+  "Simply put: Saudi Arabia is putting a quantum computer inside its artificial intelligence cloud, and companies will experiment from one place.",
+  "Do you see quantum computing as close to real commercial work?"
+ ]
+}
