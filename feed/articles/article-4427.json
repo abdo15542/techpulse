@@ -1,0 +1,22 @@
+{
+ "id": 4427,
+ "slug": "article-4427",
+ "title": "🧠 One Assistant Chooses Between Two Smart Minds From Two Companies!",
+ "date": "2026-12-17",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MicrosoftCopilot"
+ ],
+ "body": [
+  "🧠 One Assistant Chooses Between Two Smart Minds From Two Companies!",
+  "On December 16, Microsoft began making the French Mistral Large 4 model available inside its Copilot assistant for early access program customers, while also expanding access to Grok models to more organizations outside that program.",
+  "Mistral Large 4 arrives through the teamwork tool, and it is off by default and only works if an organization admin turns it on and accepts the French company's terms, because the model is hosted outside Microsoft's environment and European customer data is processed inside Europe, with a commitment not to use it for training and not to retain it. Grok, meanwhile, works in chat, Word, Excel, PowerPoint, and the agent builder tool, and its setting will switch to on by default on January 21, 2027 for eligible organizations that have not made their own choice, while remaining restricted in Europe until data boundary commitments are available. Both models are billed by usage, and neither per-task prices nor comparison results between them have been published.",
+  "Simply put: the single assistant has become a marketplace where companies' minds compete, and the organization admin is the one who opens the door.",
+  "Would you rather your assistant choose the model itself, or would you choose it for each task?"
+ ]
+}

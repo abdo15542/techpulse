@@ -1,0 +1,22 @@
+{
+ "id": 4449,
+ "slug": "article-4449",
+ "title": "🖼️ One deceptive image could take over your coding server!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖼️ One deceptive image could take over your coding server!",
+  "GitLab issued urgent security updates to address a serious flaw in the ExifTool library it uses to read and delete image data, as specially crafted metadata inside an image can execute software commands on the server when tags are copied.",
+  "The flaw carries the number CVE-2026-151084 and affects library versions from 13.20 to before 13.68, and self-hosted GitLab installations from version 18.7.0, with the fix in versions 19.6.4, 19.5.11 and 19.4.13, while the platform's cloud service is already updated. The practical danger is that any registered user who can upload an image in a comment or project could exploit it to run commands with the service account's privileges, so the company urged every affected installation to update immediately, and whoever assembled their own system must make sure their image library is at version 13.68 or newer. The company also published a detection rule that monitors server logs for previous exploitation attempts.",
+  "Simply put: an image is not always an image, as its hidden data may be an attacking program.",
+  "Do you update your coding server as soon as a serious fix is released, or wait for the maintenance window?"
+ ]
+}

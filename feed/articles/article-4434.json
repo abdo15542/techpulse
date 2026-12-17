@@ -1,0 +1,22 @@
+{
+ "id": 4434,
+ "slug": "article-4434",
+ "title": "📱 Germany Warns Infected Devices Through the Virus Itself!",
+ "date": "2026-12-17",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AndroidSecurity"
+ ],
+ "body": [
+  "📱 Germany Warns Infected Devices Through the Virus Itself!",
+  "On December 16, Germany's Federal Office for Information Security began displaying a warning on the screens of Android devices infected with a backdoor called Keenadu that comes planted from the factory in the system of cheap tablets and their preinstalled apps.",
+  "The trick is that the office redirected the virus's communications with its operators' servers to its own servers since May, so it now sends its commands to the virus itself to draw the warning on screen, the first time it has warned users directly on their devices. The warning does not ask to click a link, or for a password or bank details, does not close before 15 seconds, keeps its reminder in the status bar, and returns after at least eight hours as long as the infection remains. The virus plants itself in the startup process of every app, so it runs inside all apps, and may steal data and secretly operate the camera and microphone, and was observed on more than 220 thousand devices in the first ten months of 2026. No antivirus or factory reset removes it, and its only cure is a clean system update from the manufacturer, and until it arrives, connectivity should be turned off, passwords or banking should not be entered, and they should be changed from another trusted device.",
+  "Simply put: the state hacked the virus's channel to speak to the victim, but cleaning the device is still in the manufacturer's hands.",
+  "Would you trust a cheap tablet from an unknown company to hold your accounts?"
+ ]
+}

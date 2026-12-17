@@ -1,0 +1,22 @@
+{
+ "id": 4450,
+ "slug": "article-4450",
+ "title": "🎟️ A voucher supplier breach exposed 148,000 people's data!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataBreach"
+ ],
+ "body": [
+  "🎟️ A voucher supplier breach exposed 148,000 people's data!",
+  "On December 16, Dutch company VodafoneZiggo announced that an attack on outside company FrontWave, which issues promotional vouchers on its behalf, exposed the data of about 148,000 customers and employees combined, so it temporarily suspended redeeming that supplier's vouchers.",
+  "The exposed data included names and email addresses, and mobile phone numbers and customer identification numbers in some cases, and details of certain vouchers, while it did not include passwords, banking information or home addresses, nor the content of private communications. The company notified the data protection authority, contained the exposure and began contacting those affected, but the cause of the breach, the period of unauthorized access and exactly how much was taken remain undisclosed. The danger is that a fraudster knows your name, number and account number, so impersonates a company employee with a message about a replacement voucher or a small activation fee, so verify any request only through the company's official website or app.",
+  "Simply put: your data at the small voucher supplier can open a door to fraud in your big company's name.",
+  "Do you know how many outside suppliers hold your data at your telecom company?"
+ ]
+}

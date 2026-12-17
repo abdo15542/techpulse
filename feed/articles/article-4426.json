@@ -1,0 +1,22 @@
+{
+ "id": 4426,
+ "slug": "article-4426",
+ "title": "🎬 A Full Minute of Video With Dialogue and Music From One Prompt!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r643-w643-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIVideo"
+ ],
+ "body": [
+  "🎬 A Full Minute of Video With Dialogue and Music From One Prompt!",
+  "On December 15, the PixVerse platform launched its new video-generation model, capable of producing up to 60 continuous seconds with native audio in a single pass, instead of short clips stitched together later.",
+  "A single scene may include up to 40 shots at up to 2K resolution, with characters, places, lighting and camera logic staying coherent throughout the minute, and dialogue, music and effects generated with the picture rather than added afterwards. A video maker can place timestamps accurate to a tenth of a second inside the prompt itself, specifying the moment of a cut, a line or a note as in a screenplay, and the model works from up to 50 reference images, five video clips and five audio clips in a single request, and renders packaging and brand text accurately enough for ads. The company says it ranked first in text-to-video generation in an independent benchmark based on human voting, and that it generates in about a fifth of the time of rival models at about 75% lower cost, but the full-minute mode is still experimental.",
+  "Simply put: AI no longer makes a shot, but a whole scene with its sound.",
+  "Can a one-minute video replace an entire filming crew?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4444,
+ "slug": "article-4444",
+ "title": "💬 Shop and pay inside one chat without leaving it!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Ecommerce"
+ ],
+ "body": [
+  "💬 Shop and pay inside one chat without leaving it!",
+  "On December 16, Korean company Kakao launched the Kanana Business Connect platform, which connects its smart agents to stores' channels in the KakaoTalk messaging app and to their online stores at once, so a company can use AI agents without developing its own system.",
+  "When a customer asks about a product in the store chat, the agent searches the online store in real time and recommends what fits their request, then prepares the order and payment is completed inside the same chat room after linking the store account to the messaging account, without moving to another site or logging in again, but final payment only happens with the user's own approval, and the merchant stays in control of its products, order records and customer data. The service starts with fourteen partners across about twenty brand channels in shopping, food and small stores, and will later expand to coupons, loyalty points, store pickup and delivery.",
+  "Simply put: the messaging app turns into a complete store, and the agent is the salesperson who never sleeps.",
+  "Do you prefer buying inside a chat or from the store's own website?"
+ ]
+}

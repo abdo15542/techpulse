@@ -1,0 +1,22 @@
+{
+ "id": 4429,
+ "slug": "article-4429",
+ "title": "🔗 25 million euros to connect quantum computers with optical fibers!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "🔗 25 million euros to connect quantum computers with optical fibers!",
+  "On December 16, Dutch company QphoX raised 25 million euros, about $29 million, to develop optical links that connect quantum processors to each other over ordinary fibers, instead of each processor remaining an isolated island.",
+  "At the heart of the technology is a quantum transducer that translates the microwave photons superconducting processors work with into optical photons that travel through fibers, so a system can grow by linking several processors with less heat, cost and space, and also connect to control electronics and memory. The company says its technology is used by IBM and the US Air Force Research Laboratory through a partner, and that a second product replacing copper control cables with fibers has been installed at customers and will reach multiple channels in early 2027, then hundreds and thousands of channels. The funding is for research, expanding production and partnerships, and the company's valuation was not disclosed.",
+  "Simply put: a large quantum computer may be built from small processors connected by light, not from one giant machine.",
+  "Do you expect quantum computers to one day connect in networks like the internet?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4425,
+ "slug": "article-4425",
+ "title": "🤖 One Language Lets AI Run Robots and Sensors Safely!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r643-w643-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 One Language Lets AI Run Robots and Sensors Safely!",
+  "On December 16, Anthropic and Arm announced the expansion of an open standard that lets AI agents operate physical devices, from robotic arms to a small temperature sensor, through one interface with safety limits for each device.",
+  "The problem is that every machine in factories, labs and data centers speaks its own language, so developers spent weeks building custom connectors for each device. The new standard lets an agent discover an unfamiliar machine and control it within strict safety rules specific to it, works across whole fleets of mixed-make robots and cameras over the network, and even on a small chip inside a temperature sensor so the agent reads data directly without an intermediary computer. The company says sign-up requests exceeded its expectations 46-fold, and that chip, robot and cloud companies are testing it now, from unifying microscope devices for drug discovery to stabilizing lasers in quantum computers. The standard is still in research preview, and its source will be opened in the coming months.",
+  "Simply put: just as charging ports unified phones, this standard may unify the language of machines with AI.",
+  "Would you trust an AI agent to run the machines of a whole factory?"
+ ]
+}

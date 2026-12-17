@@ -1,0 +1,22 @@
+{
+ "id": 4439,
+ "slug": "article-4439",
+ "title": "💻 A coding agent with 15 million downloads stays open after being sold!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "💻 A coding agent with 15 million downloads stays open after being sold!",
+  "On December 16, platform Replit announced its acquisition of Cline, maker of the open-source coding agent whose downloads have passed 15 million and which more than one hundred thousand developers use daily, in its fourth and largest deal, without disclosing the price.",
+  "The entire Cline team will join Replit immediately, and the code will remain open source under the Apache 2.0 license, but hosted service accounts have closed to new subscribers, and current credits and subscriptions will stop on January 15, 2027. The deal's value is that Replit works in the cloud while Cline works inside companies' machines and programmers' editors, giving enterprises control over where the agent runs and which model drives it, whether commercial or open-weight. The company says improving the agent's harness alone raised an open model's score in its internal test from 77.5% to 88.8%.",
+  "Simply put: the open code stays for everyone, but the paid service around it is what gets sold and shut down.",
+  "Would you trust a coding agent running inside your company's machine more than a cloud agent?"
+ ]
+}

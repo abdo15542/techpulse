@@ -1,0 +1,22 @@
+{
+ "id": 4442,
+ "slug": "article-4442",
+ "title": "🔒 A backdoor that only works on a device the attacker approved!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Malware"
+ ],
+ "body": [
+  "🔒 A backdoor that only works on a device the attacker approved!",
+  "On December 15, researchers revealed a new backdoor called PendLock, written in the Rust language, spotted in two breaches of organizations in Britain and Italy, which only works on the device the operator personally approved.",
+  "The program sends the device's fingerprint and waits in a standby state; if the attacker approves, they send it the main payload encrypted with a new key and bound to that device's name alone, so if it is moved to any other device it stops immediately, thereby escaping inspection environments and file-fingerprint detection because every copy is different. In Britain, endpoint protection stopped the execution attempts, but in Italy it actually ran. The backdoor supports forty commands including stealing passwords, capturing the screen and logging keystrokes, and it does not install itself on disk but lives in memory. Entry is suspected to have been through two flaws in backup software, without final confirmation.",
+  "Simply put: the attacker now inspects their victim before attacking, to vanish from researchers' eyes.",
+  "Are file fingerprints enough to catch malware that generates a unique copy for each victim?"
+ ]
+}

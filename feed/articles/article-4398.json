@@ -1,0 +1,22 @@
+{
+ "id": 4398,
+ "slug": "article-4398",
+ "title": "🚨 A 10-Out-of-10 Firewall Flaw Exploited Since November!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 A 10-Out-of-10 Firewall Flaw Exploited Since November!",
+  "On December 16, Cisco disclosed a critical 10-out-of-10 vulnerability in the VPN web server of its firewalls, allowing a remote attacker with no credentials at all to run commands on the device with the highest privileges.",
+  "The flaw lies in internal memory handling, and an attacker exploits it with specially crafted web requests, crashing the device or taking complete control of it. Worse, the company learned the flaw had been actively exploited since November, weeks before its announcement, and hardening releases issued in September close it, so anyone who delayed updating stayed exposed all that time. There is no temporary workaround; the only solution is installing the corrected release, and on the same day the company disclosed four other vulnerabilities in its remote-access service with scores up to 7.4. A firewall is the front door of a company's network, so if an attacker controls it, they decide who gets in and who gets out.",
+  "Simply put: the gatekeeper itself had been compromised for a month, and only an update closes the door.",
+  "Do you update your network devices as soon as patches arrive, or put it off?"
+ ]
+}

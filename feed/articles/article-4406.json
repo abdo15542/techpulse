@@ -1,0 +1,22 @@
+{
+ "id": 4406,
+ "slug": "article-4406",
+ "title": "🌍 A Living Video World That Obeys Your Written Commands in One Second!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🌍 A Living Video World That Obeys Your Written Commands in One Second!",
+  "On December 15, Chinese company Alibaba launched HappyOyster 1.5, a world model that generates live video you can direct with written commands as it is generated, changing characters, actions, plot, and scene without stopping the world.",
+  "The model accepts text, image, and audio, and continuously generates 720p video with synchronized sound for more than three minutes in a single session. A written command reaches the screen in about one second, and movement and viewpoint-change commands in about half a second. Its 3D spatial memory fixes the scene's structure, objects, and their relationships in a single coordinate system, so if a character returns to the frame after disappearing, it remembers their appearance and place, and it was trained to continue from its own generated frames to correct its drift and reduce image flicker and distorted details. You can try it on its website with 200 free credits on sign-up and every day, and its API will soon support continuous generation of up to ten minutes.",
+  "Simply put: you write 'drop a cake from the sky' and the world drops it in front of you a second later.",
+  "What is the first command you would write to a living video world?"
+ ]
+}

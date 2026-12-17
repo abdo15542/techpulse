@@ -1,0 +1,22 @@
+{
+ "id": 4413,
+ "slug": "article-4413",
+ "title": "🦾 A Robotic Arm Draws With a Pen, Then Sorts Warehouse Parcels!",
+ "date": "2026-12-16",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 A Robotic Arm Draws With a Pen, Then Sorts Warehouse Parcels!",
+  "On December 16, AMC Robotics showed off its Nova Arm robotic arm at an event alongside one of the world's biggest AI conferences, an arm that uses computer vision to pick up and sort warehouse parcels.",
+  "In the demo, the arm drew a shape on a whiteboard with an orange pen held in its gripper, to show how precisely it can guide the tip of a tool to the desired point. On the sorting line it uses the same control to guide the gripper to the spot the vision system chooses on each parcel, whether a flat envelope or a bulky box. The practical problem is that a parcel can land on the conveyor belt in any orientation, so the arm must decide where to grip it firmly and how to lift it without dropping it. The arm is already deployed at a logistics company, and the company is preparing a wider rollout and looking for customers and partners to integrate it into existing sorting lines. The company also has a wheeled quadruped robot for security patrols and inspecting sites such as data centers, warehouses and industrial facilities.",
+  "Simply put: an arm that sees the parcel and chooses its grip point by itself, and its precision showed in a pen drawing.",
+  "Do you expect robots to sort all shipping companies' parcels soon?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4455,
+ "slug": "article-4455",
+ "title": "🎨 One switch turns off generative AI in your photo editor!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Photography"
+ ],
+ "body": [
+  "🎨 One switch turns off generative AI in your photo editor!",
+  "Adobe began rolling out on December 16 a new setting in Photoshop and Lightroom that turns off all generative AI features at once, by unchecking the 'Enable generative AI features' option in the settings menu, after complaints from photographers and creators who asked for a clear off switch.",
+  "The setting requires updating Photoshop to version 28.1, Lightroom Classic to 16.1 and Lightroom to 10.1, and works on desktop and web, disabling tools such as Generative Fill, Generative Remove and Generative Expand and graying out their options, while AI features that do not generate new content, such as object selection and masks, keep working. The setting will reach the drawing and publishing programs in January, and the video editing and effects programs in the spring, and the company is working on disabling selected features instead of everything at once, and on controls for enterprise administrators. The company says a third of Lightroom users use the generative features and that Generative Fill is among the five most used features in Photoshop.",
+  "Simply put: AI has become an option you can switch off, not an imposed guest in your photo.",
+  "Would you turn off generative AI in your photo editor, or do you use it every day?"
+ ]
+}

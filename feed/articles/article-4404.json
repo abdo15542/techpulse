@@ -1,0 +1,22 @@
+{
+ "id": 4404,
+ "slug": "article-4404",
+ "title": "🍜 One Workspace Bringing Together the Programmer, Their AI Agent, and Their Decisions!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CodingAgents"
+ ],
+ "body": [
+  "🍜 One Workspace Bringing Together the Programmer, Their AI Agent, and Their Decisions!",
+  "On December 15, GitHub launched an invite-only technical preview of Noodles, a live workspace bringing together humans and coding agents, where notes, prototypes, whiteboards, decisions, and task lists live alongside the code repositories themselves.",
+  "The idea is that important decisions usually get lost in chat threads and old documents until the same discussion starts all over again, whereas here every decision is recorded alongside its plans and prototypes, with its owner, date, and reason, so a new member or coding agent later understands what was decided and why. The workspace includes clickable interactive prototypes for testing ideas before writing real code, shared pages that start private and are shared when ready with inline comments, task lists that turn into work issues tracked through to code merging, and whiteboards for drawing and diagrams next to specifications. In the browser, the coding assistant helps with drafting, review, and turning plans into lists, and coding agents on your device connect through a dedicated extension to read the workspace, take on tasks, and post progress updates there. Access is by invitation through a waitlist that does not guarantee acceptance, and assistant features consume paid AI credits.",
+  "Simply put: one decision notebook that humans and agents read together, so the reason for any choice is never lost.",
+  "Do you want a coding agent to share your team's decision notebook?"
+ ]
+}

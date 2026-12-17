@@ -1,0 +1,22 @@
+{
+ "id": 4397,
+ "slug": "article-4397",
+ "title": "🛡️ Security AI Finds More Than 100 Critical Flaws in 48 Hours!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ Security AI Finds More Than 100 Critical Flaws in 48 Hours!",
+  "On December 16, Google unveiled Gemini Titanium, a model specialized in cybersecurity, saying it helped five security researchers discover more than 100 previously unknown critical vulnerabilities in widely used software in just 48 hours.",
+  "The model can find vulnerabilities, determine whether attackers can exploit them, generate fixes for them, analyze malware, and carry out security assessments of enterprise systems on its own. In early results announced by the company, it found vulnerabilities on the first attempt 92.2% of the time in one test, fixed them in 76.9% of cases in another, and scored 99.2% at reverse-engineering software, while using 40% fewer external tool calls and 16% fewer processing tokens than its previous model on some enterprise security tasks. The model will not reach the public or most of the company's customers, only trusted organizations under a restricted-access program, because its capabilities could also help attackers.",
+  "Simply put: a smart guard that finds the flaw, tests how dangerous it is, and suggests a fix, but is kept behind a locked door.",
+  "Would you trust an AI to fix your software's vulnerabilities on its own?"
+ ]
+}

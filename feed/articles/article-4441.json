@@ -1,0 +1,22 @@
+{
+ "id": 4441,
+ "slug": "article-4441",
+ "title": "🐧 A flaw since 2018 makes any user system administrator!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Linux"
+ ],
+ "body": [
+  "🐧 A flaw since 2018 makes any user system administrator!",
+  "On December 16, researchers revealed the DirtyWrap flaw in the cryptography module inside the Linux kernel, allowing any ordinary user without privileges to become full system administrator, and it has existed since kernel release 4.20 in December 2018.",
+  "The bug is that the write pointer in cryptography memory can remain in the wrong position, so the system writes the attacker's data over the cached in-memory copy of a file they can only read, such as the user-switching program that runs with administrator privileges, granting them full privileges on its next run, while the file on disk stays intact. The publicly released exploit succeeded on six major distributions with their default settings, and can even escape from containers to the host machine on some distributions. The fix was released on December 14 for all stable branches, and the solution is installing a patched kernel and rebooting, or temporarily preventing the cryptography module from loading until the update arrives.",
+  "Simply put: a small eight-year-old error in a memory pointer demolishes the whole wall of privileges.",
+  "Do you update your server kernel as soon as a fix is released, or wait for the maintenance window?"
+ ]
+}

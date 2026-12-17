@@ -1,0 +1,22 @@
+{
+ "id": 4423,
+ "slug": "article-4423",
+ "title": "📱 Twenty Smart Requests a Day, Then Pay or Wait for Tomorrow!",
+ "date": "2026-12-16",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r643-w643-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Smartphones"
+ ],
+ "body": [
+  "📱 Twenty Smart Requests a Day, Then Pay or Wait for Tomorrow!",
+  "Apple placed daily limits on requests to its AI assistant Siri that are processed on its servers, and tied raising the limit to paid cloud storage subscriptions, so the stronger AI became a commodity sold by the day.",
+  "Each device has its own daily quota, and when it runs out, advanced multi-step requests stop until around midnight, while simple requests like setting an alarm keep working. The company does not announce the number and calls it generous, but a researcher who examined system logs found that the free quota for advanced requests fell in his test from 320 to 20 requests a day, a cut of about 94%, a figure not officially confirmed. The limits also include AI photo-editing tools, cloud models in Shortcuts and third-party apps using the company's models, and the cheapest storage plan does not raise the limit at all, while larger plans raise it up to twentyfold at the top. The limits came with an update that made the assistant far more powerful, able to search a thousand messages, photos and files with a single request.",
+  "Simply put: as soon as the assistant became truly useful, it got a meter.",
+  "Would you pay a monthly subscription for more AI requests on your phone?"
+ ]
+}

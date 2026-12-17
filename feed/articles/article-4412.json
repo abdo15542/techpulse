@@ -1,0 +1,22 @@
+{
+ "id": 4412,
+ "slug": "article-4412",
+ "title": "🤖 One Framework Lets a Robot Navigate, Grab, Cooperate and Improve!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🤖 One Framework Lets a Robot Navigate, Grab, Cooperate and Improve!",
+  "On December 16, the robotics lab of Chinese company Horizon Robotics launched HoloAgent 1, a framework that brings robot navigation, handling objects, single-robot execution and cooperation between different types of robots into one system, working both in simulation and on real robots.",
+  "The framework carries large models' decision-making ability through every stage of a task: planning, tool scheduling, execution checking and task control, adjusting the plan based on what the robot sees on site and the results of its previous steps. It also supports repeated offline self-improvement: it analyzes execution logs, identifies the causes of failure, improves the orchestration layer around the model, then re-evaluates to keep raising the task success rate. According to the company's figures, improving the orchestration layer alone raised path-following success in a navigation test from 80% to 86% without changing the planning model, and reached 93% after tuning the model and reasoning level, just one point below the human benchmark. In an object-handling test, connecting the framework alone raised the success of a model with no additional training from 25.5% to 39.5% without updating the base model's weights.",
+  "Simply put: half of a robot's intelligence lies in organizing its steps and reviewing its mistakes, not in the model alone.",
+  "Do robots learn from their mistakes faster than humans?"
+ ]
+}

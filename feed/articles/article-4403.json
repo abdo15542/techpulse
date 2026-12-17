@@ -1,0 +1,22 @@
+{
+ "id": 4403,
+ "slug": "article-4403",
+ "title": "🎨 AI Images, Video, and Music in Your Browser With No Server!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🎨 AI Images, Video, and Music in Your Browser With No Server!",
+  "On December 15, Hugging Face launched the Diffusers.js library, which runs image, video, and music generation models locally in your browser on your device's graphics card, with no server and no access key, so neither your prompts nor your results leave your device.",
+  "The first beta release includes eight model families: six for images, editing, and upscaling, one for video, and one for music, and it reads the same model files their authors publish with no conversion step. The library runs on 257 graphics kernels optimized for the browser and needs a browser supporting modern WebGPU graphics technology, preferably Chrome or Edge. The cost shows on the first visit: downloading a model ranges from 3.6 to 13.1 gigabytes, then it is cached for later visits, and the library's interface may change because it is still in beta. In return, generation after that is free, and developers pay no server costs for every image their visitors create.",
+  "Simply put: your computer becomes the server, and the AI runs with you, not at the company.",
+  "Do you prefer generating images on your own device or on company servers?"
+ ]
+}

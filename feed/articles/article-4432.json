@@ -1,0 +1,22 @@
+{
+ "id": 4432,
+ "slug": "article-4432",
+ "title": "🗄️ An Attacker Stole Backups of 26 Databases and Hunted the Signing Key!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Redis"
+ ],
+ "body": [
+  "🗄️ An Attacker Stole Backups of 26 Databases and Hunted the Signing Key!",
+  "On December 16, Redis confirmed that an attacker used compromised GitHub tokens on December 14 to add a malicious workflow to its public and internal repositories, exposing limited credentials, and the attacker pulled 8.4 megabytes of backups of twenty-six small databases sold through external services.",
+  "The breach began on December 13 from a software test results management service, then used a compromised access key to read stored credentials, and the next day ran unauthorized code on build and test systems. The company disabled GitHub automation in 208 repositories by December 15, replaced three release app keys, and found no confirmed tampering with its packages or container images in the reviewed logs, with the release review ongoing. Most dangerously, the Linux package signing key was within reach of the build environment, so the company replaced it with two separate keys for the two package systems and re-signed the data, and now generates signatures in a cloud key management service that keeps private keys outside build automation. Anyone installing or updating from the company's package server must remove the old key and configure the replacement before the next update.",
+  "Simply put: breaching build systems threatens the trust of everyone who installs the software, not just the company.",
+  "Do you verify package signatures before installing them on your server?"
+ ]
+}

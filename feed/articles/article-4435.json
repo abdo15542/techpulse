@@ -1,0 +1,22 @@
+{
+ "id": 4435,
+ "slug": "article-4435",
+ "title": "🛡️ $10.35 million to protect Bitcoin from a quantum computer!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Bitcoin"
+ ],
+ "body": [
+  "🛡️ $10.35 million to protect Bitcoin from a quantum computer!",
+  "On December 16, American Fortress raised a total of $10.35 million across four rounds, at a $150 million valuation, to build protection for Bitcoin wallets against coming quantum computer attacks.",
+  "The risk is that a wallet's public address exposes a key from which a powerful quantum computer could derive the private key and steal the money, and banking sources estimate that about 6.5 million bitcoin, a third of the supply, is exposed to this risk. The company's solution replaces the long address with a readable name that hides the wallet's identity, with quantum-resistant mathematical proofs that prove ownership of the coins without revealing the address or balance, working across 13 blockchains through a software update without moving funds to a new wallet. The next step is an independent audit of the protocol, then tools for Bitcoin wallet developers in the first quarter of next year if the audit succeeds.",
+  "Simply put: instead of moving your coins to flee the quantum computer, you hide your address and prove ownership without exposure.",
+  "Would you move your coins today as a precaution, or wait until the danger is truly near?"
+ ]
+}

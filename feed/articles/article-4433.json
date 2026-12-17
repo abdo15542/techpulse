@@ -1,0 +1,22 @@
+{
+ "id": 4433,
+ "slug": "article-4433",
+ "title": "✈️ An Open Hacked Server Exposed 742 Thousand Flight Bookings and Cards!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataBreach"
+ ],
+ "body": [
+  "✈️ An Open Hacked Server Exposed 742 Thousand Flight Bookings and Cards!",
+  "Researchers discovered an open server belonging to the attacker himself holding more than 742 thousand booking records for the American airline Frontier, some with full payment card data, and the findings were published on December 16, while the company was notified on October 2 and has not yet commented.",
+  "The records in nine files span from 2018 to September 2026, and include full names, phones, email, addresses, booking references, departure and arrival airports, and booking and modification times, and the number of records does not mean the number of individual travelers. The server was found exposed on September 15 and shut down on September 25, and it is not known when the attacker first entered, how long he stayed, or who else accessed the files. Exploit code on the server points to secrets from a leaked configuration file used to forge a login cookie to bypass authentication, then a known code execution flaw in old versions of a content management system whose support ended in September 2023, and a backdoor disguised as a programming interface. The danger is twofold: card fraud, and convincing phishing messages that know your name and your real trip.",
+  "Simply put: unsupported software on a company website can open an archive of years of bookings.",
+  "Do you monitor your card statement after every travel booking?"
+ ]
+}

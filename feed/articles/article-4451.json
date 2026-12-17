@@ -1,0 +1,22 @@
+{
+ "id": 4451,
+ "slug": "article-4451",
+ "title": "💳 A card processor breach exposed cardholders' addresses!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Crypto"
+ ],
+ "body": [
+  "💳 A card processor breach exposed cardholders' addresses!",
+  "On December 16, cryptocurrency trading platform Bybit notified its current and former cardholders that outside card processor Thredd suffered unauthorized access, exposing, depending on each customer, names, email addresses, phone numbers and the postal addresses the cards were sent to.",
+  "The platform said passwords, balances and funds were not affected, and that its account systems were never shared with the processor in the first place, so it holds no trading records or account identifiers, and the processor itself does not hold customers' money but passes payment transactions between the card issuer and payment networks. But the notice did not mention how many were affected, when the access occurred, which regional card programs it included, or whether records of the processor's other clients were touched. The danger of the postal address specifically is that, with name and phone, it makes a convincing scam message and pinpoints the location of a person known for their interest in cryptocurrency, so beware any message asking for your card details or to transfer your money.",
+  "Simply put: the money was safe this time, but a list of addresses does not expire.",
+  "Does a leak of your postal address worry you more than a leak of your email?"
+ ]
+}

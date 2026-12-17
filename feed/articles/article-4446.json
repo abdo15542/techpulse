@@ -1,0 +1,22 @@
+{
+ "id": 4446,
+ "slug": "article-4446",
+ "title": "🦾 A two-wheeled robot feeds a production line every hour!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 A two-wheeled robot feeds a production line every hour!",
+  "Reports on December 16 revealed details of testing the iBot 2.0 robot, with two arms and a two-wheeled base, at the Siemens factory in the German city of Amberg, where it takes over a task that was manual: feeding a relay production line with metal connector parts and plastic housings.",
+  "The robot picks up a box of components, moves it several meters, empties it into the feeding mechanism and returns the empty box to its station, in a cycle allotted six minutes, covering nine pickup stations that need feeding once every hour, a boring task for a worker who spends most of their time waiting. The company redesigned the box's grip point so one gripper works for both states, drew a dedicated path for the robot and surrounded it with a fence because it does not yet have European safety certification. The test is at its intermediate stage, and the next step is linking the robot to the line's control system so it starts and stops according to production needs, before any full commercial deployment.",
+  "Simply put: a human-like robot does not need legs if the factory floor is flat.",
+  "Do you prefer a cheaper two-wheeled robot or one with legs that climbs stairs?"
+ ]
+}

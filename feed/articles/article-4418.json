@@ -1,0 +1,22 @@
+{
+ "id": 4418,
+ "slug": "article-4418",
+ "title": "⚖️ A Billion-Dollar Fine for Running AI for Children Without Parents' Permission!",
+ "date": "2026-12-16",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r643-w643-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ChildPrivacy"
+ ],
+ "body": [
+  "⚖️ A Billion-Dollar Fine for Running AI for Children Without Parents' Permission!",
+  "Google agreed to pay $1 billion to settle US allegations that it turned on its AI assistant Gemini by default for children under thirteen without clearly notifying parents or obtaining their consent.",
+  "The regulator says the company integrated the assistant into its children's search without giving parents or schools a button to turn it off, that its notices to parents hid the activation behind vague phrases and 'show more' buttons, and that its internal tests showed the same version offered to teenagers could answer children on topics unsuitable for their ages. The fine is the largest in the history of US children's privacy law, and the settlement requires the company to offer a search version with no AI assistant for those under thirteen, give parents a tool to turn Gemini on and off, and delete children's data collected through it unless parents agree to its retention. The settlement still needs a judge's signature to become legally effective.",
+  "Simply put: turning on AI for a child is the parents' decision, not the company's.",
+  "Should AI be off by default in children's accounts?"
+ ]
+}

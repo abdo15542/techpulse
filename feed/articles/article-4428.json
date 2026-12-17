@@ -1,0 +1,22 @@
+{
+ "id": 4428,
+ "slug": "article-4428",
+ "title": "🛒 A Store Recognizes Your Smart Agent and Sells to It Instead of You!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🛒 A Store Recognizes Your Smart Agent and Sells to It Instead of You!",
+  "On December 16, Adobe launched tools that help brands recognize personal smart agents shopping on behalf of customers, serve them, and complete sales to them instead of treating them as suspicious bots.",
+  "The tools show the store the volume of agent visits, what they are searching for, and how they reach the brand, pinpoint where they get stuck inside the site and suggest fixes, and generate skills that help them find information and perform tasks through a protocol that verifies the agent's identity and works under the user's instructions. The new commerce agent recognizes the visiting agent, understands purchase intent, and offers a personalized experience, and with the merchant's and user's approval it shows suitable recommendations, prices, and offers, while the merchant remains in control of products, prices, and permitted actions, and can display a product without selling it. The idea is that a brand now speaks to three parties: the human, the AI models that recommend, and the personal agent that carries out the purchase.",
+  "Simply put: the store's next customer may not visit the site in person at all, but send an agent instead.",
+  "Would you trust a smart agent to buy in your name if the store controls what it shows it?"
+ ]
+}

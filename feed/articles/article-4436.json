@@ -1,0 +1,22 @@
+{
+ "id": 4436,
+ "slug": "article-4436",
+ "title": "🔐 A coding-agent maker buys its second security company in two months!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔐 A coding-agent maker buys its second security company in two months!",
+  "On December 16, Cognition, maker of the Devin coding agent, announced it was buying security firm Zellic, known for auditing cryptocurrency projects, along with its autonomous agent for testing application security, without disclosing the deal value.",
+  "Zellic has worked for major projects such as Zcash, the Solana Foundation and Polymarket, and it is the second security company Cognition has bought in less than two months, after a firm specializing in securing code written by AI. The company sees the next six to twelve months as the most dangerous security period companies have faced, with swarms of malicious agents attacking every system nonstop, and offense adopting AI faster than defense stuck in thirty-year-old techniques. Its new product unleashes swarms of agents that probe a company's vulnerabilities from different permission levels, then another agent fixes them.",
+  "Simply put: whoever makes an agent that writes code now buys whoever attacks the code before the criminals do.",
+  "Would you trust an AI agent to test your company's security and fix its flaws on its own?"
+ ]
+}

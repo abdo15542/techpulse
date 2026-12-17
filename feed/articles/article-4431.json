@@ -1,0 +1,22 @@
+{
+ "id": 4431,
+ "slug": "article-4431",
+ "title": "🔑 One Leaked Key Stole the Secrets of an Entire Programming Language!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "JuliaLanguage"
+ ],
+ "body": [
+  "🔑 One Leaked Key Stole the Secrets of an Entire Programming Language!",
+  "On December 16, the Julia programming language project revealed that an apparently AI-assisted attacker stole live secrets from its build and distribution systems, because a sealing key exposed in a May incident was reused for the whole ecosystem's secrets and then leaked again in the output of a metrics repository.",
+  "The stolen items include four Amazon cloud keys, two publishing tokens for software packages, one publishing key, a broad storage key that was theoretically able to overwrite package server files, and a key for hashing server log addresses. Usage attempts of between 154 and 205 requests were recorded on each cloud key, mostly to collect data or run AI inference, and most failed due to narrow permissions, and the publishing token was not used according to the logs. The project's checks found no tampered files or malicious releases, but logging gaps do not rule out theft of server access logs for the last thirty days. The secrets and a signing key were revoked, revocation of a signing certificate was requested, and operating systems may refuse to run old versions, so the advice is to update to the latest supported release. This is the second theft of build secrets in the project this year.",
+  "Simply put: reusing a key that was exposed once turned a small leak into a wide theft.",
+  "Do you reuse a password that was once exposed on other accounts?"
+ ]
+}

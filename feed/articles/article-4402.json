@@ -1,0 +1,22 @@
+{
+ "id": 4402,
+ "slug": "article-4402",
+ "title": "👁️ A Robot Works Inside the Eye With 5-Micron Precision!",
+ "date": "2026-12-16",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MedicalRobotics"
+ ],
+ "body": [
+  "👁️ A Robot Works Inside the Eye With 5-Micron Precision!",
+  "On December 15, Horizon Surgical announced that its Polaris robot had completed cataract surgeries for ten patients in a first-in-human trial with no complications, and it is working with U.S. regulators and planning further studies before seeking approval.",
+  "The operations took place in October 2025, five under the surgeon's control and five in a supervised autonomy mode. The system combines a digital microscope, optical coherence tomography imaging of the eye, and machine learning with a robotic arm the company says works at a scale of 5 microns, versus about 100 microns for the most skilled surgeons, twenty times more precise. About five million cataract surgeries are performed each year in the United States alone, most still manual, with results varying by surgeon skill and case complexity. The robot is still experimental and not approved for commercial sale, and the goal is to reduce variation between operations, not replace the surgeon.",
+  "Simply put: a robotic hand twenty times steadier than a human one, with the surgeon still in charge.",
+  "Would you accept a robot helping with your eye surgery?"
+ ]
+}

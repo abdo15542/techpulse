@@ -1,0 +1,22 @@
+{
+ "id": 4443,
+ "slug": "article-4443",
+ "title": "📱 Your smart agent on your computer is now in your pocket!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "📱 Your smart agent on your computer is now in your pocket!",
+  "On December 16, Nous Research launched the Hermes Mobile app for iPhone, Android phones and tablets, to run and follow its smart agent Hermes away from the office, after a limited trial phase that began in late October.",
+  "The app is not a separate new agent, but a control window for the agent you already set up: chat, scheduled recurring tasks the agent carries out instead of reminding you about them, switching the model provider that drives it, access to the device it runs on, and connections to text, image and video models and tools. The app connects to your own agent gateway whether you host it yourself on your computer or server, staying in control of your data and settings for free, or use the paid cloud hosting without managing a server. At the same time, the company refreshed its desktop app and launched a web version, and the agent itself is built on an open-source foundation.",
+  "Simply put: the phone has become a remote control for an agent running on your own device, not only in the company's cloud.",
+  "Do you prefer an agent you host yourself or a ready cloud service?"
+ ]
+}

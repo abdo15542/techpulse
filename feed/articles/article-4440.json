@@ -1,0 +1,22 @@
+{
+ "id": 4440,
+ "slug": "article-4440",
+ "title": "🌐 80 billion text units to build an AI that speaks its country's language!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AI"
+ ],
+ "body": [
+  "🌐 80 billion text units to build an AI that speaks its country's language!",
+  "On December 16, Vietnamese AI company Viettel announced its language model ViAI 1.3, built on the open Nemotron 3 Super model, after intensive training exceeding 80 billion Vietnamese text units across all training stages.",
+  "The company did not settle for fine-tuning a ready model, but designed a complete end-to-end training pipeline with help from experts at the base model's maker, so its model topped Vietnamese knowledge and safety tests among open models of similar size, while keeping strong performance in English, reasoning and coding. The model already works in a legal app answering citizens about land, labor, taxes and family matters while citing the texts of laws, and in a court assistant used by more than 15,000 judicial staff that has recorded more than 3.4 million uses and eased judges' workload by about 30%, according to the company.",
+  "Simply put: sovereignty in AI does not mean building everything from scratch, but owning the training, the data and the application.",
+  "Does Arabic need a sovereign model trained on its countries' laws?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4422,
+ "slug": "article-4422",
+ "title": "🚗 Your Car Drives Itself With Free Open-Source Software!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r643-w643-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SelfDriving"
+ ],
+ "body": [
+  "🚗 Your Car Drives Itself With Free Open-Source Software!",
+  "On December 15, comma launched version 1.0 of its open-source driver-assistance system, ten years after the first beta version, so that speed, braking and steering all come from a single smart model.",
+  "The system is free and runs on a small device mounted on the windshield costing $999 and installed in five minutes, supporting more than 350 car models. The new part is that automatic speed control has left beta and become the default: the car stops at a red light, slows in curves, chooses a speed suited to the scene, and blends the model's predictions with radar measurements for smooth following of the car ahead. The model was trained on 10 million minutes of human driving video, and the driver chooses a calm, standard or sporty driving personality. But it is not full self-driving: there is no navigation in it, and the driver must watch the road, signal lane changes and be ready to intervene at any moment, while the system monitors their attention.",
+  "Simply put: an upgrade for your current car instead of buying a fully self-driving one.",
+  "Would you trust open-source software to brake your car at a traffic light?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4409,
+ "slug": "article-4409",
+ "title": "🖥️ One Cabinet Holding 192 Chinese AI Accelerators!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIChips"
+ ],
+ "body": [
+  "🖥️ One Cabinet Holding 192 Chinese AI Accelerators!",
+  "On December 15, Chinese company Sugon unveiled a liquid-cooled computing cabinet holding 192 domestically made DCU 4G AI accelerators, linked so any accelerator can reach any other in a single step.",
+  "The company says the cabinet delivers 1.2 exaflops in a compact number format and 0.6 exaflops in a wider format, with unified memory of 55.3 terabytes and total bandwidth of about 1.38 petabytes per second. The chip itself carries 288 gigabytes of fast memory and consumes 3,000 watts, more than double its strongest American rival per chip, with performance about 63% of it in some formats according to the company itself. The idea is to compensate for a single chip's lag with more of them tightly linked and sharing memory. The company also showed a design for a cluster of about 100,000 chips, but it is a design on paper, not a working machine; no customer buying the cabinet was announced, all figures come from the company with no independent testing, and the chips are still engineering samples for key customers with no wide sales yet. Reports estimate the full cabinet consumes more than a megawatt and weighs more than four tons.",
+  "Simply put: if your chip lags behind the rival, link 192 of them in one box and pay the electricity bill.",
+  "Can sheer numbers make up for a single chip's lag?"
+ ]
+}

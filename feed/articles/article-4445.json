@@ -1,0 +1,22 @@
+{
+ "id": 4445,
+ "slug": "article-4445",
+ "title": "🎁 A supplier breach stole entire stores' customer data!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataBreach"
+ ],
+ "body": [
+  "🎁 A supplier breach stole entire stores' customer data!",
+  "On December 16, companies in New Zealand and Australia confirmed that hackers reached their customers' data through outside suppliers, not through their own systems, stealing names, email addresses, phone numbers, shipping and billing addresses and gift card codes, without passwords or payment data.",
+  "In the first case, the system of an electronic gift card provider for a hotels and casino company was breached, and in the second, the system of a company managing store reviews and loyalty programs, affecting several clothing and footwear brands; one of them learned of the breach on December 13, and the privacy commissioner was notified. The supplier closed the hacker's access, strengthened protection and brought in outside experts, and the number of those affected is still unknown. The practical danger is that a fraudster knows your name, address and real order details, so sends a scam message that looks genuine asking for payment or card details, so only pay through the store's official channels and do not reply to messages asking for your data.",
+  "Simply put: your data sits with the weakest supplier the store deals with, not with the store alone.",
+  "Do you know how many outside companies hold your order data?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4410,
+ "slug": "article-4410",
+ "title": "⚡ €31 Million for AI Centers Built Where the Electricity Is!",
+ "date": "2026-12-16",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCenters"
+ ],
+ "body": [
+  "⚡ €31 Million for AI Centers Built Where the Electricity Is!",
+  "On December 15, French startup Calcor raised €31 million in seed funding to build AI data centers in Europe next to existing power sources instead of waiting for new grid connections.",
+  "The problem is that connecting a new data center to the grid in major European cities like Paris can take seven to ten years, while construction itself takes only a year or two. The company's solution is partnering with independent power producers and industrial companies to build centers on old industrial land next to existing or idled plants, using the grid connections, transformers, and land already there, so a single site combines power generation, storage, and AI computing. The company aims to cut the time from site selection to operational readiness to about two years, versus an average of six years for traditional projects. The funding will cover developing its projects through 2027, preparing its first sites for construction, and securing infrastructure financing for them, because seed funding alone does not build a complete center.",
+  "Simply put: instead of waiting ten years for electricity, take the computers to where the electricity already is.",
+  "Will electricity availability matter more than chip speed in the AI race?"
+ ]
+}
