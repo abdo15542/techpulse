@@ -1,0 +1,22 @@
+{
+ "id": 4592,
+ "slug": "article-4592",
+ "title": "🤖 Robots became most web page visitors in 2026!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Internet"
+ ],
+ "body": [
+  "🤖 Robots became most web page visitors in 2026!",
+  "Cloudflare announced on December 16 in its annual review that about 60% of web page requests across its network in 2026 came from robots, not humans. This did not happen because people left the internet: human requests grew 27% on sites with steady traffic, but automated program requests jumped 94% and overtook them.",
+  "The biggest source of verified robot traffic is still Google's search-engine crawlers, but their share fell from 37% in January to 26% in November as other AI companies rose. The share of search crawlers tripled to about 19% of verified robot requests in November, followed closely by crawlers gathering training data for AI models at about 18%.",
+  "Simply put: the internet is now read by AI more than it is read by humans.",
+  "Does it bother you that most website visitors today are automated programs?"
+ ]
+}

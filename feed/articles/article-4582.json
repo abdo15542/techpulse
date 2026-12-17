@@ -1,0 +1,22 @@
+{
+ "id": 4582,
+ "slug": "article-4582",
+ "title": "📲 The Hermes app reaches your phone to control your agent remotely!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "📲 The Hermes app reaches your phone to control your agent remotely!",
+  "The official Hermes Mobile app left beta on December 16 for iPhone, iPad and Android. It is a control client, not a new agent: it connects to the Hermes agent you run on your computer, server or in the cloud, and the agent keeps running where it is. From your phone you can chat with it, reply to it and approve its tool calls from notifications or the lock screen, use voice, manage scheduled tasks, and move between multiple agents and devices.",
+  "The app is free to download, and the agent itself is open source and free to self-host, while paid plans cover cloud and hosted models. It requires an iPhone running iOS 26 or later, or Android 9 or later, with a warning about copycat apps carrying the same name: check that the developer is the official company, and if you entered your keys in an unofficial app, revoke them immediately.",
+  "Simply put: the agent runs on your device, and your phone has become the remote for approvals and follow-up.",
+  "Would you approve your agent's actions from a lock-screen notification?"
+ ]
+}

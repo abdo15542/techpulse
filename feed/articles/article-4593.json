@@ -1,0 +1,22 @@
+{
+ "id": 4593,
+ "slug": "article-4593",
+ "title": "🔓 A maximum-severity flaw opens company systems with an admin account!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🔓 A maximum-severity flaw opens company systems with an admin account!",
+  "Security researchers warned on December 16 of active exploitation of a flaw with the maximum severity score of 10 out of 10 in the SAP NetWeaver platform, which runs major companies' operations, despite its fix being released last November. The flaw is in the single sign-on system: the system does not sufficiently verify the signature on login data, so an attacker forges a login request and impersonates any user, even the most powerful admin accounts.",
+  "Researchers spotted the attacks in the second week of December using tools designed specifically for this flaw, with no public exploit code, and the flaw was added on December 16 to the list of actually exploited vulnerabilities, with a repair deadline for federal agencies of December 19. A system is exposed only if single sign-on is enabled and exposed, and the fix alone is not enough without checking admin account login logs.",
+  "Simply put: one forged login signature hands the attacker the keys to the whole company.",
+  "Do you update your company's systems as soon as a security fix is released?"
+ ]
+}

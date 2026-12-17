@@ -1,0 +1,22 @@
+{
+ "id": 4587,
+ "slug": "article-4587",
+ "title": "💾 An AI assistant with 27 billion parameters in a file of just 6 gigabytes!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "💾 An AI assistant with 27 billion parameters in a file of just 6 gigabytes!",
+  "The Loyal team released the Loyal 6GB model on December 16, a personal assistant that runs on your own computer. It contains 26.9 billion parameters but is compressed into a single file of just 6.16 gigabytes, 8.7 times smaller than the same model at full precision, which is 53.8 gigabytes. The secret is that most of its weights are stored with only three values: -1, 0 or +1, instead of long numbers for each weight.",
+  "The model keeps a huge context window of 262,000 tokens, reasons before answering and calls tools to complete tasks. In its makers' six tests it outperformed the original model and a similar compressed competitor, but these are the company's figures with no independent verification yet. It is still in training and needs a modified version of the runtime software, so it does not work with one click in the usual apps.",
+  "Simply put: a large assistant's brain is now the size of a movie file, and it runs on your device without sending your questions to a cloud.",
+  "Would you prefer an assistant that runs on your device alone to protect your privacy?"
+ ]
+}

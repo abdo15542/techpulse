@@ -1,0 +1,22 @@
+{
+ "id": 4589,
+ "slug": "article-4589",
+ "title": "🚪 The biggest websites cut blocking of ChatGPT agents by half!",
+ "date": "2026-12-17",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🚪 The biggest websites cut blocking of ChatGPT agents by half!",
+  "OpenAI said on December 16 that the rate at which the internet's 1,000 biggest websites block its browsing ChatGPT agent fell by more than half within a few weeks in November, after it persuaded site owners to open the door to it. But the company did not publish the rate before or after the drop, and no independent party has verified the figure.",
+  "The reason for the acceptance is that the agent's browser now signs its requests with a digital signature that major bot-management companies verify automatically, so a site can tell a verified agent working for a real user who wants to buy or book from anonymous scraping programs. This permission does not cover the company's crawlers that gather pages for search and training, which remain subject to each site's rules.",
+  "Simply put: the verified agent has become a welcome customer, not a robot turned away at the door.",
+  "Would you let an AI agent browse and buy on your behalf?"
+ ]
+}

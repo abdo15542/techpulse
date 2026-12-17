@@ -1,0 +1,22 @@
+{
+ "id": 4578,
+ "slug": "article-4578",
+ "title": "💻 An enterprise coding platform that watches every agent request!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CodingAgents"
+ ],
+ "body": [
+  "💻 An enterprise coding platform that watches every agent request!",
+  "Cohere launched North Code on December 16, a platform for coding agents inside companies that brings code writing, pull-request review, optional security review and central governance together in one place. Every request to the models passes through a governance layer that records activity in an exportable audit log, with spending limits and policies for models and tools set by company management.",
+  "The platform currently runs on dedicated infrastructure for each organization, with deployment inside the customer's cloud or premises due in 2027. It is not tied to a single model, as management can approve models from several providers. The company says its engineers used it more than three times as much as their previous tool, figures taken from its own records with no independent verification.",
+  "Simply put: an agent writes and reviews, but every step is logged and governed by company policy.",
+  "Would you let a coding agent work on your company's code if you could monitor every request?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4588,
+ "slug": "article-4588",
+ "title": "🎙️ A voice assistant that sees, hears and speaks at the same time!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "VoiceAI"
+ ],
+ "body": [
+  "🎙️ A voice assistant that sees, hears and speaks at the same time!",
+  "Google announced two new voice models on December 16: Gemini Live 1 for voice agents in more than 70 languages and more than 2,000 voices, and Gemini Live Duplex 1, its first model that sees, hears and speaks at the same time without waiting its turn to talk. It can politely interrupt you to point out a mistake, and keep watching your camera or screen while it speaks.",
+  "The duplex model topped an independent voice-conversation benchmark, with its companion placing third, and scored 88.4% on a test of interruptions and audio cues, results from published tests. Both models are available to developers now, and the Live 1 version is gradually reaching the Gemini app on phones, while no date has been announced for the duplex model to reach the public.",
+  "Simply put: the era of 'speak, then be quiet' is over; the assistant has become a live conversation partner.",
+  "Would you be comfortable with an assistant interrupting you while you speak to alert you?"
+ ]
+}

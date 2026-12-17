@@ -1,0 +1,22 @@
+{
+ "id": 4584,
+ "slug": "article-4584",
+ "title": "❤️ A finger prick and a phone detect worsening heart failure!",
+ "date": "2026-12-17",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HealthTech"
+ ],
+ "body": [
+  "❤️ A finger prick and a phone detect worsening heart failure!",
+  "Researchers have developed a nanotechnology that measures heart failure markers in blood with sensitivity comparable to advanced laboratory tests, and reads the result with a smartphone camera. The idea is a finger prick like a glucose test: a drop of blood on a chip with printed antibody dots that capture disease markers and bind them to a fluorescent dye. The chip then goes into a small reader connected to the phone, and an app converts the brightness into marker concentrations.",
+  "The secret to the sensitivity is nanoantennas made of tiny silver cubes over a gold surface, amplifying the fluorescent signal up to 485 times for the main marker. The technology was tested on stored human blood samples and its measurements matched clinical laboratory platforms well, but it is not yet a market-ready product and needs a future clinical trial and larger studies. It could be adapted to markers of other diseases by swapping the antibodies.",
+  "Simply put: a miniaturized laboratory on a chip, with the phone as the reading eye.",
+  "Would you measure your heart markers at home if a reliable test were available?"
+ ]
+}
