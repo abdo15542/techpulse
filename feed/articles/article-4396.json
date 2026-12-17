@@ -1,0 +1,22 @@
+{
+ "id": 4396,
+ "slug": "article-4396",
+ "title": "🛡️ 3 Serious Vulnerabilities in a Protection Tool With No Login Required!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ 3 Serious Vulnerabilities in a Protection Tool With No Login Required!",
+  "Two national cybersecurity authorities in Ireland and the Netherlands warned on December 15 of three serious vulnerabilities in the Trellix HX console version 10.0.5, the part administrators manage to oversee protection agents on company devices, and the Dutch authority said the vulnerabilities are actually being exploited according to trusted sources.",
+  "The most serious vulnerability has the maximum score of 10 out of 10, in an exposed PDF generation endpoint that allows executing arbitrary commands on the console without any authentication. The second scores 9.2 and allows bypassing authentication by injecting a host header to access protected information, and the third also scores 9.2 and allows bypassing authorization to upload arbitrary files to the protection content updates folder. The company's list indicates previous versions are also affected, so older versions should not be assumed safe. The company issued an urgent fix through the support channel, and the warnings advise isolating the management interface on a separate network and examining the updates folder and logs, because the fix closes the vulnerabilities but does not remove files that may have been planted before it was applied.",
+  "Simply put: the protection tool itself became an open door, and fixing it is not enough without checking what entered through it.",
+  "Do you update protection tools in your company as quickly as other programs?"
+ ]
+}

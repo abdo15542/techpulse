@@ -1,0 +1,22 @@
+{
+ "id": 4365,
+ "slug": "article-4365",
+ "title": "🧪 A Lab That Drives Itself: AI Designs and the Robot Makes the Medicine!",
+ "date": "2026-12-16",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🧪 A Lab That Drives Itself: AI Designs and the Robot Makes the Medicine!",
+  "South Korea's JW Group signed on December 16 an exclusive five-year distribution agreement with China's XtalPi to market self-driving laboratory systems in Korea, after trialing them in its drug discovery, targeting medicines, biotechnology, battery materials and specialty chemicals.",
+  "The technology automates reagent dispensing, chemical synthesis, instant analysis and data collection, and its algorithms interpret experiment results and design the next experiments; it can work around the clock and run many experiments in parallel depending on configuration. In its self-driving lab, AI designs compounds, robots make them, and experiment data returns to the models to guide the next round; the Korean company was the first drugmaker in its country to deploy this robotic synthesis system this year, in the platform's first large-scale deployment at a drug company outside China, according to the Chinese company.",
+  "Simply put: a lab that learns from every experiment and runs the next one alone.",
+  "Will the self-driving lab speed up drug discovery?"
+ ]
+}

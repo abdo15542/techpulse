@@ -1,0 +1,22 @@
+{
+ "id": 4359,
+ "slug": "article-4359",
+ "title": "🤖 43 Thousand AI Agents Working at One Company at Once!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIAgents"
+ ],
+ "body": [
+  "🤖 43 Thousand AI Agents Working at One Company at Once!",
+  "Anthropic revealed on December 15 that about 43,000 AI agents were working at the same time on its most-used internal platform in October 2026, compared with only about 5,300 employees — eight agents per employee — up from about 30,000 agents in August.",
+  "72 percent of agents work in teams of ten agents or more, after that share was only 1 percent in March, and the median research employee manages a daily peak of ten agents at once, while the top ten percent of employees manage fifty agents or more. The share of agent output in tasks taking a full work week jumped from 4 percent in March to about 70 percent in October, and the company estimated its agents did about two hundred times as much work in October as in March, with its Claude model leading 26 percent of its AI research and development work in August after being under 1 percent in February.",
+  "Simply put: the employee has become a manager of a team of agents, not a lone doer.",
+  "Could you manage ten AI agents in your work?"
+ ]
+}

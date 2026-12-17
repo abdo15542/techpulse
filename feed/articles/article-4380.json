@@ -1,0 +1,22 @@
+{
+ "id": 4380,
+ "slug": "article-4380",
+ "title": "🤖 Industrial robots programmed with Python and natural language commands!",
+ "date": "2026-12-16",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "IndustrialRobots"
+ ],
+ "body": [
+  "🤖 Industrial robots programmed with Python and natural language commands!",
+  "ABB Robotics launched a new software library on December 16 that lets developers control its industrial and collaborative robots with familiar open tools, including the Python and C++ languages and the ROS 2 robot operating system.",
+  "The library gives developers access to the industrial motion capabilities in the controller, from speed and precision to force control, sensors, safety functions, and automatic path planning. It supports streaming the robot's positions and commands in real time to work with remote control tools and AI models, while its feedback signals allow motion data to be recorded to train private AI models. Most strikingly, the Python interface connects the robot to AI agents that turn a task written in natural language into commands the robot executes.",
+  "Simply put: instead of learning a closed language for each robot, developers now write with their usual tools.",
+  "Have you tried programming a robot or device in Python?"
+ ]
+}

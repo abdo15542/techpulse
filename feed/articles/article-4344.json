@@ -1,0 +1,22 @@
+{
+ "id": 4344,
+ "slug": "article-4344",
+ "title": "⚖️ A Model That Decides in 170 Thousandths of a Second and Writes Nothing!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "GoogleAI"
+ ],
+ "body": [
+  "⚖️ A Model That Decides in 170 Thousandths of a Second and Writes Nothing!",
+  "On December 15, Google launched the Gemini Decision 2 model, which does not write text but reads text, images, audio, video and PDF files and returns probability scores for answers to specific questions in a single step within 120 to 170 thousandths of a second.",
+  "The model tied for first place on an independent decision index with a score of 79, up 13 points from its predecessor, and it costs 10 cents per million input units with no charge at all for outputs. The company says teams and developers have logged more than 30 billion decisions through its interface since its launch last month, for sorting contracts and calls and directing agents.",
+  "Simply put: an AI that does not speak, it only decides at lightning speed.",
+  "Do you prefer an AI that decides instantly or one that writes a long explanation?"
+ ]
+}

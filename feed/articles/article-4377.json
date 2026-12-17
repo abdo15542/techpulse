@@ -1,0 +1,22 @@
+{
+ "id": 4377,
+ "slug": "article-4377",
+ "title": "🎬 A new video model from ByteDance in flagship and fast versions!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "VideoAI"
+ ],
+ "body": [
+  "🎬 A new video model from ByteDance in flagship and fast versions!",
+  "ByteDance, TikTok's parent company, announced on December 16 at its cloud unit's conference in Shanghai the launch of the Seedance 2.6 video generation model in two versions, a flagship and a lightweight Flash, alongside a 3D generation model and a new text model, and showed a preview of a world model that builds an interactive scene from a single image.",
+  "The company says the new series improves performance, creative expression, and reliance on reference materials compared with the previous release, and excels at multimodal tasks such as video editing, extension, and camera control. It promised that the programming interface will open soon, with no specific date or price, and hinted that the next generation, Seedance 3.0, will be released soon in early next year. ByteDance's cloud unit holds about half of China's model-as-a-service market, and Chinese rules require AI-generated content, including video, to be labeled.",
+  "Simply put: the video model race is now measured by editing and extension quality, not clip length alone.",
+  "Have you ever tried generating video with artificial intelligence?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4348,
+ "slug": "article-4348",
+ "title": "💊 25 Billion Molecular Measurements Searching for Once-Impossible Drugs!",
+ "date": "2026-12-16",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DrugDiscovery"
+ ],
+ "body": [
+  "💊 25 Billion Molecular Measurements Searching for Once-Impossible Drugs!",
+  "On December 16, American company Terray raised $157 million in a third round in which Nvidia participated, to expand its platform that combines laboratory experiments and artificial intelligence in discovering new drugs.",
+  "Its database contains more than 25 billion measurements of how molecules interact with their targets and grows by more than a billion data points a month, and the company says it has found chemical starting points for more than 90 percent of the difficult targets it examined, targets that were considered out of reach for drugs. The platform trains its models on its own measurements, then feeds back the results of new experiments to improve the design of the next molecules.",
+  "Simply put: a laboratory measuring billions of interactions to teach AI how to design medicine.",
+  "Will AI shorten the years it takes to discover drugs?"
+ ]
+}

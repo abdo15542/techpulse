@@ -1,0 +1,22 @@
+{
+ "id": 4347,
+ "slug": "article-4347",
+ "title": "🔐 An AI That Reads Your Company's Data While It Stays Encrypted!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "🔐 An AI That Reads Your Company's Data While It Stays Encrypted!",
+  "Italian company Grace X emerged from stealth mode on December 16 after raising more than €7 million in a founding round, to build a private memory for companies on which AI models work without the company's knowledge leaving for external systems it does not control.",
+  "Its technology computes on data while it is encrypted, and it ran an open model entirely on encrypted data and obtained results matching the unencrypted version, according to the company. Its team is about 20 people, it reached the top 20 in a European competition from more than 1,400 applications, and it will expand its team and product in Europe.",
+  "Simply put: an AI benefits from your company's secrets without looking at them.",
+  "Would you trust an AI that works on your data while it is encrypted?"
+ ]
+}

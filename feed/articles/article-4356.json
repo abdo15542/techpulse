@@ -1,0 +1,22 @@
+{
+ "id": 4356,
+ "slug": "article-4356",
+ "title": "🔓 A Flaw With No Password Lets You Into Your Company's Most Powerful Account!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔓 A Flaw With No Password Lets You Into Your Company's Most Powerful Account!",
+  "Security researchers spotted in the second week of December active exploitation of a maximum-severity flaw in SAP NetWeaver, the enterprise management platform, allowing an attacker with no account at all to forge a single sign-on login and impersonate any user, including the most powerful administrative accounts.",
+  "The flaw lies in verifying the signature of single sign-on login messages, and the company fixed it on November 10, but attackers built their own tools and began attacking about a month later with no known public exploit. There is no alternative to updating, and researchers advise applying it immediately, blocking unnecessary single sign-on ports from the internet, and checking systems that were exposed and unpatched.",
+  "Simply put: the single sign-on door itself has become the attacker's key.",
+  "Does your company update its systems as soon as a fix is released?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4363,
+ "slug": "article-4363",
+ "title": "⚡ An Open Model Deciding in 18 Thousandths of a Second!",
+ "date": "2026-12-16",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "⚡ An Open Model Deciding in 18 Thousandths of a Second!",
+  "Nvidia launched on December 15 its open Nemotron 3.5 Decision model with eight billion parameters, its first decision model, which chooses from a list of options and returns the probability of each option without writing a single character.",
+  "The model handles the small accumulated decisions inside AI agents: which tool to use, whether an action is safe, whether retrieved text is relevant, and whether to hand a request to a larger model or a human. Its median decision time is about 18 thousandths of a second on a single graphics card, the fastest in its class according to the company, and its probabilities allow uncertain decisions to be passed to a larger model or a human; it is available for download, local operation and training on each team's data.",
+  "Simply put: a small, fast mind making your agent's small decisions.",
+  "Do you prefer an AI that decides quickly or explains slowly?"
+ ]
+}

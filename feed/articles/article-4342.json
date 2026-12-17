@@ -1,0 +1,22 @@
+{
+ "id": 4342,
+ "slug": "article-4342",
+ "title": "🧪 $60 Million for Exams That Measure Agents' Intelligence Before Launch!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIEvaluation"
+ ],
+ "body": [
+  "🧪 $60 Million for Exams That Measure Agents' Intelligence Before Launch!",
+  "On December 15, new company Manifest announced it had raised $60 million in a seed round and launched its first product, Harbor Hub, for managing AI agent testing environments and their results in one place.",
+  "The company was built around an open-source framework for testing models and agents developed by the team behind a well-known coding benchmark, and it says its framework processes more than 600 trillion text units a week, equivalent to $400 million in testing spend, figures from the company itself that no independent party has verified. The idea is that tests have become living specifications that guide model development, not just final grades.",
+  "Simply put: before an AI agent works for you, it now passes a strict exam.",
+  "Would you trust an AI agent that no one tested before its launch?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4379,
+ "slug": "article-4379",
+ "title": "🔥 Four robotic arms weld submarine components with AI!",
+ "date": "2026-12-16",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DefenseManufacturing"
+ ],
+ "body": [
+  "🔥 Four robotic arms weld submarine components with AI!",
+  "US defense manufacturing company Kile announced on December 16 a partnership with Path Robotics to install a new welding cell at its plant in South Carolina, supporting production of Columbia-class submarine components for the US Navy.",
+  "The cell includes four robotic arms with a device that holds and rotates the part, and uses physical AI that recognizes differences between parts and adapts to them in real time, a historical weak point in welding automation because real parts never arrive perfectly identical. The two companies say the system will automate complex welding operations that were not possible before, at a time when labor shortages are pressuring defense plants to increase production. Kile was the first company to qualify a collaborative robot welding procedure with US Naval Sea Systems Command, and the first to weld structures aboard a submarine with such a robot.",
+  "Simply put: a good welding robot does not repeat a fixed motion, but sees the part and corrects itself.",
+  "Do you trust robotic welding on sensitive components like submarines?"
+ ]
+}

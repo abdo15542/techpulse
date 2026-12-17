@@ -1,0 +1,22 @@
+{
+ "id": 4386,
+ "slug": "article-4386",
+ "title": "📦 A Robot Sorts 1,911 Parcels an Hour With Over 98% Accuracy!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "📦 A Robot Sorts 1,911 Parcels an Hour With Over 98% Accuracy!",
+  "Chinese company X Square Robot announced on December 16 that it will debut high-speed parcel-sorting robots at the Consumer Electronics Show in Las Vegas in January 2027, after its system peaked in a live demonstration at 1,911 parcels in one hour with task accuracy exceeding 98%.",
+  "Inducting parcels into a sorting line is one of the hardest steps to automate: parcels arrive in mixed piles of different shapes, materials and orientations, and the robot must orient every barcode toward the scanner, flatten soft packaging, align boxes and feed the belt one parcel after another at speed and within the line's operating cycle. Its system pairs a foundational embodied AI model with six-axis robotic arms at fixed stations, visually assessing parcels, sorting them and repositioning them with intelligent adjustments instead of repeating a fixed motion. The company works with one of China's largest logistics companies and has signed a cooperation memorandum with Malaysia's national postal operator, and its robots also fit car seat covers in factories and help professional cleaners in homes. At the show it will unveil a new robot for hotels, retail and senior-care communities.",
+  "Simply put: a robot's real test is not a polished demo, but continuous work all night with oddly shaped parcels.",
+  "Do you expect a robot to sort your postal parcels soon?"
+ ]
+}

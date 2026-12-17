@@ -1,0 +1,22 @@
+{
+ "id": 4389,
+ "slug": "article-4389",
+ "title": "🔦 A Salt-Grain-Sized Laser Fires More Than 100 Kilowatts!",
+ "date": "2026-12-16",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Photonics"
+ ],
+ "body": [
+  "🔦 A Salt-Grain-Sized Laser Fires More Than 100 Kilowatts!",
+  "Japanese company Scale Photonics raised 220 million yen on December 16, about 1.36 million dollars, to accelerate commercialization of its ultra-small high-power laser. It is a spinout from a semiconductor unit of a major Japanese company.",
+  "The company says its technology integrates for the first time an electrically driven semiconductor gain medium and a high-power solid-state gain medium on a single chip with a volume of one cubic millimeter, about the size of a grain of salt, and achieved peak power of 57 kilowatts, hundreds of times that of conventional chips of the same size, before later development confirmed exceeding 100 kilowatts. High-power lasers are used in industry, medicine and sensing, but miniaturizing them and manufacturing them at scale have remained challenges. The funding will go toward reliability testing, building manufacturing technology and rolling the product out to the business market, especially industrial applications, and toward researching a next generation for industry and consumers.",
+  "Simply put: the power of a huge laser in a salt-grain-sized chip could reach from factories to medicine and daily life.",
+  "Where do you expect a laser this size to change our lives first?"
+ ]
+}

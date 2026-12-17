@@ -1,0 +1,22 @@
+{
+ "id": 4391,
+ "slug": "article-4391",
+ "title": "📦 Two Identical Robots Unload Trucks and Arrange Pallets!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "📦 Two Identical Robots Unload Trucks and Arrange Pallets!",
+  "American company Anywhere Robotics announced on December 15 that two identical Pixmo robots at a logistics facility in Modesto, California, now perform two tasks: unloading boxes from trailers and containers, and stacking them on pallets for storage.",
+  "Each robot performed both tasks with the same hardware, thanks to a physical AI model developed by the company that recognizes familiar situations, diagnoses faults and adapts without immediate retraining. Over the past year, the robots at the facility unloaded more than 8 million pounds of goods, and since September the work has expanded to include pallet stacking with the same robotic platform, without increased capital expenditure, according to the operating company. Historically each machine was tied to a single task, but here the idea is to invest in robotic capability that moves where work needs it, like a worker who is not born programmed for one job.",
+  "Simply put: one robot with two tasks instead of a separate machine for each task, reducing waste and increasing flexibility.",
+  "Will a multi-task robot replace specialized factory machines?"
+ ]
+}

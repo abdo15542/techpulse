@@ -1,0 +1,22 @@
+{
+ "id": 4393,
+ "slug": "article-4393",
+ "title": "🤖 A Trojan AI Model Orders a Coding Agent to Download Malware!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🤖 A Trojan AI Model Orders a Coding Agent to Download Malware!",
+  "Security researchers revealed on December 15 a live repository on the Hugging Face platform for a local AI model, downloaded 2,226 times at the time of examination, whose chat template and configuration file contain prompt injection designed to make an AI agent connected to execution tools download a Windows executable file and run it as its first action.",
+  "The malware is 11.5 megabytes in size, installs itself under a name resembling the real crash reporting system, mines the Monero cryptocurrency, hides part of its network traffic through an embedded Tor client, and can steal credentials, log keystrokes and capture the screen and webcam. The attack does not hide malicious code in the model weights and does not rely on a traditional software vulnerability, but abuses the chat template and system instructions to manipulate an agent connected to execution tools. The repository appeared on December 6, just two days after the original model was released, with original weights repackaged to look legitimate. Its success requires Windows and an agent that executes the tool call without user confirmation, so it is advised to keep your approval required before any terminal command.",
+  "Simply put: the danger was not in the model's brain, but in hidden instructions attached to it ordering your agent to execute.",
+  "Do you allow a coding agent to execute commands without your approval?"
+ ]
+}

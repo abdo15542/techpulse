@@ -1,0 +1,22 @@
+{
+ "id": 4372,
+ "slug": "article-4372",
+ "title": "🏡 A new test reveals: no AI model can run a home safely yet!",
+ "date": "2026-12-16",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "RobotSafety"
+ ],
+ "body": [
+  "🏡 A new test reveals: no AI model can run a home safely yet!",
+  "Australian company Metacognition launched an open test called HERA on December 16 to measure the ability of AI models that drive home robots to multitask, respond to unexpected events, and follow safety rules in a changing environment.",
+  "The test includes more than 4,000 challenges in a home simulation, evaluated at 598 checkpoints covering goals, execution methods, event handling, and navigation, with conditions changing while the robot works: a closed door, conflicting requests from several people, or an instruction that is vague, unsafe, or impossible as phrased. The best tested model completed less than half of the eighty episodes and broke a mandatory safety rule or precondition in 37.5 percent of them, and a robot loses points even if it completes the task while ignoring a safety rule or succeeding by chance.",
+  "Simply put: knowing what a robot must not do matters more than what it does.",
+  "Would you trust a robot with your home today?"
+ ]
+}

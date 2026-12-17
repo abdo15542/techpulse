@@ -1,0 +1,22 @@
+{
+ "id": 4349,
+ "slug": "article-4349",
+ "title": "💀 Malware That Wipes Your Disk Before the Operating System Starts!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Malware"
+ ],
+ "body": [
+  "💀 Malware That Wipes Your Disk Before the Operating System Starts!",
+  "Security researchers revealed on December 16 new malware called Rand Reaper that operates during the device boot stage before the operating system starts, was used in a destructive attack on an Israeli company linked to the defense industries, and was attributed to a new group suspected of ties to Iran.",
+  "The malware is written in the Rust language and overwrites all of the device's fixed and removable disks with random data to disable it completely. Its entry route is still unknown, and it is not digitally signed, meaning the Secure Boot feature enabled by default on most devices should have prevented it from running, and researchers found no evidence that this protection was bypassed.",
+  "Simply put: the danger now waits for your device before its system wakes up.",
+  "Is the Secure Boot feature enabled on your device?"
+ ]
+}

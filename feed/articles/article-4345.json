@@ -1,0 +1,22 @@
+{
+ "id": 4345,
+ "slug": "article-4345",
+ "title": "🖼️ One Deceptive Image Could Run Commands on Your Coding Server!",
+ "date": "2026-12-16",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🖼️ One Deceptive Image Could Run Commands on Your Coding Server!",
+  "On December 15, the GitLab platform released critical security updates fixing a flaw in its built-in image data reading library that allows a specially crafted image to run software commands on the server when its metadata tags are copied.",
+  "The flaw affects self-hosted versions of the platform since version 18.7, and the fix is in versions 19.6.4, 19.5.11 and 19.4.13, while the platform's cloud service has already been fixed. The company advises everyone running their own copy to update immediately and make sure they are using the latest version of the image library.",
+  "Simply put: an innocent-looking image could carry a hidden command for your server.",
+  "Do you update your coding platforms as soon as a critical fix is released?"
+ ]
+}
