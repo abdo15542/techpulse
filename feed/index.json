@@ -1,7 +1,2207 @@
 {
- "count": 4686,
- "generated": "2026-12-17T14:39:07.824885Z",
+ "count": 4906,
+ "generated": "2026-12-18T04:35:10.707160Z",
  "articles": [
+  {
+   "id": 4906,
+   "slug": "article-4906",
+   "title": "🏦 A first round for Brazilian private credit infrastructure with AI!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4905,
+   "slug": "article-4905",
+   "title": "🖥️ 3 million euros for managing data center equipment in augmented reality!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4904,
+   "slug": "article-4904",
+   "title": "🔍 25 million dollars for AI agents that audit company accounts!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4903,
+   "slug": "article-4903",
+   "title": "🌲 3.5 million New Zealand dollars for emulsifiers from wood pulp!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4902,
+   "slug": "article-4902",
+   "title": "🧪 Two million euros for better mixing inside bioreactors!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4901,
+   "slug": "article-4901",
+   "title": "🏭 6 million dollars for software that unifies factory machines!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4900,
+   "slug": "article-4900",
+   "title": "💊 20 million dollars for a factory of active pharmaceutical ingredients!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4899,
+   "slug": "article-4899",
+   "title": "🛡️ A Drupal flaw hands protected data to anonymous visitors!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4898,
+   "slug": "article-4898",
+   "title": "💡 13 million dollars for a generator that turns fuel into light, then electricity!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4897,
+   "slug": "article-4897",
+   "title": "🫁 161 thousand euros for a breathing device that saves a stopped heart!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4896,
+   "slug": "article-4896",
+   "title": "🌐 Your idle computer could earn from running AI models!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4895,
+   "slug": "article-4895",
+   "title": "🏭 A token factory in Malaysia sells AI by consumption!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4894,
+   "slug": "article-4894",
+   "title": "🛣️ 14.3 million euros for roads, railways and energy infrastructure!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4893,
+   "slug": "article-4893",
+   "title": "🧭 Ready-made blueprints an agent builds on your company's tools!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4892,
+   "slug": "article-4892",
+   "title": "📦 AI inside warehouse screens answers in natural language!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4891,
+   "slug": "article-4891",
+   "title": "🛡️ An AI agent manages your network and security with your approval!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4890,
+   "slug": "article-4890",
+   "title": "🏟️ One metal card gets you into the stadium and pays!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4889,
+   "slug": "article-4889",
+   "title": "🫁 $285 Million for One Drug Treating Asthma and COPD!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4888,
+   "slug": "article-4888",
+   "title": "🧊 1.1 Million Euros for One Wire Controlling 100 Qubits!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4887,
+   "slug": "article-4887",
+   "title": "⚛️ Two Million to Build the Operating System for Quantum Computers!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4886,
+   "slug": "article-4886",
+   "title": "🦴 A 294-Million-Year-Old Skeleton Inside a Burrow!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4885,
+   "slug": "article-4885",
+   "title": "🥬 570 Vertical Towers Producing Two Thousand Heads of Lettuce a Day!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4884,
+   "slug": "article-4884",
+   "title": "📱 An AI Physiotherapist Watches Your Movement With Your Phone Camera!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4883,
+   "slug": "article-4883",
+   "title": "💧 5.98 Million Euros for Wastewater That Generates Energy!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4882,
+   "slug": "article-4882",
+   "title": "💿 $16 Million for Optical Discs That Preserve AI Data for 100 Years!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4881,
+   "slug": "article-4881",
+   "title": "💳 X Money Opens to All Users in America!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4880,
+   "slug": "article-4880",
+   "title": "🔐 Up to $20 Million to Custody Institutions' Digital Assets!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4879,
+   "slug": "article-4879",
+   "title": "💳 3.93 Billion Rupees of Debt for Phone Loans in India!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4878,
+   "slug": "article-4878",
+   "title": "👕 An AI Men's Fashion Platform Negotiating $8 Million!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4877,
+   "slug": "article-4877",
+   "title": "🎙️ An AI Model That Hears You and Talks to You at the Same Time!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4876,
+   "slug": "article-4876",
+   "title": "🦋 The Horror Game Is Complete and Its Date Is January 28!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4875,
+   "slug": "article-4875",
+   "title": "🗄️ A 24-Year-Old Flaw Breaks Into Your Database With No Password!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4874,
+   "slug": "article-4874",
+   "title": "🛡️ A 9.8 Flaw Opens Your Company's Gateway Without a Login!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4873,
+   "slug": "article-4873",
+   "title": "🧠 $10 Million for a Memory That Makes Your Agent Always Remember You!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4872,
+   "slug": "article-4872",
+   "title": "🚁 About $5.2 million for a drone carrying supplies to the army!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4871,
+   "slug": "article-4871",
+   "title": "🔬 More than 4.5 million francs for a device that sees crystals X-rays cannot!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4870,
+   "slug": "article-4870",
+   "title": "🩺 $3.6 million for digital health reaching all of Vietnam!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4869,
+   "slug": "article-4869",
+   "title": "📊 $3 million for an AI data analyst instead of dashboards!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4868,
+   "slug": "article-4868",
+   "title": "🩸 $17 million for AI-led diabetes clinics!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4867,
+   "slug": "article-4867",
+   "title": "🔢 AI turns mathematics upside down and takes Breakthrough of the Year!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4866,
+   "slug": "article-4866",
+   "title": "💊 An oral pill eases teenagers' chronic itching and hives!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4865,
+   "slug": "article-4865",
+   "title": "🧬 A gene injection restored vision 100 times weaker for three years!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4864,
+   "slug": "article-4864",
+   "title": "🪐 Baby planets flare like stars, with possible moons around them!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4863,
+   "slug": "article-4863",
+   "title": "🎮 A free game prologue now, and your progress carries to the full version!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4862,
+   "slug": "article-4862",
+   "title": "🎮 Cloud games that adjust their lighting to your room's light!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4861,
+   "slug": "article-4861",
+   "title": "📚 A tablet with a 10,000 battery and a study screen for children!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4860,
+   "slug": "article-4860",
+   "title": "⛏️ $5.9 million for an AI that runs an entire quarry!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4859,
+   "slug": "article-4859",
+   "title": "🧪 $9.5 million to test what the coding agent wrote!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4858,
+   "slug": "article-4858",
+   "title": "📱 Describe your app and it becomes a real phone app in the store!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4857,
+   "slug": "article-4857",
+   "title": "⚙️ $15 million for an AI engineer that never sleeps!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4856,
+   "slug": "article-4856",
+   "title": "💬 A market where people bet on their opinions, not on results!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4855,
+   "slug": "article-4855",
+   "title": "🔗 $4.7 million for an agent that manages your portfolio by your own rules!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4854,
+   "slug": "article-4854",
+   "title": "🎬 $6 million for influencer marketing without stop-start campaigns!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4853,
+   "slug": "article-4853",
+   "title": "💡 A robot that fits a light bulb and works in factories by 2030!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4852,
+   "slug": "article-4852",
+   "title": "☀️ A real boundary for the Sun's corona at 18 radii!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4851,
+   "slug": "article-4851",
+   "title": "☄️ The closest image of an asteroid humans struck on purpose!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4850,
+   "slug": "article-4850",
+   "title": "🧩 Designing a chip in a month instead of eight!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4849,
+   "slug": "article-4849",
+   "title": "☂️ $10 million for AI that runs insurers' operations!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4848,
+   "slug": "article-4848",
+   "title": "🩺 A medical model that searches your images and files without leaving the hospital!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4847,
+   "slug": "article-4847",
+   "title": "📈 Two million for quantitative investing by rules, not emotions!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4846,
+   "slug": "article-4846",
+   "title": "🎙️ Dubbing That Moves Lips with the New Voice!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4845,
+   "slug": "article-4845",
+   "title": "📱 Describe your app in words and AI builds it in minutes!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4844,
+   "slug": "article-4844",
+   "title": "⌚ 8.5 million euros for chips that read body signals!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4843,
+   "slug": "article-4843",
+   "title": "🩸 $350 million for early cancer detection from blood!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4842,
+   "slug": "article-4842",
+   "title": "☂️ An insurance agent negotiating with your personal agent!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4841,
+   "slug": "article-4841",
+   "title": "📄 Test document AI accuracy on your own files!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4840,
+   "slug": "article-4840",
+   "title": "📦 4.5 million euros for AI that plans supply chains!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4839,
+   "slug": "article-4839",
+   "title": "🧬 270 Biological Hypotheses and $100 Million to Test Them!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4838,
+   "slug": "article-4838",
+   "title": "⚙️ Eight ready-made 'muscle' modules for robots!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4837,
+   "slug": "article-4837",
+   "title": "💡 An 800-gigabit optical switch for AI data centers!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4836,
+   "slug": "article-4836",
+   "title": "🐟 A Gland in Your Head Began as a Pair in the Roof of the Mouth!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4835,
+   "slug": "article-4835",
+   "title": "♻️ Plastic Made From Earth's Air Hardens on Impact!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4834,
+   "slug": "article-4834",
+   "title": "🎲 A Debt-Ridden Detective Family, and Dice Decide Its Fate!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4833,
+   "slug": "article-4833",
+   "title": "🧠 Mouse Brain Wiring Map: 25,000 Cells Drawn!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4832,
+   "slug": "article-4832",
+   "title": "🌊 The Glint of Earth's Oceans Seen From 16 Million Kilometers!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4831,
+   "slug": "article-4831",
+   "title": "🧬 A Tiny Worm Deletes 61% of Its DNA!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4830,
+   "slug": "article-4830",
+   "title": "✈️ The X-59 Aircraft Completes Its 50th Flight, Quietly!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4829,
+   "slug": "article-4829",
+   "title": "🛰️ The Terra Satellite Bids Earth Farewell After 27 Years!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4828,
+   "slug": "article-4828",
+   "title": "🛢️ Toxic Crusaders Arrives on April 1, 2027!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4827,
+   "slug": "article-4827",
+   "title": "🔬 AI Predicts Cancer's Course From a Routine Tissue Sample!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4826,
+   "slug": "article-4826",
+   "title": "💊 $17 Million for a Psychiatric Clinic That Renews Your Prescription With AI!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4825,
+   "slug": "article-4825",
+   "title": "🫀 $167 Million for a Heart Valve Implanted by Catheter!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4824,
+   "slug": "article-4824",
+   "title": "⛏️ Dig Beneath the Dome and Push Back the Waves!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4823,
+   "slug": "article-4823",
+   "title": "🀄 Chaotic Mahjong Arrives on Switch and Steam in 2027!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4822,
+   "slug": "article-4822",
+   "title": "🍫 Cocoa-Free Chocolate From Yellow Peas!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4821,
+   "slug": "article-4821",
+   "title": "🎓 10 Million Euros for an AI Trainer That Builds a Skilled Workforce!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4820,
+   "slug": "article-4820",
+   "title": "🏎️ A 1994 Arcade Racer Returns With Four Players!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4819,
+   "slug": "article-4819",
+   "title": "🧩 A Game You Can Only Play With a Partner, and Each of You Sees a Different World!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4818,
+   "slug": "article-4818",
+   "title": "🐾 A Robot Dog With Eight Personalities That Lives With the Family!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4817,
+   "slug": "article-4817",
+   "title": "🦾 A Robot Arm That Carries 270 Kilograms and Shapes Metal!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4816,
+   "slug": "article-4816",
+   "title": "🎮 The last Game Pass additions of 2026 have arrived!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4815,
+   "slug": "article-4815",
+   "title": "🤖 27 giant robots in a free test!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4814,
+   "slug": "article-4814",
+   "title": "⚔️ The Legend of Heroes reaches its finale in 2027!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4813,
+   "slug": "article-4813",
+   "title": "🗡️ Two Lufia games return in April 2027!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4812,
+   "slug": "article-4812",
+   "title": "🥊 Street Fighter 6 welcomes Detective Precure!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4811,
+   "slug": "article-4811",
+   "title": "🛰️ A drone navigates with one camera and no satellites!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4810,
+   "slug": "article-4810",
+   "title": "🚁 A drone arrives before the police and cuts 65% of the time!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4809,
+   "slug": "article-4809",
+   "title": "🔐 The inventor of encryption-breaking warns: act now!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4808,
+   "slug": "article-4808",
+   "title": "⚛️ 500 new codes protect the quantum computer!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4807,
+   "slug": "article-4807",
+   "title": "🌋 A big update shakes up Artis Impact combat!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4806,
+   "slug": "article-4806",
+   "title": "☁️ Your code connects to the cloud without seeing the key!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4805,
+   "slug": "article-4805",
+   "title": "🔑 Your password was literally \"md5\"!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4804,
+   "slug": "article-4804",
+   "title": "📚 Your company's dictionary teaches the AI agent its meaning!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4803,
+   "slug": "article-4803",
+   "title": "🏠 Your home could become an AI hub for $400!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4802,
+   "slug": "article-4802",
+   "title": "🌕 A foldable arm heads to the surface of the Moon!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4801,
+   "slug": "article-4801",
+   "title": "🛰️ One power unit runs your whole satellite!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4800,
+   "slug": "article-4800",
+   "title": "🌦️ A laundry game ruled by tomorrow's real weather!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4799,
+   "slug": "article-4799",
+   "title": "🛡️ A critical flaw in Node 26 opens up your server!",
+   "date": "2026-12-17",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4798,
+   "slug": "article-4798",
+   "title": "🎧 Your own audio follows you on Spotify!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4797,
+   "slug": "article-4797",
+   "title": "🧠 Two open models with a million-token memory!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4796,
+   "slug": "article-4796",
+   "title": "🚗 5 Million Dollars for AI That Prepares Your Car Service Before You Arrive!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4795,
+   "slug": "article-4795",
+   "title": "🗄️ 3 Million Euros for a Digital Twin Managing Your Data Center!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4794,
+   "slug": "article-4794",
+   "title": "🦕 A Puzzle Game Played by Sound Alone or by Colors!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4793,
+   "slug": "article-4793",
+   "title": "🃏 A Card and Dungeon Game Reaches Your Phone With 800 Cards!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4792,
+   "slug": "article-4792",
+   "title": "🧩 Small Chips Assemble to Make the Brain of AI!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4791,
+   "slug": "article-4791",
+   "title": "🏗️ Two Million Euros for AI Agents Watching the Construction Site!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4790,
+   "slug": "article-4790",
+   "title": "⚡ 100 Million Dollars to Finance Energy in the AI Era!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4789,
+   "slug": "article-4789",
+   "title": "🔐 An Acquisition Hunts the Hidden AI Agents in Your Company!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4788,
+   "slug": "article-4788",
+   "title": "♻️ Robots Sort Factory Waste and Learn by Imitation!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4787,
+   "slug": "article-4787",
+   "title": "🎬 An AI Video Company Approaches 15 Billion Dollars!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4786,
+   "slug": "article-4786",
+   "title": "🪐 Two Young Planets 120 Light-Years Away!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4785,
+   "slug": "article-4785",
+   "title": "☀️ A Flexible Solar Cell at 28.09% Efficiency Chosen by Machine Learning!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4784,
+   "slug": "article-4784",
+   "title": "⚔️ A Final Chapter and an Endgame Before the Full Release!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4783,
+   "slug": "article-4783",
+   "title": "🎮 A Gaming Phone Promising You 185 Frames per Second!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4782,
+   "slug": "article-4782",
+   "title": "🩹 A Silver Dressing That Protects Your Wound for 14 Days!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4781,
+   "slug": "article-4781",
+   "title": "💾 Two Flaws in Backup Software Are Being Exploited Now!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4780,
+   "slug": "article-4780",
+   "title": "⏱️ Only 48 Hours to Report Your Data Leak!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4779,
+   "slug": "article-4779",
+   "title": "⛽ A Cyberattack Halts Gas Trading in Poland!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4778,
+   "slug": "article-4778",
+   "title": "🔑 A Flaw That Enters Your Account Without Your Password!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4777,
+   "slug": "article-4777",
+   "title": "🦠 A New Antibiotic That Kills Only Tuberculosis Bacteria!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4776,
+   "slug": "article-4776",
+   "title": "🚨 101 Attacks in Two Weeks, with AI Agents in the Field!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4775,
+   "slug": "article-4775",
+   "title": "⚡ A Coding Agent Kicks Out the Heavy Browser and Flies!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4774,
+   "slug": "article-4774",
+   "title": "🎮 A Blue Hero Returns After Eight Years with a Set Date!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4773,
+   "slug": "article-4773",
+   "title": "🔬 $600 Million for Cooler, Stronger Memory Chips!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4772,
+   "slug": "article-4772",
+   "title": "💡 $5 Million in Secret for Chips That Move Data with Light!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4771,
+   "slug": "article-4771",
+   "title": "🚢 AI Agents Manage UAE Shipments and Their Arabic Documents!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4770,
+   "slug": "article-4770",
+   "title": "🔐 A Privacy Company Flees Its Country Because of a Law!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4769,
+   "slug": "article-4769",
+   "title": "🫁 $285 Million for a Treatment That Attacks Lung Inflammation Through Two Doors!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4768,
+   "slug": "article-4768",
+   "title": "🛰️ An AI Mission Moves Between Two Satellites Without Stopping!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "Space",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4767,
+   "slug": "article-4767",
+   "title": "🎓 $35 Million for AI That Runs Your Whole School!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4766,
+   "slug": "article-4766",
+   "title": "🕳️ Dead Names Steal AI Agents Inside Giant Companies!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4765,
+   "slug": "article-4765",
+   "title": "📲 Cloud Coding Agents Controlled from an Android Phone!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4764,
+   "slug": "article-4764",
+   "title": "☢️ Alpha Radiation Inside the Tumor Hunts Brain Metastases!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4763,
+   "slug": "article-4763",
+   "title": "🚁 A Drone Washes Tower Facades Without Ropes!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4762,
+   "slug": "article-4762",
+   "title": "🧠 A Brain Interface That No Longer Requires a Wheelchair!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4761,
+   "slug": "article-4761",
+   "title": "🎮 24 Combat Classes That Change Your Game When You Swap Your Weapon!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4760,
+   "slug": "article-4760",
+   "title": "🔴 A Digital Twin of Mars That Speaks Arabic!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4759,
+   "slug": "article-4759",
+   "title": "✈️ An Electronic Log Removes 1.8 Million Sheets of Paper from Emirates Aircraft!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4758,
+   "slug": "article-4758",
+   "title": "🛒 An Arabic AI Assistant That Shops and Pays for You!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4757,
+   "slug": "article-4757",
+   "title": "🏦 Robinhood Applies for a Bank to Hold Your Crypto!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4756,
+   "slug": "article-4756",
+   "title": "🏟️ Match Weather Moment by Moment on Your Phone!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4755,
+   "slug": "article-4755",
+   "title": "🏦 Trade Cryptocurrencies From Your Bank App for a Dollar!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4754,
+   "slug": "article-4754",
+   "title": "💳 Buy Now and Pay Later From Any Store!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4753,
+   "slug": "article-4753",
+   "title": "👂 A Complete Hearing Implant With No External Part at All!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4752,
+   "slug": "article-4752",
+   "title": "❤️ $80 Million to Break Up the Calcium in Your Heart's Arteries!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4751,
+   "slug": "article-4751",
+   "title": "🔧 Two Million for a Guardian That Fixes Your Software Production Line!",
+   "date": "2026-12-17",
+   "category": "computing",
+   "category_name": "Computing & Programming",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4750,
+   "slug": "article-4750",
+   "title": "🏢 $600 Million for Water-Cooled Data Centers!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4749,
+   "slug": "article-4749",
+   "title": "🕵️ A Lab That Hunts Malicious AI Agents on Your Website!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4748,
+   "slug": "article-4748",
+   "title": "⚛️ Two Million to Build the \"Linux of Quantum Computing\"!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4747,
+   "slug": "article-4747",
+   "title": "🛡️ A 160-Year-Old Insurance Agency Saves 2,100 Hours With AI!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4746,
+   "slug": "article-4746",
+   "title": "♻️ 25 Million Euros to Recycle Solar Panels at 99%!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4745,
+   "slug": "article-4745",
+   "title": "☂️ $47 Million for Faster Small Business Insurance Technology!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4744,
+   "slug": "article-4744",
+   "title": "🧬 A Cell Therapy Factory Inside the Hospital Itself!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4743,
+   "slug": "article-4743",
+   "title": "🥫 $38 Million for a Food Brand Selling in 10,000 Stores!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4742,
+   "slug": "article-4742",
+   "title": "📈 The Official Stocks App Has Arrived on iPhone Worldwide!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4741,
+   "slug": "article-4741",
+   "title": "🔋 Two Batteries for Samsung's Humanoid Robot: One for Work and One for Power!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4740,
+   "slug": "article-4740",
+   "title": "⚡ 75 Million Euros for a Digital Energy Market Without Phone Brokers!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4739,
+   "slug": "article-4739",
+   "title": "🧾 $3.5 Million to Connect Insurance Distributors With Insurers!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4738,
+   "slug": "article-4738",
+   "title": "☕ A Coffee Robot Has Served a Million Cups and Learns in 30 Minutes!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4737,
+   "slug": "article-4737",
+   "title": "🛡️ An AI Hacker Finds Your Vulnerabilities and Closes Them in 72 Hours!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4736,
+   "slug": "article-4736",
+   "title": "🛵 A Delivery Bike That Swaps Its Battery at an Automated Station!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4735,
+   "slug": "article-4735",
+   "title": "🩻 AI Cuts Your Medical Scan by 75% Without a New Device!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4734,
+   "slug": "article-4734",
+   "title": "🌞 Indonesia's Sun Is Enough for 120,000 Homes!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4733,
+   "slug": "article-4733",
+   "title": "💰 $100 Million to Finance Electricity in the AI Era!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4732,
+   "slug": "article-4732",
+   "title": "☀️ $692 Million for Texas Sun and a Michigan Battery!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4731,
+   "slug": "article-4731",
+   "title": "🎧 A Chip That Runs AI in Your Earbuds at a Tenth of the Power!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4730,
+   "slug": "article-4730",
+   "title": "🔬 A Second Smart Eye Reviews the Prostate Sample!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4729,
+   "slug": "article-4729",
+   "title": "📦 €4.5 Million for AI That Plans Your Company's Inventory!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4728,
+   "slug": "article-4728",
+   "title": "🥗 $15 Million for a Childhood Obesity Clinic by Phone!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4727,
+   "slug": "article-4727",
+   "title": "📞 $70 Million for AI That Calls Patients Between Visits!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4726,
+   "slug": "article-4726",
+   "title": "☀️ Arizona Sun and a 600 MWh Battery Are Working!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4725,
+   "slug": "article-4725",
+   "title": "📈 An AI Agent Explains Market Moves and Executes Your Trade!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4724,
+   "slug": "article-4724",
+   "title": "🔬 Your Research Figure in Minutes Instead of Hours!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4723,
+   "slug": "article-4723",
+   "title": "🛠️ Describe the App in Your Words and AI Builds It in Minutes!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4722,
+   "slug": "article-4722",
+   "title": "🏥 Robots Deliver Medicine in Hospital in 14 Minutes!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4721,
+   "slug": "article-4721",
+   "title": "💳 A Card Thief Hiding in Popular Programming Libraries!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "Phones & Devices",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4720,
+   "slug": "article-4720",
+   "title": "💥 A Virus That Wipes Your Drives Before Windows Starts!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4719,
+   "slug": "article-4719",
+   "title": "🌐 A Visitor With No Account Can Read Your Site's Hidden Data!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4718,
+   "slug": "article-4718",
+   "title": "🐘 Five Critical Flaws in the Language That Builds Half the Web!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4717,
+   "slug": "article-4717",
+   "title": "🕵️ A Friend Request You Never Accept Can Hack Your Phone!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4716,
+   "slug": "article-4716",
+   "title": "🌐 Bonds at 21% Interest to Lay Internet Fibre in Nigeria!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4715,
+   "slug": "article-4715",
+   "title": "🩺 An Ultrasound Belt Tells the Doctor When to Start Radiotherapy!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4714,
+   "slug": "article-4714",
+   "title": "📱 A Fake Investment App Takes Complete Control of Your Phone!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4713,
+   "slug": "article-4713",
+   "title": "🔑 A Missing Signature Opens Corporate Systems as Top Administrator!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4712,
+   "slug": "article-4712",
+   "title": "🚪 One Header Bypasses the Login on Entire Websites!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4711,
+   "slug": "article-4711",
+   "title": "🗄️ A 10-out-of-10 Flaw in an Old Database Library!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4710,
+   "slug": "article-4710",
+   "title": "🛣️ First Carbon-Free Road Corridor in Northwest China!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4709,
+   "slug": "article-4709",
+   "title": "☀️ Stacked Solar Cells Add 7,400 Kilometres a Year to Your Car!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4708,
+   "slug": "article-4708",
+   "title": "🚗 Your Parked Car Becomes Your Home Battery for Three Days!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4707,
+   "slug": "article-4707",
+   "title": "🏭 $5.9 Million for an AI That Runs the Whole Quarry!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4706,
+   "slug": "article-4706",
+   "title": "🚛 $26.1 Million to Swap Truck Batteries Like a Fuel Station!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4705,
+   "slug": "article-4705",
+   "title": "🔋 Chery Plans 20,000 Sites That Send Car Electricity Back to the Grid!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4704,
+   "slug": "article-4704",
+   "title": "🗄️ A Single Header Opens a Database You Switched Off Yourself!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "Cybersecurity",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4703,
+   "slug": "article-4703",
+   "title": "🏦 $5.3 Million for Financial Help Inside Your Banking App!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4702,
+   "slug": "article-4702",
+   "title": "🏭 $4.5 Million for an Automated Factory Making Aircraft and Energy Pipes!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4701,
+   "slug": "article-4701",
+   "title": "✈️ A Travel App That Plans Your Vacation With AI and Voice!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4700,
+   "slug": "article-4700",
+   "title": "🎬 $3.35 Million to Turn a Screenplay Into a Full Film With AI!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4699,
+   "slug": "article-4699",
+   "title": "☀️ A Car Park in Rome Turns Into a Power and Charging Station!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4698,
+   "slug": "article-4698",
+   "title": "💡 £32 Million for a Quantum Accelerator in Every Data Center!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4697,
+   "slug": "article-4697",
+   "title": "⛴️ €25 Million for Electric Ferries That Fly Above the Water!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4696,
+   "slug": "article-4696",
+   "title": "🚨 AI Hack Exposes 14,175 Records at a Korean Bank!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4695,
+   "slug": "article-4695",
+   "title": "💻 $5.21 Million to Rent AI-Ready Computers!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4694,
+   "slug": "article-4694",
+   "title": "☁️ $16.4 Million for an AI Computing Market in China!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "Companies & Business",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4693,
+   "slug": "article-4693",
+   "title": "🏢 $3.5 Million to Cut Enterprise System Installation From a Year to Months!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4692,
+   "slug": "article-4692",
+   "title": "📚 $3.5 Million for an AI Tutor for Professional Exams!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4691,
+   "slug": "article-4691",
+   "title": "🏠 $2 Million to Search for an Apartment Inside ChatGPT!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4690,
+   "slug": "article-4690",
+   "title": "🧊 €1.1 Million for One Wire Controlling 100 Qubits!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "Science & Innovation",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4689,
+   "slug": "article-4689",
+   "title": "📡 $44.7 Million for AI Base Stations and 6G Research!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "Tech News",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4688,
+   "slug": "article-4688",
+   "title": "🩺 Over $8 Million for AI That Predicts Cancer's Course!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "Artificial Intelligence",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4687,
+   "slug": "article-4687",
+   "title": "📱 €1.91 Billion Fine for TikTok Over Addiction!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "Apps & Platforms",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4686,
    "slug": "article-4686",
