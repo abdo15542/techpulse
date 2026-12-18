@@ -1,0 +1,22 @@
+{
+ "id": 4749,
+ "slug": "article-4749",
+ "title": "🕵️ A Lab That Hunts Malicious AI Agents on Your Website!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🕵️ A Lab That Hunts Malicious AI Agents on Your Website!",
+  "On December 17, Transmit Security, which specializes in digital identity and fraud prevention, acquired the startup RainGuard and launched with it a new research lab led by the acquired company's founders, whose mission is to classify malicious AI agents and study deepfakes and threats that arise during the live session itself inside consumer-facing applications. The deal's value was not announced, and the acquired company was founded in May 2024 and operated largely in stealth with self-funding, building expertise in reverse engineering, deepfakes, and offensive agent traffic.",
+  "Its technology identifies and classifies AI agents directly from live web traffic, from their activity patterns on the internet, without installing software in the user's browser or device and without intrusive permissions, and it continuously adapts to new architectures. The lab will study how agents behave while browsing and interacting with digital services, to distinguish between legitimate activity and a legitimate agent behaving strangely, such as getting stuck in a loop of repeated requests, and malicious behavior that performs unauthorized actions, steals data, or breaches accounts, and it will publish original threat intelligence that helps organizations decide in real time whether to allow, monitor, or block. The parent company was founded in 2014 and serves banks, insurance companies, and retailers with passwordless authentication and prevention of fraud and account takeover, and in 2021 it raised $543 million at a valuation of about $2.3 billion.",
+  "Simply put: your website's visitors are no longer only human, and whoever cannot distinguish a malicious agent cannot protect their accounts.",
+  "Can your company's website distinguish between a legitimate AI agent and an attacking agent?"
+ ]
+}

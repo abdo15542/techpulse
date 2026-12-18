@@ -1,0 +1,22 @@
+{
+ "id": 4775,
+ "slug": "article-4775",
+ "title": "⚡ A Coding Agent Kicks Out the Heavy Browser and Flies!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CodingAgents"
+ ],
+ "body": [
+  "⚡ A Coding Agent Kicks Out the Heavy Browser and Flies!",
+  "The open-source OpenCode coding-agent project released version 2.6.0 on December 17, and its biggest headline is farewell to the heavy Electron framework: the desktop app was rewritten from scratch in the Rust language on the Roon framework, with native graphical rendering, interface memory dropping to 40 megabytes in CPU rendering and 90 megabytes in GPU rendering as shown in Windows Task Manager, installers up to 40% smaller, no Chromium browser launched at startup, and speed up to a hundred times faster according to the project. Settings, tabs, drafts, panels, extensions and servers migrate automatically from the previous version.",
+  "The app itself is now available in the browser through a built-in web version with cookie-free pairing and recovery when the connection drops, and the built-in browser now runs in an engine isolated from the operating system and imports your old cookies on first launch. But the farewell has a price: graphical-interface extensions move to a new experimental runtime with simple JavaScript files and no build step, the beta desktop channel has been retired, the app now requires newer operating systems, and the built-in web interface requires very modern browsers. The speed and memory figures come from the project itself and have not yet been verified by an independent party.",
+  "Simply put: your coding agent shed an entire browser it used to carry, and became much lighter and faster.",
+  "Do you prefer lightweight native desktop apps or browser-based apps?"
+ ]
+}

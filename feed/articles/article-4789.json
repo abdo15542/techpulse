@@ -1,0 +1,22 @@
+{
+ "id": 4789,
+ "slug": "article-4789",
+ "title": "🔐 An Acquisition Hunts the Hidden AI Agents in Your Company!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔐 An Acquisition Hunts the Hidden AI Agents in Your Company!",
+  "On December 17, Palo Alto Networks announced its intention to acquire Clutch Security, a company specializing in non-human identity security, without announcing the value of the deal, which is to close in the third fiscal quarter of 2027 subject to the usual conditions. Companies' problem today is that AI agents work with keys, tokens, and permissions delegated by humans, many of which management does not even know exist, so a hidden agent with broad permissions becomes an open door that no one sees.",
+  "Clutch's technology draws a map linking every agent, key, and token to who created it, where it is stored, and what resources it reaches, and after closing it will be integrated into the buyer's AI security platform. The idea is that the question 'who did this?' is no longer enough when the actor is a program working in an employee's name; the full identity chain must be traced from the human to the key to the data.",
+  "Simply put: before you trust an AI agent, know who gave it the keys.",
+  "Do you know how many AI agents are working inside your organization right now?"
+ ]
+}

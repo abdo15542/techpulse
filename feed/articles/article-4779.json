@@ -1,0 +1,22 @@
+{
+ "id": 4779,
+ "slug": "article-4779",
+ "title": "⛽ A Cyberattack Halts Gas Trading in Poland!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Energy"
+ ],
+ "body": [
+  "⛽ A Cyberattack Halts Gas Trading in Poland!",
+  "On December 17, the Polish energy company Orlen suffered a cyberattack that forced its refinery in the city of Plock to disconnect from its information technology systems, while the refinery itself continued to operate normally, and halted gas trading on the Polish energy exchange. Card payments were disrupted at some fuel stations; in Warsaw, a card was refused and cash was accepted. The company's unit in Czechia temporarily restricted wholesale customer orders while confirming that supply was sufficient, and its stations in Lithuania were also affected.",
+  "Orlen operates about 3,500 fuel stations, nearly 2,000 of them inside Poland, so any disruption to its systems quickly reaches drivers and markets alike. A company spokesperson said the attack was most likely from the east, with no official attribution to any party so far. On the same day, another Polish energy company announced that it was investigating a cyber incident that might include a breach of customer data, painting a picture of a difficult day for the country's entire energy sector.",
+  "Simply put: the refinery was not struck; it disconnected from its network, so gas trading stopped and cards failed.",
+  "Could fuel stations in your country keep working if they were disconnected from the internet?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4770,
+ "slug": "article-4770",
+ "title": "🔐 A Privacy Company Flees Its Country Because of a Law!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "🔐 A Privacy Company Flees Its Country Because of a Law!",
+  "VPN service company Windscribe announced on December 16 that it is leaving Canada after about 11 years, because the new Lawful Access law, which took effect that same day, could legally force it to store metadata about its users for up to six months while obliging it to stay silent about it. The company says it never had records to hand over about its 115 million users because those records never existed in the first place, and that since the beginning of 2018 it has answered 671 requests from law-enforcement agencies with the same reply: we do not store this data.",
+  "The law will not affect it immediately: the parts that concern it will not apply for some time, and the government will first need to issue it an order or include it in new regulations for collection to begin. But the company refuses to wait in hope that the order never reaches it; it began planning the departure when discussion of the law started in parliament, and chose a new home that does not impose on VPN providers the retention of records for all users, without yet announcing the destination or dates. It confirms that the service and its no-logging policy will remain as they are, and that the move will be completed before storage orders become enforceable.",
+  "Simply put: when the law orders a privacy company to spy in silence, it chooses departure over betrayal.",
+  "Would you trust a privacy service that stays in a country forcing it to secretly record your data?"
+ ]
+}

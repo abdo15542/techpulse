@@ -1,0 +1,22 @@
+{
+ "id": 4750,
+ "slug": "article-4750",
+ "title": "🏢 $600 Million for Water-Cooled Data Centers!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCenters"
+ ],
+ "body": [
+  "🏢 $600 Million for Water-Cooled Data Centers!",
+  "On December 17, the American company Colovore received an investment commitment of up to $600 million from Morgan Stanley's infrastructure funds, to be drawn in stages to expand its portfolio of high-density, liquid-cooled AI data centers, with continued support from its largest owner. The company was founded in 2012 in California and has four operating sites and seven under development in major American markets including Chicago, Dallas, Austin, and Reno, targeting large companies that want dedicated halls or facilities designed to their specifications near their data and under their control.",
+  "The money will fund land purchases, power infrastructure, and construction, and its facilities are designed for rack densities exceeding 600 kilowatts, a huge figure that requires liquid cooling instead of air, with flexibility that accommodates different processor architectures in the same hall. The investor says demand for specialized centers is unprecedented while access to power is constrained in many markets, and the company says what hinders companies is finding power and space in the right place on a reliable schedule. The commitment is staged, not immediate cash, and there is no guarantee it will be drawn in full or that the projects will be completed as planned.",
+  "Simply put: AI's bottleneck has become electricity and cooling, not chips alone.",
+  "Does your country have enough power to host AI data centers?"
+ ]
+}

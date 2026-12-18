@@ -1,0 +1,22 @@
+{
+ "id": 4760,
+ "slug": "article-4760",
+ "title": "🔴 A Digital Twin of Mars That Speaks Arabic!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Mars"
+ ],
+ "body": [
+  "🔴 A Digital Twin of Mars That Speaks Arabic!",
+  "The UAE Space Agency, through its National Space Academy, Space42 and New York University Abu Dhabi signed an agreement on December 17 to develop the iMawrth platform, the first scalable intelligent digital twin of the entire planet Mars, building on the legacy of the UAE's Mars exploration mission, the Hope Probe. In its first phase, the platform brings together about 20 terabytes of probe data with datasets from international Mars missions and scientific research in a single bilingual knowledge base, instead of the planet's data being scattered among missions that do not speak one language, particularly to understand its atmosphere and the evolution of its climate.",
+  "The platform will present an interactive 3D digital twin of Mars where users can explore its terrain and use AI to simulate atmospheric processes, dust activity and auroras, along with a smart assistant called Ask Mawrth that answers in Arabic and English, with additional languages later, and models that are continuously validated so they are fit for research, education and upcoming missions. The partners will start with a working prototype and trials in schools, universities and research centers; the academy leads direction and governance, Space42 provides the data platform and digital twin, and the university leads technical development, models and training. The name comes from Mawrth Vallis, a valley on Mars, and the ambition is a planetary AI capability that extends to other celestial bodies.",
+  "Simply put: the Hope Probe's data has become a digital planet you can ask in Arabic and get an answer.",
+  "Would you like to explore Mars in 3D and ask an Arabic assistant about its secrets?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4788,
+ "slug": "article-4788",
+ "title": "♻️ Robots Sort Factory Waste and Learn by Imitation!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "♻️ Robots Sort Factory Waste and Learn by Imitation!",
+  "On December 17, the Japanese startup Orboh announced raising 60 million yen in seed funding to develop robots that automate manual sorting tasks in industrial waste processing facilities. The problem is that the objects processed and the working conditions change from day to day, so a rigid machine programmed for a single movement does not work. The company's solution combines full-body teleoperation to collect demonstrations with imitation learning and vision-language-action models that automate specific tasks, and engineers working at the customer's own site to adapt the system to its local requirements.",
+  "The business model is robot as a service with no upfront equipment fee; the customer pays according to operating time, and the company says initial on-site validation may take only two weeks and works with existing infrastructure. The funding will go to hardware development, field validation, hiring engineers, and data-collection infrastructure. But the announcement is development plans and field trials, not a confirmed commercial fleet yet, and the company has not announced how many robots are working at customers.",
+  "Simply put: a robot learns sorting from a human, then sorts on its own.",
+  "Would you accept robots sorting your city's waste instead of workers?"
+ ]
+}

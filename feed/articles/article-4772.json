@@ -1,0 +1,22 @@
+{
+ "id": 4772,
+ "slug": "article-4772",
+ "title": "💡 $5 Million in Secret for Chips That Move Data with Light!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Photonics"
+ ],
+ "body": [
+  "💡 $5 Million in Secret for Chips That Move Data with Light!",
+  "US company Broadcom invested $5 million eight years ago in photonics startup HyperLight, according to what was reported on December 15 citing people familiar with the matter, with no official announcement from either company. HyperLight builds tiny chips that use beams of light instead of electricity to move huge amounts of data at high speed inside AI data centers; it is valued at under $1 billion, and its backers include a Taiwanese chip designer and the Qatar Investment Authority. It had raised $80 million in June in a third round.",
+  "The deal's importance is not its size — small beside the sector's recent rounds — but the investor's identity: Broadcom helps tech giants design their own AI chips and rarely invests in startups compared with its rival Nvidia, and when it does, it usually asks for no announcement. Major chip companies are racing for optical links because bandwidth and power demand are squeezing electrical connections, but Broadcom's own chief executive has repeatedly warned that he expects copper to remain dominant in near-term data-center growth, especially over short distances. So the investment is a selective signal toward a technology adjacent to the heart of its business, not an announced strategic shift.",
+  "Simply put: five silent million say the future of moving data inside AI centers may be light, not copper.",
+  "Will optical chips replace copper wires in AI data centers?"
+ ]
+}

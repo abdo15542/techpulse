@@ -1,0 +1,22 @@
+{
+ "id": 4765,
+ "slug": "article-4765",
+ "title": "📲 Cloud Coding Agents Controlled from an Android Phone!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CodingAgents"
+ ],
+ "body": [
+  "📲 Cloud Coding Agents Controlled from an Android Phone!",
+  "The Grok Build AI coding platform launched its Android app on December 17 in a beta version 0.4.0 on the app store, joining the iPhone and web versions. The app contains no code editor, terminal or file browser; it is a command and review unit: from it you launch cloud agents that keep working on your task while your computer is off, or pick up tasks you started on another device and continue them from your phone, watch the agents work in real time, and review modified files in a diff view before merging pull requests into your project.",
+  "The app works on phones, tablets and foldables running Android 9 or later, its interface is currently in English, and code repositories come from a GitHub or GitLab connection set up on the web, because the app does not add integrations itself. Signing in is available to anyone with a platform account, but running cloud agents and remote control requires a Premium plan or higher, or business plans and legacy top-tier plans — not the free or Plus plan. The direction is clear: programming is moving from sitting in front of the editor to assigning an agent and reviewing its result from your pocket.",
+  "Simply put: your phone has become a command room for agents writing code in the cloud.",
+  "Would you review and merge your agent's code from your phone, or do you trust only your computer?"
+ ]
+}

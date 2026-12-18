@@ -1,0 +1,22 @@
+{
+ "id": 4776,
+ "slug": "article-4776",
+ "title": "🚨 101 Attacks in Two Weeks, with AI Agents in the Field!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🚨 101 Attacks in Two Weeks, with AI Agents in the Field!",
+  "Switzerland's National Cyber Security Centre announced on December 16 that attack reports from critical-infrastructure operators jumped from about 40 reports a month to 82 reports in November, then 101 reports in just the first two weeks of December, and that the use of AI agents was confirmed in at least some of those attacks. The confirmed sectors include public administration, education, IT services, logistics, energy, finance and insurance, telecommunications and transport, with no apparent concentration on a particular industry, and the real number is likely far higher because not every incident is confidently attributed to agent tools.",
+  "The tools are mostly open-source agentic attack frameworks available free online; they do not invent new techniques but execute known attack chains quickly, at scale and at minimal cost, scanning all of an organization's systems in a short time and pinpointing almost every vulnerability, even in security-mature organizations. The centre's analyses found evidence of more than a thousand incidents involving AI agents, some with data theft, and it proactively warned 17 affected Swiss companies. The known attacks have not yet caused outages, but personal data that cannot be changed like passwords was leaked. The advice is strict: patch critical vulnerabilities in internet-facing systems immediately or within 24 hours at most, and if that is impossible, cut access or shut the system down.",
+  "Simply put: the attacker is no longer a human trying door by door, but an agent scanning every door in minutes.",
+  "Could your company patch its critical vulnerabilities within 24 hours?"
+ ]
+}

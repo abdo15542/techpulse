@@ -1,0 +1,22 @@
+{
+ "id": 4806,
+ "slug": "article-4806",
+ "title": "☁️ Your code connects to the cloud without seeing the key!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cloud"
+ ],
+ "body": [
+  "☁️ Your code connects to the cloud without seeing the key!",
+  "On December 16, Cloudflare launched federated credential bindings for the Workers environment in open beta, letting your code connect to Amazon, Google, Anthropic, and OpenAI services without storing long-lived API keys, and without the code itself seeing the identity token or the temporary credential exchanged for it. Instead of handing you a secret string, you get a ready-made connection function, and the platform signs a short-lived token outside the code's memory, exchanges it for a temporary credential, and adds it to the request as it leaves.",
+  "The benefit is that a logging error, a forged-request flaw, or a compromised library will find no secret to steal, because the secret never entered the code's memory in the first place. For other providers, there are separate bindings that issue short-lived identity tokens that the code holds in its hand, which is less protective. The feature is still in beta, but it tackles the weakest link in agent security: keys scattered through configurations waiting for someone to pick them up.",
+  "Simply put: a key you never see is a key you cannot leak.",
+  "Do you know how many API keys are scattered across your projects right now?"
+ ]
+}

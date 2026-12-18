@@ -1,0 +1,22 @@
+{
+ "id": 4804,
+ "slug": "article-4804",
+ "title": "📚 Your company's dictionary teaches the AI agent its meaning!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Data"
+ ],
+ "body": [
+  "📚 Your company's dictionary teaches the AI agent its meaning!",
+  "On December 17, Nvidia announced its Auto Ontology product, which builds an organized dictionary of meanings for your company's data, so that an AI agent understands that \"active customer\" in the sales table means something specific that it should not guess. Its first uses are in analyzing structured data, and agents reach this dictionary through two standard interfaces, and it includes four open tools: one generates a draft dictionary from the database description for experts to review and approve, and another tests whether the context actually improved answer accuracy by comparing the same questions with and without the dictionary.",
+  "The third tool converts the definitions into a format exchangeable between platforms, so your dictionary is not locked inside a single product. The company itself warns that a small, well-modeled database with fixed questions may be fine with direct querying and no dictionary at all, and that the cost of generating the dictionary is calculated separately from the promised token efficiency. The problem with AI agents in companies is not intelligence, but that every department calls the same thing by a different name.",
+  "Simply put: before data answers, it must agree on its meanings.",
+  "Do the departments at your work agree on the meaning of the same terms?"
+ ]
+}

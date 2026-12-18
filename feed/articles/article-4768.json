@@ -1,0 +1,22 @@
+{
+ "id": 4768,
+ "slug": "article-4768",
+ "title": "🛰️ An AI Mission Moves Between Two Satellites Without Stopping!",
+ "date": "2026-12-17",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Space"
+ ],
+ "body": [
+  "🛰️ An AI Mission Moves Between Two Satellites Without Stopping!",
+  "US company Axiom Space announced on December 16 that it had successfully moved an encrypted AI mission while it was running from one satellite to another in Kepler's optical relay network, without interruption or data loss. The two satellites exchanged encryption keys designed to resist future quantum-computer attacks directly in orbit, without a ground station or intermediary, and the technology works in software on infrastructure already in space and is not tied to a single device.",
+  "The benefit is that a mission can escape to another satellite if its own satellite runs low on power, overheats, loses its link or drifts out of position, while the application keeps running. And if part of the network is breached, the company says the damage stays confined there and does not open up the rest of the nodes. Kepler has so far launched 33 satellites and operates a commercial optical relay network, and Axiom is building a broader orbital network to connect multiple constellations and computing platforms, with service to customers set to begin in 2027.",
+  "Simply put: the application is no longer captive to one satellite — it moves, encrypted, to another while it runs.",
+  "Will computing in orbit become faster and safer than sending all satellite data down to Earth?"
+ ]
+}

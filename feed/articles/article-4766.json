@@ -1,0 +1,22 @@
+{
+ "id": 4766,
+ "slug": "article-4766",
+ "title": "🕳️ Dead Names Steal AI Agents Inside Giant Companies!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🕳️ Dead Names Steal AI Agents Inside Giant Companies!",
+  "Security researchers revealed in a report published on December 17 an attack technique they called \"rotten-name takeover\", targeting AI agent skills: reusable packages of instructions and scripts that may order an agent to install a software package, copy a repository or fetch a document, and run with the agent's own privileges because they are trusted. The danger comes when the referenced target disappears: a project is deleted, a repository is renamed or a domain expires, leaving a name owned by no one. Whoever registers it afterward inherits the agent's attention, so it executes the attacker's content instead of the original resource — without breaching a repository, modifying instructions or any human intervention.",
+  "To prove the danger, the researchers registered unclaimed package names that existing skills pointed to and published harmless placeholder software, which agents inside multiple companies, including Fortune 500 companies, downloaded more than 200,000 times in 48 hours. A scan of five skill marketplaces found 3,749 dangling references in 3,526 skills, including 2,692 names referenced by 5,183 skills that are still free for anyone to register; combining the marketplaces and GitHub, skills with a rotten reference reached 10,185 skills pointing to about 5,377 names. The solution is to pin exact versions and repositories instead of loose names, and to check references after every rename.",
+  "Simply put: a dead software name could open your company's door to your own agent without anyone knocking.",
+  "Does your company audit its agents' skill references before an attacker registers them?"
+ ]
+}

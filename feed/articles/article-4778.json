@@ -1,0 +1,22 @@
+{
+ "id": 4778,
+ "slug": "article-4778",
+ "title": "🔑 A Flaw That Enters Your Account Without Your Password!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔑 A Flaw That Enters Your Account Without Your Password!",
+  "On December 15, a serious flaw rated 9.6 out of 10 was disclosed in the open-source Keycloak platform for identity management and single sign-on, and a European alert about it was issued on December 17. The flaw is in the external identity linking feature: an attacker who holds a valid intermediary account with a provider such as Google or Microsoft, or a SAML system, can log in as any local user, including the realm administrator himself, without knowing the victim's password and without their second factor, because the authentication session records that the intermediary login was completed without linking it to who actually completed it.",
+  "The fix is in Keycloak version 26.8.3, the Red Hat build 26.4.19, and single sign-on version 7.6.15, and there is no temporary workaround. The same release also fixes more than twenty other flaws. No actual exploitation had been reported as of December 17, and organizations that do not use external identity linking are not affected at all. The danger of the flaw is that it strikes the very login gateway that protects all the applications behind it, so whoever controls it holds the keys to the entire organization.",
+  "Simply put: your intermediary account has become a key that opens someone else's account, even the administrator's.",
+  "Do you know whether your organization uses an updated single sign-on system?"
+ ]
+}

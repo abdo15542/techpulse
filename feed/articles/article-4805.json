@@ -1,0 +1,22 @@
+{
+ "id": 4805,
+ "slug": "article-4805",
+ "title": "🔑 Your password was literally \"md5\"!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🔑 Your password was literally \"md5\"!",
+  "On December 15, the PgBouncer project, the connection pooler for Postgres databases, released version 1.26.2, fixing ten security flaws at once. The most dangerous and strangest of them is that the program stored the string \"md5\" as a marker for the absence of a password, then accepted it as an actually valid password, so anyone who knew the name of a role whose password had expired or who had no password at all could log in under their name by typing only \"md5\", in versions extending from 1.6.0 to 1.26.1, roughly a whole decade.",
+  "Other flaws allowed logging in with an empty password, or executing queries with the service user's privileges, or sending data to another user's connection in another database, in addition to memory crashes that bring the service down. Each flaw is conditional on specific settings, so not every installation is exposed to all ten, but the fix is one and there are no patched versions for older releases. If PgBouncer is the gateway to your database, upgrading to 1.26.2 is the only step required.",
+  "Simply put: the \"no password\" marker became the password itself.",
+  "Do you regularly review your database gateway settings?"
+ ]
+}

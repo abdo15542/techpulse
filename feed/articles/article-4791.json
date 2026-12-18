@@ -1,0 +1,22 @@
+{
+ "id": 4791,
+ "slug": "article-4791",
+ "title": "🏗️ Two Million Euros for AI Agents Watching the Construction Site!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Construction"
+ ],
+ "body": [
+  "🏗️ Two Million Euros for AI Agents Watching the Construction Site!",
+  "On November 30, the Italian startup Now Vision closed a seed funding round worth two million euros to develop AI agents that monitor the progress of construction and infrastructure projects. The company was founded in Pescara in 2025, and its technology analyzes site images captured with 360-degree cameras and smartphones and compares them with project designs, bills of quantities, and schedules, revealing any deviation in quality, cost, or deadlines the moment it happens, not when the periodic report is issued.",
+  "The company says its technology reduces the time to prepare progress reports by up to 80%, its own figures, and that it is active on dozens of sites, from residential and commercial construction to major infrastructure projects, including a pilot project with an Italian railway group. The funding will develop physical AI agents and models for more complex sites, strengthen its presence in Italy and Britain, and connect its platform with the project-management software its customers already use. Disputes over what has actually been completed cost the sector billions, and whoever documents progress with images and AI shortens the dispute.",
+  "Simply put: one image from the site is enough for AI to know if construction is late.",
+  "Would you trust a construction progress report prepared by artificial intelligence from images?"
+ ]
+}

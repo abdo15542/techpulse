@@ -1,0 +1,22 @@
+{
+ "id": 4759,
+ "slug": "article-4759",
+ "title": "✈️ An Electronic Log Removes 1.8 Million Sheets of Paper from Emirates Aircraft!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Aviation"
+ ],
+ "body": [
+  "✈️ An Electronic Log Removes 1.8 Million Sheets of Paper from Emirates Aircraft!",
+  "Emirates launched its electronic technical log system, eTech Log, on December 17 on 79 aircraft in its fleet, aiming to roll it out across the entire fleet by mid-2027, adding aircraft weekly. The system was developed in-house by the company's engineering department and the group's IT division, received approval from the UAE General Civil Aviation Authority, and runs on a mobile device used by flight and cabin crew to report maintenance faults in real time, instead of the paper technical and cabin logs that made engineers wait for the aircraft to reach the gate before starting to assess faults.",
+  "When the rollout is complete, the system will remove about 1.8 million sheets of paper and eliminate nearly 1.6 million manual data entries a year, send maintenance data to engineering teams before the aircraft lands so ground teams can prepare in advance, shorten turnaround time and improve the schedule, and end the ambiguity of handwriting, a perennial source of delay and error. The system integrates with the Skywise predictive analytics platform to analyze trends across the Airbus fleet, and the company plans to add AI analytics that detect recurring fault patterns, moving from maintenance that reacts to a fault to maintenance that predicts it.",
+  "Simply put: the aircraft now reports its fault before it lands, and paper is out of the equation.",
+  "Do you trust aircraft maintenance that records faults electronically in real time?"
+ ]
+}

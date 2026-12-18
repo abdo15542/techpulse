@@ -1,0 +1,22 @@
+{
+ "id": 4748,
+ "slug": "article-4748",
+ "title": "⚛️ Two Million to Build the \"Linux of Quantum Computing\"!",
+ "date": "2026-12-17",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "⚛️ Two Million to Build the \"Linux of Quantum Computing\"!",
+  "On December 16, the Australian company PhiWorks raised two million dollars in a seed funding round led by Ground State Ventures, the fund's first investment in Australia. The company spun out of the Quantum Software and Information Center at the University of Technology Sydney, and its team of 25 researchers and software engineers has carried out contracts for government and commercial entities around the world. Its product, the Rottnest Quantum Kernel, is a core software layer for running large fault-tolerant quantum computers, meaning ones that correct their own errors and operate with thousands or millions of quantum units.",
+  "The kernel manages compiling, coordinating, scheduling, and running programs whatever type of quantum hardware lies beneath it, so a developer writes once and their program works across different platforms. Its founder says the vision is to become the \"Linux of quantum computing\" and the dominant kernel across all major platforms, and that their compilation system is already complete enough for a large quantum computer, not merely a benchmarking tool. The money will expand the team, accelerate product development, and make it support all types of quantum hardware.",
+  "Simply put: the quantum computing race needs not only hardware, but an operating system that unifies it all.",
+  "Will a single operating system dominate quantum computers as Linux dominated servers?"
+ ]
+}

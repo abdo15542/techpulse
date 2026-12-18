@@ -1,0 +1,22 @@
+{
+ "id": 4780,
+ "slug": "article-4780",
+ "title": "⏱️ Only 48 Hours to Report Your Data Leak!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Privacy"
+ ],
+ "body": [
+  "⏱️ Only 48 Hours to Report Your Data Leak!",
+  "On December 16, Hong Kong proposed amending its privacy law so that organizations would be required to notify the Privacy Commissioner and affected individuals within 48 hours of learning of a data leak, a shorter deadline than the 72 hours in force under Europe's General Data Protection Regulation. The proposed administrative fines reach up to 8 million Hong Kong dollars, about one million US dollars, or 10% of local turnover if it exceeded 80 million in the previous year, with new direct legal liability for external data processors.",
+  "The motive is worrying figures: 345 leak reports in the first 11 months of 2026, up 53% year on year, including 128 reports in October and November alone, and some organizations delayed reporting for up to four months, because reporting is currently voluntary, not mandatory. The proposal is still before the Legislative Council and has no start date yet, but its direction is clear: long silence after a leak will no longer be an option, and every hour of delay will become a violation in itself.",
+  "Simply put: was your data leaked? The company must tell you within two days, not after four months.",
+  "Do you support requiring companies in your country to report a leak within 48 hours?"
+ ]
+}

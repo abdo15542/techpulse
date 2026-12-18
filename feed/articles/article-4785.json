@@ -1,0 +1,22 @@
+{
+ "id": 4785,
+ "slug": "article-4785",
+ "title": "☀️ A Flexible Solar Cell at 28.09% Efficiency Chosen by Machine Learning!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "SolarEnergy"
+ ],
+ "body": [
+  "☀️ A Flexible Solar Cell at 28.09% Efficiency Chosen by Machine Learning!",
+  "Researchers have achieved a flexible stacked solar cell made of perovskite and CIGS material with a maximum efficiency of 28.09%, and 27.05% independently certified, in a study published on December 17. The cell retained about 100% of its efficiency after 1,000 hours of operation at the maximum power point under standard illumination. The problem they addressed is that the surfaces of the flexible material are twenty times rougher than glass, so the perovskite crystallizes irregularly over them and efficiency is lost.",
+  "The solution came from a machine-learning framework guided by chemical descriptors, which screened candidate additives and chose a specific molecule; the two most important factors in the choice were the number of nitrogen donor atoms and chemical hardness. The target uses are curved facades, vehicle surfaces, portable power, and light roofs that cannot carry heavy rigid panels. But the study does not yet provide data on module size or cost, and the gap toward mass production is still large, so a record efficiency in the laboratory is a first step, not a product on the market.",
+  "Simply put: machine learning chose the right molecule, and the flexible cell now has efficiency rivaling rigid ones.",
+  "Would you want flexible solar panels on your car and the roof of your house?"
+ ]
+}

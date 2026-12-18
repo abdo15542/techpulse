@@ -1,0 +1,22 @@
+{
+ "id": 4799,
+ "slug": "article-4799",
+ "title": "🛡️ A critical flaw in Node 26 opens up your server!",
+ "date": "2026-12-17",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ A critical flaw in Node 26 opens up your server!",
+  "On December 17, a critical flaw rated 9.8 out of 10 was disclosed in version 26 of the Node.js runtime, lying in the JSON data-reading function inside the V8 engine. An attacker who can send JSON data to your application, with no login at all, can crash the process, and a working exploit that executes code on the server itself under specific conditions was demonstrated to the project team. The danger is that catching the error in code does not protect you, because the memory is corrupted even when the parser rejects the malformed document as it should.",
+  "Versions 24 and 22 are unaffected because they carry an older engine, and the only fix is to upgrade to 26.15.1 or newer and then restart every process and container built on old images. No actual exploitation in the wild had been observed by the time of the announcement, but the project apologized for publishing near the holidays because the flaw's severity could not wait. If your server receives JSON from outside, upgrade today, not tomorrow.",
+  "Simply put: a single malformed data document could take over your server.",
+  "Do you know which runtime version your website runs on?"
+ ]
+}

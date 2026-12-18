@@ -1,0 +1,22 @@
+{
+ "id": 4781,
+ "slug": "article-4781",
+ "title": "💾 Two Flaws in Backup Software Are Being Exploited Now!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "💾 Two Flaws in Backup Software Are Being Exploited Now!",
+  "On December 16, the US cybersecurity agency added two flaws in the Veeam service provider backup console to its list of flaws being actively exploited, and set federal agencies a deadline of December 19 to patch them, with a forensic examination of their systems. The first is rated 9 out of 10 in severity: a path traversal that allows writing arbitrary files on the management server and could end in remote code execution. The second is more dangerous, rated 9.5: an authentication bypass that allows impersonating a managed backup agent and stealing its credentials, without any login at all.",
+  "The affected versions are 9.2.1.33875 and all older ninth-generation versions, and the fix is in version 9.3.0.35057, which also closes two additional flaws rated 8.7 and 8.2. Exploitation has been confirmed by the cybersecurity centers in Canada and the Netherlands, while the company's core backup product is not affected. The irony is that the tool designed to protect companies from data loss has itself become the door through which attackers enter to reach the credentials themselves.",
+  "Simply put: the backup guard itself has been breached, and the patch deadline is days, not months.",
+  "Do you check for updates to backup software at your workplace?"
+ ]
+}

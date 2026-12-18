@@ -1,0 +1,22 @@
+{
+ "id": 4792,
+ "slug": "article-4792",
+ "title": "🧩 Small Chips Assemble to Make the Brain of AI!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🧩 Small Chips Assemble to Make the Brain of AI!",
+  "On December 17, TYL Semi announced an investment from the Taiwanese chip-design company MediaTek, without announcing the value of the investment, to advance chiplet technology that assembles like building blocks to make custom AI processors. Instead of one giant chip colliding with size and cost limits, modern systems are built from specialized pieces: a piece for network connectivity, a piece for delivering power inside the package, and a piece for memory, all with open standards that allow them to be mixed freely.",
+  "MediaTek's chips power more than two billion devices every year and extend to major data-center accelerators, and its investment is a sign that the AI hardware battle has moved from the single chip to how the pieces are assembled. For cloud companies, this means a processor designed exactly for their workload, with less risk and faster time to market, instead of waiting for a general chip that suits everyone and excels for no one.",
+  "Simply put: the next AI brain will not be one chip, but a team of chips.",
+  "Do you care who makes AI chips, or only what they can do?"
+ ]
+}

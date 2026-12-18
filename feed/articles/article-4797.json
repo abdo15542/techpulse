@@ -1,0 +1,22 @@
+{
+ "id": 4797,
+ "slug": "article-4797",
+ "title": "🧠 Two open models with a million-token memory!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "OpenModels"
+ ],
+ "body": [
+  "🧠 Two open models with a million-token memory!",
+  "On December 17, France's Mistral released preview versions of two open-weight models, Mistral 5 Nano and Mistral 5 Flash, trained jointly with Nvidia. The smaller one has 95.2 billion parameters and activates only 6.7 billion of them per token, and it runs on a single H100 or H200 graphics card, while the larger one has 422.1 billion parameters, activates 24.1 billion, and needs several cards. Both read text and images and generate text, and their context window is one million tokens, meaning they can hold entire books in a single conversation.",
+  "The weights are available to download and run on your own hardware, and also through a paid API starting at $0.105 per million input tokens for the smaller model. The modified license allows commercial use, but requires a separate agreement for anyone offering the model as a service to others or earning more than one billion dollars a year in revenue. Both models are still in preview, and external testing is not yet complete, so the announced performance figures are the company's numbers for now.",
+  "Simply put: a powerful AI mind now runs on a single server that you own.",
+  "Do you prefer running an AI model on your own device or through the cloud?"
+ ]
+}

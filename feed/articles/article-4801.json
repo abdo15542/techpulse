@@ -1,0 +1,22 @@
+{
+ "id": 4801,
+ "slug": "article-4801",
+ "title": "🛰️ One power unit runs your whole satellite!",
+ "date": "2026-12-17",
+ "category": "space",
+ "category_name": "Space",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r681-w681-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Satellites"
+ ],
+ "body": [
+  "🛰️ One power unit runs your whole satellite!",
+  "Airbus Crisa has presented a new satellite power processing unit that combines, in a single standard box, solar panel power conversion, battery charge management, and voltage distribution to the satellite's devices. The unit uses gallium nitride switches with which solar panel power conversion efficiency reaches more than 98%, and it generates a main 100-volt line for the payload and secondary lines of 28 or 70 volts, suiting satellites from small platforms to large communications satellites and science observatories.",
+  "The surprise is that its components are chosen from ready-made commercial car parts after being screened for the space environment, instead of expensive custom-designed space parts, with reconfigurable power units and digital control algorithms. The unit has reached technology readiness level eight, meaning it is qualified for flight and ready for production, which saves satellite makers development time and cost. A satellite's electricity is its beating heart, and unifying its management in a single unit reduces both wiring and failures.",
+  "Simply put: one electric heart feeds the whole satellite at 98% efficiency.",
+  "Would you trust ordinary car parts inside a satellite?"
+ ]
+}
