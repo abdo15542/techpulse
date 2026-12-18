@@ -1,0 +1,22 @@
+{
+ "id": 4853,
+ "slug": "article-4853",
+ "title": "💡 A robot that fits a light bulb and works in factories by 2030!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "💡 A robot that fits a light bulb and works in factories by 2030!",
+  "Reports on December 17 revealed that Samsung's first humanoid robot, due for its public debut in January, runs on a software platform the company developed itself rather than the Nvidia platform its competitors use, while Nvidia chips remain in the hardware. The factory model is 176 centimeters tall and runs AI computing and control on a single chip, while a smaller 138-centimeter research model splits the work between two chips. The first demonstration is deliberately modest: the robot takes a light bulb from its box and screws it into a socket, a task harder than it looks because a strong grip breaks the glass, a light one drops it, and alignment must be precise.",
+  "The model has 30 degrees of freedom and five fingers on each hand with twenty motors, a flexible face screen for expressions, and joints borrowed from seven years of foldable phones. The reported plan is trials in electronics factories in the second half of 2027, a pilot production line, then commercial operation on production lines in 2028 or 2029 and by 2030 at the latest, with the company's own factories — from phones to washing machines and refrigerators — as the training ground. But the company has not publicly confirmed the plan and the details come from anonymous industry sources, so they are reported goals, not announced promises.",
+  "Simply put: the robot's first public exam is fitting a light bulb without breaking it.",
+  "Would you trust a robot holding glass before it works in a factory?"
+ ]
+}

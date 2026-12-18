@@ -1,0 +1,22 @@
+{
+ "id": 4811,
+ "slug": "article-4811",
+ "title": "🛰️ A drone navigates with one camera and no satellites!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Drones"
+ ],
+ "body": [
+  "🛰️ A drone navigates with one camera and no satellites!",
+  "On December 17, Estonia's Reimangois announced plans to launch an AI flight controller in 2027 and European pilot projects within six months, after placing sixth in a global autonomous flight competition organized by Anduril. Its software lets a drone navigate without positioning signals and without lidar, relying only on images from a single onboard camera: during flight, the software builds a three-dimensional map of the surroundings and tracks its own position, a solution to the problem of signal jamming or absence.",
+  "In the final in the Columbus area of America from December 7 to 11, all teams used identical drones with a single camera flying autonomously without pilots, so the only difference was each team's software, and Reimangois was the only European team among the ten finalists from more than 3,000 registered teams. The upcoming product, Silm N6, puts the entire autonomy software on a single board. The company was founded in Tallinn in 2025 by Czech engineers, and also develops drone simulation and operation over the internet.",
+  "Simply put: one eye is enough for a drone to know where it is.",
+  "Would you trust a drone that needs no satellites to know its way?"
+ ]
+}

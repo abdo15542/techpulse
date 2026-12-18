@@ -1,0 +1,22 @@
+{
+ "id": 4809,
+ "slug": "article-4809",
+ "title": "🔐 The inventor of encryption-breaking warns: act now!",
+ "date": "2026-12-18",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Encryption"
+ ],
+ "body": [
+  "🔐 The inventor of encryption-breaking warns: act now!",
+  "On December 17, mathematician Peter Shor, author of the algorithm that proved in 1994 that powerful quantum computers will break public-key encryption, joined the scientific advisory board of QSecure, a company specializing in quantum-resistant encryption. Shor is the first person a post-quantum encryption company consults, and he will follow the progress of error correction and the shrinking resources needed to run his algorithm, as estimates of the qubits needed to break RSA 2048 encryption have fallen from about 20 million in 2019 to just 22,593 last October.",
+  "The background is urgent: the US National Security Agency ordered on December 2 an acceleration of the transition to quantum-resistant encryption, and from January 1, 2027, all new purchases for national security systems must comply with its new standard. The company's platform maps an organization's encryption and deploys the new protection from one place without rewriting applications, and it cut transition time by 95% in a deployment with the US Air Force. Shor's warning is explicit: we do not know the date of the breakthrough, and waiting may mean it is too late.",
+  "Simply put: the man who revealed the danger 32 years ago now leads the defense against it.",
+  "Has your organization begun moving to quantum-resistant encryption?"
+ ]
+}

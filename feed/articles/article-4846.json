@@ -1,0 +1,22 @@
+{
+ "id": 4846,
+ "slug": "article-4846",
+ "title": "🎙️ Dubbing That Moves Lips with the New Voice!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Video"
+ ],
+ "body": [
+  "🎙️ Dubbing That Moves Lips with the New Voice!",
+  "On December 17, ElevenLabs launched Eleven LipSync, its first lip-sync model: give it an original video and a new audio track, and it returns the video with each speaker's lips matching the new words. This completes the AI dubbing loop, as dubbing carried voice, emotion and timing into more than 90 languages while the lips kept moving in the original language, the clearest sign of artificial dubbing.",
+  "The smartest detail is that the model syncs only the speakers and leaves listeners exactly as filmed, so the lips of whoever is listening in the scene do not move. It also works outside translation, such as re-recording a line in an ad without new filming, provided the new line stays roughly the same length as the original, because the model changes the mouth, not the video timing. It is available today to developers, creators and AI agents, but the company did not announce the price or length and accuracy limits in the launch announcement, so try a short clip before committing a full catalog.",
+  "Simply put: a dubbed voice and lips that finally believe it.",
+  "Does lip mismatch in dubbed video bother you?"
+ ]
+}

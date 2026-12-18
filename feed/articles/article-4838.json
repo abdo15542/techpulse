@@ -1,0 +1,22 @@
+{
+ "id": 4838,
+ "slug": "article-4838",
+ "title": "⚙️ Eight ready-made 'muscle' modules for robots!",
+ "date": "2026-12-18",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "⚙️ Eight ready-made 'muscle' modules for robots!",
+  "On December 17, Romodynamics launched eight planetary actuator modules for robots: four flagship models under the Romomo name for humanoid and quadruped robots, robotic arms, and fitness equipment, plus four cheaper ones for laboratories and rapid prototyping. The flagship modules deliver peak torque of between 30 and 160 newton-meters in a compact size and are already working in a production robot; the company even says a single unit pulled an electric car weighing about three tons.",
+  "Each module combines the motor, a two-stage planetary gearbox, two position sensors, and the controller in a single metal housing, and cables pass through the central shaft in three models, reducing external wiring and assembly time. All eight modules share one control and software platform with simulation support, and the company has published drawings and open design files for the flagship models. Prices and long-term reliability, however, have not yet been tested by any independent party.",
+  "Simply put: a complete robot muscle in a single metal box.",
+  "Will standardizing robot muscles speed up their spread in factories?"
+ ]
+}

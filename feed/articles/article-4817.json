@@ -1,0 +1,22 @@
+{
+ "id": 4817,
+ "slug": "article-4817",
+ "title": "🦾 A Robot Arm That Carries 270 Kilograms and Shapes Metal!",
+ "date": "2026-12-18",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r683-w683-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🦾 A Robot Arm That Carries 270 Kilograms and Shapes Metal!",
+  "On December 17, FANUC announced its M 810 machining robot series in two models: the first carries 270 kilograms and the second 190 kilograms, for shaping large metal parts in automotive, aerospace and general manufacturing plants. The idea is for the arm to bridge the gap between huge, expensive CNC machines and the flexibility of robots, letting the tool reach the part from multiple directions with six axes, even in places traditional machines struggle to reach.",
+  "The system senses cutting forces and adapts to them in real time to keep the programmed path accurate, while a special calibration technology ensures absolute positional stability in tough conditions. IP67 protection means it can work amid coolant fluids and metal chips without them seeping inside. For a factory, that means rearranging production lines or repurposing equipment when needs change, instead of buying a huge new machine for every task, though prices have not been announced yet.",
+  "Simply put: a flexible arm with the power of a huge machine and programmed precision.",
+  "Will factories replace their huge machines with flexible robot arms?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4850,
+ "slug": "article-4850",
+ "title": "🧩 Designing a chip in a month instead of eight!",
+ "date": "2026-12-18",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r686-w686-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🧩 Designing a chip in a month instead of eight!",
+  "On December 17, the Indian chip-design company InCore raised an early funding round of undisclosed value, with a new Japanese investor and its previous investor participating, after a $3 million seed in 2023 and roughly five years of self-funding before that. The company does not manufacture chips; it sells licensable processor designs using the open RISC-V architecture, and its platform automatically generates a complete chip design: integrating components, designing the logic, and building verification environments, shortening the path from a written specification to a final design from six to eight months to a month or less, and regenerating a modified design in about 10 minutes.",
+  "It has a power-saving core for meters and smart cards and another that runs Linux for wearables and networking, and it showed a six-core test chip made with 40-nanometer technology. The new money is to expand from selling cores to a full portfolio of AI components for edge devices, such as computer vision and driver assistance, and to coordinate design and manufacturing together. This comes after a huge Indian government program to encourage local chip design, but the round's value is undisclosed, and selling tools and designs is one thing while selling chips in large quantities is another it has not yet proven.",
+  "Simply put: a ready template shortens chip design from a year to weeks.",
+  "Can small teams compete with chip giants using tools like these?"
+ ]
+}

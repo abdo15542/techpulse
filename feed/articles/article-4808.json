@@ -1,0 +1,22 @@
+{
+ "id": 4808,
+ "slug": "article-4808",
+ "title": "⚛️ 500 new codes protect the quantum computer!",
+ "date": "2026-12-18",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r682-w682-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "⚛️ 500 new codes protect the quantum computer!",
+  "On December 17, Horizon Quantum announced the discovery of 500 new quantum error-correction codes for systems of up to 250 qubits. The most notable is a code that packs 157 protected logical qubits inside 248 physical qubits with a protection distance of 6, that is, up to 44 more logical qubits than the best known alternatives at the same size. Several codes reach a distance of 19, and the larger the distance, the more physical errors the code can withstand before the protected information is corrupted.",
+  "The new decoder processes each error measurement in 2 to 34 microseconds on a single processor core at error rates of up to 1%, and the traditional comparison method failed 6.5 times more often on the tested codes. The software library runs directly on the quantum computer's control systems to reduce delay. The figures are from the company and have not yet been independently compared, and the real test will come when a 256-qubit computer arrives at its facility in Dublin.",
+  "Simply put: stronger protection for quantum information with fewer parts.",
+  "Is the practical quantum computer finally approaching our laboratories?"
+ ]
+}

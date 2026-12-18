@@ -1,0 +1,22 @@
+{
+ "id": 4841,
+ "slug": "article-4841",
+ "title": "📄 Test document AI accuracy on your own files!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Documents"
+ ],
+ "body": [
+  "📄 Test document AI accuracy on your own files!",
+  "On December 17, Pulse launched its Evals tool, which lets companies measure how accurately AI reads their own documents, not those in public benchmarks. A company uploads its files together with the answers approved by its staff, and the tool gives an overall score plus a score for each element and each document, so the team can see exactly where points were lost before adopting any setup in real work.",
+  "Document parsing is assessed on nine elements, including text, numbers, checkboxes, table cells, formulas, document structure, and layout, with each team setting their weights according to its file types, while data extraction is assessed field by field, classifying each value as correct, wrong, missing, or unexpected. Any two runs can be compared side by side, and evaluation can run through an API as part of the software release process to prevent any change that lowers the score. The tool is available now to platform customers and is being rolled out gradually to organizations.",
+  "Simply put: do not ask how accurate the model is in general, but on your files.",
+  "Would you trust document AI that has not been tested on your company's files?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4859,
+ "slug": "article-4859",
+ "title": "🧪 $9.5 million to test what the coding agent wrote!",
+ "date": "2026-12-18",
+ "category": "computing",
+ "category_name": "Computing & Programming",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Programming"
+ ],
+ "body": [
+  "🧪 $9.5 million to test what the coding agent wrote!",
+  "San Francisco company Reveel raised $9.5 million in a seed round announced on December 16, to build cloud verification infrastructure for coding agents: an environment with virtual Mac computers, iPhone and Android emulators, and browsers, where the agent builds the change it wrote, runs it and tests it before it reaches your team or your users.",
+  "The problem is that coding agents write changes faster than a human can open the app and try it, so an interface bug or a backend service can slip through without anyone noticing. The company's platform tests the app the way a real user would, by tapping, typing and scrolling, pinpoints where the fault is, and maintains the tests automatically instead of the team rewriting them every time. The new money is to expand this cloud infrastructure and speed up product development, and the company was founded in 2024.",
+  "Simply put: one agent writes the code and another tries it on a real phone before it is approved.",
+  "Would you approve a change written by AI without anyone trying it on an actual device?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4862,
+ "slug": "article-4862",
+ "title": "🎮 Cloud games that adjust their lighting to your room's light!",
+ "date": "2026-12-18",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Gaming"
+ ],
+ "body": [
+  "🎮 Cloud games that adjust their lighting to your room's light!",
+  "Samsung announced on December 18 a collaboration with Nvidia to bring two advanced picture technologies to the GeForce Now cloud gaming service in the first half of 2027, making it, it says, the first cloud gaming service to support them. The first, designed for games, analyzes scenes and frames and adjusts high dynamic range — the difference between the darkest and brightest parts of the picture — for each scene separately, so the details of a dark cave are not lost and a sunny scene does not blow out; until today it was exclusive to computers connected by cable to a compatible display. The second was for video only, and uses the device's light sensor to read your room's lighting moment by moment and adjust the picture's brightness and contrast, so the scene does not look washed out in daylight or dazzle you in the dark.",
+  "The game runs on distant servers and is streamed to your TV, so you do not need a powerful gaming computer at home. But the conditions are explicit: support is for compatible games only, the device must support both technologies and the service together, TV availability varies by specifications and model year, and the list of supported cloud games and the required subscription tier have not been published yet. And a prettier picture does not fix response lag or a choppy connection: cloud games live and die by the quality of your connection before the quality of their picture.",
+  "Simply put: your TV reads the room's light and adjusts your cloud game by itself.",
+  "Do you play cloud games on the TV, or do you prefer a device in your home?"
+ ]
+}

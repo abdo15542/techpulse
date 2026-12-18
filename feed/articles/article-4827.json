@@ -1,0 +1,22 @@
+{
+ "id": 4827,
+ "slug": "article-4827",
+ "title": "🔬 AI Predicts Cancer's Course From a Routine Tissue Sample!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CancerAI"
+ ],
+ "body": [
+  "🔬 AI Predicts Cancer's Course From a Routine Tissue Sample!",
+  "Case45 came out of stealth on December 17 with more than $8 million, including a $7.4 million seed round, to build a single AI model that reads the routine tissue sample taken at diagnosis and maps markers of the environment surrounding the tumor, predicting how the cancer will develop and respond to treatment. The idea differs from most oncology AI: the model is not retrained separately for each cancer or treatment, but works directly on cases it has never seen before.",
+  "And the validation is no mere promise: the model was tested without training on the trial patients themselves, across tens of thousands of patients from more than a dozen randomized trials spanning five cancer types, including 5,880 women with early breast cancer in nine major trials, and it predicted who would benefit most from a specific treatment. The company is headquartered in London with its certified lab in Houston, and the new money will expand the engine across solid tumors, treatment pathways and drug classes — but there is no regulatory approval or routine clinical use yet.",
+  "Simply put: the ordinary diagnostic sample may say where the tumor is headed before it gets there.",
+  "Would you trust an AI prediction to choose the most suitable cancer treatment?"
+ ]
+}

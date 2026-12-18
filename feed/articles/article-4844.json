@@ -1,0 +1,22 @@
+{
+ "id": 4844,
+ "slug": "article-4844",
+ "title": "⌚ 8.5 million euros for chips that read body signals!",
+ "date": "2026-12-18",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "⌚ 8.5 million euros for chips that read body signals!",
+  "On December 16, the Dutch company Sencure announced a first closing of an 8.5-million-euro funding round to support qualifying its SNCE 800 chips for production and launching them commercially in medical devices, watches, and wearables. The chips capture the body's electrical signals at high quality — electrocardiogram, electroencephalogram, and electromyogram — with very low power consumption and support for dry and textile electrodes.",
+  "The company has finished its final design for production and is targeting readiness for volume production in the first quarter of 2027 and a commercial launch in the second quarter, with engineering samples already being evaluated by customers. It says its architecture could cut power consumption by up to 90% compared with traditional alternatives, depending on the application and measurement method, with built-in monitoring of electrode contact with the skin. It expects to add at least 4 million euros in a later closing in early 2027, and approval of any final device remains subject to its maker's verification and regulatory requirements.",
+  "Simply put: a small chip that listens to your heart, brain, and muscles on less battery.",
+  "Would you wear a device that monitors your heart and brain all day?"
+ ]
+}

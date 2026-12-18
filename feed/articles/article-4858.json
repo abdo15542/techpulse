@@ -1,0 +1,22 @@
+{
+ "id": 4858,
+ "slug": "article-4858",
+ "title": "📱 Describe your app and it becomes a real phone app in the store!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Apps"
+ ],
+ "body": [
+  "📱 Describe your app and it becomes a real phone app in the store!",
+  "AI software-building platform Lovable announced on December 17 that its users can now build native phone apps for iOS and Android and publish them in the stores, not just web apps, across all subscription plans and in the same way: you describe what you want in text and the AI builds the app. An existing web app can be turned into a phone app or you can start from scratch, and the platform combines in one flow creating the app and its backend, setting up accounts, testing on your phone, and the steps for submitting to the store — steps that usually overwhelm beginners: signing certificates, a store page with images and text, a privacy disclosure, and a test account for reviewers.",
+  "The apps are built with two well-known frameworks that use the phone's native interface components, and the platform alerts you during the work to store requirements; if a reviewer replies with notes, you paste them in and it fixes what was flagged. Building consumes the same usual credits as building for the web, and adding a first phone app is free until the end of the year, up to a one-time limit of 20 credits per account. This comes after the launch of the platform's own phone app in April for building web apps by voice or text, and puts it in direct competition with platforms that reached phone apps before it. But store review and approval remain in the store's hands, and ease of building could mean a flood of apps that slows review for everyone.",
+  "Simply put: from a one-sentence description to an app in your phone's store.",
+  "Would you build your own phone app if a description were enough?"
+ ]
+}

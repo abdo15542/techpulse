@@ -1,0 +1,22 @@
+{
+ "id": 4837,
+ "slug": "article-4837",
+ "title": "💡 An 800-gigabit optical switch for AI data centers!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "DataCenters"
+ ],
+ "body": [
+  "💡 An 800-gigabit optical switch for AI data centers!",
+  "On December 17, Genopsis delivered its first dynamic optical switching system at 800 gigabits, which it says is the first of its kind in the world for AI networks within and between data centers. The four-year-old startup has sold several 400-gigabit systems since March 2026, following three field trials in Japan with telecom operators and a major car company.",
+  "The idea is for data to remain as light throughout its journey instead of being repeatedly converted into electrical signals and back into light, a conversion that consumes power and adds delay. The company says its technology can flexibly reroute optical connections as workloads change, reducing congestion and the worst delays, speeding up model training, and lowering energy costs. But all of these benefits are based on the company's figures, and no independent measurements comparing it with current networks have been published.",
+  "Simply put: light carries AI data without an electrical stop along the way.",
+  "Will optical networks become the next speed leap for data centers?"
+ ]
+}
