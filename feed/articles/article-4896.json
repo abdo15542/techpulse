@@ -1,0 +1,22 @@
+{
+ "id": 4896,
+ "slug": "article-4896",
+ "title": "🌐 Your idle computer could earn from running AI models!",
+ "date": "2026-12-18",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Computing"
+ ],
+ "body": [
+  "🌐 Your idle computer could earn from running AI models!",
+  "On 17 December 2026, the Darkbloom network opened its public beta, a marketplace connecting owners of idle computers with developers who need computing power, with a collaboration with AMD to bring its AI PCs into the network. The network says its research phase served more than 1.6 trillion tokens across more than half a billion requests in six months, and now multiple devices together can run larger models with encryption, while providers keep most of what their devices earn.",
+  "The collaboration with AMD is still an experimental demo for encrypted inference and has not yet connected to the production network, some runtime environments are experimental and by invitation, and the goal of growing inference volume a hundredfold in 2027 is the company's ambition, not a result. Running models for others on your device also raises electricity and privacy questions the announcement does not settle.",
+  "Simply put: your computer's spare capacity becomes a commodity in a global market, and developers buy it instead of data centers.",
+  "Would you rent out your idle computer's capacity to run AI models for others?"
+ ]
+}

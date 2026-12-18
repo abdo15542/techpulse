@@ -1,0 +1,22 @@
+{
+ "id": 4888,
+ "slug": "article-4888",
+ "title": "🧊 1.1 Million Euros for One Wire Controlling 100 Qubits!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Quantum Computing"
+ ],
+ "body": [
+  "🧊 1.1 Million Euros for One Wire Controlling 100 Qubits!",
+  "Dutch company Quantum Logic closed on December 17, 2026, a seed round worth 1.1 million euros, with participation from Constructor Capital, QAI Ventures and others. The problem with superconducting quantum computers is that every qubit needs a control wire entering a refrigerator near absolute zero, so crowding and heat grow as the machine scales, and the cost of the control electronics alone reaches about $50,000 per qubit in early systems.",
+  "The company's solution is to send many control signals over a single line and then separate them inside the refrigerator near the qubits, aiming for one line to do the work of up to 100 lines, with heat lower by a factor of one hundred to one thousand by its estimate. The money will go to building a proof-of-concept model targeted for demonstration in 2027 and working with its first customers, but the product is still in development and has not yet been proven in an actual large quantum machine.",
+  "Simply put: instead of a hundred wires inside the quantum computer's refrigerator, one wire carries all the signals and separates them on arrival.",
+  "Is the bottleneck in quantum computing the qubits or the wires around them?"
+ ]
+}

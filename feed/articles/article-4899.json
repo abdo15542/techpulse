@@ -1,0 +1,22 @@
+{
+ "id": 4899,
+ "slug": "article-4899",
+ "title": "🛡️ A Drupal flaw hands protected data to anonymous visitors!",
+ "date": "2026-12-18",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Vulnerabilities"
+ ],
+ "body": [
+  "🛡️ A Drupal flaw hands protected data to anonymous visitors!",
+  "On 17 December 2026, a critical flaw was disclosed in the Drupal core, in the JSON:API module, allowing a remote attacker with no login at all to read data and field values that should have been hidden. Drupal's security team said plainly that the flaw is being actively exploited now, two public exploit tools were published within a day of the alert, and it was added to the list of exploited vulnerabilities with a patch deadline of 20 December for US federal agencies.",
+  "The fix is updating to versions 10.6.24, 11.4.15, 11.5.1 or 12.0.1, and anyone who cannot update today should temporarily disable the JSON:API module, while sites that do not install the module at all are not affected. Versions 11.3 and below, 8 and 9 get no fix, and even Drupal's own protection service blocks some attack paths, not all of them, so there is no substitute for updating, remembering that updating the core alone does not run the database update step.",
+  "Simply put: your site's data window is open to any anonymous visitor, so update today or close the module.",
+  "Does your site install this data interface module, or does it have no open window?"
+ ]
+}

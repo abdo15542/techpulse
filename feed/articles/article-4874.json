@@ -1,0 +1,22 @@
+{
+ "id": 4874,
+ "slug": "article-4874",
+ "title": "🛡️ A 9.8 Flaw Opens Your Company's Gateway Without a Login!",
+ "date": "2026-12-18",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ A 9.8 Flaw Opens Your Company's Gateway Without a Login!",
+  "A critical flaw rated 9.8 out of 10 was disclosed on December 17 in SonicWall secure remote-access devices, the gateways employees sit behind to reach their companies' internal systems. The flaw is in the device's management interface: a remote attacker with no account at all can read the device's full configuration and change sensitive security settings, and if the remote-control service is also exposed, they may take over the device's operating system itself.",
+  "The affected devices run older releases in the 12.4 series, and the fix is available in a newer update that should be installed immediately, while 12.5 releases are not affected. The company says it learned of suspected exploitation attempts, with no confirmation so far that customer systems were breached. Until the update is complete, never leave the management interface exposed to the internet, and review the device's settings and administrator accounts for changes you did not make.",
+  "Simply put: the company's back door opens to anyone who knows its address, with no key.",
+  "Is your company's device management interface exposed to the internet?"
+ ]
+}

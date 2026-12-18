@@ -1,0 +1,22 @@
+{
+ "id": 4895,
+ "slug": "article-4895",
+ "title": "🏭 A token factory in Malaysia sells AI by consumption!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Data Centers"
+ ],
+ "body": [
+  "🏭 A token factory in Malaysia sells AI by consumption!",
+  "On 17 December 2026, Malaysia's WTS Group and Rafay announced the launch of an AI token factory in Malaysia, letting companies and developers consume models and pay only for the tokens used, instead of renting GPU infrastructure for months or years. The service operates within Malaysia's borders, so data does not leave the country, with a self-service portal, APIs compatible with OpenAI's APIs, isolation for each customer, consumption tracking, and governance and audit controls.",
+  "The group is expanding in parallel: data center contracts in Japan worth about 330 million dollars over five years, announced in early December, and half-year revenue that jumped 530 percent. But the factory announcement mentions no token prices, no specific models and no commercial launch date, so the idea is clear while the final bill for the customer is not yet announced.",
+  "Simply put: instead of renting AI processors by the month, you pay only for every token the model processes for you.",
+  "Do you prefer paying for AI by consumption or a fixed monthly subscription?"
+ ]
+}

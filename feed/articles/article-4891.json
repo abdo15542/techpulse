@@ -1,0 +1,22 @@
+{
+ "id": 4891,
+ "slug": "article-4891",
+ "title": "🛡️ An AI agent manages your network and security with your approval!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🛡️ An AI agent manages your network and security with your approval!",
+  "On 17 December 2026, Fortinet launched the FortiAgent workspace, an AI agent that brings network and security operations together in one interface across its connected products. An administrator asks in natural language, and the agent gathers evidence from the relevant devices, connects it and proposes the next step, executing no change until the administrator approves, with a full activity log and sensitive data masked before it is sent to the inference service.",
+  "The service is available for five product families at launch and requires system version 7.4 or newer, and it works on existing hardware without replacing controllers. But it is confined to the company's own ecosystem, detailed pricing has not been announced, and the value of any security agent is proven in real incidents, not in launch demos.",
+  "Simply put: instead of jumping between network and security screens, one agent investigates and proposes, and you approve the execution.",
+  "Would you approve a security change proposed by an AI agent, or do you always carry it out yourself?"
+ ]
+}

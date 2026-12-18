@@ -1,0 +1,22 @@
+{
+ "id": 4877,
+ "slug": "article-4877",
+ "title": "🎙️ An AI Model That Hears You and Talks to You at the Same Time!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Artificial Intelligence"
+ ],
+ "body": [
+  "🎙️ An AI Model That Hears You and Talks to You at the Same Time!",
+  "Thinking Machines Lab launched on December 17, 2026, a limited public preview of its Inkling Interaction model, an audio, video and screen-sharing model that listens and speaks at the same time, stays running continuously to decide from context when to interject and when to stay silent, and can hand harder tasks to agents working in the background while the conversation continues. The model is larger than the version shown in May, at around 410 billion parameters compared with 276 billion, and the free web trial is available in the United States for up to 6 minutes per session and 15 times a day.",
+  "But availability is still limited: developers who want to build products on it must join a waitlist, and the company says it plans to open access to everyone in the coming months, with no specific date. The company also acknowledges clear limits: the model often waits for the user to stop speaking before starting a task such as a search, and it may miss fast movement because it checks video once per second, while its slight edge in its own speech-to-speech test (86.9 versus 86.6) is a company claim that has not been independently verified, and it is slower to start speaking.",
+  "Simply put: an AI assistant that does not wait its turn to speak, but hears, sees and replies moment by moment.",
+  "Do you prefer an assistant that interrupts you when needed or waits until you finish speaking?"
+ ]
+}

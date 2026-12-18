@@ -1,0 +1,22 @@
+{
+ "id": 4898,
+ "slug": "article-4898",
+ "title": "💡 13 million dollars for a generator that turns fuel into light, then electricity!",
+ "date": "2026-12-18",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Energy"
+ ],
+ "body": [
+  "💡 13 million dollars for a generator that turns fuel into light, then electricity!",
+  "Lightcell Energy in San Francisco raised, according to an announcement on 16 December 2026, 13 million dollars in a first round led by Facebook co-founder Dustin Moskovitz, with participation from Mana Industries, Mylene, Deep Future, Terraform Industries and other investors. The company is developing a generator that uses light to convert fuel into electricity, and aims to commercialize the technology for AI infrastructure, that is, power for electricity-hungry data centers.",
+  "The company's technology burns a fuel such as hydrogen or natural gas in the presence of salts, emitting intense light that high-efficiency solar cells convert into electricity, instead of a spinning turbine. But the announcement did not disclose the company's valuation, the investors' stakes or efficiency achieved in a commercial device, so the announced efficiency and scale targets remain development goals not yet proven in a product for sale, and competition in data center power is fierce with far larger capital.",
+  "Simply put: fire and salts make bright light, and a solar cell captures it as electricity.",
+  "Would you trust a light-based generator for a data center, or prefer a proven turbine?"
+ ]
+}

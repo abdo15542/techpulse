@@ -1,0 +1,22 @@
+{
+ "id": 4904,
+ "slug": "article-4904",
+ "title": "🔍 25 million dollars for AI agents that audit company accounts!",
+ "date": "2026-12-18",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Auditing"
+ ],
+ "body": [
+  "🔍 25 million dollars for AI agents that audit company accounts!",
+  "On 1 December 2026, Petual in San Francisco announced raising 25 million dollars in a first round led by Iconiq with participation from its existing investors Andreessen Horowitz, First Round Capital and Cowboy Ventures, its second round this year after 20 million in seed funding in April, bringing its total funding to 45 million dollars. The company automates controls testing for internal audit and compliance teams, the work of making sure a company's financial reports are accurate and its risks are managed.",
+  "Its AI agents prepare each test, cite the evidence behind every conclusion and write the workpaper in the client's own template, then human auditors review and sign off, freeing them to understand risks and investigate problems. The company says it works with more than 50 companies including large ones, and that the internal audit and compliance market is 80 billion dollars, figures from the company itself, and it announced neither its revenue nor its valuation, while applying the same test the same way across years and model updates is an engineering challenge not yet proven at wide scale.",
+  "Simply put: an agent gathers the evidence and writes the audit workpaper, and the human auditor signs.",
+  "Do you trust an audit prepared by AI and signed by a human, or do you demand a full human check?"
+ ]
+}

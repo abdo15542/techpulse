@@ -1,0 +1,22 @@
+{
+ "id": 4875,
+ "slug": "article-4875",
+ "title": "🗄️ A 24-Year-Old Flaw Breaks Into Your Database With No Password!",
+ "date": "2026-12-18",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-09.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🗄️ A 24-Year-Old Flaw Breaks Into Your Database With No Password!",
+  "Security researchers disclosed on December 17 a critical flaw rated 9.8 out of 10 in Oracle databases, dating back to a release from 2002 and still present in modern versions. The flaw is in a component that provides web access to the database: an error in handling login requests corrupts memory before credentials are even checked, so an attacker who can reach the database over the network can run commands on the server without a username or password.",
+  "The company fixed the flaw as part of a large December security update covering 305 fixes, and the affected supported versions are known, with a fix now ready for the newest of them. The most important warning concerns very old systems whose support has ended: they will receive no fix, and the answer is to upgrade them or isolate them from the network. British health bodies advised applying the fix within 72 hours, because exploitation of a flaw this clear is only a matter of time.",
+  "Simply put: a forgotten error from 2002 kept opening your database door until today.",
+  "Do you know how old the oldest system still running at your company is?"
+ ]
+}

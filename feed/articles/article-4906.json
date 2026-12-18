@@ -1,0 +1,22 @@
+{
+ "id": 4906,
+ "slug": "article-4906",
+ "title": "🏦 A first round for Brazilian private credit infrastructure with AI!",
+ "date": "2026-12-18",
+ "category": "tech-news",
+ "category_name": "Tech News",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Fintech"
+ ],
+ "body": [
+  "🏦 A first round for Brazilian private credit infrastructure with AI!",
+  "Brazil's AmFi raised, according to a report published on 14 December 2026, a first funding round led by the venture capital arm of Bradesco bank and Volpe Capital, with participation from European digital asset manager Maven 11 in its first investment in Brazil, and existing investors DCG and Taisu Ventures. The round's value and the company's valuation were not announced. AmFi builds infrastructure for Brazilian private credit funds that buy receivables and credit rights from companies, a main channel for business financing outside traditional banks.",
+  "The company began by structuring, issuing, distributing and monitoring private credit operations, then turned monitoring into a standalone service that automates receivables checks: confirming assets exist, verifying eligibility, controlling concentration by seller and debtor, settling payments and ensuring compliance with fund rules, work that is manual in most of the sector. The company says it monitors about two billion Brazilian reais of assets for clients, and that its securitization activity has issued about 6 billion reais for more than 120 credit originators, figures from the company itself, and the round will fund its entry into fund management and custody through a brokerage it acquired and awaits central bank approval to operate.",
+  "Simply put: software monitors fund loans daily instead of slow manual checks.",
+  "Do you trust a credit fund monitored by software, or do you demand a human auditor for every loan?"
+ ]
+}
