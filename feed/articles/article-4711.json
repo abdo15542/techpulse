@@ -1,0 +1,22 @@
+{
+ "id": 4711,
+ "slug": "article-4711",
+ "title": "🗄️ A 10-out-of-10 Flaw in an Old Database Library!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🗄️ A 10-out-of-10 Flaw in an Old Database Library!",
+  "A serious flaw in the open-source ADOdb library, which connects PHP applications to databases, was added on December 16 to the list of vulnerabilities being actively exploited, with a score of 10 out of 10 and a deadline of December 19 for US federal agencies. The flaw is a database injection bug in a function that fetches the number of the last row it inserted: if an application passes user data into the column name without proper sanitisation, an attacker can slip in commands of their own for a PostgreSQL database to execute, letting them read, change or delete data depending on the database account's permissions.",
+  "The danger has narrow conditions despite the maximum score, as it needs three things together: a version older than 5.22.9, a PostgreSQL database, and an application that passes user data into that specific function, which many applications do not. But exploitation is now confirmed, the fix has been available since May 1, 2025, and the latest version is 5.22.12. The difficulty is that the library usually comes bundled inside other software, so many people run it without knowing; what is needed is to find every copy of it in applications, update it, and review database logs for strange queries.",
+  "Simply put: a fix that is a year and a half old, and anyone who has not installed it is now a target.",
+  "Do you know the libraries bundled inside your company's software and their versions?"
+ ]
+}

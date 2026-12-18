@@ -1,0 +1,22 @@
+{
+ "id": 4741,
+ "slug": "article-4741",
+ "title": "🔋 Two Batteries for Samsung's Humanoid Robot: One for Work and One for Power!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🔋 Two Batteries for Samsung's Humanoid Robot: One for Work and One for Power!",
+  "It was revealed on December 17 that Samsung SDI will supply two models of battery cells for Samsung Electronics' humanoid robots, set to be unveiled in January 2027. The first model, the 50S, is a cylindrical cell 21 millimeters in diameter and 70 millimeters high, with a capacity of 5,000 milliamp-hours and delivering a current of 45 amps, while the second, the 50U, arrives in the second half of 2027 with the same capacity but delivers 60 amps and has an energy density of 250 watt-hours per kilogram, meaning more power from the same size.",
+  "The 50U cell's cathode is made of nickel, cobalt, and aluminum with a nickel ratio of 91%, and its anode is a new silicon-carbon composite with a silicon ratio between 10% and 19% to support fast charging. The first model is expected to power the standard robot and the second the high-performance version, and each robot carries two battery packs with about 40 cells in each, for a combined capacity between 1.4 and 1.6 kilowatt-hours. The robot's joint motors operate at 48 volts, and the higher current means greater strength and a heavier load capacity. Validation tests begin next year in an AI data center, then in a home appliance factory in the same year.",
+  "Simply put: the humanoid robot's muscles start with a battery that delivers higher current, not just greater capacity.",
+  "Will Samsung's humanoid robots succeed in its factories before they reach our homes?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4713,
+ "slug": "article-4713",
+ "title": "🔑 A Missing Signature Opens Corporate Systems as Top Administrator!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "EnterpriseSecurity"
+ ],
+ "body": [
+  "🔑 A Missing Signature Opens Corporate Systems as Top Administrator!",
+  "A security company revealed on December 16 that attackers are actively exploiting a flaw scored 10 out of 10 in the SAP NetWeaver platform that runs large corporate systems, and it was added the same day to the list of exploited vulnerabilities with a deadline of December 19 for federal agencies. The flaw is in the single sign-on service: in certain configurations the system does not sufficiently verify the signature on identity proof messages it receives, so an attacker with no account at all can forge a login message and sign in as any user, even accounts with the highest privileges, provided they can reach the login endpoint and know an existing username.",
+  "Exploitation was observed in the second week of December, about a month after the fix was issued in November, and the requests were automated with tools built specifically for this flaw despite there being no published exploit, with the forged messages naming well-known standard administrative accounts. An attacker needs only one forged login request for complete control of the system, and the impact may extend to systems connected to it. What is needed is to apply the fix immediately, restrict internet access to login endpoints that are not required, and review login logs for administrative accounts and any new users or permission changes.",
+  "Simply put: the identity stamp was never checked, so any forged stamp was accepted.",
+  "Does your company update its core systems as soon as fixes are issued?"
+ ]
+}

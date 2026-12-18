@@ -1,0 +1,22 @@
+{
+ "id": 4723,
+ "slug": "article-4723",
+ "title": "🛠️ Describe the App in Your Words and AI Builds It in Minutes!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-07.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🛠️ Describe the App in Your Words and AI Builds It in Minutes!",
+  "On December 17, the Collective IQ platform launched the App Builder tool, which lets a non-technical employee describe the app they need in everyday language, and specialized AI agents plan it, build it, review it, and host it ready to publish in minutes. The user sees a live preview and requests changes with simple instructions or by selecting part of the screen and describing what they want changed, and before finishing, a second model reviews the code and corrects it, and the app works on mobile by default and can be published at its own address.",
+  "The apps connect to the company's databases and customer management systems, import receipts, invoices, and large spreadsheets, and use email, workspace, and project management connectors with role-based permissions, such as a restaurant shift schedule where an employee sees and swaps their shifts while the manager assigns them. The company says 750 employees at a sister company built more than 1,500 apps that save hours of work weekly and some of which generate income, which are the company's own figures without independent auditing. The tool is available at no extra cost in seat plans that include agents, and there is no published price for those plans.",
+  "Simply put: whoever knows the problem now builds the solution themselves.",
+  "Would you build your work app just by describing it, without a programmer?"
+ ]
+}

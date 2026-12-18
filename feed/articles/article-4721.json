@@ -1,0 +1,22 @@
+{
+ "id": 4721,
+ "slug": "article-4721",
+ "title": "💳 A Card Thief Hiding in Popular Programming Libraries!",
+ "date": "2026-12-17",
+ "category": "phones",
+ "category_name": "Phones & Devices",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "💳 A Card Thief Hiding in Popular Programming Libraries!",
+  "On December 16 and 17, security researchers revealed payment card stealing malware that works through the browser's video communication channels instead of ordinary requests, so it does not appear in the usual network log. In a first campaign, malicious files disguised with the names of popular programming libraries were placed in five accounts on a code platform and served through a legitimate content delivery network to eight websites, and if the file found the card's secret code field, it opened a communication channel and executed code arriving from the attacker's server to steal the card number, its expiry date, its code, and its owner's details. The accounts were removed, and the network recorded more than 240,000 requests for the files in 30 days, without knowing how many shoppers had their cards stolen.",
+  "In a separate incident, a software file on the content delivery network of a large American home improvement store was modified on December 15 to load a similar stealer on cart and checkout pages, and it remained for about nine and a half hours before the clean version was restored, while some edge servers kept serving the modified version for additional hours. The program stole card details, name, address, phone, and email, encrypted, when the order was completed, and the researchers proved it with a test card, and it is not known how the file was modified or how many customers were affected, and the store has not yet issued a public statement.",
+  "Simply put: a library you trust may carry a thief to your checkout page.",
+  "Does your company monitor the files your checkout page loads?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4707,
+ "slug": "article-4707",
+ "title": "🏭 $5.9 Million for an AI That Runs the Whole Quarry!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "ArtificialIntelligence"
+ ],
+ "body": [
+  "🏭 $5.9 Million for an AI That Runs the Whole Quarry!",
+  "US company Minwake Intelligence emerged from stealth on December 17 after more than a year of work, announcing it had raised $5.9 million to build an artificial intelligence system that coordinates the heavy machinery that extracts, moves and processes raw materials in quarries, mines and factories. It was founded in 2025 by three researchers who had worked together on robot autonomy in a university laboratory, and it started out using open limestone quarries as its testing ground.",
+  "The system does not drive a single machine; it gathers information from the whole site using off-the-shelf sensors to oversee production, monitor material quality and operate the equipment already in place, so it knows where the bottleneck is and when to slow down before a line overflows or stops. In a limestone quarry, for example, crushing as much rock as possible is not enough: the pieces must come out in specific sizes so they pass through the machines steadily. The goal is for machines to take on the dangerous work while workers supervise from a safer distance, and the funding will go toward expanding the engineering team and equipping new partner sites, before later expanding into cement, metals and food.",
+  "Simply put: one brain sees the whole plant and runs its machines together.",
+  "Would you trust an AI to run an entire quarry with no drivers?"
+ ]
+}

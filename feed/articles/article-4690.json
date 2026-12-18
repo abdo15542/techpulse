@@ -1,0 +1,22 @@
+{
+ "id": 4690,
+ "slug": "article-4690",
+ "title": "🧊 €1.1 Million for One Wire Controlling 100 Qubits!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "🧊 €1.1 Million for One Wire Controlling 100 Qubits!",
+  "Dutch company Quantum Logic, based in Delft, closed a €1.1 million seed round, about $1.2 million, on December 17 to expand its team, build a prototype, and start working with its first customers. The company designs radio-frequency electronics that operate in extreme cold inside quantum computer refrigerators, and has them manufactured at existing chip factories instead of owning its own plant.",
+  "The problem is that almost every qubit today needs its own wires running from room-temperature electronics into the refrigerator, and each wire brings in heat and takes up scarce space, making wiring a serious obstacle beyond a thousand qubits. The company's first product, now in development, sends many control signals over a single line and then separates them inside the refrigerator near the qubits, aiming for one line to do the work of up to 100, with superconducting components the company expects to generate 100 to 1,000 times less heat than current solutions.",
+  "Simply put: fewer wires and less heat mean bigger quantum computers.",
+  "Will wiring solve the problem of scaling quantum computers?"
+ ]
+}

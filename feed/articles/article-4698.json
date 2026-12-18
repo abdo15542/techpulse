@@ -1,0 +1,22 @@
+{
+ "id": 4698,
+ "slug": "article-4698",
+ "title": "💡 £32 Million for a Quantum Accelerator in Every Data Center!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "QuantumComputing"
+ ],
+ "body": [
+  "💡 £32 Million for a Quantum Accelerator in Every Data Center!",
+  "On December 17, London-based Orca Computing announced it had raised £32 million in a second round, bringing its total funding to £56.3 million, to expand deployment of its PT-3 photonic quantum systems inside corporate data centers. The company launched the system in October and deployed it at an innovation lab in London. It has 12 systems deployed around the world and works with more than 35 partners from companies and the public sector.",
+  "The company's idea is for the quantum computer to work alongside a data center's existing infrastructure rather than replace it, speeding up AI calculations for science and industrial optimization. This month, the company also won a £11.8 million UK government contract to build the first nonlinear photonic quantum computer of its kind at the National Quantum Computing Centre, and appointed a new chief technology officer with nearly 30 years of experience in optics.",
+  "Simply put: quantum computing inside your existing data center, not in a distant lab.",
+  "Will the quantum accelerator become a normal part of every data center?"
+ ]
+}

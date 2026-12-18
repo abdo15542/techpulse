@@ -1,0 +1,22 @@
+{
+ "id": 4717,
+ "slug": "article-4717",
+ "title": "🕵️ A Friend Request You Never Accept Can Hack Your Phone!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Spyware"
+ ],
+ "body": [
+  "🕵️ A Friend Request You Never Accept Can Hack Your Phone!",
+  "On December 17, researchers revealed a chain of flaws in the WeChat app on Android that was used by an Israeli spyware company, so that all it takes is for you to receive a friend request you never accept, then later open the app or return to it, for the attacker's code to run inside the app with its full permissions. In late September, the researchers discovered an exposed control panel on the internet linked to the company, which appeared able to launch the attack against any number, though they did not try that, and its logs showed targets in Israel, Finland, China, and Yemen, which may have been for testing rather than real clients.",
+  "The chain is six simple flaws, not one brilliant one: two bugs in the app's servers that allow an extra field to be injected through a profile picture URL, two database injections inside the app, one of them in an old embedded encryption library, then a path flaw and a faulty integrity check that plant a malicious copy of the internal web component. The researchers proved the chain by running an app they built on two old versions, and they did not find the final payload, so what the full attack does is unknown. The owning company was notified on October 1, fixed the servers by October 8, and the full app fix arrived in version 8.0.80 on October 28, and users are urged to install the latest version.",
+  "Simply put: six small flaws in a chain opened a complete door.",
+  "Do you update your messaging apps as soon as updates are released?"
+ ]
+}

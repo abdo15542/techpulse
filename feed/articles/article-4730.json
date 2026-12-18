@@ -1,0 +1,22 @@
+{
+ "id": 4730,
+ "slug": "article-4730",
+ "title": "🔬 A Second Smart Eye Reviews the Prostate Sample!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "HealthTech"
+ ],
+ "body": [
+  "🔬 A Second Smart Eye Reviews the Prostate Sample!",
+  "Draft English health guidelines published on December 17 recommended using two artificial intelligence tools, Ibex Prostate and Paige Prostate Suite, to help pathologists review prostate biopsy slides when cancer is suspected, and they alone among seven technologies in this pathway currently have sufficient evidence. An analysis of four studies estimated that the second tool raised cancer detection sensitivity from 90% to 95% compared with doctors without AI support, and in a study of 772 biopsy cases the first improved detection from 91% to 94%, and they also reduce the need for additional chemical tests and review by a second doctor.",
+  "But experts warned that the details of the studies presented are insufficient and that one of them is at high risk of bias, so a final judgment needs strong future evidence from the diversity of patients and clinical settings in which the tools will be used, and measuring performance at the patient level, not just the slide. The draft therefore recommends that services using them continuously monitor the performance of the two tools, including by age, ethnicity, and prior treatment for prostate diseases. Prostate cancer is among the most diagnosed cancers in England and its cases increased 25% in five years, putting pressure on imaging and tissue examination pathways, but rapid wide rollout is still distant because of variation in laboratories and systems and implementation cost.",
+  "Simply put: AI reviews with the doctor, not instead of them.",
+  "Would you accept AI reviewing your medical sample alongside the doctor?"
+ ]
+}

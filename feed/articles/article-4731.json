@@ -1,0 +1,22 @@
+{
+ "id": 4731,
+ "slug": "article-4731",
+ "title": "🎧 A Chip That Runs AI in Your Earbuds at a Tenth of the Power!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-05.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Chips"
+ ],
+ "body": [
+  "🎧 A Chip That Runs AI in Your Earbuds at a Tenth of the Power!",
+  "On December 17, Femto AI announced its third-generation chip, the SPU 150, designed to run compressed AI models locally inside small devices such as earbuds and smart glasses, and it says the compression technology allows adapting customer models, its own models, or open-weight models with ten times less power and memory consumption without losing accuracy, which is the company's claim without a published independent test. The chip is its first product designed specifically for physical AI, extending to robotics, manufacturing, and biometrics, and it supports direct microphone interfaces to detect a wake word at less than 300 microwatts, meaning the device always listens for your call with tiny consumption.",
+  "The company shipped more than 300,000 units of its two previous products, and the new chip enters the market with existing customer contracts, and a smart glasses company chose it for its products because every milliwatt matters in a device worn all day. Developers can access the platform, compressed models, compiler, and evaluation kits through its open platform, but the chip's price and when it will reach devices sold to consumers have not been announced.",
+  "Simply put: smaller AI means a battery that lives longer.",
+  "Do you want a smart assistant that works inside your earbuds without connecting to the cloud?"
+ ]
+}

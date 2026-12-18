@@ -1,0 +1,22 @@
+{
+ "id": 4714,
+ "slug": "article-4714",
+ "title": "📱 A Fake Investment App Takes Complete Control of Your Phone!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Fraud"
+ ],
+ "body": [
+  "📱 A Fake Investment App Takes Complete Control of Your Phone!",
+  "Security researchers uncovered on December 17 two new pieces of malware distributed by a fraudulent, invitation-only cryptocurrency investment platform, one for Android and the other for iPhone disguised as a free VPN app. The Android malware carries 133 exploit files for different phone types and operating system versions, including recent flagship phones from major companies, and exploits two kernel flaws to gain root privileges temporarily; it is the first publicly documented malware to exploit one of the two flaws in real attacks, and it was distributed before their fix arrived in Android's November security update.",
+  "After taking control, the malware enables the accessibility service, device administrator privileges and screen capture without the victim's consent, streaming their screen live to the attackers, who control the phone remotely with taps, scrolling and typing while the victim sees only the trading platform interface. The platform itself has operated for more than a year with investment promises and repeated suspension of withdrawals, then claimed it had been hacked and pushed its users to download the app directly from its website rather than official stores, supposedly to recover their money; researchers believe all of this is a pretext to plant the malware and steal more money than was deposited in the platform. The app was never in the Google store, and the number of victims is unknown.",
+  "Simply put: a platform that promises you profit and takes your whole phone.",
+  "Would you download an app directly from a website to recover your money?"
+ ]
+}

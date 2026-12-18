@@ -1,0 +1,22 @@
+{
+ "id": 4688,
+ "slug": "article-4688",
+ "title": "🩺 Over $8 Million for AI That Predicts Cancer's Course!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cancer"
+ ],
+ "body": [
+  "🩺 Over $8 Million for AI That Predicts Cancer's Course!",
+  "Case 45 emerged from stealth on December 17 with more than $8 million in funding, including an oversubscribed $7.4 million seed round, to expand an AI model that predicts how cancer will progress and respond to treatment without retraining for each case. The model analyzes routine tumor tissue samples and maps biomarkers of the tumor microenvironment, and the company says it has been tested on tens of thousands of patients from more than twelve randomized trials across five types of cancer.",
+  "In recent publications, it was tested on 5,880 early breast cancer patients from nine large trials, without having been trained on any of them, and predicted disease-free survival and who would benefit most from a particular treatment. The company is headquartered in London with a certified laboratory in Houston, and its idea is that almost every cancer patient has a tissue sample at diagnosis, turning that sample into a single prediction engine for personalized care and drug development.",
+  "Simply put: the tumor sample already taken may tell the doctor what happens next.",
+  "Would you trust an AI prediction to choose cancer treatment?"
+ ]
+}

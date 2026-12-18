@@ -1,0 +1,22 @@
+{
+ "id": 4712,
+ "slug": "article-4712",
+ "title": "🚪 One Header Bypasses the Login on Entire Websites!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "WebDevelopment"
+ ],
+ "body": [
+  "🚪 One Header Bypasses the Login on Entire Websites!",
+  "A flaw in the Next.js framework for building websites was added on December 16 to the list of vulnerabilities being actively exploited, with a score of 9.1 out of 10 and a deadline of December 19 for federal agencies, along with a mandatory forensic examination. The flaw is old, from March 2025, but what is new is that its exploitation is now confirmed. It stems from the framework using an internal header to know that a request has passed through the middleware layer that checks logins, so that the layer does not loop on itself endlessly, yet it trusted this header even when it came from the internet, so anyone who sends it themselves skips the login check entirely.",
+  "The exposed applications are those self-hosted on their owners' servers that rely on the middleware layer alone for login checks, running versions older than the fixes 12.3.5, 13.5.9, 14.2.25 and 15.2.3, and there is no fix for the old version 11 line other than upgrading or blocking the header. Sites hosted on the maker's own platform are protected automatically and were not affected. The fix has been available for 21 months, so the sites vulnerable today are those that have not updated in a long time, and the remedy is to update, block the header at the gateway, and review logs for any request that carried it, because an ordinary visitor never sends it.",
+  "Simply put: the doorman believed a note the visitor wrote himself.",
+  "Does your site check logins in just one place, or in layers?"
+ ]
+}

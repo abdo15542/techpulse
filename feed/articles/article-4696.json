@@ -1,0 +1,22 @@
+{
+ "id": 4696,
+ "slug": "article-4696",
+ "title": "🚨 AI Hack Exposes 14,175 Records at a Korean Bank!",
+ "date": "2026-12-17",
+ "category": "companies",
+ "category_name": "Companies & Business",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-10.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Cybersecurity"
+ ],
+ "body": [
+  "🚨 AI Hack Exposes 14,175 Records at a Korean Bank!",
+  "South Korea's Woori Bank announced on December 17 that a breach of an external system processing partner service requests exposed personal information in 14,175 records, including 738 for applicants and 13,437 for bank employees, covering names, user IDs, phone numbers, and email addresses, but no resident registration numbers or financial information. The attack targeted the partner services system rather than the bank's core network, AI technology is believed to have been used in it, and its addresses were traced to South America and Europe.",
+  "The bank shut down the affected system and began a comprehensive review of its external systems, and said no customer was affected and no secondary damage had been reported so far. On the same day, another bank in Korea disclosed that personal credit information for 236 customers had been exposed, including internet banking user numbers and deposit account numbers. The incidents come about two months after suspected AI attacks on major Korean banks, meaning four of the country's five largest banks have now confirmed data breaches.",
+  "Simply put: attackers enter through small external systems, not through the heart of the bank.",
+  "Do banks protect their external systems as well as they protect your accounts?"
+ ]
+}

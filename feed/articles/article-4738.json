@@ -1,0 +1,22 @@
+{
+ "id": 4738,
+ "slug": "article-4738",
+ "title": "☕ A Coffee Robot Has Served a Million Cups and Learns in 30 Minutes!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-02.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "☕ A Coffee Robot Has Served a Million Cups and Learns in 30 Minutes!",
+  "On December 17, the American company Artly closed a new funding round that raised its total investment to $23 million, including $4.09 million through regulated crowdfunding and $4.75 million from private and strategic investors. The company is building an integrated physical AI platform: proprietary robotic hardware, robot learning, real-world data, and ready-to-deploy solutions. Its best-known product is Barista Bot, a robot that prepares specialty coffee and other drinks by imitating the techniques of professional baristas using computer vision and AI-trained skills.",
+  "Since its founding in 2021, the company has deployed its systems in more than 40 real-world environments, its robots have served more than a million cups of coffee in stores, corporate headquarters, and institutions, and it has collected more than 1.2 million data points on precise real-world manipulations that improve its training models. Its core technology teaches robots by imitation without programming: they learn a specialized skill from a human demonstration in less than 30 minutes, and it now operates as a managed training service and is moving toward becoming a standalone software platform with which customers train their own robots themselves. The funding will expand manufacturing and deployment of the coffee robot, develop a dexterous robotic hand with twenty degrees of freedom and a built-in camera and sensors, and enter new markets.",
+  "Simply put: the cup of coffee was the robot's school, and now the company is selling its lessons to others.",
+  "Would you drink coffee made by a robot that learned by imitation in half an hour?"
+ ]
+}

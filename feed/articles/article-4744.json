@@ -1,0 +1,22 @@
+{
+ "id": 4744,
+ "slug": "article-4744",
+ "title": "🧬 A Cell Therapy Factory Inside the Hospital Itself!",
+ "date": "2026-12-17",
+ "category": "science",
+ "category_name": "Science & Innovation",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "MedTech"
+ ],
+ "body": [
+  "🧬 A Cell Therapy Factory Inside the Hospital Itself!",
+  "On December 16, Terumo BCT launched the LetoSpan solution, an automated end-to-end workflow for manufacturing T-cell therapies, including CAR-T therapy, designed for hospitals in China. The solution integrates commercial platforms from three companies to allow a single hospital to develop a cell therapy product and scale it up near the point of care with less manual intervention, instead of the traditional method: collecting the patient's cells and shipping them under strict monitored conditions to a central factory, then returning the dose for infusion, a manual, slow, expensive process that is hard to scale.",
+  "The workflow connects every stage: cell collection, isolation, activation, gene transfer, expansion, washing, final formulation, and packaging, with digital data capture throughout manufacturing to improve efficiency, quality consistency, and traceability, and its modular structure gives hospitals flexibility for different research and clinical needs without the extensive clean rooms and specialized training of central factories. China's evolving regulatory framework supports both centralized commercial manufacturing and distributed manufacturing inside hospitals. The first hospital is now validating the solution, and wider deployment inside China is planned for 2027.",
+  "Simply put: cell therapy is moving from a distant factory to a room inside your hospital.",
+  "Would you trust a treatment manufactured from your own cells inside the hospital itself?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": 4719,
+ "slug": "article-4719",
+ "title": "🌐 A Visitor With No Account Can Read Your Site's Hidden Data!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-03.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Drupal"
+ ],
+ "body": [
+  "🌐 A Visitor With No Account Can Read Your Site's Hidden Data!",
+  "On December 16, the security team of the Drupal content management system warned of a critical flaw in the JSON:API data interface module that is being actively exploited now, rated 17 out of 25 on the project's scale, and it does not require logging in. The module does not check sufficiently whether access to restricted data is permitted, so an anonymous visitor can use query filters as yes-or-no questions to infer values they have no right to see, and a public proof on December 17 showed unpublished addresses and even the administrator's password hash being extracted character by character.",
+  "The affected sites are those that enabled the module on versions before 12.0.1, 11.5.1, and 11.4.15, and exceptionally a 10.6.24 fix was released for the tenth branch despite its support ending on December 11, with no further fixes coming for it, while 11.3 and earlier have no fix at all. More than 128,000 sites reported using the 10.6 branch alone in the first week of December. Anyone who cannot update today should temporarily uninstall the module after making sure no interface or app depends on it, and the project has not published signs indicating prior compromise.",
+  "Simply put: the data door was asking for permission in another room.",
+  "Do you know which modules are enabled on your site and who actually needs them?"
+ ]
+}

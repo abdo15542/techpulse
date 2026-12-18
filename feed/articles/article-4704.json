@@ -1,0 +1,22 @@
+{
+ "id": 4704,
+ "slug": "article-4704",
+ "title": "🗄️ A Single Header Opens a Database You Switched Off Yourself!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-08.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🗄️ A Single Header Opens a Database You Switched Off Yourself!",
+  "On December 16, a serious flaw in Claris's FileMaker Server was added to the list of vulnerabilities being actively exploited, scoring 9.1 out of 10. The flaw lets an attacker without a login access the web publishing interface by adding a crafted permission header to their request, even if the administrator had switched web publishing off themselves, because the engine trusted the header coming from the request itself. All versions before 26.0.3 are affected, and the fix has been available since September.",
+  "The server hosts business databases for desktop, mobile, and web clients, and access to the publishing interface could allow reading and changing the hosted data. Switching publishing off does not protect an unpatched server, because that is exactly the setting the flaw bypasses. There is no published workaround; the only solution is updating to 26.0.3 or later and checking the server for any compromise, with a deadline for federal agencies of December 19.",
+  "Simply put: the off switch was not switching anything off against a well-crafted request.",
+  "Do you check that the off settings in your systems actually work?"
+ ]
+}

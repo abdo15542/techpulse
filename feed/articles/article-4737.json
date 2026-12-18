@@ -1,0 +1,22 @@
+{
+ "id": 4737,
+ "slug": "article-4737",
+ "title": "🛡️ An AI Hacker Finds Your Vulnerabilities and Closes Them in 72 Hours!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-01.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "CyberSecurity"
+ ],
+ "body": [
+  "🛡️ An AI Hacker Finds Your Vulnerabilities and Closes Them in 72 Hours!",
+  "On December 16, Tenzai launched Tenzai 72, a 72-hour offering to find vulnerabilities, mitigate them, and verify that the mitigation actually works. The company's data says an attacker using artificial intelligence can breach a large enterprise's internet-facing systems with about $2,500 worth of compute in roughly 24 hours, and since October its agents have found critical remote code execution vulnerabilities in core applications at large financial institutions that run regular penetration tests. The timing is deliberate, ahead of the year-end holiday, when 78% of organizations cut their security operations teams by half or more and many freeze code deployments.",
+  "The service unleashes its AI hacker across all of an organization's assets and proves every finding by actually exploiting it, testing web applications, APIs, mobile apps, the external perimeter, and the internal network in a single mission, tracing a weakness from one point to another just as an intruder would. Closure happens by fixing the code, through self-protecting firewall rules, or through mitigation on the server itself, and a vulnerability is not considered closed until it is retested and the attack fails. In one example at a global financial institution, dozens of agents covered about 5,000 IP addresses and 400 internet-facing applications in about a day, and by Sunday morning every finding had been mitigated and retested. Booking for pre-holiday delivery closes on December 21.",
+  "Simply put: test yourself with an AI hacker before a real attacker tests you over the holiday.",
+  "Would you trust an AI hacker to attack your company's systems to prove their vulnerabilities?"
+ ]
+}

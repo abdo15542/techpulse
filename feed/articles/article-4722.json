@@ -1,0 +1,22 @@
+{
+ "id": 4722,
+ "slug": "article-4722",
+ "title": "🏥 Robots Deliver Medicine in Hospital in 14 Minutes!",
+ "date": "2026-12-17",
+ "category": "apps",
+ "category_name": "Apps & Platforms",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-06.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Robotics"
+ ],
+ "body": [
+  "🏥 Robots Deliver Medicine in Hospital in 14 Minutes!",
+  "On December 17, Deliverz AI announced it had won an award in the healthcare logistics robots category for 2026 for its commercial operation at an Israeli medical center, where autonomous robots transport chemotherapy drugs, bone marrow transplant materials, blood donations, and samples between hospital departments. The system completed more than 9,000 internal deliveries and reduced the average delivery time from the pharmacy to the oncology department from about 40 minutes to 14 minutes, which is an estimated pre-operation figure the company compares with its current average.",
+  "The platform does not make the robots themselves, but rather AI management software that coordinates robots from different manufacturers with human transport teams in a single system, and assigns tasks in real time based on location, priority, and availability, so the hospital does not need a single manufacturer or to change its existing workflow. In November, the center ordered four additional robots, and the company plans to introduce the technology to other healthcare institutions and international markets, but there are no published figures on cost, errors, or its effect on patient safety.",
+  "Simply put: one mind manages the hospital's robots and its people together.",
+  "Would you trust a robot to transport sensitive medicine inside a hospital?"
+ ]
+}

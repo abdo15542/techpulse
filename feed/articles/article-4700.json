@@ -1,0 +1,22 @@
+{
+ "id": 4700,
+ "slug": "article-4700",
+ "title": "🎬 $3.35 Million to Turn a Screenplay Into a Full Film With AI!",
+ "date": "2026-12-17",
+ "category": "ai",
+ "category_name": "Artificial Intelligence",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "AIFilmmaking"
+ ],
+ "body": [
+  "🎬 $3.35 Million to Turn a Screenplay Into a Full Film With AI!",
+  "On December 16, San Francisco company Koyal raised $3.35 million in a first round, coinciding with the launch of its Koyal Act 3 platform for making films with artificial intelligence. The platform aims to turn a written screenplay into a complete feature film without expensive cameras, multimillion-dollar studios, or actors. The round was led by investors specializing in startups and technology.",
+  "Work begins by uploading the screenplay file to the platform's assistant, Coco, which analyzes the plot, identifies the characters, assets, and locations, and divides the story into scenes. It then generates storyboards, a first cut, and a timeline on which the director works scene by scene. The platform does not rely on a single model; it combines 82 models for images, video, and editing, ranked by more than 9.5 million votes, and chooses the most suitable one for each shot to keep characters, backgrounds, and dialogue consistent.",
+  "Simply put: you start from the screenplay, not from repeated text prompts, and end with a film.",
+  "Would you watch a feature film made by AI from a screenplay alone?"
+ ]
+}

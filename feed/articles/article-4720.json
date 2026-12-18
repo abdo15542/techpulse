@@ -1,0 +1,22 @@
+{
+ "id": 4720,
+ "slug": "article-4720",
+ "title": "💥 A Virus That Wipes Your Drives Before Windows Starts!",
+ "date": "2026-12-17",
+ "category": "security",
+ "category_name": "Cybersecurity",
+ "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-04.jpg",
+ "fb_url": "",
+ "hashtags": [
+  "TechPulse",
+  "TechNews",
+  "Malware"
+ ],
+ "body": [
+  "💥 A Virus That Wipes Your Drives Before Windows Starts!",
+  "On December 16, security researchers published an analysis of destructive malware called RandReaper, written in the Rust language and running from the computer's boot environment before Windows starts, which was planted in late March on several devices at an Israeli construction and equipment manufacturing company that indirectly supports military operations. Its installer appears on the desktop with a name suggesting it is a mail installer, and it checks the boot type: on modern systems it tries to replace the boot files with the wiping version, and on older ones it writes zeros directly over the drive, then the version fills every fixed and removable drive with random data disguised as a routine disk check.",
+  "But the attack was flawed: a bug in the installer prevented it from finding the boot partition, so it skipped the planting, copies appeared in random places as if the operators had copied them manually, and the malware is unsigned, so Secure Boot is supposed to refuse to run it in the first place, and the researchers found no evidence of bypassing this barrier and do not know how the attackers got in or whether any drive was actually wiped. The activity is attributed to a new group suspected of links to Iran, with no confirmed connection to a known group. The practical lesson: keep Secure Boot enabled and monitor the boot partition.",
+  "Simply put: the most dangerous virus may be stopped by one setting on your device.",
+  "Is Secure Boot enabled on your computer right now?"
+ ]
+}
